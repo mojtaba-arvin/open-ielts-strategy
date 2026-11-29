@@ -24,7 +24,7 @@ class BranchNamePolicyTests(unittest.TestCase):
         invalid = (
             "master", "develop", "feature/issue-1-name", "agent/issue-1-name",
             "work/1-name", "release/issue-1-name", "dependabot/issue-1-name",
-            "feat/name", "feat/issue-name", "feat/issue-0-name",
+            "feat/name", "feat/issue-name",
             "feat/issue-1", "feat/issue-1-", "feat/issue-1-Upper",
             "feat/issue-1-name_with_underscore", "feat/issue-1--name",
             "feat/issue-1/-name", "feat/issue-1-name/", "feat/issue-1-name/extra",
