@@ -2,10 +2,26 @@
 
 Read `AGENTS.md` and relevant policy documents before contributing. Keep additions original or synthetic unless exact rights clearance is documented. Never upload transcripts, audio/video, official test content, answer keys, or substantial source excerpts as fixtures.
 
+## Branch naming
+
+Create or reuse a real Issue in this repository before creating a human-authored task branch. The only permitted format is:
+
+```text
+<type>/issue-<number>-<kebab-case-slug>
+```
+
+Allowed types: `feat`, `fix`, `test`, `docs`, `refactor`, `perf`, `ci`, `build`, `chore`, `audit`, `quality`. The only exception is `main`. Validate locally:
+
+```bash
+python scripts/validate_branch_name.py feat/issue-123-example-task
+```
+
+See [the canonical branch policy](docs/governance/branch-naming.md). CI checks the PR head after branch creation; it is not a ref-creation control.
+
 ## Local checks
 ```bash
 python scripts/validate_repo.py
-python scripts/evaluate.py --skill ielts-writing-feedback
+python scripts/validate_branch_name.py main
 python -m unittest discover -s tests -v
 ```
 
@@ -27,7 +43,3 @@ A passing CI run is not legal approval and does not replace the required human c
 The implementer may review and merge their own code PR when the complete diff and risk assessment are recorded, all required checks pass on the exact head SHA, relevant offline tests pass, material review threads are resolved, and the branch is up to date and mergeable. GitHub does not allow the PR author to submit a formal approval of their own PR; self-review is recorded as self-review and must never be represented as independent peer review. Independent specialist review is risk-based, not a universal merge prerequisite. Never bypass branch protection, rulesets, required checks, or merge queues.
 
 This code-merge policy does not change content rights, legal clearance, source permissions, human content approval, qualified educational review, learner consent, publication authorization, or production/security acceptance. Do not close those gates based on a merged PR or passing CI.
-
-## GitHub Issue title convention
-
-Use `<type>(<scope>): <short, clear description>` for every Issue title. The type must be one of `feat`, `fix`, `docs`, `refactor`, `test`, `build`, `ci`, `chore`, `perf`, or `revert`; scope must be concise lowercase kebab-case. Keep priorities, milestones, feature identifiers, agent identity, and run metadata in labels or the Issue body. Do not use bracketed prefixes, standalone priority codes, `Recover:`, or supervisor identity prefixes. Preserve Issue metadata and relationships when renaming. This repository keeps the complete title convention here so contributors do not depend on external/private policy repositories.
