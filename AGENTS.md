@@ -10,6 +10,16 @@ These rules apply to automated agents and human contributors.
 6. Do not claim legal clearance from a URL, citation, or passing test.
 7. Prefer original and synthetic examples.
 
+## Branch naming (mandatory)
+
+Before creating a human-authored task branch, create or reuse a real, relevant Issue in this repository and validate the proposed name with `python scripts/validate_branch_name.py <name>`. Use exactly:
+
+```text
+^(main|(feat|fix|test|docs|refactor|perf|ci|build|chore|audit|quality)/issue-[0-9]+-[a-z0-9]+(-[a-z0-9]+)*)$
+```
+
+The only exception is `main`. Do not use `agent/*`, `work/*`, `feature/*`, release prefixes, command/session identifiers, or names without a real Issue number. The slug must be lowercase ASCII kebab-case and describe the work. The PR CI gate validates the actual head branch after creation; it does not prevent arbitrary ref creation. See [Branch naming policy](docs/governance/branch-naming.md).
+
 ## New-skill workflow
 
 1. Define task, exclusions, triggers, and output contract.
