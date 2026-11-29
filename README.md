@@ -1,3 +1,8 @@
+
+## Branch naming
+
+Human-authored task branches require a real repository Issue and must follow the exact issue-linked format. See [Branch naming policy](docs/governance/branch-naming.md) and validate a name with `python scripts/validate_branch_name.py <branch-name>`. The required `validate` CI job checks PR heads after branch creation; it does not prevent ref creation.
+
 # Open IELTS Strategy — Versioned Knowledge & AI Mentor Platform
 
 An evaluation-first IELTS learning platform with a portable, versioned Knowledge Pack, private knowledge-engineering workflow, published retrieval, Practice, Mentor, Study, and MCP interfaces. Original Agent Skills, reproducible evaluation, source provenance, and conservative content-rights handling remain core project principles.
