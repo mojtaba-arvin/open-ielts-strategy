@@ -43,10 +43,10 @@ Existing refs and open PR heads were preserved; no branch was renamed or deleted
 | `main` | Default/base branch | Canonical default; retained |
 | `chore/issue-165-commit-identity-policy` | Open PR #166, head `a8a3e7ce9dd037e20be05fea7c58a5bb76da9a68` | Compliant; preserve active PR |
 | `docs/issue-109-external-acceptance-evidence` | Open PR #167, head `f2e6385bb85ea45965b317d392609abf7b9372d0` | Compliant; preserve active PR |
-| `perf/issue-undefined-ci-cost-optimization` | Branch inventory; no open PR found | Legacy nonconforming ref; preserve, do not rename/delete automatically |
+| `perf/issue-undefined-ci-cost-optimization` | SHA `b869511bb59e249127991cabc918632891583657`; `protected: false`; no open PR found | Legacy nonconforming ref; preserve, do not rename/delete automatically |
 | `chore/issue-172-branch-naming-policy` | This implementation PR branch | Compliant; linked to Issue #172 |
 
-The branch inventory returned these four pre-existing refs (including `main`); the two open PR heads are compliant. The `perf/issue-undefined-ci-cost-optimization` ref is a legacy nonconforming name and remains an explicit outstanding cleanup/migration item. Its branch SHA/protection state was not exposed by the available branch-search result, so no reachability or deletion-safety claim is made. Historical refs are not permission to create new nonconforming branches.
+The complete GitHub branch-ref inventory at audit time contained five refs: the four pre-existing refs shown above plus the implementation branch for this PR. The two other open PR heads are compliant. The `perf/issue-undefined-ci-cost-optimization` ref is a legacy nonconforming name and remains an explicit outstanding migration/cleanup item. Its observed SHA is recorded above and GitHub reported `protected: false`; reachability from `main` was not established, so it must not be deleted on this evidence. Historical refs are not permission to create new nonconforming branches.
 
 ## Policy ownership
 
