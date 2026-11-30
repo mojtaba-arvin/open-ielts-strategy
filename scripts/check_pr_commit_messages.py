@@ -14,8 +14,12 @@ MAX_PAGES = 1000
 
 def fetch_commit_page(repository: str, pull_number: int, page: int) -> list[dict[str, Any]]:
     url = f"https://api.github.com/repos/{repository}/pulls/{pull_number}/commits?per_page={PER_PAGE}&page={page}"
+    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if not token:
+        raise RuntimeError("GH_TOKEN or GITHUB_TOKEN is required for authenticated GitHub API pagination")
     request = urllib.request.Request(url, headers={
         "Accept": "application/vnd.github+json",
+        "Authorization": f"Bearer {token}",
         "User-Agent": "open-ielts-strategy-commit-message-audit",
         "X-GitHub-Api-Version": "2022-11-28",
     })
