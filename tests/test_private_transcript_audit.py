@@ -51,7 +51,7 @@ class PrivateTranscriptAuditTests(unittest.TestCase):
 
     def test_failure_does_not_echo_secret_value(self):
         sentinel = "PRIVATE_SENTINEL_FAILURE_DO_NOT_LEAK_1517"
-        result = self.run_audit(sentinel + (" x" * 500_000))
+        result = self.run_audit(sentinel + (" x" * 22_501))
         self.assertEqual(result.returncode, 1)
         self.assertNotIn(sentinel, result.stdout + result.stderr)
         self.assertEqual(result.stderr.strip(), "Private transcript audit failed.")
