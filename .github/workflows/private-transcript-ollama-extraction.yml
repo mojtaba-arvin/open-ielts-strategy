@@ -73,13 +73,30 @@ jobs:
               stream.write("\n")
           PY
 
-      # The artifact contains source excerpts and is accessible to repository collaborators.
-      - name: Store private extraction artifact
+      - name: Encrypt source-derived candidates for public-repository artifact storage
+        env:
+          PRIVATE_TRANSCRIPT_ARTIFACT_KEY: ${{ secrets.PRIVATE_TRANSCRIPT_ARTIFACT_KEY }}
+        shell: bash
+        run: |
+          set +x
+          if [ -z "$PRIVATE_TRANSCRIPT_ARTIFACT_KEY" ]; then
+            echo "Configure the PRIVATE_TRANSCRIPT_ARTIFACT_KEY Actions secret before running."
+            exit 2
+          fi
+          printf '%s' "$PRIVATE_TRANSCRIPT_ARTIFACT_KEY" | gpg --batch --quiet --yes \
+            --pinentry-mode loopback --passphrase-fd 0 \
+            --symmetric --cipher-algo AES256 \
+            --output /tmp/private-transcript-candidates.json.gpg \
+            /tmp/private-transcript-candidates.json
+          rm -f /tmp/private-transcript-candidates.json
+
+      # Only ciphertext and non-sensitive counts are uploaded to this public repository.
+      - name: Store encrypted extraction artifact
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: private-transcript-candidates-${{ github.run_id }}
+          name: encrypted-private-transcript-candidates-${{ github.run_id }}
           path: |
-            /tmp/private-transcript-candidates.json
+            /tmp/private-transcript-candidates.json.gpg
             /tmp/private-transcript-summary.json
             /tmp/private-transcript-audit.json
           if-no-files-found: error
