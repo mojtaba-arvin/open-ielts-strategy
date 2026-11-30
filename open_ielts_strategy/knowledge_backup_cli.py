@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import sqlite3
 import sys
 
 from .knowledge_backup import (
@@ -62,7 +63,7 @@ def main(argv=None) -> int:
             )
         else:  # pragma: no cover - argparse enforces the command set
             raise AssertionError("unreachable command")
-    except (OSError, ValueError, RuntimeError) as exc:
+    except (OSError, sqlite3.Error, ValueError, RuntimeError) as exc:
         print(f"error: {exc}", file=sys.stderr)
         return 2
     print(json.dumps(result, indent=2, sort_keys=True))
