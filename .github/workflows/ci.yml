@@ -33,6 +33,9 @@ jobs:
     needs: [commit-message]
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
       - name: Propagate commit-message validation failure
         env:
           EVENT_NAME: ${{ github.event_name }}
