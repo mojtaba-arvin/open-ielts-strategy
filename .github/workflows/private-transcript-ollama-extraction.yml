@@ -140,7 +140,7 @@ jobs:
       - name: Publish non-sensitive run summary
         if: always()
         env:
-          MODEL: ${{ inputs.model }}
+          MODEL: ${{ inputs.model || 'qwen3:8b' }}
         shell: bash
         run: |
           {
