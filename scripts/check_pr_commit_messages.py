@@ -45,6 +45,14 @@ def collect_commits(fetch_page: Callable[[int], list[dict[str, Any]]]) -> list[d
                 raise RuntimeError(f"missing or duplicate commit SHA on page {page}")
             if not isinstance(message, str) or not message.strip():
                 raise RuntimeError(f"missing commit message for {sha}")
+            parents = item.get("parents")
+            if not isinstance(parents, list) or any(
+                not isinstance(parent, dict)
+                or not isinstance(parent.get("sha"), str)
+                or not parent["sha"]
+                for parent in parents
+            ):
+                raise RuntimeError(f"missing or malformed parent metadata for {sha}")
             seen.add(sha)
             commits.append(item)
         if len(payload) < PER_PAGE:
@@ -60,6 +68,10 @@ def audit_pull_request(title: str, fetch_page: Callable[[int], list[dict[str, An
     commits = collect_commits(fetch_page)
     for index, item in enumerate(commits, start=1):
         sha, message = item["sha"], item["commit"]["message"]
+        # Merge commits are integration metadata, not contributor-authored subjects.
+        # Use Git parent metadata rather than trusting a message prefix.
+        if len(item["parents"]) > 1:
+            continue
         subject = message.splitlines()[0]
         try:
             validate_message(message)
