@@ -122,7 +122,8 @@ ielts knowledge-backup list --directory /secure/private-backups
 ielts knowledge-backup restore \
   --backup /secure/private-backups/knowledge-2026-11-30.sqlite3 \
   --destination /secure/private-restore/knowledge.sqlite3
-ielts knowledge-backup prune --directory /secure/private-backups --keep-last 5
+ielts knowledge-backup prune --directory /secure/private-backups --keep-last 5 \\
+  --active-database .local/knowledge.sqlite3
 ```
 
 The inventory verifies SQLite integrity and, when present, the sidecar manifest's size
