@@ -122,14 +122,14 @@ class KnowledgeBackupTests(unittest.TestCase):
             self.assertTrue(destination.is_symlink())
             self.assertFalse(target.exists())
 
-    def test_restore_removes_reserved_destination_when_backup_is_invalid(self):
+    def test_restore_rejects_invalid_backup_before_creating_destination(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             invalid_backup = root / "invalid.sqlite3"
             invalid_backup.write_bytes(b"not a SQLite database")
             destination = root / "restore" / "knowledge.sqlite3"
 
-            with self.assertRaises(sqlite3.DatabaseError):
+            with self.assertRaisesRegex(ValueError, "verification failed"):
                 restore_database(invalid_backup, destination)
 
             self.assertFalse(destination.exists())
