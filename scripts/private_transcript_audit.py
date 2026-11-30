@@ -12,7 +12,7 @@ import sys
 
 
 SECRET_NAME = "PRIVATE_TRANSCRIPT_1517"
-MAX_TRANSCRIPT_CHARS = 1_000_000
+MAX_TRANSCRIPT_CHARS = 45_000
 
 
 def audit_transcript(value: str) -> dict[str, object]:
