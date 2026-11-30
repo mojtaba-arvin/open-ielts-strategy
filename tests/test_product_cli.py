@@ -14,6 +14,7 @@ class ProductCliTests(unittest.TestCase):
         self.assertIn("Private authoring DB", output.getvalue())
         self.assertIn("Published Knowledge Pack", output.getvalue())
         self.assertIn("knowledge-release", output.getvalue())
+        self.assertIn("knowledge-backup", output.getvalue())
 
     def test_knowledge_backup_delegates_to_backup_lifecycle_handler(self):
         with patch("open_ielts_strategy.knowledge_backup_cli.main", return_value=0) as run:
