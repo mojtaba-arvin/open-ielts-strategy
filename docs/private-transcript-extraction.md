@@ -1,8 +1,14 @@
 # Private transcript extraction (GitHub Actions + Ollama)
 
-This opt-in workflow runs Ollama inside a GitHub-hosted Ubuntu runner. It does
-not require Ollama on the user's computer and does not call a paid API or a
-remote inference provider.
+This workflow runs Ollama inside a GitHub-hosted Ubuntu runner. It does not
+require Ollama on the user's computer and does not call a paid API or a remote
+inference provider.
+
+**First run:** after this workflow is merged to `main`, the `push` trigger
+starts the first extraction automatically. It uses `PRIVATE_TRANSCRIPT_1517`
+and `qwen3:8b`; no manual action is needed for the initial run. The trigger is
+restricted to changes to this workflow file on `main`. Later manual reruns are
+available through `workflow_dispatch`.
 
 ## Run once
 
@@ -16,7 +22,8 @@ remote inference provider.
    `encrypted-private-transcript-candidates-<run-id>`.
 
 The workflow input selects the secret by name; the secret value is never an
-input parameter and is never printed. The selected secret must exist in the
+input parameter and is never printed. The initial automatic run uses the
+existing `PRIVATE_TRANSCRIPT_1517` secret by default. The selected secret must exist in the
 repository's Actions secrets and its value must fit GitHub's repository-secret
 size limit.
 
@@ -40,7 +47,9 @@ do not run this workflow if that processing location is unacceptable.
 
 The workflow writes the plaintext candidate file only to the ephemeral runner,
 encrypts it before artifact upload, and removes the plaintext file. It uploads
-only ciphertext and non-sensitive metadata/counts. Artifact retention is one
+only ciphertext and non-sensitive metadata/counts. The separate audit JSON
+contains only transcript presence and aggregate character/word/line/paragraph
+counts; it does not contain transcript text. Artifact retention is one
 day; download and store any needed result securely before expiry.
 
 ## What extraction means
