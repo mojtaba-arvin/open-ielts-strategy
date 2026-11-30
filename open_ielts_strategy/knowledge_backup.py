@@ -297,7 +297,7 @@ def apply_retention(
         backup = Path(value)
         # Re-check immediately before unlinking. Invalid, symlinked, or changed
         # files are retained for manual inspection.
-        if backup.is_symlink() or verify_backup(backup)["status"] not in {"verified", "legacy"}:
+        if backup.is_symlink() or verify_backup(backup)["status"] != "verified":
             continue
         manifest = _manifest_path(backup)
         if manifest.is_symlink():
