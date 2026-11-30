@@ -6,7 +6,7 @@ import sys
 
 
 COMMANDS = (
-    "preflight", "library", "extract", "knowledge-draft", "knowledge-promote", "knowledge-answer",
+    "preflight", "library", "extract", "knowledge-backup", "knowledge-draft", "knowledge-promote", "knowledge-answer",
     "knowledge-status", "knowledge-init", "adapter-status",
     "knowledge-publish", "knowledge-diff", "knowledge-release",
     "study", "mentor", "mentor-chat", "practice",
@@ -42,6 +42,7 @@ def _print_root_help() -> None:
         "  Explicit review/release bridge: knowledge-publish, knowledge-diff,\n"
         "    knowledge-release. These never bypass human approval.\n"
         "  Setup/inspection: preflight, knowledge-init, adapter-status.\n"
+        "  Private recovery: knowledge-backup (create, verify/list, restore, dry-run retention).\n"
         "\nUse the command-specific --help before destructive or release actions."
     )
 
@@ -49,6 +50,7 @@ def _print_root_help() -> None:
 COMMAND_SCOPES = {
     "preflight": "author mode checks the private authoring environment; consume mode checks only the published Knowledge Pack",
     "library": "private local authoring database",
+    "knowledge-backup": "private local SQLite backups; manifests contain only timestamps, sizes, digests, and integrity metadata",
     "extract": "private local authoring database; explicitly selected provider may receive selected source segments",
     "knowledge-draft": "private local authoring database and private draft files",
     "knowledge-promote": "private local authoring database and private promotion receipt",
