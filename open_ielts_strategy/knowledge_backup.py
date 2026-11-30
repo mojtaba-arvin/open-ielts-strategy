@@ -268,9 +268,17 @@ def plan_retention(
             candidates.append(item)
     keep = candidates[:keep_last]
     delete = candidates[keep_last:]
-    # Never plan to remove the final verified/legacy backup, even when active
-    # database protection or invalid entries reduce the candidate set.
-    if candidates and not keep and delete:
+    # Preserve at least one verified backup whenever one exists. A newer legacy
+    # backup must not displace the final digest-verified snapshot from retention.
+    verified_candidates = [item for item in candidates if item["status"] == "verified"]
+    if verified_candidates and not any(item["status"] == "verified" for item in keep):
+        protected_verified = verified_candidates[0]
+        if protected_verified in delete:
+            delete.remove(protected_verified)
+            keep.append(protected_verified)
+    # If there are no verified backups, preserve at least one integrity-checked
+    # legacy backup instead.
+    if not verified_candidates and candidates and not keep and delete:
         keep.append(delete.pop(0))
     return {
         "directory": str(Path(directory).expanduser()),
