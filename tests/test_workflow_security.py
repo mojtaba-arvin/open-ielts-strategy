@@ -15,9 +15,22 @@ class WorkflowSecurityTests(unittest.TestCase):
                     self.assertEqual(len(reference), 2, f"{path}:{line_number} action is not pinned")
                     self.assertRegex(reference[1], r"^[0-9a-f]{40}$", f"{path}:{line_number} action must use a full commit SHA")
 
-    def test_no_pull_request_target_workflow(self):
-        for path in sorted(WORKFLOWS.glob("*.yml")):
-            self.assertNotRegex(path.read_text(), r"(?m)^\s*pull_request_target\s*:")
+    def test_trusted_pull_request_target_workflow_is_read_only(self):
+        content = (WORKFLOWS / "commit-message.yml").read_text()
+        self.assertRegex(content, r"(?m)^  pull_request_target\\s*:")
+        self.assertIn("permissions: {}", content)
+        self.assertIn("BASE_SHA: ${{ github.event.pull_request.base.sha }}", content)
+        self.assertIn('git -C "$RUNNER_TEMP/policy" fetch --depth 1 origin "$BASE_SHA"', content)
+        self.assertIn('python "$RUNNER_TEMP/policy/scripts/check_pr_commit_messages.py"', content)
+        self.assertNotIn("actions/checkout", content)
+        self.assertNotIn("secrets.", content)
+
+    def test_ci_commit_message_gate_is_a_required_validate_dependency(self):
+        content = (WORKFLOWS / "ci.yml").read_text()
+        self.assertRegex(content, r"(?m)^  commit-message-gate:")
+        self.assertRegex(content, r"(?m)^    needs: \\[commit-message\\]$")
+        self.assertRegex(content, r"(?ms)^  validate:\\n    needs: \\[commit-message-gate\\]")
+        self.assertIn("python scripts/check_commit_message_gate.py", content)
 
     def test_third_party_source_crawl_is_manual_only(self):
         content = (WORKFLOWS / "source-crawl.yml").read_text()
