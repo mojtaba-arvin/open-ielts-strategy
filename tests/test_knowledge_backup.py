@@ -306,5 +306,45 @@ class KnowledgeBackupTests(unittest.TestCase):
             self.assertTrue(target.exists())
 
 
+    def test_backup_refuses_existing_manifest_and_removes_partial_backup(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            db = root / "private" / "knowledge.sqlite3"
+            with KnowledgeStore(db):
+                pass
+            backup = root / "backups" / "snapshot.sqlite3"
+            backup.parent.mkdir()
+            manifest = Path(str(backup) + ".manifest.json")
+            manifest.write_text("owner data", encoding="utf-8")
+            with self.assertRaises(FileExistsError):
+                backup_database(db, backup)
+            self.assertFalse(backup.exists())
+            self.assertEqual(manifest.read_text(encoding="utf-8"), "owner data")
+
+    def test_symlinked_manifest_invalidates_backup_and_is_preserved_by_retention(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            db = root / "private" / "knowledge.sqlite3"
+            with KnowledgeStore(db):
+                pass
+            directory = root / "backups"
+            backup = directory / "snapshot.sqlite3"
+            backup_database(db, backup)
+            manifest = Path(str(backup) + ".manifest.json")
+            outside = root / "outside.json"
+            outside.write_text("{}", encoding="utf-8")
+            manifest.unlink()
+            try:
+                manifest.symlink_to(outside)
+            except (NotImplementedError, OSError) as exc:
+                self.skipTest(f"symlink creation is unavailable: {exc}")
+            self.assertEqual(verify_backup(backup)["status"], "invalid")
+            result = apply_retention(directory, keep_last=1)
+            self.assertEqual(result["removed"], [])
+            self.assertTrue(backup.exists())
+            self.assertTrue(manifest.is_symlink())
+            self.assertTrue(outside.exists())
+
+
 if __name__ == "__main__":
     unittest.main()
