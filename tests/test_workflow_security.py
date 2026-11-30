@@ -96,3 +96,20 @@ class WorkflowSecurityTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+    def test_private_transcript_secret_is_scoped_to_manual_workflow(self):
+        private = (WORKFLOWS / "private-transcript-audit.yml").read_text()
+        self.assertRegex(private, r"(?m)^  workflow_dispatch:\\s*$")
+        self.assertNotRegex(private, r"(?m)^  (pull_request|push|schedule):")
+        self.assertIn("PRIVATE_TRANSCRIPT_1517: ${{ secrets.PRIVATE_TRANSCRIPT_1517 }}", private)
+        self.assertIn("python scripts/private_transcript_audit.py", private)
+        self.assertNotIn("upload-artifact", private)
+        self.assertNotIn("actions/cache", private)
+        for path in WORKFLOWS.glob("*.yml"):
+            if path.name != "private-transcript-audit.yml":
+                self.assertNotIn("PRIVATE_TRANSCRIPT_1517", path.read_text(), path.name)
+
+    def test_private_transcript_workflow_has_read_only_permissions(self):
+        private = (WORKFLOWS / "private-transcript-audit.yml").read_text()
+        self.assertIn("permissions:\\n  contents: read", private)
+        self.assertNotIn("contents: write", private)
