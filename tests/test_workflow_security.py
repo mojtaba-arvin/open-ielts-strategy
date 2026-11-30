@@ -113,5 +113,12 @@ class WorkflowSecurityTests(unittest.TestCase):
         self.assertNotIn("contents: write", private)
 
 
+    def test_nightly_installs_shared_test_dependencies(self):
+        content = (WORKFLOWS / "nightly.yml").read_text()
+        install = "python -m pip install '.[test]'"
+        self.assertIn(install, content)
+        self.assertLess(content.index(install), content.index("python -m unittest discover -s tests -v"))
+
+
 if __name__ == "__main__":
     unittest.main()
