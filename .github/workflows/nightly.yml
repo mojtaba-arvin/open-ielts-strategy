@@ -20,6 +20,8 @@ jobs:
         with:
           python-version: "3.11"
           cache: pip
+      - name: Install validation dependencies
+        run: python -m pip install '.[http-mcp,redis-rate-limit,documents,schema-validation]' pyyaml
       - name: Validate repository
         run: python scripts/validate_repo.py
       - name: Validate evaluation cases
