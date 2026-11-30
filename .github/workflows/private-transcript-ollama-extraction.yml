@@ -101,7 +101,7 @@ jobs:
           print(f"Publication status: {result['publication_status']}")
           with open("/tmp/private-transcript-summary.json", "w", encoding="utf-8") as stream:
               json.dump({key: result[key] for key in ("schema_version", "source_type", "asr_accuracy", "model_provider", "model", "prompt_version", "candidate_count", "claim_eligible", "publication_status")}, stream, indent=2)
-              stream.write("\\n")
+              stream.write("\n")
           PY
 
       - name: Encrypt candidates using the selected transcript secret
@@ -134,13 +134,15 @@ jobs:
 
       - name: Publish non-sensitive run summary
         if: always()
+        env:
+          MODEL: ${{ inputs.model }}
         shell: bash
         run: |
           {
             echo "## Private transcript Ollama extraction"
             echo
             echo "- Execution: GitHub-hosted runner"
-            echo "- Model: ${{ inputs.model }} (Ollama)"
+            echo "- Model: $MODEL (Ollama)"
             echo "- Secret: selected by workflow input; value never printed"
             echo "- Transcript contents: not written to workflow logs"
             echo "- Candidate artifact: encrypted before upload; 1-day retention"
