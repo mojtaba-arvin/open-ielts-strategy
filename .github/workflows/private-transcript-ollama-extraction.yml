@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - .github/workflows/private-transcript-ollama-extraction.yml
+      - open_ielts_strategy/semantic_extraction.py
   workflow_dispatch:
     inputs:
       secret_name:
