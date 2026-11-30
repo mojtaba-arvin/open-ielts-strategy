@@ -244,7 +244,7 @@ class KnowledgeBackupTests(unittest.TestCase):
             self.assertTrue(plan["dry_run"])
             self.assertEqual(len(plan["delete"]), 1)
             self.assertTrue(all(path.exists() for path in backups))
-            applied = apply_retention(directory, keep_last=2)
+            applied = apply_retention(directory, keep_last=2, active_database=db)
             self.assertFalse(applied["dry_run"])
             self.assertEqual(len(applied["removed"]), 1)
             remaining = inventory_backups(directory)
@@ -282,7 +282,7 @@ class KnowledgeBackupTests(unittest.TestCase):
             self.assertEqual(inventory_backups(directory)[0]["status"], "invalid")
             with self.assertRaises(ValueError):
                 plan_retention(directory, keep_last=0)
-            result = apply_retention(directory, keep_last=1)
+            result = apply_retention(directory, keep_last=1, active_database=root / "private" / "knowledge.sqlite3")
             self.assertEqual(result["removed"], [])
             self.assertTrue(invalid.exists())
             self.assertTrue((directory / "notes.txt").exists())
@@ -300,7 +300,7 @@ class KnowledgeBackupTests(unittest.TestCase):
                 link.symlink_to(target)
             except (NotImplementedError, OSError) as exc:
                 self.skipTest(f"symlink creation is unavailable: {exc}")
-            result = apply_retention(directory, keep_last=1)
+            result = apply_retention(directory, keep_last=1, active_database=root / "private" / "knowledge.sqlite3")
             self.assertEqual(result["removed"], [])
             self.assertTrue(link.is_symlink())
             self.assertTrue(target.exists())
@@ -339,7 +339,7 @@ class KnowledgeBackupTests(unittest.TestCase):
             except (NotImplementedError, OSError) as exc:
                 self.skipTest(f"symlink creation is unavailable: {exc}")
             self.assertEqual(verify_backup(backup)["status"], "invalid")
-            result = apply_retention(directory, keep_last=1)
+            result = apply_retention(directory, keep_last=1, active_database=root / "private" / "knowledge.sqlite3")
             self.assertEqual(result["removed"], [])
             self.assertTrue(backup.exists())
             self.assertTrue(manifest.is_symlink())
@@ -363,6 +363,22 @@ class KnowledgeBackupTests(unittest.TestCase):
             self.assertIn(str(verified), plan["keep"])
             self.assertNotIn(str(verified), plan["delete"])
             self.assertIn(str(legacy), plan["delete"])
+
+
+    def test_apply_retention_requires_active_database_path(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            directory = root / "backups"
+            directory.mkdir()
+            first = directory / "first.sqlite3"
+            second = directory / "second.sqlite3"
+            for path in (first, second):
+                with sqlite3.connect(path) as connection:
+                    connection.execute("CREATE TABLE probe (value TEXT)")
+            with self.assertRaisesRegex(ValueError, "active_database is required"):
+                apply_retention(directory, keep_last=1)
+            self.assertTrue(first.exists())
+            self.assertTrue(second.exists())
 
 
 if __name__ == "__main__":
