@@ -53,4 +53,4 @@ Follow the canonical commit message policy at docs/governance/commit-message-pol
 python scripts/install_commit_msg_hook.py
 ~~~
 
-The hook can be bypassed and is not server-side enforcement. The PR workflow validates the title and every commit subject. Merge enforcement is active only after the protected-branch ruleset requires the exact commit-message-gate check.
+The hook can be bypassed and is not server-side enforcement. The PR commit-message job is a dependency of the required validate aggregate. A separate trusted-base pull_request_target check does not execute PR code; an administrator should require its trusted-commit-message-gate context to protect against a PR that deliberately modifies CI workflow files.
