@@ -89,10 +89,12 @@ def _read_manifest(backup: Path) -> dict | None:
     if not isinstance(data["created_at"], str):
         raise ValueError("backup manifest created_at must be a string")
     try:
-        datetime.fromisoformat(data["created_at"].replace("Z", "+00:00"))
+        created_at = datetime.fromisoformat(data["created_at"].replace("Z", "+00:00"))
     except ValueError as exc:
         raise ValueError("backup manifest created_at is not a valid timestamp") from exc
-    if not isinstance(data["size_bytes"], int) or data["size_bytes"] < 0:
+    if created_at.tzinfo is None or created_at.utcoffset() != timezone.utc.utcoffset(None):
+        raise ValueError("backup manifest created_at must be a UTC timestamp")
+    if isinstance(data["size_bytes"], bool) or not isinstance(data["size_bytes"], int) or data["size_bytes"] < 0:
         raise ValueError("backup manifest size_bytes must be a non-negative integer")
     if not isinstance(data["sha256"], str) or len(data["sha256"]) != 64:
         raise ValueError("backup manifest sha256 is invalid")
