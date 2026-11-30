@@ -8,6 +8,17 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from check_commit_message import CommitMessageError, validate_message
 from check_pr_commit_messages import audit_pull_request, collect_commits
 from install_commit_msg_hook import install_hook
+from check_commit_message_gate import gate_succeeds
+
+class CommitMessageGateTests(unittest.TestCase):
+    def test_gate_propagates_failure_and_skips_only_non_pr_events(self):
+        self.assertTrue(gate_succeeds("pull_request", "success"))
+        for result in ("failure", "cancelled", "skipped", "timed_out", "neutral"):
+            with self.subTest(result=result):
+                self.assertFalse(gate_succeeds("pull_request", result))
+        self.assertTrue(gate_succeeds("push", "skipped"))
+        self.assertTrue(gate_succeeds("workflow_dispatch", "skipped"))
+
 
 class CommitMessageTests(unittest.TestCase):
     def test_valid_headers(self):

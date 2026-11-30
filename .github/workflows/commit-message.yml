@@ -11,8 +11,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  commit-message:
-    name: commit-message
+  trusted-commit-message:
+    name: trusted-commit-message
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -35,15 +35,15 @@ jobs:
           GITHUB_REPOSITORY: ${{ github.repository }}
         run: python "$RUNNER_TEMP/policy/scripts/check_pr_commit_messages.py"
 
-  commit-message-gate:
-    name: commit-message-gate
+  trusted-commit-message-gate:
+    name: trusted-commit-message-gate
     if: always()
-    needs: [commit-message]
+    needs: [trusted-commit-message]
     runs-on: ubuntu-latest
     steps:
       - name: Propagate validation failure
         env:
-          VALIDATION_RESULT: ${{ needs.commit-message.result }}
+          VALIDATION_RESULT: ${{ needs.trusted-commit-message.result }}
         run: |
           if [ "$VALIDATION_RESULT" != "success" ]; then
             echo "commit-message validation result: $VALIDATION_RESULT" >&2
