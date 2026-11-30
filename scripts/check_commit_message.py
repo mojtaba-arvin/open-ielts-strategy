@@ -23,7 +23,9 @@ class CommitMessageError(ValueError):
 def validate_message(message: str, *, allow_pr_suffix: bool = True) -> None:
     if not isinstance(message, str) or not message.strip():
         raise CommitMessageError("message is empty")
-    if message != message.strip():
+    # Git writes a final newline to the commit-msg file; ignore only that delimiter.
+    message = message.rstrip("\\r\\n")
+    if not message or message != message.strip():
         raise CommitMessageError("message has leading or trailing whitespace")
     lines = message.splitlines()
     subject = lines[0]
