@@ -2,6 +2,17 @@ name: Private transcript Ollama extraction
 
 on:
   workflow_dispatch:
+    inputs:
+      secret_name:
+        description: Repository Actions Secret containing the transcript
+        required: true
+        default: PRIVATE_TRANSCRIPT_1517
+        type: string
+      model:
+        description: Ollama model to run on the GitHub-hosted runner
+        required: true
+        default: qwen3:8b
+        type: string
 
 permissions:
   contents: read
@@ -12,7 +23,7 @@ concurrency:
 
 jobs:
   extract:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
@@ -20,9 +31,20 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Validate selected secret name
+        env:
+          SECRET_NAME: ${{ inputs.secret_name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ ! "$SECRET_NAME" =~ ^[A-Z][A-Z0-9_]{0,99}$ ]]; then
+            echo "Secret name must contain only uppercase letters, digits, and underscores."
+            exit 2
+          fi
+
       - name: Validate private transcript metadata
         env:
-          PRIVATE_TRANSCRIPT_1517: ${{ secrets.PRIVATE_TRANSCRIPT_1517 }}
+          PRIVATE_TRANSCRIPT_1517: ${{ secrets[inputs.secret_name] }}
         shell: bash
         run: |
           set +x
@@ -46,17 +68,26 @@ jobs:
           echo "Ollama did not become ready on the GitHub-hosted runner."
           exit 1
 
-      - name: Download the model into the runner
-        run: ollama pull qwen3:8b
+      - name: Download the selected model
+        env:
+          MODEL: ${{ inputs.model }}
+        run: |
+          set -euo pipefail
+          if [[ ! "$MODEL" =~ ^[A-Za-z0-9._:-]+$ ]]; then
+            echo "Invalid Ollama model identifier."
+            exit 2
+          fi
+          ollama pull "$MODEL"
 
       - name: Extract private learning candidates with runner-local Ollama
         env:
-          PRIVATE_TRANSCRIPT_1517: ${{ secrets.PRIVATE_TRANSCRIPT_1517 }}
+          PRIVATE_TRANSCRIPT_1517: ${{ secrets[inputs.secret_name] }}
+          MODEL: ${{ inputs.model }}
         shell: bash
         run: |
           set +x
           python scripts/private_transcript_extract.py \
-            --model qwen3:8b \
+            --model "$MODEL" \
             --endpoint http://127.0.0.1:11434/api/generate \
             --output /tmp/private-transcript-candidates.json
           python - <<'PY'
@@ -70,27 +101,26 @@ jobs:
           print(f"Publication status: {result['publication_status']}")
           with open("/tmp/private-transcript-summary.json", "w", encoding="utf-8") as stream:
               json.dump({key: result[key] for key in ("schema_version", "source_type", "asr_accuracy", "model_provider", "model", "prompt_version", "candidate_count", "claim_eligible", "publication_status")}, stream, indent=2)
-              stream.write("\n")
+              stream.write("\\n")
           PY
 
-      - name: Encrypt source-derived candidates for public-repository artifact storage
+      - name: Encrypt candidates using the selected transcript secret
         env:
-          PRIVATE_TRANSCRIPT_ARTIFACT_KEY: ${{ secrets.PRIVATE_TRANSCRIPT_ARTIFACT_KEY }}
+          PRIVATE_TRANSCRIPT_1517: ${{ secrets[inputs.secret_name] }}
         shell: bash
         run: |
           set +x
-          if [ -z "$PRIVATE_TRANSCRIPT_ARTIFACT_KEY" ]; then
-            echo "Configure the PRIVATE_TRANSCRIPT_ARTIFACT_KEY Actions secret before running."
+          if [ -z "$PRIVATE_TRANSCRIPT_1517" ]; then
+            echo "The selected repository Actions Secret is empty or unavailable."
             exit 2
           fi
-          printf '%s' "$PRIVATE_TRANSCRIPT_ARTIFACT_KEY" | gpg --batch --quiet --yes \
+          printf '%s' "$PRIVATE_TRANSCRIPT_1517" | gpg --batch --quiet --yes \
             --pinentry-mode loopback --passphrase-fd 0 \
             --symmetric --cipher-algo AES256 \
             --output /tmp/private-transcript-candidates.json.gpg \
             /tmp/private-transcript-candidates.json
           rm -f /tmp/private-transcript-candidates.json
 
-      # Only ciphertext and non-sensitive counts are uploaded to this public repository.
       - name: Store encrypted extraction artifact
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
@@ -110,9 +140,11 @@ jobs:
             echo "## Private transcript Ollama extraction"
             echo
             echo "- Execution: GitHub-hosted runner"
-            echo "- Model: qwen3:8b (Ollama)"
+            echo "- Model: ${{ inputs.model }} (Ollama)"
+            echo "- Secret: selected by workflow input; value never printed"
             echo "- Transcript contents: not written to workflow logs"
-            echo "- Candidate artifact: uploaded only when extraction succeeds; 1-day retention"
+            echo "- Candidate artifact: encrypted before upload; 1-day retention"
+            echo "- Encryption passphrase: same selected transcript secret"
             echo "- Review status: candidates require human review"
             echo "- Publication: not approved by this workflow"
           } >> "$GITHUB_STEP_SUMMARY"
