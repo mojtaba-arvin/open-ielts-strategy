@@ -49,7 +49,7 @@ jobs:
 
       - name: Validate private transcript metadata
         env:
-          PRIVATE_TRANSCRIPT_1517: ${{ secrets[inputs.secret_name] }}
+          PRIVATE_TRANSCRIPT_1517: ${{ secrets[inputs.secret_name || 'PRIVATE_TRANSCRIPT_1517'] }}
         shell: bash
         run: |
           set +x
@@ -86,8 +86,8 @@ jobs:
 
       - name: Extract private learning candidates with runner-local Ollama
         env:
-          PRIVATE_TRANSCRIPT_1517: ${{ secrets[inputs.secret_name] }}
-          MODEL: ${{ inputs.model }}
+          PRIVATE_TRANSCRIPT_1517: ${{ secrets[inputs.secret_name || 'PRIVATE_TRANSCRIPT_1517'] }}
+          MODEL: ${{ inputs.model || 'qwen3:8b' }}
         shell: bash
         run: |
           set +x
@@ -111,7 +111,7 @@ jobs:
 
       - name: Encrypt candidates using the selected transcript secret
         env:
-          PRIVATE_TRANSCRIPT_1517: ${{ secrets[inputs.secret_name] }}
+          PRIVATE_TRANSCRIPT_1517: ${{ secrets[inputs.secret_name || 'PRIVATE_TRANSCRIPT_1517'] }}
         shell: bash
         run: |
           set +x
