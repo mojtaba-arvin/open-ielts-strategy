@@ -28,9 +28,7 @@ class PrivateTranscriptAuditTests(unittest.TestCase):
 
     def test_success_emits_only_aggregate_metadata(self):
         sentinel = "PRIVATE_SENTINEL_DO_NOT_LEAK_1517"
-        result = self.run_audit(
-            sentinel + " one two\n\nthree four"
-        )
+        result = self.run_audit(sentinel + " one two\n\nthree four")
         self.assertEqual(result.returncode, 0)
         self.assertNotIn(sentinel, result.stdout)
         self.assertNotIn(sentinel, result.stderr)
@@ -53,10 +51,10 @@ class PrivateTranscriptAuditTests(unittest.TestCase):
 
     def test_failure_does_not_echo_secret_value(self):
         sentinel = "PRIVATE_SENTINEL_FAILURE_DO_NOT_LEAK_1517"
-        # Whitespace-only input is rejected without echoing any source value.
-        result = self.run_audit("   ")
-        self.assertEqual(result.returncode, 2)
+        result = self.run_audit(sentinel + (" x" * 500_000))
+        self.assertEqual(result.returncode, 1)
         self.assertNotIn(sentinel, result.stdout + result.stderr)
+        self.assertEqual(result.stderr.strip(), "Private transcript audit failed.")
 
 
 if __name__ == "__main__":
