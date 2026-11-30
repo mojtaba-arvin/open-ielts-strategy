@@ -346,5 +346,23 @@ class KnowledgeBackupTests(unittest.TestCase):
             self.assertTrue(outside.exists())
 
 
+    def test_retention_preserves_final_verified_backup_over_newer_legacy_backup(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            directory = root / "backups"
+            db = root / "private" / "knowledge.sqlite3"
+            with KnowledgeStore(db):
+                pass
+            verified = directory / "verified.sqlite3"
+            backup_database(db, verified)
+            legacy = directory / "newer-legacy.sqlite3"
+            with sqlite3.connect(legacy) as connection:
+                connection.execute("CREATE TABLE probe (value TEXT)")
+            plan = plan_retention(directory, keep_last=1)
+            self.assertIn(str(verified), plan["keep"])
+            self.assertNotIn(str(verified), plan["delete"])
+            self.assertIn(str(legacy), plan["delete"])
+
+
 if __name__ == "__main__":
     unittest.main()
