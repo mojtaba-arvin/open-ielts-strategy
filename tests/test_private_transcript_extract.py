@@ -46,6 +46,7 @@ class PrivateTranscriptExtractTests(unittest.TestCase):
     def test_success_exports_private_candidates_without_console_source_text(self):
         sentinel = "PRIVATE_EXTRACT_SENTINEL_DO_NOT_LOG"
         with tempfile.TemporaryDirectory() as directory:
+            os.chmod(directory, 0o755)
             output = Path(directory) / "private-candidates.json"
             code, stdout, stderr = self.invoke(
                 sentinel + " synthetic words",
@@ -57,6 +58,7 @@ class PrivateTranscriptExtractTests(unittest.TestCase):
             self.assertNotIn(sentinel, stderr)
             self.assertTrue(output.is_file())
             self.assertEqual(output.stat().st_mode & 0o777, 0o600)
+            self.assertEqual(Path(directory).stat().st_mode & 0o777, 0o755)
             payload = json.loads(output.read_text(encoding="utf-8"))
             self.assertEqual(payload["candidate_count"], 1)
             self.assertFalse(payload["claim_eligible"])
