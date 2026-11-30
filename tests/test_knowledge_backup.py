@@ -358,6 +358,7 @@ class KnowledgeBackupTests(unittest.TestCase):
             legacy = directory / "newer-legacy.sqlite3"
             with sqlite3.connect(legacy) as connection:
                 connection.execute("CREATE TABLE probe (value TEXT)")
+            os.utime(legacy, (legacy.stat().st_atime, legacy.stat().st_mtime + 60))
             plan = plan_retention(directory, keep_last=1)
             self.assertIn(str(verified), plan["keep"])
             self.assertNotIn(str(verified), plan["delete"])
