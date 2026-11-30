@@ -42,7 +42,7 @@ The hook is advisory, bypassable with --no-verify, and must be installed in each
 
 The Commit message workflow uses pull_request_target to read the validator from the exact trusted base SHA. It checks PR title and every commit using paginated, unauthenticated GitHub API reads; it does not check out or execute PR code. API failures, malformed responses, missing commits, and invalid messages fail closed.
 
-The commit-message-gate job aggregates the validator job. This is CI validation, not required-at-merge enforcement unless the protected-branch ruleset explicitly requires commit-message-gate. Protect main currently requires validate only. The ruleset must be updated by an administrator to additionally require commit-message-gate; until then merge enforcement is UNVERIFIED. CI does not prevent arbitrary branch/ref creation.
+The CI workflow runs commit-message for PRs, propagates its result through commit-message-gate, and makes validate depend on that gate. Protect main already requires validate, so the PR commit-message check is part of the current required aggregate. A second pull_request_target workflow reads the validator from the exact trusted base SHA and does not execute PR code; its trusted-commit-message-gate check is not currently required. An administrator should add that exact context to protect against a PR that deliberately modifies CI workflow files. Until then, the independent trusted-workflow boundary is UNVERIFIED. CI does not prevent arbitrary branch/ref creation.
 
 ## Historical rollout
 
