@@ -105,8 +105,7 @@ ielts knowledge-backup prune \
   --active-database .local/knowledge.sqlite3
 ```
 
-Inspect the JSON plan. Invalid files are preserved for investigation; the active database
-is protected; at least one verified backup is retained whenever one exists, otherwise at least one integrity-checked legacy backup is retained. Only after reviewing
+Inspect the JSON plan. Invalid files are preserved for investigation; legacy files without manifests are also preserved and excluded from automatic deletion because they cannot be distinguished safely from unrelated SQLite databases. The active database is protected, and at least one verified backup is retained whenever one exists. Only after reviewing
 the plan, repeat with `--apply` and an explicit `--active-database` path to remove eligible older backup files and their manifests. Destructive apply refuses to run when the active database path is omitted:
 
 ```bash
