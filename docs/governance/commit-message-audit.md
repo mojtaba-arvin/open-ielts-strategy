@@ -11,8 +11,9 @@
 ## Existing controls
 - AGENTS.md defined a Conventional Commit-style Issue-title convention, not a commit-message grammar.
 - No commit-message validator, tests, local hook, template, PR-title check, or paginated all-commit PR check existed.
-- CI had one validate job. Protect main requires validate and permits merge, squash, and rebase.
-- Protect main does not require commit-message-gate. Available GitHub tools expose ruleset reads but no ruleset mutation; the required-check setting cannot be changed here.
+- Before this PR, CI had one validate job. Protect main requires validate and permits merge, squash, and rebase.
+- This PR adds commit-message -> commit-message-gate -> required validate dependency for pull_request runs. It also adds a separate pull_request_target workflow that reads the exact base SHA and does not execute PR code.
+- The current ruleset does not require the separate trusted-commit-message-gate context. Available GitHub tools expose ruleset reads but no ruleset mutation; this stronger trust-boundary check cannot be configured here.
 
 ## Findings under the new prospective policy
 - Main commits: 161; conforming: 121; legacy violations: 40.
@@ -122,5 +123,5 @@
 - Tests: tests/test_commit_message.py; includes positive/negative/boundary, breaking footer, invalid non-head commit, pagination, missing-data, and API-error cases.
 - Local hook: scripts/install_commit_msg_hook.py and scripts/hooks/commit-msg; the installer refuses to overwrite an existing custom hook.
 - PR workflow: .github/workflows/commit-message.yml uses pull_request_target, reads validator from exact trusted base SHA, does not execute PR code, has no secrets/write token, and checks title plus all commit subjects.
-- commit-message-gate propagates validation failure, but is not yet a required check in Protect main. An administrator must add the exact commit-message-gate context before claiming required-at-merge enforcement. Until then, required-at-merge enforcement is UNVERIFIED.
+- The CI workflow's commit-message-gate propagates validation failure into validate, which Protect main already requires. The trusted-commit-message-gate check is an additional base-trusted defense and is not required today. Do not claim resistance to workflow-tampering PRs until an administrator requires that exact trusted check.
 - Historical history and IELTS content/source registries remain untouched.
