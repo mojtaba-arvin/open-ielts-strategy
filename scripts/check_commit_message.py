@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 
 ALLOWED_TYPES = ("feat", "fix", "docs", "refactor", "test", "build", "ci", "chore", "perf", "revert", "style", "security")
-ACRONYMS = ("AI", "API", "CI", "CLI", "DOCX", "HTTP", "IELTS", "ID", "JSON", "MCP", "MP3", "PDF", "PR", "SDK", "SQL", "UI", "URL", "WAL", "WAV", "YAML")
+ACRONYMS = ("AI", "API", "CI", "CLI", "DOCX", "HTTP", "IELTS", "ID", "JSON", "MCP", "MP3", "PDF", "PR", "SDK", "SQL", "UI", "URL", "UTC", "DB", "WAL", "WAV", "YAML")
 _HEADER = re.compile(
     r"^(?P<type>" + "|".join(ALLOWED_TYPES) + r")"
     r"(?:\((?P<scope>[a-z0-9]+(?:-[a-z0-9]+)*)\))?"
