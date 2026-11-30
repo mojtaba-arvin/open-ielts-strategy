@@ -104,8 +104,8 @@ class WorkflowSecurityTests(unittest.TestCase):
         self.assertNotIn("upload-artifact", private)
         self.assertNotIn("actions/cache", private)
         extraction = (WORKFLOWS / "private-transcript-ollama-extraction.yml").read_text()
-        self.assertRegex(extraction, r"(?m)^  push:\\s*$")
-        self.assertRegex(extraction, r"(?m)^      - main\\s*$")
+        self.assertRegex(extraction, r"(?m)^  push:\s*$")
+        self.assertRegex(extraction, r"(?m)^      - main\s*$")
         self.assertNotRegex(extraction, r"(?m)^  (pull_request|pull_request_target|schedule):")
         self.assertIn("PRIVATE_TRANSCRIPT_1517", extraction)
         for path in WORKFLOWS.glob("*.yml"):
