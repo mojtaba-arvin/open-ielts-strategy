@@ -1,54 +1,54 @@
-# Private transcript extraction (local Ollama)
+# Private transcript extraction (GitHub Actions + Ollama)
 
-This opt-in local runner extracts candidate learning notes from a user-supplied
-automatic transcript. It uses the repository's existing loopback-only Ollama
-provider and exact-source-span validation. It does not use a paid API, remote
-provider, or implicit fallback.
+This opt-in workflow runs Ollama **inside a GitHub-hosted Ubuntu runner**. It
+does not depend on Ollama installed on the user's computer and does not call a
+paid API or a remote inference provider.
 
-## Input and execution
+## Run
 
-A GitHub Actions repository secret is available only to a workflow that GitHub
-runs; a local process cannot read or download that secret. To run locally, make
-the original transcript available on your machine and pass it through the
-environment variable without placing its contents in shell arguments:
+1. Configure the repository Actions secret named `PRIVATE_TRANSCRIPT_1517`.
+   The value must be the user-provided automatic transcript and fit GitHub's
+   repository-secret size limit.
+2. Open **Actions → Private transcript Ollama extraction → Run workflow**.
+   Run it from `main` only.
+3. The job validates transcript metadata, installs Ollama on the ephemeral
+   GitHub-hosted runner, downloads `qwen3:8b`, and runs
+   `scripts/private_transcript_extract.py` against the secret.
+4. On success, download the run artifact named
+   `private-transcript-candidates-<run-id>`.
 
-```bash
-export PRIVATE_TRANSCRIPT_1517="$(< /path/to/your/transcript.txt)"
-python scripts/private_transcript_extract.py \
-  --model qwen3:8b \
-  --output "$HOME/.local/share/open-ielts/private-transcript-candidates.json"
-unset PRIVATE_TRANSCRIPT_1517
-```
+The workflow has a 120-minute timeout because model download and CPU inference
+can be slow on a hosted runner. The model is downloaded for that run; it is not
+persisted as a runner service or cache.
 
-Start Ollama locally first and ensure the selected model is already available.
-The provider accepts only a loopback HTTP endpoint. The output path must be
-outside the repository and must not already exist. The runner creates the
-output file with mode 0600 and its parent directory with mode 0700 where
-supported.
+## Artifact privacy
 
-## Data handling
+The candidates JSON contains exact transcript excerpts, so treat it as
+sensitive. It is not committed to the repository and is retained as a GitHub
+Actions artifact for one day. Repository users who have permission to access
+Actions artifacts may be able to download it. Do not run this workflow if the
+transcript must not be processed or stored by GitHub. The raw transcript is
+passed only as an environment variable to the audit and extraction steps; it
+is never printed by these scripts. The Ollama server is bound to loopback on
+the ephemeral runner.
 
-- Source processing uses an in-memory SQLite store; the raw transcript is not
-  written to a database file by this runner.
-- Candidate records are written only to the explicitly selected local output
-  file. That file may contain exact source excerpts and must remain private.
-- Console output contains only status, candidate count, output path, and the
-  non-claimable status. Model/provider exceptions are replaced with a generic
-  diagnostic so source text is not echoed.
-- The model sees each segment only through the local loopback Ollama endpoint.
-- Every candidate remains `needs_review`; exact-span validation proves only
-  that an excerpt exists at the returned offsets, not that it is true, useful,
-  correctly transcribed, or publishable.
-- Automatic transcript accuracy remains unverified. Speaker attribution,
-  omissions, and ASR errors may affect extracted candidates.
-- Candidate extraction is not an IELTS score, skill-lift measurement, or
-  independent educational validation.
+## What extraction means
 
-## Publication boundary
+The artifact is a structured private authoring dataset, not model fine-tuning
+and not a trained Skill. It contains candidate concepts/notes with exact
+source offsets, topic tags, rationales, and `needs_review` status. Exact-span
+validation confirms only that the quoted text exists at the returned offsets;
+it does not establish transcription accuracy, correctness, usefulness, or
+publication rights.
 
-The output is a private authoring aid, not a Knowledge Pack. Do not copy
-third-party excerpts or derived material into a public pack unless the exact
-rights basis and publication approval are independently established under
-[Issue #109](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/109).
-The extraction runner does not change `registry/sources.json` or grant
-redistribution permission.
+The next product step is to review candidates, convert approved material into
+versioned Knowledge Pack entries, and connect those entries to the existing
+retrieval-based IELTS answer and practice workflows. That produces a reusable
+knowledge-backed learning capability without changing model weights. No
+candidate is automatically promoted or published by this workflow.
+
+Automatic transcript accuracy remains unverified. This extraction is not an
+IELTS score, skill-lift measurement, or independent educational validation.
+It does not modify `registry/sources.json` or grant redistribution permission.
+Third-party excerpts must not be published without a separately established
+rights basis and approval under [Issue #109](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/109).
