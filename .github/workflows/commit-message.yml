@@ -7,7 +7,7 @@ on:
 permissions: {}
 
 concurrency:
-  group: commit-message-\${{ github.event.pull_request.number }}
+  group: commit-message-${{ github.event.pull_request.number }}
   cancel-in-progress: true
 
 jobs:
@@ -18,8 +18,8 @@ jobs:
     steps:
       - name: Fetch trusted base-branch validator
         env:
-          REPOSITORY: \${{ github.repository }}
-          BASE_SHA: \${{ github.event.pull_request.base.sha }}
+          REPOSITORY: ${{ github.repository }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
           set -eu
           git init "$RUNNER_TEMP/policy"
@@ -31,8 +31,8 @@ jobs:
           python-version: "3.11"
       - name: Validate PR title and every commit subject
         env:
-          GITHUB_EVENT_PATH: \${{ github.event_path }}
-          GITHUB_REPOSITORY: \${{ github.repository }}
+          GITHUB_EVENT_PATH: ${{ github.event_path }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: python "$RUNNER_TEMP/policy/scripts/check_pr_commit_messages.py"
 
   commit-message-gate:
@@ -43,7 +43,7 @@ jobs:
     steps:
       - name: Propagate validation failure
         env:
-          VALIDATION_RESULT: \${{ needs.commit-message.result }}
+          VALIDATION_RESULT: ${{ needs.commit-message.result }}
         run: |
           if [ "$VALIDATION_RESULT" != "success" ]; then
             echo "commit-message validation result: $VALIDATION_RESULT" >&2
