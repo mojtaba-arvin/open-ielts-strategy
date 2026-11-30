@@ -229,22 +229,21 @@ def restore_database(backup_path: str | Path, destination_path: str | Path) -> d
     }
 
 
+def _inventory_sort_key(item: dict) -> tuple[float, str]:
+    created_at = item.get("created_at")
+    if created_at:
+        timestamp = datetime.fromisoformat(created_at.replace("Z", "+00:00")).timestamp()
+    else:
+        timestamp = Path(item["backup_path"]).lstat().st_mtime
+    return timestamp, item["backup_path"]
+
+
 def inventory_backups(directory: str | Path) -> list[dict]:
     root = Path(directory).expanduser()
     if root.is_symlink() or not root.is_dir():
         raise ValueError("backup directory must be an existing real directory")
     entries = [verify_backup(path) for path in root.glob(BACKUP_GLOB)]
-    return sorted(
-        entries,
-        key=lambda item: (
-            item.get("created_at")
-            or datetime.fromtimestamp(
-                Path(item["backup_path"]).lstat().st_mtime, timezone.utc
-            ).isoformat(),
-            item["backup_path"],
-        ),
-        reverse=True,
-    )
+    return sorted(entries, key=_inventory_sort_key, reverse=True)
 
 
 def plan_retention(
