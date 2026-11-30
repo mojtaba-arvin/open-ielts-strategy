@@ -72,8 +72,10 @@ class CommitMessageTests(unittest.TestCase):
 
 class PullRequestPaginationTests(unittest.TestCase):
     @staticmethod
-    def commit(sha, message):
-        return {"sha": sha, "commit": {"message": message}}
+    def commit(sha, message, parents=None):
+        if parents is None:
+            parents = [{"sha": "p" * 40}]
+        return {"sha": sha, "commit": {"message": message}, "parents": parents}
 
     def test_collects_all_pages(self):
         calls = []
@@ -85,9 +87,11 @@ class PullRequestPaginationTests(unittest.TestCase):
         self.assertEqual(len(collect_commits(fetch)), 101)
         self.assertEqual(calls, [1, 2])
 
-    def test_fails_closed_on_missing_commit_or_api_error(self):
+    def test_fails_closed_on_missing_commit_parent_metadata_or_api_error(self):
         with self.assertRaises(RuntimeError):
             collect_commits(lambda page: [{"sha": "a" * 40, "commit": {}}])
+        with self.assertRaisesRegex(RuntimeError, "parent metadata"):
+            collect_commits(lambda page: [{"sha": "a" * 40, "commit": {"message": "feat(api): valid commit"}}])
         def failed(_page):
             raise OSError("API unavailable")
         with self.assertRaises(OSError):
@@ -105,6 +109,19 @@ class PullRequestPaginationTests(unittest.TestCase):
         self.assertEqual(calls, [1, 2])
         self.assertEqual(len(errors), 1)
         self.assertIn("invalid non-head commit", errors[0])
+
+    def test_actual_merge_commit_is_exempt_but_single_parent_commit_is_not(self):
+        merge = self.commit(
+            "c" * 40,
+            "merge(main): generated integration metadata",
+            parents=[{"sha": "a" * 40}, {"sha": "b" * 40}],
+        )
+        errors = audit_pull_request("feat(api): valid PR title", lambda page: [merge])
+        self.assertEqual(errors, [])
+        ordinary = self.commit("d" * 40, "merge(main): generated integration metadata")
+        errors = audit_pull_request("feat(api): valid PR title", lambda page: [ordinary])
+        self.assertEqual(len(errors), 1)
+        self.assertIn("generated integration metadata", errors[0])
 
     def test_invalid_title_fails_even_when_commits_are_valid(self):
         errors = audit_pull_request("Add a new endpoint", lambda page: [self.commit("a" * 40, "feat(api): valid commit")])
