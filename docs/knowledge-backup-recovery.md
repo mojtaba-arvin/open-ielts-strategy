@@ -107,7 +107,7 @@ ielts knowledge-backup prune \
 
 Inspect the JSON plan. Invalid files are preserved for investigation; the active database
 is protected; at least one verified backup is retained whenever one exists, otherwise at least one integrity-checked legacy backup is retained. Only after reviewing
-the plan, repeat with `--apply` to remove eligible older backup files and their manifests:
+the plan, repeat with `--apply` and an explicit `--active-database` path to remove eligible older backup files and their manifests. Destructive apply refuses to run when the active database path is omitted:
 
 ```bash
 ielts knowledge-backup prune \
