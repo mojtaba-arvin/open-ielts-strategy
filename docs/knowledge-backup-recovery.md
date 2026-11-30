@@ -36,8 +36,10 @@ PY
 ```
 
 The helper refuses to overwrite an existing destination. Choose a new filename for each
-backup. Keep the output's `integrity: ok` and `encrypted: false` meaning explicit; do not
-interpret integrity as encryption or recoverability proof.
+backup. It writes a `.manifest.json` sidecar containing only a schema version, UTC timestamp,
+byte size, SHA-256 digest, and SQLite integrity result. It contains no database path or private
+records. Keep `integrity: ok` and `encrypted: false` explicit; do not interpret a digest as
+authentication against an attacker who can replace both the backup and its manifest.
 
 ## Restore to a new location
 
@@ -75,3 +77,55 @@ application to a restored database is a separate, explicit operator action.
 A drill is complete only when the restored data is application-readable and the owner
 has confirmed the recovery point. Unit tests and SQLite integrity checks alone do not
 establish a measured RPO/RTO or production backup service.
+
+## Inventory and verify backups
+
+Use the unified command or the standalone entry point:
+
+```bash
+ielts knowledge-backup list --directory /secure/private-backups
+# or
+ielts-knowledge-backup list --directory /secure/private-backups
+```
+
+Each `*.sqlite3` backup is checked for SQLite integrity. A backup with a manifest is
+reported as `verified` only when its byte size and SHA-256 match. A valid older backup
+without a manifest is reported as `legacy`; it remains restorable after SQLite integrity
+validation, but has no recorded digest/creation metadata. A malformed or mismatched
+manifest is `invalid` and blocks restore.
+
+## Plan and apply retention
+
+Retention is deliberately non-destructive by default:
+
+```bash
+ielts knowledge-backup prune \
+  --directory /secure/private-backups \
+  --keep-last 5 \
+  --active-database .local/knowledge.sqlite3
+```
+
+Inspect the JSON plan. Invalid files are preserved for investigation; the active database
+is protected; and at least one eligible backup is always retained. Only after reviewing
+the plan, repeat with `--apply` to remove eligible older backup files and their manifests:
+
+```bash
+ielts knowledge-backup prune \
+  --directory /secure/private-backups \
+  --keep-last 5 \
+  --active-database .local/knowledge.sqlite3 \
+  --apply
+```
+
+The command scans only `*.sqlite3` files, refuses symlinked backup/manifest paths, and
+re-verifies each candidate immediately before deletion. Keep backup directories access
+controlled; this is a local retention helper, not a substitute for an external backup
+service or immutable/off-site storage.
+
+## Verification limits
+
+The sidecar digest detects accidental corruption and mismatched files. It is not a
+signature or keyed MAC: anyone able to modify both files can recompute it. For off-site
+or production use, place backups on separately approved encrypted storage, use storage
+access controls/immutability and independent key management, and retain operator-owned
+restore-drill evidence. Those controls remain part of external acceptance #109.
