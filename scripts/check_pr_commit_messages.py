@@ -14,8 +14,12 @@ MAX_PAGES = 1000
 
 def fetch_commit_page(repository: str, pull_number: int, page: int) -> list[dict[str, Any]]:
     url = f"https://api.github.com/repos/{repository}/pulls/{pull_number}/commits?per_page={PER_PAGE}&page={page}"
+    token = os.environ.get("GH_TOKEN") or os.environ.get("GITHUB_TOKEN")
+    if not token:
+        raise RuntimeError("GH_TOKEN or GITHUB_TOKEN is required for authenticated GitHub API pagination")
     request = urllib.request.Request(url, headers={
         "Accept": "application/vnd.github+json",
+        "Authorization": f"Bearer {token}",
         "User-Agent": "open-ielts-strategy-commit-message-audit",
         "X-GitHub-Api-Version": "2022-11-28",
     })
@@ -45,6 +49,14 @@ def collect_commits(fetch_page: Callable[[int], list[dict[str, Any]]]) -> list[d
                 raise RuntimeError(f"missing or duplicate commit SHA on page {page}")
             if not isinstance(message, str) or not message.strip():
                 raise RuntimeError(f"missing commit message for {sha}")
+            parents = item.get("parents")
+            if not isinstance(parents, list) or any(
+                not isinstance(parent, dict)
+                or not isinstance(parent.get("sha"), str)
+                or not parent["sha"]
+                for parent in parents
+            ):
+                raise RuntimeError(f"missing or malformed parent metadata for {sha}")
             seen.add(sha)
             commits.append(item)
         if len(payload) < PER_PAGE:
@@ -60,6 +72,10 @@ def audit_pull_request(title: str, fetch_page: Callable[[int], list[dict[str, An
     commits = collect_commits(fetch_page)
     for index, item in enumerate(commits, start=1):
         sha, message = item["sha"], item["commit"]["message"]
+        # Merge commits are integration metadata, not contributor-authored subjects.
+        # Use Git parent metadata rather than trusting a message prefix.
+        if len(item["parents"]) > 1:
+            continue
         subject = message.splitlines()[0]
         try:
             validate_message(message)
