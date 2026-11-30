@@ -77,7 +77,7 @@ class OllamaLocalProvider:
     """Explicit local Ollama adapter; refuses non-loopback endpoints and no implicit calls."""
     model: str
     endpoint: str = "http://127.0.0.1:11434/api/generate"
-    timeout_seconds: int = 120
+    timeout_seconds: int = 300
 
     def __post_init__(self):
         from urllib.parse import urlparse
