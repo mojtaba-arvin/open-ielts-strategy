@@ -255,30 +255,22 @@ def plan_retention(
     if isinstance(keep_last, bool) or not isinstance(keep_last, int) or keep_last < 1:
         raise ValueError("keep_last must be an integer of at least 1")
     inventory = inventory_backups(directory)
-    eligible = [item for item in inventory if item["status"] in {"verified", "legacy"}]
+    # Only manifest-verified backups are eligible for automatic deletion.
+    # Legacy SQLite files may be genuine old backups, but without a manifest
+    # they cannot be distinguished safely from unrelated databases.
     active = Path(active_database).expanduser().resolve() if active_database is not None else None
     protected = []
-    candidates = []
-    for item in eligible:
+    for item in inventory:
         path = Path(item["backup_path"])
         if active is not None and path.resolve() == active:
             protected.append(item["backup_path"])
-        else:
-            candidates.append(item)
+    candidates = [
+        item for item in inventory
+        if item["status"] == "verified" and item["backup_path"] not in protected
+    ]
     keep = candidates[:keep_last]
     delete = candidates[keep_last:]
-    # Preserve at least one verified backup whenever one exists. A newer legacy
-    # backup must not displace the final digest-verified snapshot from retention.
-    verified_candidates = [item for item in candidates if item["status"] == "verified"]
-    if verified_candidates and not any(item["status"] == "verified" for item in keep):
-        protected_verified = verified_candidates[0]
-        if protected_verified in delete:
-            delete.remove(protected_verified)
-            keep.append(protected_verified)
-    # If there are no verified backups, preserve at least one integrity-checked
-    # legacy backup instead.
-    if not verified_candidates and candidates and not keep and delete:
-        keep.append(delete.pop(0))
+    # keep_last >= 1 ensures the final verified backup is never planned for deletion.
     return {
         "directory": str(Path(directory).expanduser()),
         "keep_last": keep_last,
