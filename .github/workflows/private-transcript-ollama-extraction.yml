@@ -1,6 +1,11 @@
 name: Private transcript Ollama extraction
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - .github/workflows/private-transcript-ollama-extraction.yml
   workflow_dispatch:
     inputs:
       secret_name:
@@ -33,7 +38,7 @@ jobs:
 
       - name: Validate selected secret name
         env:
-          SECRET_NAME: ${{ inputs.secret_name }}
+          SECRET_NAME: ${{ inputs.secret_name || 'PRIVATE_TRANSCRIPT_1517' }}
         shell: bash
         run: |
           set -euo pipefail
@@ -70,7 +75,7 @@ jobs:
 
       - name: Download the selected model
         env:
-          MODEL: ${{ inputs.model }}
+          MODEL: ${{ inputs.model || 'qwen3:8b' }}
         run: |
           set -euo pipefail
           if [[ ! "$MODEL" =~ ^[A-Za-z0-9._:-]+$ ]]; then
