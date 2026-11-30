@@ -90,6 +90,8 @@ def main(argv=None) -> int:
         from .preflight_cli import main as run
     elif args.command == "library":
         from .knowledge_library_cli import main as run
+    elif args.command == "knowledge-backup":
+        from .knowledge_backup_cli import main as run
     elif args.command == "extract":
         from .knowledge_extract_cli import main as run
     elif args.command == "knowledge-draft":
