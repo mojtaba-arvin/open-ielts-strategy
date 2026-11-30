@@ -346,23 +346,27 @@ class KnowledgeBackupTests(unittest.TestCase):
             self.assertTrue(outside.exists())
 
 
-    def test_retention_preserves_final_verified_backup_over_newer_legacy_backup(self):
+    def test_retention_preserves_legacy_files_and_final_verified_backup(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             directory = root / "backups"
             db = root / "private" / "knowledge.sqlite3"
             with KnowledgeStore(db):
                 pass
-            verified = directory / "verified.sqlite3"
-            backup_database(db, verified)
+            older_verified = directory / "older-verified.sqlite3"
+            newer_verified = directory / "newer-verified.sqlite3"
+            backup_database(db, older_verified)
+            os.utime(older_verified, (older_verified.stat().st_atime, older_verified.stat().st_mtime - 60))
+            backup_database(db, newer_verified)
             legacy = directory / "newer-legacy.sqlite3"
             with sqlite3.connect(legacy) as connection:
                 connection.execute("CREATE TABLE probe (value TEXT)")
             os.utime(legacy, (legacy.stat().st_atime, legacy.stat().st_mtime + 60))
             plan = plan_retention(directory, keep_last=1)
-            self.assertIn(str(verified), plan["keep"])
-            self.assertNotIn(str(verified), plan["delete"])
-            self.assertIn(str(legacy), plan["delete"])
+            self.assertIn(str(newer_verified), plan["keep"])
+            self.assertIn(str(older_verified), plan["delete"])
+            self.assertNotIn(str(legacy), plan["delete"])
+            self.assertIn(str(legacy), plan["legacy"])
 
 
     def test_apply_retention_requires_active_database_path(self):
