@@ -48,6 +48,9 @@ class SemanticExtractionTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             OllamaLocalProvider("qwen", "http://192.168.1.10:11434/api/generate")
 
+    def test_ollama_timeout_allows_cpu_only_runner_inference(self):
+        self.assertEqual(OllamaLocalProvider("qwen").timeout_seconds, 300)
+
     def test_local_http_redirects_are_not_followed(self):
         from open_ielts_strategy.semantic_extraction import _NoRedirect
         handler = _NoRedirect()
