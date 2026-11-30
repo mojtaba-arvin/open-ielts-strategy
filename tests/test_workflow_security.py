@@ -18,7 +18,8 @@ class WorkflowSecurityTests(unittest.TestCase):
     def test_trusted_pull_request_target_workflow_is_read_only(self):
         content = (WORKFLOWS / "commit-message.yml").read_text()
         self.assertIn("  pull_request_target:", content)
-        self.assertIn("permissions: {}", content)
+        self.assertIn("permissions:\n  contents: read", content)
+        self.assertNotIn("contents: write", content)
         self.assertIn("BASE_SHA: ${{ github.event.pull_request.base.sha }}", content)
         self.assertIn('git -C "$RUNNER_TEMP/policy" fetch --depth 1 origin "$BASE_SHA"', content)
         self.assertIn('python "$RUNNER_TEMP/policy/scripts/check_pr_commit_messages.py"', content)
