@@ -298,6 +298,8 @@ def apply_retention(
     active_database: str | Path | None = None,
 ) -> dict:
     plan = plan_retention(directory, keep_last=keep_last, active_database=active_database)
+    if active_database is None:
+        raise ValueError("active_database is required before applying destructive retention")
     removed = []
     for value in plan["delete"]:
         backup = Path(value)
