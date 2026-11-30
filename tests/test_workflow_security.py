@@ -103,8 +103,13 @@ class WorkflowSecurityTests(unittest.TestCase):
         self.assertIn("python scripts/private_transcript_audit.py", private)
         self.assertNotIn("upload-artifact", private)
         self.assertNotIn("actions/cache", private)
+        extraction = (WORKFLOWS / "private-transcript-ollama-extraction.yml").read_text()
+        self.assertRegex(extraction, r"(?m)^  push:\\s*$")
+        self.assertRegex(extraction, r"(?m)^      - main\\s*$")
+        self.assertNotRegex(extraction, r"(?m)^  (pull_request|pull_request_target|schedule):")
+        self.assertIn("PRIVATE_TRANSCRIPT_1517", extraction)
         for path in WORKFLOWS.glob("*.yml"):
-            if path.name != "private-transcript-audit.yml":
+            if path.name not in {"private-transcript-audit.yml", "private-transcript-ollama-extraction.yml"}:
                 self.assertNotIn("PRIVATE_TRANSCRIPT_1517", path.read_text(), path.name)
 
     def test_private_transcript_workflow_has_read_only_permissions(self):
