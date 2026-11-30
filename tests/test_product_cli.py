@@ -15,6 +15,11 @@ class ProductCliTests(unittest.TestCase):
         self.assertIn("Published Knowledge Pack", output.getvalue())
         self.assertIn("knowledge-release", output.getvalue())
 
+    def test_knowledge_backup_delegates_to_backup_lifecycle_handler(self):
+        with patch("open_ielts_strategy.knowledge_backup_cli.main", return_value=0) as run:
+            self.assertEqual(main(["knowledge-backup", "list", "--directory", "/secure/backups"]), 0)
+            run.assert_called_once_with(["list", "--directory", "/secure/backups"])
+
     def test_subcommand_help_is_delegated_to_the_selected_handler(self):
         with patch("open_ielts_strategy.knowledge_library_cli.main", return_value=0) as run:
             self.assertEqual(main(["library", "--help"]), 0)
