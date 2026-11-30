@@ -29,7 +29,7 @@ Deterministic rules:
 
 ## Pull requests and merge methods
 
-The repository allows merge, squash, and rebase. PR titles are validated because squash merging can use the title as the final commit subject. Every commit subject is validated regardless of merge method. GitHub-generated merge-commit subjects (for example "Merge pull request #123 ...") are integration metadata outside this contributor-subject validator. Commit identity and attribution are governed separately.
+The repository allows merge, squash, and rebase. PR titles are validated because squash merging can use the title as the final commit subject. Every single-parent contributor commit subject is validated regardless of merge method. A commit with more than one Git parent is treated as integration metadata and is exempt from contributor-subject validation; the checker determines this from the GitHub API parent list, never from a message prefix. Missing or malformed parent metadata fails closed. GitHub-generated merge-commit subjects (for example "Merge pull request #123 ...") are integration metadata outside this contributor-subject validator. Commit identity and attribution are governed separately.
 
 ## Local validation
 
