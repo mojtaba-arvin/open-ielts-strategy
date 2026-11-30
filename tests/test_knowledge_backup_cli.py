@@ -54,5 +54,24 @@ class KnowledgeBackupCliTests(unittest.TestCase):
             self.assertIn("keep_last", errors.getvalue())
 
 
+    def test_apply_requires_active_database_path_and_preserves_files(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            directory = Path(tmp) / "backups"
+            directory.mkdir()
+            first = directory / "first.sqlite3"
+            second = directory / "second.sqlite3"
+            import sqlite3
+            for path in (first, second):
+                with sqlite3.connect(path) as connection:
+                    connection.execute("CREATE TABLE probe (value TEXT)")
+            errors = StringIO()
+            from contextlib import redirect_stderr
+            with redirect_stderr(errors):
+                self.assertEqual(main(["prune", "--directory", str(directory), "--keep-last", "1", "--apply"]), 2)
+            self.assertIn("active_database is required", errors.getvalue())
+            self.assertTrue(first.exists())
+            self.assertTrue(second.exists())
+
+
 if __name__ == "__main__":
     unittest.main()
