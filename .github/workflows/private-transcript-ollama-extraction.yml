@@ -1,0 +1,102 @@
+name: Private transcript Ollama extraction
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: private-transcript-ollama-extraction
+  cancel-in-progress: false
+
+jobs:
+  extract:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+
+      - name: Validate private transcript metadata
+        env:
+          PRIVATE_TRANSCRIPT_1517: ${{ secrets.PRIVATE_TRANSCRIPT_1517 }}
+        shell: bash
+        run: |
+          set +x
+          python scripts/private_transcript_audit.py > /tmp/private-transcript-audit.json
+
+      - name: Install Python package
+        run: python -m pip install --no-deps .
+
+      - name: Install and start Ollama on the GitHub-hosted runner
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL https://ollama.com/install.sh | sh
+          (ollama serve > /tmp/ollama-server.log 2>&1 &)
+          for attempt in $(seq 1 60); do
+            if curl --silent --fail http://127.0.0.1:11434/api/tags >/dev/null; then
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "Ollama did not become ready on the GitHub-hosted runner."
+          exit 1
+
+      - name: Download the local model into the runner
+        run: ollama pull qwen3:8b
+
+      - name: Extract private learning candidates with runner-local Ollama
+        env:
+          PRIVATE_TRANSCRIPT_1517: ${{ secrets.PRIVATE_TRANSCRIPT_1517 }}
+        shell: bash
+        run: |
+          set +x
+          python scripts/private_transcript_extract.py \
+            --model qwen3:8b \
+            --endpoint http://127.0.0.1:11434/api/generate \
+            --output /tmp/private-transcript-candidates.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          result = json.loads(Path("/tmp/private-transcript-candidates.json").read_text(encoding="utf-8"))
+          print("Extraction completed.")
+          print(f"Candidate count: {result['candidate_count']}")
+          print(f"Model: {result['model']}")
+          print(f"Claim eligible: {result['claim_eligible']}")
+          print(f"Publication status: {result['publication_status']}")
+          with open("/tmp/private-transcript-summary.json", "w", encoding="utf-8") as stream:
+              json.dump({key: result[key] for key in ("schema_version", "source_type", "asr_accuracy", "model_provider", "model", "prompt_version", "candidate_count", "claim_eligible", "publication_status")}, stream, indent=2)
+              stream.write("\n")
+          PY
+
+      # The artifact contains source excerpts. It is private to repository users
+      # with Actions artifact access and is retained for one day only.
+      - name: Store private extraction artifact
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: private-transcript-candidates-${{ github.run_id }}
+          path: |
+            /tmp/private-transcript-candidates.json
+            /tmp/private-transcript-summary.json
+            /tmp/private-transcript-audit.json
+          if-no-files-found: error
+          retention-days: 1
+
+      - name: Publish non-sensitive run summary
+        if: always()
+        shell: bash
+        run: |
+          {
+            echo "## Private transcript Ollama extraction"
+            echo
+            echo "- Execution: GitHub-hosted runner"
+            echo "- Model: qwen3:8b (Ollama)"
+            echo "- Transcript contents: not written to workflow logs"
+            echo "- Candidate artifact: uploaded only when extraction succeeds; 1-day retention"
+            echo "- Review status: candidates require human review"
+            echo "- Publication: not approved by this workflow"
+          } >> "$GITHUB_STEP_SUMMARY"
