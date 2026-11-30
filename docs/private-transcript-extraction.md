@@ -25,11 +25,13 @@ size limit.
 The repository is public, so treat Actions artifacts as publicly accessible.
 The workflow encrypts candidate JSON with AES-256 before upload and keeps the
 artifact for one day. To keep this first run to the one existing secret, the
-selected transcript secret is also used as the GPG encryption passphrase.
-Download the artifact and decrypt the `.gpg` file with that exact secret
-value; do not paste the secret into logs, issues, pull requests, or the repo.
+SHA-256 digest of the complete selected transcript secret is used as the GPG
+encryption passphrase (so multiline secrets are handled consistently).
+Download the artifact and decrypt the `.gpg` file using the SHA-256 hex digest
+of that exact secret value; do not paste the secret into logs, issues, pull
+requests, or the repo.
 
-**Security trade-off:** reusing the transcript as an encryption passphrase is
+**Security trade-off:** deriving the encryption passphrase from the transcript is
 less robust than a separate high-entropy key, especially if the transcript is
 short, predictable, or available elsewhere. This is a deliberate one-secret
 mode for the requested initial run, not the preferred long-term key-management
