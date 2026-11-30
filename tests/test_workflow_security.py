@@ -94,8 +94,6 @@ class WorkflowSecurityTests(unittest.TestCase):
             content = (WORKFLOWS / name).read_text()
             self.assertRegex(content, r"(?m)^permissions:\s*$", name)
 
-if __name__ == "__main__":
-    unittest.main()
 
     def test_private_transcript_secret_is_scoped_to_manual_workflow(self):
         private = (WORKFLOWS / "private-transcript-audit.yml").read_text()
@@ -113,3 +111,7 @@ if __name__ == "__main__":
         private = (WORKFLOWS / "private-transcript-audit.yml").read_text()
         self.assertIn("permissions:\\n  contents: read", private)
         self.assertNotIn("contents: write", private)
+
+
+if __name__ == "__main__":
+    unittest.main()
