@@ -29,6 +29,8 @@ class CommitMessageTests(unittest.TestCase):
             "docs: clarify the API boundary",
             "style(git): format validator imports",
             "chore(git): record generated PR suffix (#174)",
+            "fix(recovery): require explicit UTC manifest timestamps",
+            "test(recovery): require active DB for destructive pruning",
         ):
             with self.subTest(message=message):
                 validate_message(message)
