@@ -9,7 +9,7 @@ class WorkflowSecurityTests(unittest.TestCase):
     def test_all_external_actions_are_pinned_to_full_commit_sha(self):
         for path in sorted(WORKFLOWS.glob("*.yml")):
             for line_number, line in enumerate(path.read_text().splitlines(), 1):
-                match = re.search(r"^\\s*uses:\\s*([^#\\s]+)", line)
+                match = re.search(r"^\s*uses:\s*([^#\s]+)", line)
                 if match:
                     reference = match.group(1).rsplit("@", 1)
                     self.assertEqual(len(reference), 2, f"{path}:{line_number} action is not pinned")
@@ -18,7 +18,7 @@ class WorkflowSecurityTests(unittest.TestCase):
     def test_trusted_pull_request_target_workflow_is_read_only(self):
         content = (WORKFLOWS / "commit-message.yml").read_text()
         self.assertIn("  pull_request_target:", content)
-        self.assertIn("permissions:\\n  contents: read", content)
+        self.assertIn("permissions:\n  contents: read", content)
         self.assertNotIn("contents: write", content)
         self.assertIn("GH_TOKEN: ${{ github.token }}", content)
         self.assertIn("BASE_SHA: ${{ github.event.pull_request.base.sha }}", content)
@@ -37,9 +37,9 @@ class WorkflowSecurityTests(unittest.TestCase):
         self.assertIn("GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}", content)
     def test_third_party_source_crawl_is_manual_only(self):
         content = (WORKFLOWS / "source-crawl.yml").read_text()
-        self.assertRegex(content, r"(?m)^  workflow_dispatch\\s*:")
-        self.assertNotRegex(content, r"(?m)^  pull_request\\s*:")
-        self.assertNotRegex(content, r"(?m)^  schedule\\s*:")
+        self.assertRegex(content, r"(?m)^  workflow_dispatch\s*:")
+        self.assertNotRegex(content, r"(?m)^  pull_request\s*:")
+        self.assertNotRegex(content, r"(?m)^  schedule\s*:")
 
     def test_source_crawl_matrix_value_is_passed_through_environment(self):
         content = (WORKFLOWS / "source-crawl.yml").read_text()
@@ -75,7 +75,7 @@ class WorkflowSecurityTests(unittest.TestCase):
 
     def test_release_gate_has_manual_candidate_preflight_and_tag_audit(self):
         content = (WORKFLOWS / "release.yml").read_text()
-        self.assertRegex(content, r"(?m)^  push:\\n    tags:")
+        self.assertRegex(content, r"(?m)^  push:\n    tags:")
         self.assertRegex(content, r"(?m)^  workflow_dispatch:")
         self.assertIn("RELEASE_TAG", content)
         self.assertIn("python scripts/validate_release.py", content)
@@ -92,12 +92,12 @@ class WorkflowSecurityTests(unittest.TestCase):
     def test_core_workflows_declare_explicit_permissions(self):
         for name in ("ci.yml", "runtime-evaluation.yml", "judge-calibration.yml", "nightly.yml", "source-crawl.yml"):
             content = (WORKFLOWS / name).read_text()
-            self.assertRegex(content, r"(?m)^permissions:\\s*$", name)
+            self.assertRegex(content, r"(?m)^permissions:\s*$", name)
 
 
     def test_private_transcript_secret_is_scoped_to_manual_workflow(self):
         private = (WORKFLOWS / "private-transcript-audit.yml").read_text()
-        self.assertRegex(private, r"(?m)^  workflow_dispatch:\\s*$")
+        self.assertRegex(private, r"(?m)^  workflow_dispatch:\s*$")
         self.assertNotRegex(private, r"(?m)^  (pull_request|push|schedule):")
         self.assertIn("PRIVATE_TRANSCRIPT_1517: ${{ secrets.PRIVATE_TRANSCRIPT_1517 }}", private)
         self.assertIn("python scripts/private_transcript_audit.py", private)
@@ -109,8 +109,9 @@ class WorkflowSecurityTests(unittest.TestCase):
 
     def test_private_transcript_workflow_has_read_only_permissions(self):
         private = (WORKFLOWS / "private-transcript-audit.yml").read_text()
-        self.assertIn("permissions:\\n  contents: read", private)
+        self.assertIn("permissions:\n  contents: read", private)
         self.assertNotIn("contents: write", private)
+
 
     def test_nightly_installs_full_unit_test_dependencies(self):
         content = (WORKFLOWS / "nightly.yml").read_text()
