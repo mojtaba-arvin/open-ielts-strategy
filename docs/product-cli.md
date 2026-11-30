@@ -108,3 +108,26 @@ default.
 
 All model-generated extraction records remain drafts until a human reviews
 them. A valid schema or exact source span is not proof of IELTS correctness.
+
+## Private backup lifecycle
+
+The private SQLite library can be backed up and recovered with a local, provider-neutral
+workflow. Keep backup files outside the repository on separately approved encrypted,
+access-controlled storage; the backup helper itself does not encrypt them.
+
+```bash
+ielts knowledge-backup create --source .local/knowledge.sqlite3 \
+  --destination /secure/private-backups/knowledge-2026-11-30.sqlite3
+ielts knowledge-backup list --directory /secure/private-backups
+ielts knowledge-backup restore \
+  --backup /secure/private-backups/knowledge-2026-11-30.sqlite3 \
+  --destination /secure/private-restore/knowledge.sqlite3
+ielts knowledge-backup prune --directory /secure/private-backups --keep-last 5
+```
+
+The inventory verifies SQLite integrity and, when present, the sidecar manifest's size
+and SHA-256. Legacy backups without manifests are labelled `legacy`; invalid manifests
+block restore. Retention prints a dry-run plan by default. Review it and add `--apply`
+only when ready to delete eligible older backups. Pass `--active-database` to protect
+the live database. See [Private Knowledge Library Backup and Recovery](knowledge-backup-recovery.md)
+for security limits and operator procedures.
