@@ -5,6 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 WORKFLOWS = ROOT / ".github" / "workflows"
+VALIDATION_EXTRA = ".[http-mcp,redis-rate-limit,documents,schema-validation,test]"
 
 
 class NightlyTestDependencyTests(unittest.TestCase):
@@ -15,18 +16,16 @@ class NightlyTestDependencyTests(unittest.TestCase):
             project["project"]["optional-dependencies"]["test"],
         )
 
-    def test_nightly_installs_shared_test_extra_before_unit_tests(self):
+    def test_nightly_installs_full_validation_and_test_extras_before_unit_tests(self):
         content = (WORKFLOWS / "nightly.yml").read_text(encoding="utf-8")
-        install = content.index("python -m pip install '.[test]'")
-        tests = content.index("python -m unittest discover -s tests -v")
-        self.assertLess(install, tests)
+        install = f"python -m pip install '{VALIDATION_EXTRA}'"
+        self.assertIn(install, content)
+        self.assertLess(content.index(install), content.index("python -m unittest discover -s tests -v"))
 
-    def test_required_ci_uses_the_same_test_extra(self):
+    def test_required_ci_uses_the_same_dependency_extras(self):
         content = (WORKFLOWS / "ci.yml").read_text(encoding="utf-8")
-        self.assertIn(
-            "python -m pip install '.[http-mcp,redis-rate-limit,documents,schema-validation,test]'",
-            content,
-        )
+        install = f"python -m pip install '{VALIDATION_EXTRA}'"
+        self.assertIn(install, content)
         self.assertNotIn(" pyyaml", content.lower())
 
 
