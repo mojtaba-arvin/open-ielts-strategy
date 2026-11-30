@@ -12,11 +12,12 @@ import sys
 
 
 SECRET_NAME = "PRIVATE_TRANSCRIPT_1517"
+MAX_TRANSCRIPT_CHARS = 1_000_000
 
 
 def audit_transcript(value: str) -> dict[str, object]:
-    if not value.strip():
-        raise ValueError("empty")
+    if not value.strip() or len(value) > MAX_TRANSCRIPT_CHARS:
+        raise ValueError("invalid input")
     lines = value.splitlines()
     words = value.split()
     paragraphs = [part for part in value.split("\n\n") if part.strip()]
