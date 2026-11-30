@@ -114,11 +114,11 @@ jobs:
             echo "The selected repository Actions Secret is empty or unavailable."
             exit 2
           fi
-          printf '%s' "$PRIVATE_TRANSCRIPT_1517" | gpg --batch --quiet --yes \
-            --pinentry-mode loopback --passphrase-fd 0 \
-            --symmetric --cipher-algo AES256 \
-            --output /tmp/private-transcript-candidates.json.gpg \
-            /tmp/private-transcript-candidates.json
+          printf '%s' "$PRIVATE_TRANSCRIPT_1517" | sha256sum | awk '{print $1}' | \
+            gpg --batch --quiet --yes --pinentry-mode loopback \
+              --passphrase-fd 0 --symmetric --cipher-algo AES256 \
+              --output /tmp/private-transcript-candidates.json.gpg \
+              /tmp/private-transcript-candidates.json
           rm -f /tmp/private-transcript-candidates.json
 
       - name: Store encrypted extraction artifact
