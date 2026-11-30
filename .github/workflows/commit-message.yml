@@ -1,0 +1,52 @@
+name: Commit message
+
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+
+permissions: {}
+
+concurrency:
+  group: commit-message-\${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  commit-message:
+    name: commit-message
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch trusted base-branch validator
+        env:
+          REPOSITORY: \${{ github.repository }}
+          BASE_SHA: \${{ github.event.pull_request.base.sha }}
+        run: |
+          set -eu
+          git init "$RUNNER_TEMP/policy"
+          git -C "$RUNNER_TEMP/policy" remote add origin "https://github.com/$REPOSITORY.git"
+          git -C "$RUNNER_TEMP/policy" fetch --depth 1 origin "$BASE_SHA"
+          git -C "$RUNNER_TEMP/policy" checkout --detach FETCH_HEAD
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.11"
+      - name: Validate PR title and every commit subject
+        env:
+          GITHUB_EVENT_PATH: \${{ github.event_path }}
+          GITHUB_REPOSITORY: \${{ github.repository }}
+        run: python "$RUNNER_TEMP/policy/scripts/check_pr_commit_messages.py"
+
+  commit-message-gate:
+    name: commit-message-gate
+    if: always()
+    needs: [commit-message]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Propagate validation failure
+        env:
+          VALIDATION_RESULT: \${{ needs.commit-message.result }}
+        run: |
+          if [ "$VALIDATION_RESULT" != "success" ]; then
+            echo "commit-message validation result: $VALIDATION_RESULT" >&2
+            exit 1
+          fi
+          echo "commit-message validation passed"

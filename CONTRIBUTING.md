@@ -43,3 +43,14 @@ A passing CI run is not legal approval and does not replace the required human c
 The implementer may review and merge their own code PR when the complete diff and risk assessment are recorded, all required checks pass on the exact head SHA, relevant offline tests pass, material review threads are resolved, and the branch is up to date and mergeable. GitHub does not allow the PR author to submit a formal approval of their own PR; self-review is recorded as self-review and must never be represented as independent peer review. Independent specialist review is risk-based, not a universal merge prerequisite. Never bypass branch protection, rulesets, required checks, or merge queues.
 
 This code-merge policy does not change content rights, legal clearance, source permissions, human content approval, qualified educational review, learner consent, publication authorization, or production/security acceptance. Do not close those gates based on a merged PR or passing CI.
+
+
+## Commit messages
+
+Follow the canonical commit message policy at docs/governance/commit-message-policy.md for commit subjects and pull-request titles. Install the local advisory hook:
+
+~~~bash
+python scripts/install_commit_msg_hook.py
+~~~
+
+The hook can be bypassed and is not server-side enforcement. The PR workflow validates the title and every commit subject. Merge enforcement is active only after the protected-branch ruleset requires the exact commit-message-gate check.
