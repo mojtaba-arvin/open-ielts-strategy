@@ -67,11 +67,13 @@ def _write_private_output(path_value: str, payload: dict) -> Path:
     destination = Path(path_value).expanduser().resolve()
     if destination == ROOT or ROOT in destination.parents:
         raise ValueError("output must be outside the repository")
+    parent_existed = destination.parent.exists()
     destination.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
-    try:
-        destination.parent.chmod(0o700)
-    except OSError:
-        pass
+    if not parent_existed:
+        try:
+            destination.parent.chmod(0o700)
+        except OSError:
+            pass
     encoded = (json.dumps(payload, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
     descriptor = os.open(destination, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
     try:
