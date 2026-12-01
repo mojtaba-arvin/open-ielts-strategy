@@ -94,10 +94,20 @@ def normalize_quoted_extraction(payload: object, source_text: str) -> dict:
             raise ExtractionError("quoted source span was not found in source order", diagnostic_code="quote_not_found")
         end = start + len(quote)
         cursor = end
+        tags = item["topic_tags"]
+        if not isinstance(tags, list) or len(tags) > 12 or any(not isinstance(tag, str) for tag in tags):
+            raise ExtractionError("topic_tags must be a list of at most 12 strings", diagnostic_code="topic_tags_invalid")
+        canonical_tags = []
+        for tag in tags:
+            canonical = re.sub(r"[^a-z0-9]+", "_", tag.casefold()).strip("_")[:48]
+            if not canonical:
+                raise ExtractionError("topic_tags must contain usable labels", diagnostic_code="topic_tags_invalid")
+            if canonical not in canonical_tags:
+                canonical_tags.append(canonical)
         normalized.append({
             "kind": item["kind"], "text": quote,
             "start_char": start, "end_char": end,
-            "topic_tags": item["topic_tags"], "rationale": item["rationale"],
+            "topic_tags": canonical_tags, "rationale": item["rationale"],
         })
     validated = validate_extraction({"summary": payload["summary"], "items": normalized}, source_text)
     # The persistence pipeline validates the provider contract again. Return its
@@ -146,7 +156,7 @@ class OllamaLocalProvider:
                     "properties": {
                         "kind": {"type": "string", "enum": sorted(ALLOWED_KINDS)},
                         "quote": {"type": "string"},
-                        "topic_tags": {"type": "array", "items": {"type": "string"}},
+                        "topic_tags": {"type": "array", "maxItems": 12, "items": {"type": "string", "pattern": "^[a-z0-9_]{1,48}$"}},
                         "rationale": {"type": "string"},
                     },
                 }},
