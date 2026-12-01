@@ -1,4 +1,7 @@
+import io
+import json
 import unittest
+from unittest.mock import patch
 
 from open_ielts_strategy.semantic_extraction import (
     ExtractionError, OllamaLocalProvider, normalize_quoted_extraction, validate_extraction,
@@ -94,6 +97,35 @@ class SemanticExtractionTests(unittest.TestCase):
         from open_ielts_strategy.semantic_extraction import _NoRedirect
         handler = _NoRedirect()
         self.assertIsNone(handler.redirect_request(None, None, 302, "Found", {}, "https://remote.example"))
+
+    def test_ollama_request_disables_qwen_thinking_and_forbids_extra_schema_fields(self):
+        response_payload = {
+            "summary": "A planning tip.",
+            "items": [{
+                "kind": "recommendation",
+                "quote": self.source,
+                "topic_tags": ["writing_task_2"],
+                "rationale": "The source directly recommends planning.",
+            }],
+        }
+        outer = json.dumps({"response": json.dumps(response_payload)}).encode("utf-8")
+
+        class FakeOpener:
+            def open(self, request, timeout):
+                body = json.loads(request.data.decode("utf-8"))
+                self_test.assertFalse(body["think"])
+                self_test.assertEqual(body["options"]["temperature"], 0)
+                schema = body["format"]
+                self_test.assertIs(schema["additionalProperties"], False)
+                self_test.assertIs(schema["properties"]["items"]["items"]["additionalProperties"], False)
+                self_test.assertEqual(timeout, 300)
+                return io.BytesIO(outer)
+
+        self_test = self
+        with patch("urllib.request.build_opener", return_value=FakeOpener()):
+            result = OllamaLocalProvider("qwen3:8b").extract(self.source)
+        self.assertEqual(result["items"][0]["text"], self.source)
+        self.assertFalse(result["claim_eligible"])
 
     def test_empty_or_oversized_output_is_rejected(self):
         with self.assertRaises(ExtractionError):
