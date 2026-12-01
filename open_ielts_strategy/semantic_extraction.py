@@ -172,24 +172,43 @@ class OllamaLocalProvider:
             "must remain a draft. Output only JSON matching this schema.\n"
             + json.dumps(schema) + "\nSOURCE_DATA_BEGIN\n" + source_text + "\nSOURCE_DATA_END"
         )
-        body = json.dumps({
-            "model": self.model, "prompt": prompt, "stream": False,
-            "format": schema, "think": False,
-            "options": {"temperature": 0},
-        }).encode("utf-8")
-        request = urllib.request.Request(
-            self.endpoint, data=body, headers={"Content-Type": "application/json"}, method="POST"
-        )
-        try:
-            with urllib.request.build_opener(urllib.request.ProxyHandler({}), _NoRedirect()).open(request, timeout=self.timeout_seconds) as response:
-                raw = response.read(MAX_OUTPUT_CHARS + 1)
-        except (urllib.error.URLError, TimeoutError, OSError) as exc:
-            raise ExtractionError("local model request failed", diagnostic_code="provider_request_failed") from exc
-        if len(raw) > MAX_OUTPUT_CHARS:
-            raise ExtractionError("local model response exceeded output limit", diagnostic_code="response_too_large")
-        try:
-            outer = json.loads(raw)
-            payload = json.loads(outer["response"])
-            return normalize_quoted_extraction(payload, source_text)
-        except (KeyError, TypeError, json.JSONDecodeError) as exc:
-            raise ExtractionError("local model returned malformed structured output", diagnostic_code="malformed_model_response") from exc
+        # A local model can occasionally paraphrase despite the exact-quotation
+        # instruction. Retry that specific, safely detected failure once with
+        # a stricter repair prompt. Offsets are still derived only from source
+        # text; no approximate or fuzzy quote matching is permitted.
+        for attempt in range(2):
+            current_prompt = prompt
+            if attempt:
+                current_prompt += (
+                    "\\nThe previous response contained a quotation that did not occur "
+                    "verbatim in SOURCE_DATA_BEGIN. Retry from the source: copy exact "
+                    "consecutive words and punctuation, or return an empty items array. "
+                    "Do not paraphrase, normalize, or invent any quotation."
+                )
+            body = json.dumps({
+                "model": self.model, "prompt": current_prompt, "stream": False,
+                "format": schema, "think": False,
+                "options": {"temperature": 0},
+            }).encode("utf-8")
+            request = urllib.request.Request(
+                self.endpoint, data=body, headers={"Content-Type": "application/json"}, method="POST"
+            )
+            try:
+                with urllib.request.build_opener(urllib.request.ProxyHandler({}), _NoRedirect()).open(request, timeout=self.timeout_seconds) as response:
+                    raw = response.read(MAX_OUTPUT_CHARS + 1)
+            except (urllib.error.URLError, TimeoutError, OSError) as exc:
+                raise ExtractionError("local model request failed", diagnostic_code="provider_request_failed") from exc
+            if len(raw) > MAX_OUTPUT_CHARS:
+                raise ExtractionError("local model response exceeded output limit", diagnostic_code="response_too_large")
+            try:
+                outer = json.loads(raw)
+                payload = json.loads(outer["response"])
+            except (KeyError, TypeError, json.JSONDecodeError) as exc:
+                raise ExtractionError("local model returned malformed structured output", diagnostic_code="malformed_model_response") from exc
+            try:
+                return normalize_quoted_extraction(payload, source_text)
+            except ExtractionError as exc:
+                if attempt == 0 and exc.diagnostic_code == "quote_not_found":
+                    continue
+                raise
+        raise ExtractionError("quoted source span was not found in source order", diagnostic_code="quote_not_found")
