@@ -408,7 +408,7 @@ def import_agent_strategy_draft(
     directory = Path(output_dir).expanduser()
     ensure_private_directory(directory)
     destination = directory / f"{resolved_draft_id}.json"
-    payload = (json.dumps(envelope, ensure_ascii=False, indent=2) + "\\n").encode("utf-8")
+    payload = (json.dumps(envelope, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
     _ensure_private_draft_schema(store)
     created_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
     descriptor = None
