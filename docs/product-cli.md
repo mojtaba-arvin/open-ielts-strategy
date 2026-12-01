@@ -78,7 +78,20 @@ ielts practice "How can I develop a clear speaking answer?" \
 ielts study --pack ./knowledge --skill speaking
 ielts mentor --pack ./knowledge --strategy-id speaking.answer-development \
   --provider ollama --model qwen3:8b
+ielts example --pack ./knowledge --strategy-id speaking.answer-development \
+  --task "Demonstrate how to develop a clear, relevant Speaking response" \
+  --provider ollama --model qwen3:8b
 ```
+
+Use `ielts study --skill speaking` first to browse the published learning paths
+without asking a question. Choose a strategy from the pack, then use `ielts
+mentor` to get its rationale, application steps, and limitations. The `ielts
+example` command asks the selected model for a fresh, original worked example
+grounded in that published strategy; it is model-generated, not an authentic
+IELTS question or candidate response. Both model-backed commands support an
+explicitly selected local Ollama model or an explicitly configured
+OpenAI-compatible provider. They require a valid published pack; they do not
+generate repository-backed advice when no matching pack evidence exists.
 
 The local private-library answer command is also available as
 `ielts knowledge-answer`, but it reads the local SQLite library rather than the
