@@ -99,7 +99,16 @@ def normalize_quoted_extraction(payload: object, source_text: str) -> dict:
             "start_char": start, "end_char": end,
             "topic_tags": item["topic_tags"], "rationale": item["rationale"],
         })
-    return validate_extraction({"summary": payload["summary"], "items": normalized}, source_text)
+    validated = validate_extraction({"summary": payload["summary"], "items": normalized}, source_text)
+    # The persistence pipeline validates the provider contract again. Return its
+    # raw schema only; validation metadata must not leak into provider payloads.
+    return {
+        "summary": validated["summary"],
+        "items": [
+            {key: item[key] for key in REQUIRED_FIELDS}
+            for item in validated["items"]
+        ],
+    }
 
 
 @dataclass
