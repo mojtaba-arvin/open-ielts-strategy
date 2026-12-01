@@ -62,6 +62,22 @@ class SemanticExtractionTests(unittest.TestCase):
         self.assertEqual(set(result), {"summary", "items"})
         self.assertEqual(set(result["items"][0]), {"kind", "text", "start_char", "end_char", "topic_tags", "rationale"})
 
+    def test_quote_normalization_tolerates_whitespace_changes_but_preserves_source_slice(self):
+        source = "First line\n\tcontinues here.  Second sentence."
+        payload = {
+            "summary": "",
+            "items": [{
+                "kind": "recommendation",
+                "quote": "First line continues here.",
+                "topic_tags": ["writing"],
+                "rationale": "Whitespace-only normalization.",
+            }],
+        }
+        result = normalize_quoted_extraction(payload, source)
+        item = result["items"][0]
+        self.assertEqual(item["text"], "First line\n\tcontinues here.")
+        self.assertEqual(source[item["start_char"]:item["end_char"]], item["text"])
+
     def test_quote_normalization_rejects_paraphrases_not_found_in_source(self):
         payload = {
             "summary": "",

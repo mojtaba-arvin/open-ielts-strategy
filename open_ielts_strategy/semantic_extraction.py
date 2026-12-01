@@ -82,18 +82,33 @@ def normalize_quoted_extraction(payload: object, source_text: str) -> dict:
     if not isinstance(payload["items"], list) or len(payload["items"]) > 200:
         raise ExtractionError("items must be a list of at most 200 records", diagnostic_code="items_invalid")
     normalized = []
-    cursor = 0
+    source_tokens = list(re.finditer(r"\S+", source_text))
+    cursor_token = 0
     for item in payload["items"]:
         if not isinstance(item, dict) or set(item) != {"kind", "quote", "topic_tags", "rationale"}:
             raise ExtractionError("each quoted item must match the exact extraction schema", diagnostic_code="quoted_item_shape")
         quote = item["quote"]
         if not isinstance(quote, str) or not quote.strip():
             raise ExtractionError("quoted source span must be non-empty", diagnostic_code="quote_empty")
-        start = source_text.find(quote, cursor)
-        if start < 0:
+        # Small local models sometimes collapse or expand whitespace while
+        # copying a quotation. Match exact non-whitespace tokens in order,
+        # then retain the original source slice and its real character offsets.
+        # Punctuation and every non-whitespace character must still match.
+        quote_tokens = re.findall(r"\S+", quote)
+        match_start = None
+        if quote_tokens:
+            for candidate in range(cursor_token, len(source_tokens) - len(quote_tokens) + 1):
+                actual = [token.group(0) for token in source_tokens[candidate:candidate + len(quote_tokens)]]
+                if actual == quote_tokens:
+                    match_start = candidate
+                    break
+        if match_start is None:
             raise ExtractionError("quoted source span was not found in source order", diagnostic_code="quote_not_found")
-        end = start + len(quote)
-        cursor = end
+        start = source_tokens[match_start].start()
+        last_token = source_tokens[match_start + len(quote_tokens) - 1]
+        end = last_token.end()
+        cursor_token = match_start + len(quote_tokens)
+        exact_source_quote = source_text[start:end]
         tags = item["topic_tags"]
         if not isinstance(tags, list) or len(tags) > 12 or any(not isinstance(tag, str) for tag in tags):
             raise ExtractionError("topic_tags must be a list of at most 12 strings", diagnostic_code="topic_tags_invalid")
@@ -105,7 +120,7 @@ def normalize_quoted_extraction(payload: object, source_text: str) -> dict:
             if canonical not in canonical_tags:
                 canonical_tags.append(canonical)
         normalized.append({
-            "kind": item["kind"], "text": quote,
+            "kind": item["kind"], "text": exact_source_quote,
             "start_char": start, "end_char": end,
             "topic_tags": canonical_tags, "rationale": item["rationale"],
         })
