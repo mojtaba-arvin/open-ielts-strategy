@@ -29,6 +29,10 @@ class _NoRedirect(urllib.request.HTTPRedirectHandler):
 class ExtractionError(ValueError):
     """Raised when a model result cannot be safely tied back to source text."""
 
+    def __init__(self, message: str, *, diagnostic_code: str = "invalid_output"):
+        super().__init__(message)
+        self.diagnostic_code = diagnostic_code
+
 
 class ExtractionProvider(Protocol):
     def extract(self, source_text: str) -> dict: ...
@@ -37,32 +41,32 @@ class ExtractionProvider(Protocol):
 def validate_extraction(payload: object, source_text: str) -> dict:
     """Validate schema and prove every extracted text span exists at its offsets."""
     if not isinstance(source_text, str) or not source_text:
-        raise ExtractionError("source_text must be non-empty")
+        raise ExtractionError("source_text must be non-empty", diagnostic_code="source_text_empty")
     if not isinstance(payload, dict) or set(payload) != {"items", "summary"}:
-        raise ExtractionError("output must contain exactly items and summary")
+        raise ExtractionError("output must contain exactly items and summary", diagnostic_code="payload_shape")
     if not isinstance(payload["summary"], str) or len(payload["summary"]) > 2000:
-        raise ExtractionError("summary must be text no longer than 2000 characters")
+        raise ExtractionError("summary must be text no longer than 2000 characters", diagnostic_code="summary_invalid")
     if not isinstance(payload["items"], list) or len(payload["items"]) > 200:
-        raise ExtractionError("items must be a list of at most 200 records")
+        raise ExtractionError("items must be a list of at most 200 records", diagnostic_code="items_invalid")
     validated = []
     for item in payload["items"]:
         if not isinstance(item, dict) or set(item) != REQUIRED_FIELDS:
-            raise ExtractionError("each item must match the exact extraction schema")
+            raise ExtractionError("each item must match the exact extraction schema", diagnostic_code="item_shape")
         if not isinstance(item["kind"], str) or item["kind"] not in ALLOWED_KINDS:
-            raise ExtractionError("unsupported extraction kind")
+            raise ExtractionError("unsupported extraction kind", diagnostic_code="kind_unsupported")
         text = item["text"]
         start, end = item["start_char"], item["end_char"]
         if not isinstance(text, str) or not text.strip():
-            raise ExtractionError("item text must be non-empty")
+            raise ExtractionError("item text must be non-empty", diagnostic_code="item_text_empty")
         if type(start) is not int or type(end) is not int or start < 0 or end <= start or end > len(source_text):
-            raise ExtractionError("invalid source offsets")
+            raise ExtractionError("invalid source offsets", diagnostic_code="offsets_invalid")
         if source_text[start:end] != text:
-            raise ExtractionError("extracted text does not match its cited source span")
+            raise ExtractionError("extracted text does not match its cited source span", diagnostic_code="source_span_mismatch")
         tags = item["topic_tags"]
         if not isinstance(tags, list) or len(tags) > 12 or any(not isinstance(x, str) or not re.fullmatch(r"[a-z0-9_]{1,48}", x) for x in tags):
-            raise ExtractionError("topic_tags must be short lowercase identifiers")
+            raise ExtractionError("topic_tags must be short lowercase identifiers", diagnostic_code="topic_tags_invalid")
         if not isinstance(item["rationale"], str) or len(item["rationale"]) > 1000:
-            raise ExtractionError("rationale must be text no longer than 1000 characters")
+            raise ExtractionError("rationale must be text no longer than 1000 characters", diagnostic_code="rationale_invalid")
         validated.append({**item, "status": "needs_review", "review_required": True})
     return {
         "summary": payload["summary"],
@@ -75,20 +79,20 @@ def validate_extraction(payload: object, source_text: str) -> dict:
 def normalize_quoted_extraction(payload: object, source_text: str) -> dict:
     """Derive trustworthy offsets from exact model quotations, never model arithmetic."""
     if not isinstance(payload, dict) or set(payload) != {"items", "summary"}:
-        raise ExtractionError("output must contain exactly items and summary")
+        raise ExtractionError("output must contain exactly items and summary", diagnostic_code="payload_shape")
     if not isinstance(payload["items"], list) or len(payload["items"]) > 200:
-        raise ExtractionError("items must be a list of at most 200 records")
+        raise ExtractionError("items must be a list of at most 200 records", diagnostic_code="items_invalid")
     normalized = []
     cursor = 0
     for item in payload["items"]:
         if not isinstance(item, dict) or set(item) != {"kind", "quote", "topic_tags", "rationale"}:
-            raise ExtractionError("each quoted item must match the exact extraction schema")
+            raise ExtractionError("each quoted item must match the exact extraction schema", diagnostic_code="quoted_item_shape")
         quote = item["quote"]
         if not isinstance(quote, str) or not quote.strip():
-            raise ExtractionError("quoted source span must be non-empty")
+            raise ExtractionError("quoted source span must be non-empty", diagnostic_code="quote_empty")
         start = source_text.find(quote, cursor)
         if start < 0:
-            raise ExtractionError("quoted source span was not found in source order")
+            raise ExtractionError("quoted source span was not found in source order", diagnostic_code="quote_not_found")
         end = start + len(quote)
         cursor = end
         normalized.append({
@@ -159,12 +163,12 @@ class OllamaLocalProvider:
             with urllib.request.build_opener(urllib.request.ProxyHandler({}), _NoRedirect()).open(request, timeout=self.timeout_seconds) as response:
                 raw = response.read(MAX_OUTPUT_CHARS + 1)
         except (urllib.error.URLError, TimeoutError, OSError) as exc:
-            raise ExtractionError("local model request failed") from exc
+            raise ExtractionError("local model request failed", diagnostic_code="provider_request_failed") from exc
         if len(raw) > MAX_OUTPUT_CHARS:
-            raise ExtractionError("local model response exceeded output limit")
+            raise ExtractionError("local model response exceeded output limit", diagnostic_code="response_too_large")
         try:
             outer = json.loads(raw)
             payload = json.loads(outer["response"])
             return normalize_quoted_extraction(payload, source_text)
         except (KeyError, TypeError, json.JSONDecodeError) as exc:
-            raise ExtractionError("local model returned malformed structured output") from exc
+            raise ExtractionError("local model returned malformed structured output", diagnostic_code="malformed_model_response") from exc
