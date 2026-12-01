@@ -105,7 +105,7 @@ class SemanticExtractionTests(unittest.TestCase):
             "items": [{
                 "kind": "recommendation",
                 "quote": self.source,
-                "topic_tags": ["writing_task_2"],
+                "topic_tags": ["Writing Task 2", "Task-Response"],
                 "rationale": "The source directly recommends planning.",
             }],
         }
@@ -119,6 +119,9 @@ class SemanticExtractionTests(unittest.TestCase):
                 schema = body["format"]
                 self_test.assertIs(schema["additionalProperties"], False)
                 self_test.assertIs(schema["properties"]["items"]["items"]["additionalProperties"], False)
+                tags_schema = schema["properties"]["items"]["items"]["properties"]["topic_tags"]
+                self_test.assertEqual(tags_schema["maxItems"], 12)
+                self_test.assertEqual(tags_schema["items"]["pattern"], "^[a-z0-9_]{1,48}$")
                 self_test.assertEqual(timeout, 300)
                 return io.BytesIO(outer)
 
@@ -126,6 +129,7 @@ class SemanticExtractionTests(unittest.TestCase):
         with patch("urllib.request.build_opener", return_value=FakeOpener()):
             result = OllamaLocalProvider("qwen3:8b").extract(self.source)
         self.assertEqual(result["items"][0]["text"], self.source)
+        self.assertEqual(result["items"][0]["topic_tags"], ["writing_task_2", "task_response"])
         self.assertEqual(set(result), {"summary", "items"})
         self.assertEqual(set(result["items"][0]), {"kind", "text", "start_char", "end_char", "topic_tags", "rationale"})
 
