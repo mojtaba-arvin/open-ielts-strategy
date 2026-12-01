@@ -116,23 +116,8 @@ class WorkflowSecurityTests(unittest.TestCase):
         extraction = (WORKFLOWS / "private-transcript-ollama-extraction.yml").read_text()
         self.assertIn("artifact_key_secret_name:", extraction)
         self.assertIn("PRIVATE_TRANSCRIPT_ARTIFACT_KEY", extraction)
-        self.assertIn(r'ARTIFACT_KEY: ${{ secrets[inputs.artifact_key_secret_name || \'PRIVATE_TRANSCRIPT_ARTIFACT_KEY\'] }}', extraction)
-        self.assertIn(r'\^\[0-9a-f\]\{64\}\
-        private = (WORKFLOWS / "private-transcript-audit.yml").read_text()
-        self.assertIn("permissions:\n  contents: read", private)
-        self.assertNotIn("contents: write", private)
-
-
-    def test_nightly_installs_shared_test_dependencies(self):
-        content = (WORKFLOWS / "nightly.yml").read_text()
-        install = "python -m pip install '.[http-mcp,redis-rate-limit,documents,schema-validation,test]'"
-        self.assertIn(install, content)
-        self.assertLess(content.index(install), content.index("python -m unittest discover -s tests -v"))
-
-
-if __name__ == "__main__":
-    unittest.main()
-, extraction)
+        self.assertIn("ARTIFACT_KEY: ${{ secrets[inputs.artifact_key_secret_name || 'PRIVATE_TRANSCRIPT_ARTIFACT_KEY'] }}", extraction)
+        self.assertIn("=~ ^[0-9a-f]{64}$", extraction)
         self.assertIn("validate selected secret names", extraction)
         self.assertIn("Encrypt candidates using the independent artifact key", extraction)
         encryption = extraction.split("      - name: Encrypt candidates using the independent artifact key", 1)[1].split(
@@ -151,9 +136,8 @@ if __name__ == "__main__":
 
     def test_private_transcript_workflow_has_read_only_permissions(self):
         private = (WORKFLOWS / "private-transcript-audit.yml").read_text()
-        self.assertIn("permissions:\n  contents: read", private)
+        self.assertIn("permissions:\\n  contents: read", private)
         self.assertNotIn("contents: write", private)
-
 
     def test_nightly_installs_shared_test_dependencies(self):
         content = (WORKFLOWS / "nightly.yml").read_text()
