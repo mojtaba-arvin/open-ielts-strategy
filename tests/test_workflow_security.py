@@ -126,6 +126,20 @@ class WorkflowSecurityTests(unittest.TestCase):
         self.assertNotIn("PRIVATE_TRANSCRIPT_1517", encryption)
         self.assertNotIn("sha256sum", encryption)
         self.assertIn("retention-days: 1", extraction)
+        preflight = extraction.split("      - name: Validate selected secret names", 1)[1].split(
+            "      - name: Validate private transcript metadata", 1
+        )[0]
+        self.assertIn("ARTIFACT_KEY", preflight)
+        self.assertIn("=~ ^[0-9a-f]{64}$", preflight)
+        self.assertLess(
+            extraction.index("Validate selected secret names"),
+            extraction.index("Install and start Ollama"),
+        )
+        artifact_step = extraction.split("      - name: Store encrypted extraction artifact", 1)[1].split(
+            "      - name: Publish non-sensitive run summary", 1
+        )[0]
+        self.assertIn("/tmp/private-transcript-candidates.json.gpg", artifact_step)
+        self.assertNotIn("/tmp/private-transcript-candidates.json\n", artifact_step)
 
     def test_private_transcript_skill_allows_ciphertext_only_with_independent_key(self):
         skill = (ROOT / "skills" / "private-transcript-learning" / "SKILL.md").read_text()
