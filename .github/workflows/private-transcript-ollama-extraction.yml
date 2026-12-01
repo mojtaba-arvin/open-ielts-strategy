@@ -7,6 +7,8 @@ on:
     paths:
       - .github/workflows/private-transcript-ollama-extraction.yml
       - open_ielts_strategy/semantic_extraction.py
+      - scripts/private_transcript_extract.py
+      - scripts/private_transcript_audit.py
   workflow_dispatch:
     inputs:
       secret_name:
@@ -149,6 +151,12 @@ jobs:
             echo
             echo "- Execution: GitHub-hosted runner"
             echo "- Model: $MODEL (Ollama)"
+            if [[ -f /tmp/private-transcript-summary.json ]]; then
+              CANDIDATE_COUNT="$(python -c 'import json; from pathlib import Path; print(json.loads(Path("/tmp/private-transcript-summary.json").read_text())["candidate_count"])')"
+              echo "- Candidate count: $CANDIDATE_COUNT"
+            else
+              echo "- Candidate count: unavailable (extraction did not produce a summary)"
+            fi
             echo "- Secret: selected by workflow input; value never printed"
             echo "- Transcript contents: not written to workflow logs"
             echo "- Candidate artifact: encrypted before upload; 1-day retention"
