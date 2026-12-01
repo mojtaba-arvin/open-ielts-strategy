@@ -115,14 +115,14 @@ class SemanticExtractionTests(unittest.TestCase):
         handler = _NoRedirect()
         self.assertIsNone(handler.redirect_request(None, None, 302, "Found", {}, "https://remote.example"))
 
-    def test_ollama_request_disables_model_thinking_and_forbids_extra_schema_fields(self):
+    def test_ollama_selects_source_chunk_ids_and_python_supplies_exact_spans(self):
         response_payload = {
             "summary": "A planning tip.",
             "items": [{
+                "source_chunk_id": 0,
                 "kind": "recommendation",
-                "quote": self.source,
                 "topic_tags": ["Writing Task 2", "Task-Response"],
-                "rationale": "The source directly recommends planning.",
+                "rationale": "The selected source chunk contains a planning recommendation.",
             }],
         }
         outer = json.dumps({"response": json.dumps(response_payload)}).encode("utf-8")
@@ -134,57 +134,45 @@ class SemanticExtractionTests(unittest.TestCase):
                 self_test.assertEqual(body["options"]["temperature"], 0)
                 schema = body["format"]
                 self_test.assertIs(schema["additionalProperties"], False)
-                self_test.assertIs(schema["properties"]["items"]["items"]["additionalProperties"], False)
-                tags_schema = schema["properties"]["items"]["items"]["properties"]["topic_tags"]
-                self_test.assertEqual(tags_schema["maxItems"], 12)
-                self_test.assertEqual(tags_schema["items"]["pattern"], "^[a-z0-9_]{1,48}$")
+                item_schema = schema["properties"]["items"]["items"]
+                self_test.assertEqual(set(item_schema["required"]), {"source_chunk_id", "kind", "topic_tags", "rationale"})
                 self_test.assertEqual(schema["properties"]["items"]["maxItems"], 20)
-                self_test.assertEqual(schema["properties"]["items"]["items"]["properties"]["quote"]["maxLength"], 320)
-                self_test.assertIn("prefer 6-24 consecutive words", body["prompt"])
+                self_test.assertIn("Do not copy, rewrite, summarize, or invent source text", body["prompt"])
+                self_test.assertIn('"text": "For IELTS Writing Task 2, plan before drafting."', body["prompt"])
                 self_test.assertEqual(timeout, 300)
                 return io.BytesIO(outer)
 
         self_test = self
         with patch("urllib.request.build_opener", return_value=FakeOpener()):
             result = OllamaLocalProvider("qwen3:8b").extract(self.source)
-        self.assertEqual(result["items"][0]["text"], self.source)
-        self.assertEqual(result["items"][0]["topic_tags"], ["writing_task_2", "task_response"])
+        item = result["items"][0]
+        self.assertEqual(item["text"], self.source)
+        self.assertEqual((item["start_char"], item["end_char"]), (0, len(self.source)))
+        self.assertEqual(item["topic_tags"], ["writing_task_2", "task_response"])
         self.assertEqual(set(result), {"summary", "items"})
-        self.assertEqual(set(result["items"][0]), {"kind", "text", "start_char", "end_char", "topic_tags", "rationale"})
+        self.assertEqual(set(item), {"kind", "text", "start_char", "end_char", "topic_tags", "rationale"})
 
-    def test_ollama_retries_once_when_model_paraphrases_a_quote(self):
-        invalid = {
-            "summary": "A planning tip.",
-            "items": [{
-                "kind": "recommendation", "quote": "Plan before writing.",
-                "topic_tags": ["writing"], "rationale": "First attempt paraphrased.",
-            }],
-        }
-        valid = {
-            "summary": "A planning tip.",
-            "items": [{
-                "kind": "recommendation", "quote": self.source,
-                "topic_tags": ["writing"], "rationale": "Exact source quotation.",
-            }],
-        }
-        responses = [
-            io.BytesIO(json.dumps({"response": json.dumps(invalid)}).encode("utf-8")),
-            io.BytesIO(json.dumps({"response": json.dumps(valid)}).encode("utf-8")),
-        ]
-
-        class FakeOpener:
-            def open(self, request, timeout):
-                body = json.loads(request.data.decode("utf-8"))
-                self_test.assertEqual(timeout, 300)
-                if len(responses) == 1:
-                    self_test.assertIn("previous response contained a quotation", body["prompt"])
-                return responses.pop(0)
-
-        self_test = self
-        with patch("urllib.request.build_opener", return_value=FakeOpener()):
-            result = OllamaLocalProvider("qwen3:8b").extract(self.source)
-        self.assertEqual(len(responses), 0)
-        self.assertEqual(result["items"][0]["text"], self.source)
+    def test_ollama_rejects_unknown_or_duplicate_source_chunk_ids(self):
+        for selected in ([99], [0, 0]):
+            response_payload = {
+                "summary": "",
+                "items": [{
+                    "source_chunk_id": selected[0], "kind": "recommendation",
+                    "topic_tags": [], "rationale": "Selected source chunk.",
+                }],
+            }
+            if len(selected) == 2:
+                response_payload["items"].append({
+                    "source_chunk_id": selected[1], "kind": "recommendation",
+                    "topic_tags": [], "rationale": "Duplicate selection.",
+                })
+            outer = json.dumps({"response": json.dumps(response_payload)}).encode("utf-8")
+            fake = type("FakeOpener", (), {
+                "open": lambda self, request, timeout: io.BytesIO(outer)
+            })()
+            with patch("urllib.request.build_opener", return_value=fake):
+                with self.assertRaises(ExtractionError):
+                    OllamaLocalProvider("qwen3:8b").extract(self.source)
 
     def test_empty_or_oversized_output_is_rejected(self):
         with self.assertRaises(ExtractionError):
