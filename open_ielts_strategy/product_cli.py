@@ -35,7 +35,7 @@ def _print_root_help() -> None:
     print(
         "\nData scope (important):\n"
         "  Private authoring DB: library, extract, knowledge-draft,\n"
-        "    knowledge-promote, knowledge-answer.\n"
+        "    knowledge-import-draft, knowledge-promote, knowledge-answer.\n"
         "  Published Knowledge Pack: knowledge-status, practice, practice-evaluate,\n"
         "    study, mentor, mentor-chat, mcp.\n"
         "  Optional local session storage: practice/practice-evaluate --session-db.\n"
