@@ -6,7 +6,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scripts.private_transcript_extract import main
+from scripts.private_transcript_extract import _safe_exception_chain, main
+from open_ielts_strategy.semantic_extraction import ExtractionError
 
 
 SECRET_NAME = "PRIVATE_TRANSCRIPT_1517"
@@ -85,6 +86,20 @@ class PrivateTranscriptExtractTests(unittest.TestCase):
             self.assertIn("error_chain=RuntimeError", stderr)
             self.assertNotIn("model diagnostic", stderr)
             self.assertFalse(output.exists())
+
+    def test_safe_diagnostic_code_is_reported_without_exception_message(self):
+        sentinel = "PRIVATE_DIAGNOSTIC_SENTINEL"
+        error = ExtractionError(
+            "model response included " + sentinel,
+            diagnostic_code="quote_not_found",
+        )
+        rendered = _safe_exception_chain(error)
+        self.assertEqual(rendered, "ExtractionError[quote_not_found]")
+        self.assertNotIn(sentinel, rendered)
+
+    def test_untrusted_diagnostic_code_is_not_reported(self):
+        error = ExtractionError("private message", diagnostic_code="secret value")
+        self.assertEqual(_safe_exception_chain(error), "ExtractionError")
 
     def test_missing_local_input_fails_without_output(self):
         with tempfile.TemporaryDirectory() as directory:

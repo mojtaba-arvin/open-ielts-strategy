@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 from pathlib import Path
 import sys
 
@@ -101,7 +102,12 @@ def _safe_exception_chain(exc: BaseException) -> str:
     while current is not None and id(current) not in seen and len(names) < 4:
         seen.add(id(current))
         name = type(current).__name__
-        names.append(name if name in allowed else "UnexpectedError")
+        safe_name = name if name in allowed else "UnexpectedError"
+        if safe_name == "ExtractionError":
+            code = getattr(current, "diagnostic_code", "")
+            if isinstance(code, str) and re.fullmatch(r"[a-z0-9_]{1,48}", code):
+                safe_name = f"ExtractionError[{code}]"
+        names.append(safe_name)
         current = current.__cause__ or current.__context__
     return " -> ".join(names)
 
