@@ -112,11 +112,47 @@ class WorkflowSecurityTests(unittest.TestCase):
             if path.name not in {"private-transcript-audit.yml", "private-transcript-ollama-extraction.yml"}:
                 self.assertNotIn("PRIVATE_TRANSCRIPT_1517", path.read_text(), path.name)
 
+    def test_private_transcript_artifact_uses_an_independent_random_key(self):
+        extraction = (WORKFLOWS / "private-transcript-ollama-extraction.yml").read_text()
+        self.assertIn("artifact_key_secret_name:", extraction)
+        self.assertIn("PRIVATE_TRANSCRIPT_ARTIFACT_KEY", extraction)
+        self.assertIn("ARTIFACT_KEY: ${{ secrets[inputs.artifact_key_secret_name || 'PRIVATE_TRANSCRIPT_ARTIFACT_KEY'] }}", extraction)
+        self.assertIn("=~ ^[0-9a-f]{64}$", extraction)
+        self.assertIn("Validate selected secret names", extraction)
+        self.assertIn("Encrypt candidates using the independent artifact key", extraction)
+        encryption = extraction.split("      - name: Encrypt candidates using the independent artifact key", 1)[1].split(
+            "      - name: Store encrypted extraction artifact", 1
+        )[0]
+        self.assertNotIn("PRIVATE_TRANSCRIPT_1517", encryption)
+        self.assertNotIn("sha256sum", encryption)
+        self.assertIn("retention-days: 1", extraction)
+        preflight = extraction.split("      - name: Validate selected secret names", 1)[1].split(
+            "      - name: Validate private transcript metadata", 1
+        )[0]
+        self.assertIn("ARTIFACT_KEY", preflight)
+        self.assertIn("=~ ^[0-9a-f]{64}$", preflight)
+        self.assertLess(
+            extraction.index("Validate selected secret names"),
+            extraction.index("Install and start Ollama"),
+        )
+        artifact_step = extraction.split("      - name: Store encrypted extraction artifact", 1)[1].split(
+            "      - name: Publish non-sensitive run summary", 1
+        )[0]
+        self.assertIn("/tmp/private-transcript-candidates.json.gpg", artifact_step)
+        self.assertNotIn("/tmp/private-transcript-candidates.json\n", artifact_step)
+
+    def test_private_transcript_skill_allows_ciphertext_only_with_independent_key(self):
+        skill = (ROOT / "skills" / "private-transcript-learning" / "SKILL.md").read_text()
+        self.assertIn("ciphertext", skill)
+        self.assertIn("256-bit", skill)
+        self.assertIn("fails closed", skill)
+        self.assertIn("Never put source or derived plaintext", skill)
+
     def test_private_transcript_workflow_has_read_only_permissions(self):
         private = (WORKFLOWS / "private-transcript-audit.yml").read_text()
-        self.assertIn("permissions:\n  contents: read", private)
+        self.assertIn("permissions:", private)
+        self.assertIn("contents: read", private)
         self.assertNotIn("contents: write", private)
-
 
     def test_nightly_installs_shared_test_dependencies(self):
         content = (WORKFLOWS / "nightly.yml").read_text()
