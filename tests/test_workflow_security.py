@@ -136,7 +136,7 @@ class WorkflowSecurityTests(unittest.TestCase):
 
     def test_private_transcript_workflow_has_read_only_permissions(self):
         private = (WORKFLOWS / "private-transcript-audit.yml").read_text()
-        self.assertIn("permissions:\\n  contents: read", private)
+        self.assertRegex(private, r"(?m)^permissions:\\s+contents: read$")
         self.assertNotIn("contents: write", private)
 
     def test_nightly_installs_shared_test_dependencies(self):
