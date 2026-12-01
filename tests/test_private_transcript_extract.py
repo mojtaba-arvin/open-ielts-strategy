@@ -81,6 +81,9 @@ class PrivateTranscriptExtractTests(unittest.TestCase):
             self.assertEqual(code, 1)
             self.assertNotIn(sentinel, stdout)
             self.assertNotIn(sentinel, stderr)
+            self.assertIn("stage=model_extraction", stderr)
+            self.assertIn("error_chain=RuntimeError", stderr)
+            self.assertNotIn("model diagnostic", stderr)
             self.assertFalse(output.exists())
 
     def test_missing_local_input_fails_without_output(self):
