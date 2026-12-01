@@ -79,7 +79,14 @@ workflow instead and do not enable artifact upload.
 
 The output is a private authoring dataset, not model fine-tuning and not a
 trained Agent Skill. It contains candidate notes with exact source offsets,
-topic tags, rationales, and `needs_review` status. Exact-span validation only
+topic tags, rationales, and `needs_review` status.
+
+The Ollama adapter asks the model to select deterministic source-chunk IDs,
+not to reproduce private quotations or calculate offsets. Python maps each
+selected ID back to the original source slice and derives character offsets;
+unknown or duplicate IDs are rejected. This keeps provenance checks exact
+without relying on small-model quotation copying. The selected chunks are
+still unreviewed candidates, not verified educational content. Exact-span validation only
 confirms that an excerpt exists at the returned offsets; it does not establish
 transcription accuracy, correctness, usefulness, or publication rights.
 
