@@ -48,6 +48,7 @@ jobs:
         env:
           SECRET_NAME: ${{ inputs.secret_name || 'PRIVATE_TRANSCRIPT_1517' }}
           ARTIFACT_KEY_SECRET_NAME: ${{ inputs.artifact_key_secret_name || 'PRIVATE_TRANSCRIPT_ARTIFACT_KEY' }}
+          ARTIFACT_KEY: ${{ secrets[inputs.artifact_key_secret_name || 'PRIVATE_TRANSCRIPT_ARTIFACT_KEY'] }}
         shell: bash
         run: |
           set -euo pipefail
@@ -57,6 +58,10 @@ jobs:
               exit 2
             fi
           done
+          if [[ ! "$ARTIFACT_KEY" =~ ^[0-9a-f]{64}$ ]]; then
+            echo "The independent artifact key is missing or is not a 64-character lowercase hex value."
+            exit 2
+          fi
 
       - name: Validate private transcript metadata
         env:
