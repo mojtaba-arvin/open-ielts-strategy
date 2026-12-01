@@ -25,7 +25,6 @@ class _NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
-
 class ExtractionError(ValueError):
     """Raised when a model result cannot be safely tied back to source text."""
 
@@ -129,10 +128,12 @@ class OllamaLocalProvider:
         quote_fields = {"kind", "quote", "topic_tags", "rationale"}
         schema = {
             "type": "object", "required": ["items", "summary"],
+            "additionalProperties": False,
             "properties": {
                 "summary": {"type": "string"},
                 "items": {"type": "array", "items": {
                     "type": "object", "required": sorted(quote_fields),
+                    "additionalProperties": False,
                     "properties": {
                         "kind": {"type": "string", "enum": sorted(ALLOWED_KINDS)},
                         "quote": {"type": "string"},
@@ -154,7 +155,8 @@ class OllamaLocalProvider:
         )
         body = json.dumps({
             "model": self.model, "prompt": prompt, "stream": False,
-            "format": schema, "options": {"temperature": 0},
+            "format": schema, "think": False,
+            "options": {"temperature": 0},
         }).encode("utf-8")
         request = urllib.request.Request(
             self.endpoint, data=body, headers={"Content-Type": "application/json"}, method="POST"
