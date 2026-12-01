@@ -39,6 +39,10 @@ def main(argv=None):
         path = Path(args.strategy_json).expanduser().resolve(strict=True)
         if not path.is_file() or path.stat().st_size > 256_000:
             raise ValueError("agent strategy handoff must be a regular JSON file no larger than 256 KB")
+        repository_root = Path(__file__).resolve().parents[1]
+        private_local = repository_root / ".local"
+        if path.is_relative_to(repository_root) and not path.is_relative_to(private_local):
+            raise ValueError("handoff files inside the repository must be stored under the private .local/ directory")
         content = json.loads(path.read_text(encoding="utf-8"))
         with KnowledgeStore(args.db) as store:
             result = import_agent_strategy_draft(
