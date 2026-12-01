@@ -26,6 +26,18 @@ class ProductCliTests(unittest.TestCase):
             self.assertEqual(main(["knowledge-import-draft", *arguments]), 0)
             run.assert_called_once_with(arguments)
 
+    def test_example_command_delegates_to_published_learning_handler(self):
+        arguments = [
+            "--pack", "./knowledge",
+            "--strategy-id", "speaking.answer-development",
+            "--task", "Show how to develop a direct Speaking answer",
+            "--provider", "ollama",
+            "--model", "qwen3:8b",
+        ]
+        with patch("open_ielts_strategy.published_learning_cli.main", return_value=0) as run:
+            self.assertEqual(main(["example", *arguments]), 0)
+            run.assert_called_once_with(["example", *arguments])
+
     def test_knowledge_backup_delegates_to_backup_lifecycle_handler(self):
         with patch("open_ielts_strategy.knowledge_backup_cli.main", return_value=0) as run:
             self.assertEqual(main(["knowledge-backup", "list", "--directory", "/secure/backups"]), 0)
