@@ -10,7 +10,8 @@ Use this skill only when an authorized private input is available through an app
 ## Non-negotiable data boundary
 
 - Never commit, print, quote, summarize, or publish the raw transcript or source-derived excerpts.
-- Never put source or derived text in CI logs, command arguments, exception messages, test snapshots, PRs, issue comments, telemetry, caches, or workflow artifacts.
+- Never put source or derived plaintext in CI logs, command arguments, exception messages, test snapshots, PRs, issue comments, telemetry, or caches.
+- A workflow artifact may contain only authenticated-encryption ciphertext of private candidates, and only when encrypted with an independent, randomly generated 256-bit key supplied through a separate Actions Secret. Never upload plaintext candidates, source text, prompts, model output, or free-text summaries.
 - Read source only from the approved environment variable or local file. Do not fetch a repository secret into a local process.
 - Prefer local loopback inference. Do not use hosted inference, paid APIs, or remote fallback.
 - Process source in memory. Keep private candidate output outside the repository, using directory mode 0700 and file mode 0600 where supported.
@@ -80,7 +81,12 @@ For learner outcomes, define the protocol before examining results; use comparab
 
 ## Safe output contract
 
-Private candidate records may contain source offsets and excerpts only when stored in the explicitly selected private output location. They must never be uploaded as artifacts or copied into the repository.
+Private candidate records may contain source offsets and excerpts only when stored in the explicitly selected private output location. They must never be copied into the repository or uploaded as plaintext. A ciphertext-only artifact is permitted only for an explicitly authorized one-time handoff when all of these conditions hold:
+- Encryption uses a separate 256-bit random key, independent of the transcript and any source-derived value.
+- The key is supplied as a separately named repository Actions Secret and is never printed, committed, or included in artifacts.
+- The artifact contains only the encrypted candidate payload plus allowlisted aggregate metadata; no plaintext or free-form model output.
+- Retention is one day or less, and the repository's public artifact visibility is disclosed.
+- The workflow fails closed if the independent key is missing or malformed. There is no transcript-derived, hardcoded, or weak fallback.
 
 Public output may contain only:
 - schema/tool versions;
@@ -97,7 +103,8 @@ Private-use authorization does not imply redistribution permission. Before any s
 ## Completion checklist
 
 - [ ] Source was read only through the approved private channel.
-- [ ] No raw or derived text entered logs, artifacts, caches, telemetry, repository files, or public discussion.
+- [ ] No raw or derived plaintext entered logs, artifacts, caches, telemetry, repository files, or public discussion.
+- [ ] If an artifact is required, it contains ciphertext only and uses a separate random 256-bit key with short retention.
 - [ ] ASR accuracy and source provenance are represented honestly.
 - [ ] Candidate competencies and practice tasks remain private and `needs_review`.
 - [ ] Exercises are original and do not reproduce transcript wording or personal details.
