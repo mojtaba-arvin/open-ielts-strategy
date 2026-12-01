@@ -88,6 +88,24 @@ def _write_private_output(path_value: str, payload: dict) -> Path:
     return destination
 
 
+def _safe_exception_chain(exc: BaseException) -> str:
+    """Return exception class names only; messages may contain private source text."""
+    allowed = {
+        "ExtractionError", "TimeoutError", "URLError", "HTTPError", "OSError",
+        "ValueError", "RuntimeError", "JSONDecodeError", "KeyError", "TypeError",
+        "MemoryError",
+    }
+    names = []
+    current = exc
+    seen = set()
+    while current is not None and id(current) not in seen and len(names) < 4:
+        seen.add(id(current))
+        name = type(current).__name__
+        names.append(name if name in allowed else "UnexpectedError")
+        current = current.__cause__ or current.__context__
+    return " -> ".join(names)
+
+
 def main(argv=None, environ=None, provider_factory=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", required=True, help="Local Ollama model name")
@@ -99,6 +117,7 @@ def main(argv=None, environ=None, provider_factory=None) -> int:
     if not transcript.strip():
         print("Private transcript is unavailable; set the local input environment variable.", file=sys.stderr)
         return 2
+    stage = "provider_initialization"
     try:
         if provider_factory is None:
             from open_ielts_strategy.provider_registry import build_extraction_provider
@@ -106,11 +125,19 @@ def main(argv=None, environ=None, provider_factory=None) -> int:
         provider = provider_factory(
             "ollama", model=args.model, endpoint=args.endpoint,
         )
+        stage = "model_extraction"
         result = build_private_result(transcript, provider, args.model)
+        stage = "private_output_write"
         destination = _write_private_output(args.output, result)
-    except Exception:
-        # Exception messages from model adapters may contain source-derived text.
-        print("Private transcript extraction failed; check local Ollama and output-path configuration.", file=sys.stderr)
+    except Exception as exc:
+        # Report only stage and exception class names. Never print messages,
+        # tracebacks, prompts, model output, or source-derived text.
+        diagnostic = _safe_exception_chain(exc)
+        print(
+            f"Private transcript extraction failed (stage={stage}; error_chain={diagnostic}). "
+            "Private values and exception messages were suppressed.",
+            file=sys.stderr,
+        )
         return 1
     print(json.dumps({
         "status": "ok",
