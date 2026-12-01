@@ -53,6 +53,20 @@
         "no-network",
         "no-audio"
       ]
+    },
+    {
+      "name": "ielts-knowledge-curator",
+      "version": "0.1.0",
+      "path": "skills/ielts-knowledge-curator/SKILL.md",
+      "evals": "skills/ielts-knowledge-curator/evals/cases.json",
+      "content_origin": "original",
+      "source_ids": [],
+      "dependencies": [],
+      "environment_contracts": [
+        "user-supplied-text-only",
+        "no-source-fetch",
+        "human-review-required"
+      ]
     }
   ]
 }
