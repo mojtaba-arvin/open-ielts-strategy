@@ -111,9 +111,10 @@ ielts knowledge-import-draft \
   --model-label selected-model
 ```
 
-The importer uses all locally reviewed semantic items for that source as the
-private provenance mapping. Review the generated private draft and correct its
-evidence mapping before any promotion or publication. This import is not a
+The importer uses only the explicitly selected, locally reviewed semantic
+item IDs for its private provenance mapping. Repeat `--source-item-id` for
+additional items. Review the generated private draft and correct its evidence
+mapping before any promotion or publication. This import is not a
 substitute for independent rights review. `personal_copy_unverified` is not a
 publishable rights basis.
 
