@@ -53,10 +53,20 @@ there is no transcript-derived, hardcoded, or weak fallback. The workflow
 input `artifact_key_secret_name` can select another repository Actions Secret
 with the same format.
 
-Download the artifact and decrypt the `.gpg` file locally with GPG using the
-independent key value as the passphrase. Do not paste the key into logs, issues,
-pull requests, or the repository. Keep the key in a password manager or other
-owner-controlled secret store. The artifact includes only ciphertext and
+Download and unzip the artifact first. Decrypt the `.gpg` file locally
+without placing the key in shell history or the process argument list:
+
+```bash
+read -rsp "Artifact key: " ARTIFACT_KEY
+printf '\\n'
+printf '%s' "$ARTIFACT_KEY" | gpg --batch --quiet --pinentry-mode loopback \\
+  --passphrase-fd 0 --decrypt private-transcript-candidates.json.gpg \\
+  > private-transcript-candidates.json
+unset ARTIFACT_KEY
+```
+
+Do not paste the key into logs, issues, pull requests, or the repository. Keep
+the key in a password manager or other owner-controlled secret store. The artifact includes only ciphertext and
 allowlisted aggregate metadata; no plaintext candidate text is uploaded.
 The transcript and candidate JSON exist in plaintext only on the ephemeral
 runner during processing and are removed after encryption where applicable.
