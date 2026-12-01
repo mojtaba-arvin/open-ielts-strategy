@@ -50,3 +50,15 @@ This policy applies only to code integration. It does not waive human review of 
 ## Commit identity and attribution
 
 Read `COMMIT_IDENTITY.md` before creating, amending, or reviewing commits. Maintainer-directed AI-assisted work must use the verified maintainer Git author identity `Mojtaba Arvin <m.arvin@live.com>`; preserve real human contributor identities; do not use AI/bot authors or bot co-author trailers. Follow the documented, narrowly approved genuine-automation exception. Do not rewrite historical commits. Repository-specific Git, workflow, review, and merge restrictions in this file remain authoritative.
+
+
+## IELTS knowledge curation
+
+When a user supplies a transcript or learning notes and asks to extract reusable
+IELTS knowledge, follow `skills/ielts-knowledge-curator/SKILL.md` and its
+evaluation cases. Use only text actually supplied or files actually accessible
+to the current agent. A GitHub-connected agent cannot read Actions Secret values
+or assume access to ignored local files. Keep raw source text and unreviewed
+drafts private; never commit them. Only publish records after genuine human
+content review and separate publication/rights approval. For clone-and-use
+instructions, see `docs/agent-knowledge-curation.md`.
