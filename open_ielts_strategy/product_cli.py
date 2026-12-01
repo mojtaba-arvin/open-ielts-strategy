@@ -9,7 +9,7 @@ COMMANDS = (
     "preflight", "library", "extract", "knowledge-backup", "knowledge-draft", "knowledge-import-draft", "knowledge-promote", "knowledge-answer",
     "knowledge-status", "knowledge-init", "adapter-status",
     "knowledge-publish", "knowledge-diff", "knowledge-release",
-    "study", "mentor", "mentor-chat", "practice",
+    "study", "mentor", "mentor-chat", "example", "practice",
     "practice-evaluate", "mcp",
 )
 
@@ -63,6 +63,7 @@ COMMAND_SCOPES = {
     "knowledge-diff": "local current/candidate Knowledge Pack directories; review only",
     "knowledge-release": "signed local release authorization and a non-default Git release branch",
     "study": "published Knowledge Pack; optional progress storage is local",
+    "example": "published Knowledge Pack; explicitly selected provider generates an original example",
     "mentor": "published Knowledge Pack; explicitly selected provider receives the requested prompt and retrieved evidence",
     "mentor-chat": "published Knowledge Pack; optional session storage is local",
     "practice": "published Knowledge Pack; optional session storage is local",
@@ -115,7 +116,7 @@ def main(argv=None) -> int:
         from .knowledge_diff_cli import main as run
     elif args.command == "knowledge-release":
         from .knowledge_release import main as run
-    elif args.command in {"study", "mentor", "mentor-chat"}:
+    elif args.command in {"study", "mentor", "mentor-chat", "example"}:
         from .published_learning_cli import main as run
         remainder.insert(0, args.command)
     elif args.command == "practice":
