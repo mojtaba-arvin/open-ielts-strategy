@@ -1,7 +1,7 @@
 import unittest
 
 from open_ielts_strategy.semantic_extraction import (
-    ExtractionError, OllamaLocalProvider, validate_extraction,
+    ExtractionError, OllamaLocalProvider, normalize_quoted_extraction, validate_extraction,
 )
 
 
@@ -41,6 +41,45 @@ class SemanticExtractionTests(unittest.TestCase):
         item["kind"] = []
         with self.assertRaises(ExtractionError):
             validate_extraction({"summary": "", "items": [item]}, self.source)
+
+    def test_quote_normalization_derives_unicode_offsets_and_handles_repeated_quotes(self):
+        source = "Use a plan. 🙂 Use a plan."
+        payload = {
+            "summary": "Planning advice.",
+            "items": [
+                {"kind": "recommendation", "quote": "Use a plan.", "topic_tags": ["writing"], "rationale": "First occurrence."},
+                {"kind": "recommendation", "quote": "Use a plan.", "topic_tags": ["writing"], "rationale": "Second occurrence."},
+            ],
+        }
+        result = normalize_quoted_extraction(payload, source)
+        first, second = result["items"]
+        self.assertEqual(source[first["start_char"]:first["end_char"]], "Use a plan.")
+        self.assertEqual(source[second["start_char"]:second["end_char"]], "Use a plan.")
+        self.assertGreater(second["start_char"], first["start_char"])
+        self.assertFalse(result["claim_eligible"])
+
+    def test_quote_normalization_rejects_paraphrases_not_found_in_source(self):
+        payload = {
+            "summary": "",
+            "items": [{
+                "kind": "recommendation", "quote": "Plan before writing.",
+                "topic_tags": ["writing"], "rationale": "Paraphrase.",
+            }],
+        }
+        with self.assertRaises(ExtractionError):
+            normalize_quoted_extraction(payload, self.source)
+
+    def test_quote_normalization_rejects_out_of_order_quotes(self):
+        source = "First sentence. Second sentence."
+        payload = {
+            "summary": "",
+            "items": [
+                {"kind": "recommendation", "quote": "Second sentence.", "topic_tags": [], "rationale": ""},
+                {"kind": "recommendation", "quote": "First sentence.", "topic_tags": [], "rationale": ""},
+            ],
+        }
+        with self.assertRaises(ExtractionError):
+            normalize_quoted_extraction(payload, source)
 
     def test_provider_refuses_remote_endpoints(self):
         with self.assertRaises(ValueError):
