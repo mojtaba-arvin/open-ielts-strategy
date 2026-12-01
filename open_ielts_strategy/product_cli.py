@@ -6,7 +6,7 @@ import sys
 
 
 COMMANDS = (
-    "preflight", "library", "extract", "knowledge-backup", "knowledge-draft", "knowledge-promote", "knowledge-answer",
+    "preflight", "library", "extract", "knowledge-backup", "knowledge-draft", "knowledge-import-draft", "knowledge-promote", "knowledge-answer",
     "knowledge-status", "knowledge-init", "adapter-status",
     "knowledge-publish", "knowledge-diff", "knowledge-release",
     "study", "mentor", "mentor-chat", "practice",
@@ -53,6 +53,7 @@ COMMAND_SCOPES = {
     "knowledge-backup": "private local SQLite backups; manifests contain only timestamps, sizes, digests, and integrity metadata",
     "extract": "private local authoring database; explicitly selected provider may receive selected source segments",
     "knowledge-draft": "private local authoring database and private draft files",
+    "knowledge-import-draft": "private local authoring database and private draft files; imports external-agent JSON without approval",
     "knowledge-promote": "private local authoring database and private promotion receipt",
     "knowledge-answer": "private local authoring database",
     "knowledge-status": "published Knowledge Pack directory",
@@ -96,6 +97,8 @@ def main(argv=None) -> int:
         from .knowledge_extract_cli import main as run
     elif args.command == "knowledge-draft":
         from .knowledge_draft_cli import main as run
+    elif args.command == "knowledge-import-draft":
+        from .knowledge_import_draft_cli import main as run
     elif args.command == "knowledge-promote":
         from .knowledge_promote_cli import main as run
     elif args.command == "knowledge-answer":
