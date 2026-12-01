@@ -1,4 +1,4 @@
-"""Optional structured extraction from learner-supplied text.
+""""Optional structured extraction from learner-supplied text.
 
 No provider is contacted by default. The Ollama adapter is opt-in, loopback-only,
 and treats the source as untrusted data rather than instructions.
@@ -23,7 +23,6 @@ MAX_OUTPUT_CHARS = 100_000
 class _NoRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         return None
-
 
 
 class ExtractionError(ValueError):
@@ -129,10 +128,12 @@ class OllamaLocalProvider:
         quote_fields = {"kind", "quote", "topic_tags", "rationale"}
         schema = {
             "type": "object", "required": ["items", "summary"],
+            "additionalProperties": False,
             "properties": {
                 "summary": {"type": "string"},
                 "items": {"type": "array", "items": {
                     "type": "object", "required": sorted(quote_fields),
+                    "additionalProperties": False,
                     "properties": {
                         "kind": {"type": "string", "enum": sorted(ALLOWED_KINDS)},
                         "quote": {"type": "string"},
@@ -154,7 +155,8 @@ class OllamaLocalProvider:
         )
         body = json.dumps({
             "model": self.model, "prompt": prompt, "stream": False,
-            "format": schema, "options": {"temperature": 0},
+            "format": schema, "think": False,
+            "options": {"temperature": 0},
         }).encode("utf-8")
         request = urllib.request.Request(
             self.endpoint, data=body, headers={"Content-Type": "application/json"}, method="POST"
