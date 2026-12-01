@@ -59,7 +59,8 @@ class SemanticExtractionTests(unittest.TestCase):
         self.assertEqual(source[first["start_char"]:first["end_char"]], "Use a plan.")
         self.assertEqual(source[second["start_char"]:second["end_char"]], "Use a plan.")
         self.assertGreater(second["start_char"], first["start_char"])
-        self.assertFalse(result["claim_eligible"])
+        self.assertEqual(set(result), {"summary", "items"})
+        self.assertEqual(set(result["items"][0]), {"kind", "text", "start_char", "end_char", "topic_tags", "rationale"})
 
     def test_quote_normalization_rejects_paraphrases_not_found_in_source(self):
         payload = {
@@ -125,7 +126,8 @@ class SemanticExtractionTests(unittest.TestCase):
         with patch("urllib.request.build_opener", return_value=FakeOpener()):
             result = OllamaLocalProvider("qwen3:8b").extract(self.source)
         self.assertEqual(result["items"][0]["text"], self.source)
-        self.assertFalse(result["claim_eligible"])
+        self.assertEqual(set(result), {"summary", "items"})
+        self.assertEqual(set(result["items"][0]), {"kind", "text", "start_char", "end_char", "topic_tags", "rationale"})
 
     def test_empty_or_oversized_output_is_rejected(self):
         with self.assertRaises(ExtractionError):
