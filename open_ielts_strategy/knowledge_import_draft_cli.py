@@ -25,6 +25,8 @@ def build_parser():
     parser.add_argument("--skill", required=True,
                         choices=("speaking", "writing", "reading", "listening", "general"))
     parser.add_argument("--version", default="0.1.0")
+    parser.add_argument("--source-item-id", action="append", required=True,
+                        help="Reviewed local semantic item ID; repeat to select multiple evidence items")
     parser.add_argument("--provider-label", default="external-agent")
     parser.add_argument("--model-label", default="unspecified")
     parser.add_argument("--output-dir", default=".local/strategy-drafts")
@@ -43,7 +45,7 @@ def main(argv=None):
                 store, args.source_id, content,
                 strategy_id=args.strategy_id, skill=args.skill, version=args.version,
                 provider_name=args.provider_label, model_name=args.model_label,
-                output_dir=args.output_dir,
+                semantic_item_ids=args.source_item_id, output_dir=args.output_dir,
             )
         print(json.dumps(result, ensure_ascii=False, indent=2))
     except (OSError, UnicodeError, json.JSONDecodeError, RuntimeError,
