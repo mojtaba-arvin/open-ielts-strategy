@@ -66,6 +66,35 @@ After every semantic item has been reviewed, raw source text can be irreversibly
 purged locally with `ielts library purge-source-text src_ID --confirm`; old
 backups remain separate copies.
 
+## Import a connected-agent draft
+
+A repository-connected agent can curate text supplied in chat and return a
+strict strategy-content JSON handoff. It cannot access the ignored local
+workspace or GitHub Actions Secret values. Save its JSON output locally under
+`.local/`, then attach it to the private SQLite source record after reviewing
+the relevant local semantic items:
+
+```bash
+ielts knowledge-import-draft \
+  --source-id src_ID \
+  --source-item-id sitem_ID \
+  --strategy-json .local/agent-strategy-handoff.json \
+  --strategy-id speaking.answer-development \
+  --skill speaking \
+  --provider-label chatgpt-connected-agent \
+  --model-label selected-model
+```
+
+Repeat `--source-item-id` for each selected, locally reviewed semantic item.
+The importer validates the strategy schema, rejects long verbatim source
+passages, records private provenance mappings, and writes a mode-0600 draft.
+It never marks content approved or publication approved. The generated JSON
+must contain only the strategy fields documented in
+[Agent-assisted knowledge curation](agent-knowledge-curation.md); do not add
+source text, source IDs, offsets, or approval claims. A human must inspect the
+evidence mapping and review the draft before promotion. This is a user-mediated
+handoff, not direct remote access to the local workspace.
+
 ## Consume the portable Knowledge Pack
 
 A cloned checkout can use only the committed published pack; it does not need
