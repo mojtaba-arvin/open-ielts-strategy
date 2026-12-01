@@ -324,3 +324,138 @@ def generate_strategy_draft(
         "private_path": str(destination),
         "publishable": False,
     }
+
+
+def _iter_strategy_strings(value):
+    if isinstance(value, str):
+        yield value
+    elif isinstance(value, dict):
+        for child in value.values():
+            yield from _iter_strategy_strings(child)
+    elif isinstance(value, list):
+        for child in value:
+            yield from _iter_strategy_strings(child)
+
+
+def _reject_long_source_echoes(strategy: dict, source_text: str) -> None:
+    """Reject long verbatim source passages in an agent handoff before private storage."""
+    normalized_source = " ".join(source_text.casefold().split())
+    for value in _iter_strategy_strings(strategy):
+        normalized_value = " ".join(value.casefold().split())
+        if len(normalized_value) < 120:
+            continue
+        for offset in range(0, len(normalized_value) - 119, 40):
+            if normalized_value[offset:offset + 120] in normalized_source:
+                raise StrategyDraftError(
+                    "agent handoff contains a long verbatim source passage; rewrite it in original language"
+                )
+
+
+def import_agent_strategy_draft(
+    store,
+    source_id: str,
+    content: dict,
+    *,
+    strategy_id: str,
+    skill: str,
+    version: str = "0.1.0",
+    provider_name: str = "external-agent",
+    model_name: str = "unspecified",
+    output_dir: str | Path = ".local/strategy-drafts",
+) -> dict:
+    """Import a connected-agent JSON handoff into the private workspace, never approved."""
+    source = store.get_source(source_id, include_body=True)
+    items = list_semantic_items(store, source_id)
+    eligible = [item for item in items if item["status"] in APPROVED_ITEM_STATUSES]
+    if not eligible:
+        raise StrategyDraftError(
+            "no reviewed semantic items; review local source evidence before importing an agent handoff"
+        )
+    if len(eligible) > MAX_ITEMS:
+        raise StrategyDraftError("too many reviewed items; curate smaller source batches")
+    input_size = sum(len(item["text"]) + len(item.get("review_note", "")) for item in eligible)
+    if input_size > MAX_INPUT_CHARS:
+        raise StrategyDraftError("reviewed evidence exceeds the private handoff size limit")
+    for value, name in ((provider_name, "provider_name"), (model_name, "model_name")):
+        _validate_text(value, name, maximum=200)
+    strategy = validate_strategy_content(
+        content, strategy_id=strategy_id, skill=skill, version=version
+    )
+    _reject_long_source_echoes(strategy, source.get("body", ""))
+    resolved_draft_id = "draft_" + uuid.uuid4().hex
+    envelope = {
+        "draft_format": DRAFT_FORMAT,
+        "draft_version": DRAFT_VERSION,
+        "draft_id": resolved_draft_id,
+        "status": "needs_human_review",
+        "strategy": strategy,
+        "private_source": {
+            "source_id": source_id,
+            "semantic_item_ids": [item["item_id"] for item in eligible],
+            "semantic_item_statuses": sorted({item["status"] for item in eligible}),
+        },
+        "generation": {
+            "provider": provider_name,
+            "model": model_name,
+            "prompt_version": "external-agent-handoff-v1",
+        },
+        "review": {
+            "content_status": "pending",
+            "publication_status": "pending",
+            "approved": False,
+        },
+    }
+    directory = Path(output_dir).expanduser()
+    ensure_private_directory(directory)
+    destination = directory / f"{resolved_draft_id}.json"
+    payload = (json.dumps(envelope, ensure_ascii=False, indent=2) + "\\n").encode("utf-8")
+    _ensure_private_draft_schema(store)
+    created_at = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    descriptor = None
+    file_created = False
+    try:
+        with store._connection:
+            store._connection.execute(
+                """INSERT INTO private_strategy_drafts
+                   (draft_id, source_id, strategy_id, skill, provider_name, model_name,
+                    prompt_version, status, created_at)
+                   VALUES (?, ?, ?, ?, ?, ?, ?, 'needs_human_review', ?)""",
+                (resolved_draft_id, source_id, strategy_id, skill, provider_name,
+                 model_name, "external-agent-handoff-v1", created_at),
+            )
+            store._connection.executemany(
+                """INSERT INTO private_strategy_draft_items (draft_id, item_id, position)
+                   VALUES (?, ?, ?)""",
+                [(resolved_draft_id, item["item_id"], index)
+                 for index, item in enumerate(eligible)],
+            )
+            descriptor = os.open(destination, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600)
+            file_created = True
+            with os.fdopen(descriptor, "wb") as handle:
+                descriptor = None
+                handle.write(payload)
+    except sqlite3.IntegrityError as exc:
+        if file_created and destination.exists():
+            destination.unlink()
+        raise StrategyDraftError("agent handoff could not be attached to the private source mapping") from exc
+    except Exception:
+        if descriptor is not None:
+            os.close(descriptor)
+        if file_created and destination.exists():
+            destination.unlink()
+        raise
+    try:
+        destination.chmod(0o600)
+    except OSError:
+        pass
+    return {
+        "draft_id": resolved_draft_id,
+        "status": envelope["status"],
+        "strategy_id": strategy_id,
+        "skill": skill,
+        "reviewed_item_count": len(eligible),
+        "provider": provider_name,
+        "model": model_name,
+        "private_path": str(destination),
+        "publishable": False,
+    }
