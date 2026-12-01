@@ -84,7 +84,7 @@ topic tags, rationales, and `needs_review` status.
 The Ollama adapter asks the model to select deterministic source-chunk IDs,
 not to reproduce private quotations or calculate offsets. Python maps each
 selected ID back to the original source slice and derives character offsets;
-unknown or duplicate IDs are rejected. This keeps provenance checks exact
+unknown IDs are rejected; if the model repeats a valid chunk ID, the first occurrence is retained and later duplicates are ignored deterministically. This keeps provenance checks exact
 without relying on small-model quotation copying. The selected chunks are
 still unreviewed candidates, not verified educational content. Exact-span validation only
 confirms that an excerpt exists at the returned offsets; it does not establish
