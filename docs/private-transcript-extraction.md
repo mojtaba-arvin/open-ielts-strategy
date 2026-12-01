@@ -58,9 +58,9 @@ without placing the key in shell history or the process argument list:
 
 ```bash
 read -rsp "Artifact key: " ARTIFACT_KEY
-printf '\\n'
-printf '%s' "$ARTIFACT_KEY" | gpg --batch --quiet --pinentry-mode loopback \\
-  --passphrase-fd 0 --decrypt private-transcript-candidates.json.gpg \\
+printf '\n'
+printf '%s' "$ARTIFACT_KEY" | gpg --batch --quiet --pinentry-mode loopback \
+  --passphrase-fd 0 --decrypt private-transcript-candidates.json.gpg \
   > private-transcript-candidates.json
 unset ARTIFACT_KEY
 ```
