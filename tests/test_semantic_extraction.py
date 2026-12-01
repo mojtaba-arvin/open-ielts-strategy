@@ -138,6 +138,9 @@ class SemanticExtractionTests(unittest.TestCase):
                 tags_schema = schema["properties"]["items"]["items"]["properties"]["topic_tags"]
                 self_test.assertEqual(tags_schema["maxItems"], 12)
                 self_test.assertEqual(tags_schema["items"]["pattern"], "^[a-z0-9_]{1,48}$")
+                self_test.assertEqual(schema["properties"]["items"]["maxItems"], 20)
+                self_test.assertEqual(schema["properties"]["items"]["items"]["properties"]["quote"]["maxLength"], 320)
+                self_test.assertIn("prefer 6-24 consecutive words", body["prompt"])
                 self_test.assertEqual(timeout, 300)
                 return io.BytesIO(outer)
 
