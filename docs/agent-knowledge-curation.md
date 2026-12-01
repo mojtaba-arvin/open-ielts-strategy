@@ -45,6 +45,79 @@ Ollama Actions workflow, the user must first store the transcript in the
 repository's Actions Secret settings; the workflow accepts the secret's name,
 not its value. See private-transcript-extraction.md.
 
+## Structured handoff from a connected agent
+
+A GitHub-connected agent can read this Skill and receive a transcript directly
+in chat, but it cannot write to the user's ignored local files or read GitHub
+Actions Secrets. Use a user-mediated JSON handoff instead:
+
+1. Ask the connected agent to follow
+   `skills/ielts-knowledge-curator/SKILL.md` and return exactly one JSON object
+   containing the strategy content fields below. The agent must use original
+   language, original examples, and no source excerpts or private identifiers.
+2. Save that JSON locally as `.local/agent-strategy-handoff.json` (the
+   repository ignores `.local/`; never commit the file).
+3. In the local private workspace, ingest the same source, run local extraction,
+   and review/support the relevant semantic items. The import command refuses
+   to proceed if there are no reviewed items.
+4. Import the handoff. It is stored as a private draft with a local source/item
+   mapping, `needs_human_review`, and both content/publication approval pending.
+   The importer rejects long verbatim source passages and does not publish.
+
+The connected agent must return this exact content shape (no envelope,
+approval fields, source IDs, offsets, or provenance claims):
+
+```json
+{
+  "title": "Original strategy title",
+  "summary": "Concise explanation of the strategy",
+  "purpose": ["Learner problem this strategy addresses"],
+  "reasoning": ["Why the steps may help, with uncertainty stated"],
+  "steps": ["First actionable step"],
+  "applicability": {
+    "question_types": [],
+    "parts": ["part_1"],
+    "conditions": []
+  },
+  "limitations": ["When this strategy may not apply"],
+  "common_mistakes": ["A likely learner mistake"],
+  "examples": ["A newly authored illustrative example"],
+  "relationships": {
+    "requires": [],
+    "complements": [],
+    "conflicts_with": [],
+    "alternatives": []
+  }
+}
+```
+
+Local workflow:
+
+```bash
+ielts library ingest ./my-transcript.txt \
+  --title "My learning source" --type podcast_transcript \
+  --language en --rights-status personal_copy_unverified
+ielts extract --source-id src_ID --provider ollama --model qwen3:8b
+ielts library semantic-items src_ID
+# Review the relevant sitem_ID records locally before continuing.
+ielts library review-semantic sitem_ID --status user_approved \
+  --note "Reviewed against the local source"
+ielts knowledge-import-draft \
+  --source-id src_ID \
+  --strategy-json .local/agent-strategy-handoff.json \
+  --strategy-id speaking.answer-development \
+  --skill speaking \
+  --provider-label chatgpt-connected-agent \
+  --model-label selected-model
+```
+
+The importer uses only the explicitly selected, locally reviewed semantic
+item IDs for its private provenance mapping. Repeat `--source-item-id` for
+additional items. Review the generated private draft and correct its evidence
+mapping before any promotion or publication. This import is not a
+substitute for independent rights review. `personal_copy_unverified` is not a
+publishable rights basis.
+
 ## After publication — use from any clone
 
 A consumer clone needs only the repository and a valid committed

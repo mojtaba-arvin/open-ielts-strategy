@@ -15,6 +15,16 @@ class ProductCliTests(unittest.TestCase):
         self.assertIn("Published Knowledge Pack", output.getvalue())
         self.assertIn("knowledge-release", output.getvalue())
         self.assertIn("knowledge-backup", output.getvalue())
+        self.assertIn("knowledge-import-draft", output.getvalue())
+
+    def test_agent_handoff_import_delegates_to_private_draft_handler(self):
+        arguments = [
+            "--source-id", "src_local", "--source-item-id", "sitem_local",
+            "--strategy-json", ".local/agent-handoff.json",
+        ]
+        with patch("open_ielts_strategy.knowledge_import_draft_cli.main", return_value=0) as run:
+            self.assertEqual(main(["knowledge-import-draft", *arguments]), 0)
+            run.assert_called_once_with(arguments)
 
     def test_knowledge_backup_delegates_to_backup_lifecycle_handler(self):
         with patch("open_ielts_strategy.knowledge_backup_cli.main", return_value=0) as run:
