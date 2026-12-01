@@ -4,11 +4,15 @@ This workflow runs Ollama inside a GitHub-hosted Ubuntu runner. It does not
 require Ollama on the user's computer and does not call a paid API or a remote
 inference provider.
 
-**First run:** after this workflow is merged to `main`, the `push` trigger
-starts the first extraction automatically. It uses `PRIVATE_TRANSCRIPT_1517`
-and `qwen3:8b`; no manual action is needed for the initial run. The trigger is
-restricted to changes to this workflow file on `main`. Later manual reruns are
-available through `workflow_dispatch`.
+**First run:** before merging the workflow, configure both repository Actions
+Secrets: `PRIVATE_TRANSCRIPT_1517` (the transcript) and
+`PRIVATE_TRANSCRIPT_ARTIFACT_KEY` (a separately generated random 256-bit key;
+see the encryption section below). After both exist, merging the workflow to
+`main` starts the first extraction automatically with `qwen3:8b`. The workflow
+fails in preflight before model installation if the independent key is absent
+or malformed. The trigger is restricted to changes to this workflow and the
+extraction scripts on `main`. Later manual reruns are available through
+`workflow_dispatch`.
 
 ## Run once
 
@@ -21,10 +25,11 @@ available through `workflow_dispatch`.
 6. Download the run artifact named
    `encrypted-private-transcript-candidates-<run-id>`.
 
-The workflow input selects the secret by name; the secret value is never an
-input parameter and is never printed. The initial automatic run uses the
-existing `PRIVATE_TRANSCRIPT_1517` secret by default. The selected secret must exist in the
-repository's Actions secrets and its value must fit GitHub's repository-secret
+The workflow inputs select both secrets by name; neither secret value is an
+input parameter and neither value is printed. The initial automatic run uses
+the existing `PRIVATE_TRANSCRIPT_1517` secret and the independent
+`PRIVATE_TRANSCRIPT_ARTIFACT_KEY` secret by default. Both must exist in the
+repository's Actions secrets; the transcript must fit GitHub's repository-secret
 size limit.
 
 ## Artifact decryption and privacy
