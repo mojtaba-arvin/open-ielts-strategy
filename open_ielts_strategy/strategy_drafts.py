@@ -361,12 +361,26 @@ def import_agent_strategy_draft(
     version: str = "0.1.0",
     provider_name: str = "external-agent",
     model_name: str = "unspecified",
+    semantic_item_ids: list[str] | None = None,
     output_dir: str | Path = ".local/strategy-drafts",
 ) -> dict:
     """Import a connected-agent JSON handoff into the private workspace, never approved."""
     source = store.get_source(source_id, include_body=True)
     items = list_semantic_items(store, source_id)
-    eligible = [item for item in items if item["status"] in APPROVED_ITEM_STATUSES]
+    eligible_by_id = {
+        item["item_id"]: item for item in items
+        if item["status"] in APPROVED_ITEM_STATUSES
+    }
+    if semantic_item_ids is None:
+        eligible = list(eligible_by_id.values())
+    else:
+        if (not isinstance(semantic_item_ids, list) or not semantic_item_ids
+                or len(semantic_item_ids) != len(set(semantic_item_ids))):
+            raise StrategyDraftError("select one or more unique reviewed semantic item IDs")
+        missing = [item_id for item_id in semantic_item_ids if item_id not in eligible_by_id]
+        if missing:
+            raise StrategyDraftError("every selected semantic item must belong to this source and be reviewed")
+        eligible = [eligible_by_id[item_id] for item_id in semantic_item_ids]
     if not eligible:
         raise StrategyDraftError(
             "no reviewed semantic items; review local source evidence before importing an agent handoff"
