@@ -21,6 +21,11 @@ on:
         required: true
         default: qwen3:8b
         type: string
+      artifact_key_secret_name:
+        description: Repository Actions Secret containing a random 256-bit hex encryption key
+        required: true
+        default: PRIVATE_TRANSCRIPT_ARTIFACT_KEY
+        type: string
 
 permissions:
   contents: read
@@ -39,16 +44,19 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Validate selected secret name
+      - name: Validate selected secret names
         env:
           SECRET_NAME: ${{ inputs.secret_name || 'PRIVATE_TRANSCRIPT_1517' }}
+          ARTIFACT_KEY_SECRET_NAME: ${{ inputs.artifact_key_secret_name || 'PRIVATE_TRANSCRIPT_ARTIFACT_KEY' }}
         shell: bash
         run: |
           set -euo pipefail
-          if [[ ! "$SECRET_NAME" =~ ^[A-Z][A-Z0-9_]{0,99}$ ]]; then
-            echo "Secret name must contain only uppercase letters, digits, and underscores."
-            exit 2
-          fi
+          for name in "$SECRET_NAME" "$ARTIFACT_KEY_SECRET_NAME"; do
+            if [[ ! "$name" =~ ^[A-Z][A-Z0-9_]{0,99}$ ]]; then
+              echo "Secret names must contain only uppercase letters, digits, and underscores."
+              exit 2
+            fi
+          done
 
       - name: Validate private transcript metadata
         env:
@@ -112,17 +120,17 @@ jobs:
               stream.write("\n")
           PY
 
-      - name: Encrypt candidates using the selected transcript secret
+      - name: Encrypt candidates using the independent artifact key
         env:
-          PRIVATE_TRANSCRIPT_1517: ${{ secrets[inputs.secret_name || 'PRIVATE_TRANSCRIPT_1517'] }}
+          ARTIFACT_KEY: ${{ secrets[inputs.artifact_key_secret_name || 'PRIVATE_TRANSCRIPT_ARTIFACT_KEY'] }}
         shell: bash
         run: |
           set +x
-          if [ -z "$PRIVATE_TRANSCRIPT_1517" ]; then
-            echo "The selected repository Actions Secret is empty or unavailable."
+          if [[ ! "$ARTIFACT_KEY" =~ ^[0-9a-f]{64}$ ]]; then
+            echo "The independent artifact key is missing or is not a 64-character lowercase hex value."
             exit 2
           fi
-          printf '%s' "$PRIVATE_TRANSCRIPT_1517" | sha256sum | awk '{print $1}' | \
+          printf '%s' "$ARTIFACT_KEY" | \
             gpg --batch --quiet --yes --pinentry-mode loopback \
               --passphrase-fd 0 --symmetric --cipher-algo AES256 \
               --output /tmp/private-transcript-candidates.json.gpg \
@@ -160,7 +168,7 @@ jobs:
             echo "- Secret: selected by workflow input; value never printed"
             echo "- Transcript contents: not written to workflow logs"
             echo "- Candidate artifact: encrypted before upload; 1-day retention"
-            echo "- Encryption passphrase: same selected transcript secret"
+            echo "- Encryption: independent 256-bit repository secret; key value never printed"
             echo "- Review status: candidates require human review"
             echo "- Publication: not approved by this workflow"
           } >> "$GITHUB_STEP_SUMMARY"
