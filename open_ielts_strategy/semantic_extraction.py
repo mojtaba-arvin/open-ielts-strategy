@@ -82,7 +82,7 @@ def normalize_quoted_extraction(payload: object, source_text: str) -> dict:
     if not isinstance(payload["items"], list) or len(payload["items"]) > 200:
         raise ExtractionError("items must be a list of at most 200 records", diagnostic_code="items_invalid")
     normalized = []
-    source_tokens = list(re.finditer(r"\\S+", source_text))
+    source_tokens = list(re.finditer(r"\S+", source_text))
     cursor_token = 0
     for item in payload["items"]:
         if not isinstance(item, dict) or set(item) != {"kind", "quote", "topic_tags", "rationale"}:
@@ -94,7 +94,7 @@ def normalize_quoted_extraction(payload: object, source_text: str) -> dict:
         # copying a quotation. Match exact non-whitespace tokens in order,
         # then retain the original source slice and its real character offsets.
         # Punctuation and every non-whitespace character must still match.
-        quote_tokens = re.findall(r"\\S+", quote)
+        quote_tokens = re.findall(r"\S+", quote)
         match_start = None
         if quote_tokens:
             for candidate in range(cursor_token, len(source_tokens) - len(quote_tokens) + 1):
