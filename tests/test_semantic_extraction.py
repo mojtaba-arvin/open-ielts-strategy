@@ -152,27 +152,48 @@ class SemanticExtractionTests(unittest.TestCase):
         self.assertEqual(set(result), {"summary", "items"})
         self.assertEqual(set(item), {"kind", "text", "start_char", "end_char", "topic_tags", "rationale"})
 
-    def test_ollama_rejects_unknown_or_duplicate_source_chunk_ids(self):
-        for selected in ([99], [0, 0]):
-            response_payload = {
-                "summary": "",
-                "items": [{
-                    "source_chunk_id": selected[0], "kind": "recommendation",
-                    "topic_tags": [], "rationale": "Selected source chunk.",
-                }],
-            }
-            if len(selected) == 2:
-                response_payload["items"].append({
-                    "source_chunk_id": selected[1], "kind": "recommendation",
-                    "topic_tags": [], "rationale": "Duplicate selection.",
-                })
-            outer = json.dumps({"response": json.dumps(response_payload)}).encode("utf-8")
-            fake = type("FakeOpener", (), {
-                "open": lambda self, request, timeout: io.BytesIO(outer)
-            })()
-            with patch("urllib.request.build_opener", return_value=fake):
-                with self.assertRaises(ExtractionError):
-                    OllamaLocalProvider("qwen3:8b").extract(self.source)
+    def test_ollama_rejects_unknown_source_chunk_ids(self):
+        response_payload = {
+            "summary": "",
+            "items": [{
+                "source_chunk_id": 99, "kind": "recommendation",
+                "topic_tags": [], "rationale": "Unknown selection.",
+            }],
+        }
+        outer = json.dumps({"response": json.dumps(response_payload)}).encode("utf-8")
+        fake = type("FakeOpener", (), {
+            "open": lambda self, request, timeout: io.BytesIO(outer)
+        })()
+        with patch("urllib.request.build_opener", return_value=fake):
+            with self.assertRaises(ExtractionError) as raised:
+                OllamaLocalProvider("qwen3:8b").extract(self.source)
+        self.assertEqual(raised.exception.diagnostic_code, "chunk_id_invalid")
+
+    def test_ollama_deduplicates_repeated_source_chunk_ids_deterministically(self):
+        response_payload = {
+            "summary": "A planning tip.",
+            "items": [
+                {
+                    "source_chunk_id": 0, "kind": "recommendation",
+                    "topic_tags": ["writing"], "rationale": "First selection.",
+                },
+                {
+                    "source_chunk_id": 0, "kind": "recommendation",
+                    "topic_tags": ["writing"], "rationale": "Repeated selection.",
+                },
+            ],
+        }
+        outer = json.dumps({"response": json.dumps(response_payload)}).encode("utf-8")
+        fake = type("FakeOpener", (), {
+            "open": lambda self, request, timeout: io.BytesIO(outer)
+        })()
+        with patch("urllib.request.build_opener", return_value=fake):
+            result = OllamaLocalProvider("qwen3:8b").extract(self.source)
+        self.assertEqual(len(result["items"]), 1)
+        item = result["items"][0]
+        self.assertEqual(item["text"], self.source)
+        self.assertEqual(item["rationale"], "First selection.")
+        self.assertEqual((item["start_char"], item["end_char"]), (0, len(self.source)))
 
     def test_empty_or_oversized_output_is_rejected(self):
         with self.assertRaises(ExtractionError):

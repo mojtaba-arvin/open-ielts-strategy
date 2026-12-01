@@ -246,8 +246,12 @@ class OllamaLocalProvider:
             chunk_id = item["source_chunk_id"]
             if type(chunk_id) is not int or chunk_id < 0 or chunk_id >= len(source_chunks):
                 raise ExtractionError("selected source chunk ID is invalid", diagnostic_code="chunk_id_invalid")
+            # Local models can repeat a selected chunk ID. A duplicate adds no
+            # provenance and no new candidate, so keep its first occurrence and
+            # discard later repeats deterministically rather than failing the
+            # entire private extraction. Unknown IDs still fail closed.
             if chunk_id in seen:
-                raise ExtractionError("source chunk IDs must not repeat", diagnostic_code="chunk_id_duplicate")
+                continue
             seen.add(chunk_id)
             chunk = source_chunks[chunk_id]
             tags = item["topic_tags"]
