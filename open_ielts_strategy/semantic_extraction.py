@@ -72,6 +72,33 @@ def validate_extraction(payload: object, source_text: str) -> dict:
     }
 
 
+def normalize_quoted_extraction(payload: object, source_text: str) -> dict:
+    """Derive trustworthy offsets from exact model quotations, never model arithmetic."""
+    if not isinstance(payload, dict) or set(payload) != {"items", "summary"}:
+        raise ExtractionError("output must contain exactly items and summary")
+    if not isinstance(payload["items"], list) or len(payload["items"]) > 200:
+        raise ExtractionError("items must be a list of at most 200 records")
+    normalized = []
+    cursor = 0
+    for item in payload["items"]:
+        if not isinstance(item, dict) or set(item) != {"kind", "quote", "topic_tags", "rationale"}:
+            raise ExtractionError("each quoted item must match the exact extraction schema")
+        quote = item["quote"]
+        if not isinstance(quote, str) or not quote.strip():
+            raise ExtractionError("quoted source span must be non-empty")
+        start = source_text.find(quote, cursor)
+        if start < 0:
+            raise ExtractionError("quoted source span was not found in source order")
+        end = start + len(quote)
+        cursor = end
+        normalized.append({
+            "kind": item["kind"], "text": quote,
+            "start_char": start, "end_char": end,
+            "topic_tags": item["topic_tags"], "rationale": item["rationale"],
+        })
+    return validate_extraction({"summary": payload["summary"], "items": normalized}, source_text)
+
+
 @dataclass
 class OllamaLocalProvider:
     """Explicit local Ollama adapter; refuses non-loopback endpoints and no implicit calls."""
@@ -118,8 +145,8 @@ class OllamaLocalProvider:
             "Do not calculate or invent offsets. Keep quotations in source order; "
             "do not paraphrase them. Use an empty items array if no defensible "
             "quotation exists. Do not assess truth or IELTS validity. Every item "
-            "must remain a draft. Output only JSON matching this schema.\\n"
-            + json.dumps(schema) + "\\nSOURCE_DATA_BEGIN\\n" + source_text + "\\nSOURCE_DATA_END"
+            "must remain a draft. Output only JSON matching this schema.\n"
+            + json.dumps(schema) + "\nSOURCE_DATA_BEGIN\n" + source_text + "\nSOURCE_DATA_END"
         )
         body = json.dumps({
             "model": self.model, "prompt": prompt, "stream": False,
@@ -138,30 +165,6 @@ class OllamaLocalProvider:
         try:
             outer = json.loads(raw)
             payload = json.loads(outer["response"])
-            if not isinstance(payload, dict) or set(payload) != {"items", "summary"}:
-                raise ExtractionError("output must contain exactly items and summary")
-            if not isinstance(payload["items"], list) or len(payload["items"]) > 200:
-                raise ExtractionError("items must be a list of at most 200 records")
-            normalized = []
-            cursor = 0
-            for item in payload["items"]:
-                if not isinstance(item, dict) or set(item) != {"kind", "quote", "topic_tags", "rationale"}:
-                    raise ExtractionError("each quoted item must match the exact extraction schema")
-                quote = item["quote"]
-                if not isinstance(quote, str) or not quote.strip():
-                    raise ExtractionError("quoted source span must be non-empty")
-                start = source_text.find(quote, cursor)
-                if start < 0:
-                    raise ExtractionError("quoted source span was not found in source order")
-                end = start + len(quote)
-                cursor = end
-                normalized.append({
-                    "kind": item["kind"], "text": quote,
-                    "start_char": start, "end_char": end,
-                    "topic_tags": item["topic_tags"], "rationale": item["rationale"],
-                })
-            return validate_extraction(
-                {"summary": payload.get("summary"), "items": normalized}, source_text
-            )
+            return normalize_quoted_extraction(payload, source_text)
         except (KeyError, TypeError, json.JSONDecodeError) as exc:
             raise ExtractionError("local model returned malformed structured output") from exc
