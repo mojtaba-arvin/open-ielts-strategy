@@ -31,26 +31,34 @@ size limit.
 
 The repository is public, so treat Actions artifacts as publicly accessible.
 The workflow encrypts candidate JSON with AES-256 before upload and keeps the
-artifact for one day. To keep this first run to the one existing secret, the
-SHA-256 digest of the complete selected transcript secret is used as the GPG
-encryption passphrase (so multiline secrets are handled consistently).
-Download the artifact and decrypt the `.gpg` file using the SHA-256 hex digest
-of that exact secret value; do not paste the secret into logs, issues, pull
-requests, or the repo.
+artifact for one day. It requires a separate, independently generated 256-bit
+artifact key; the transcript is never used to derive or substitute for this key.
 
-**Security trade-off:** deriving the encryption passphrase from the transcript is
-less robust than a separate high-entropy key, especially if the transcript is
-short, predictable, or available elsewhere. This is a deliberate one-secret
-mode for the requested initial run, not the preferred long-term key-management
-design. The raw transcript is still processed on GitHub-hosted infrastructure;
-do not run this workflow if that processing location is unacceptable.
+Before the first run, create the independent key directly in GitHub Actions
+Secrets without displaying it in the terminal:
 
-The workflow writes the plaintext candidate file only to the ephemeral runner,
-encrypts it before artifact upload, and removes the plaintext file. It uploads
-only ciphertext and non-sensitive metadata/counts. The separate audit JSON
-contains only transcript presence and aggregate character/word/line/paragraph
-counts; it does not contain transcript text. Artifact retention is one
-day; download and store any needed result securely before expiry.
+```bash
+openssl rand -hex 32 | gh secret set PRIVATE_TRANSCRIPT_ARTIFACT_KEY --repo mojtaba-arvin/open-ielts-strategy
+```
+
+The value must be exactly 64 lowercase hexadecimal characters. The workflow
+validates that the secret exists and has this shape before installing Ollama
+or downloading a model. It fails closed if the key is absent or malformed;
+there is no transcript-derived, hardcoded, or weak fallback. The workflow
+input `artifact_key_secret_name` can select another repository Actions Secret
+with the same format.
+
+Download the artifact and decrypt the `.gpg` file locally with GPG using the
+independent key value as the passphrase. Do not paste the key into logs, issues,
+pull requests, or the repository. Keep the key in a password manager or other
+owner-controlled secret store. The artifact includes only ciphertext and
+allowlisted aggregate metadata; no plaintext candidate text is uploaded.
+The transcript and candidate JSON exist in plaintext only on the ephemeral
+runner during processing and are removed after encryption where applicable.
+
+The one-day artifact retention and public artifact visibility are deliberate
+trade-offs. If this handoff is not acceptable, use the local private extraction
+workflow instead and do not enable artifact upload.
 
 ## What extraction means
 
