@@ -152,6 +152,40 @@ class SemanticExtractionTests(unittest.TestCase):
         self.assertEqual(set(result), {"summary", "items"})
         self.assertEqual(set(result["items"][0]), {"kind", "text", "start_char", "end_char", "topic_tags", "rationale"})
 
+    def test_ollama_retries_once_when_model_paraphrases_a_quote(self):
+        invalid = {
+            "summary": "A planning tip.",
+            "items": [{
+                "kind": "recommendation", "quote": "Plan before writing.",
+                "topic_tags": ["writing"], "rationale": "First attempt paraphrased.",
+            }],
+        }
+        valid = {
+            "summary": "A planning tip.",
+            "items": [{
+                "kind": "recommendation", "quote": self.source,
+                "topic_tags": ["writing"], "rationale": "Exact source quotation.",
+            }],
+        }
+        responses = [
+            io.BytesIO(json.dumps({"response": json.dumps(invalid)}).encode("utf-8")),
+            io.BytesIO(json.dumps({"response": json.dumps(valid)}).encode("utf-8")),
+        ]
+
+        class FakeOpener:
+            def open(self, request, timeout):
+                body = json.loads(request.data.decode("utf-8"))
+                self_test.assertEqual(timeout, 300)
+                if len(responses) == 1:
+                    self_test.assertIn("previous response contained a quotation", body["prompt"])
+                return responses.pop(0)
+
+        self_test = self
+        with patch("urllib.request.build_opener", return_value=FakeOpener()):
+            result = OllamaLocalProvider("qwen3:8b").extract(self.source)
+        self.assertEqual(len(responses), 0)
+        self.assertEqual(result["items"][0]["text"], self.source)
+
     def test_empty_or_oversized_output_is_rejected(self):
         with self.assertRaises(ExtractionError):
             validate_extraction({"summary": "", "items": []}, "")
