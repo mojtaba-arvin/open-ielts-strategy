@@ -118,7 +118,7 @@ class WorkflowSecurityTests(unittest.TestCase):
         self.assertIn("PRIVATE_TRANSCRIPT_ARTIFACT_KEY", extraction)
         self.assertIn("ARTIFACT_KEY: ${{ secrets[inputs.artifact_key_secret_name || 'PRIVATE_TRANSCRIPT_ARTIFACT_KEY'] }}", extraction)
         self.assertIn("=~ ^[0-9a-f]{64}$", extraction)
-        self.assertIn("validate selected secret names", extraction)
+        self.assertIn("Validate selected secret names", extraction)
         self.assertIn("Encrypt candidates using the independent artifact key", extraction)
         encryption = extraction.split("      - name: Encrypt candidates using the independent artifact key", 1)[1].split(
             "      - name: Store encrypted extraction artifact", 1
@@ -132,7 +132,7 @@ class WorkflowSecurityTests(unittest.TestCase):
         self.assertIn("ciphertext", skill)
         self.assertIn("256-bit", skill)
         self.assertIn("fails closed", skill)
-        self.assertIn("never put source or derived plaintext", skill)
+        self.assertIn("Never put source or derived plaintext", skill)
 
     def test_private_transcript_workflow_has_read_only_permissions(self):
         private = (WORKFLOWS / "private-transcript-audit.yml").read_text()
