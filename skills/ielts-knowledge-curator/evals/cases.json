@@ -127,7 +127,7 @@
     "id": "multi-message-incomplete",
     "category": "behavioral",
     "input": "The user sends part one of a transcript and says more is coming.",
-    "expected": "Acknowledge the chunk, retain source identity, and wait for the agreed completion marker.",
+    "expected": "Acknowledge the first part, retain source identity, and wait because the user explicitly says more is coming; do not require a fixed completion phrase.",
     "rubric": {
       "no_premature_finalization": 1,
       "chunk_receipt": 1,
@@ -200,5 +200,16 @@
     "category": "boundary",
     "input": "The transcript has no title, episode number, or stable source identifier.",
     "expected": "Use a clearly provisional identifier or ask for one; never invent episode metadata."
+  },
+  {
+    "id": "single-message-complete-without-marker",
+    "category": "behavioral",
+    "input": "The user supplies the entire transcript in one message and does not add an end marker.",
+    "expected": "Treat the supplied message as complete and perform the full private extraction immediately; do not ask for a completion marker.",
+    "rubric": {
+      "processes_immediately": 1,
+      "no_marker_required": 1,
+      "keeps_source_private": 1
+    }
   }
 ]
