@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://open-ielts-strategy.dev/schemas/agent-strategy-handoff.schema.json",
+  "title": "Connected Agent Strategy Content Handoff",
+  "description": "Source-free strategy content returned by a connected agent for private local import. This is not a published strategy and contains no provenance, review, approval, or private source metadata.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "title",
+    "summary",
+    "purpose",
+    "reasoning",
+    "steps",
+    "applicability",
+    "limitations",
+    "common_mistakes",
+    "examples",
+    "relationships"
+  ],
+  "properties": {
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2000
+    },
+    "purpose": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2000
+      }
+    },
+    "reasoning": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2000
+      }
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2000
+      }
+    },
+    "applicability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "question_types",
+        "parts",
+        "conditions"
+      ],
+      "properties": {
+        "question_types": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "type": "string",
+            "maxLength": 2000
+          }
+        },
+        "parts": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "type": "string",
+            "maxLength": 2000
+          }
+        },
+        "conditions": {
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "type": "string",
+            "maxLength": 2000
+          }
+        }
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2000
+      }
+    },
+    "common_mistakes": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2000
+      }
+    },
+    "examples": {
+      "type": "array",
+      "maxItems": 20,
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 2000
+      }
+    },
+    "relationships": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "requires",
+        "complements",
+        "conflicts_with",
+        "alternatives"
+      ],
+      "properties": {
+        "requires": {
+          "type": "array",
+          "maxItems": 0
+        },
+        "complements": {
+          "type": "array",
+          "maxItems": 0
+        },
+        "conflicts_with": {
+          "type": "array",
+          "maxItems": 0
+        },
+        "alternatives": {
+          "type": "array",
+          "maxItems": 0
+        }
+      }
+    }
+  }
+}
