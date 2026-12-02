@@ -72,3 +72,10 @@ adding or materially changing an Agent Skill. Follow the shared lifecycle,
 hook contracts, knowledge taxonomy, eval strategy, and eval-first authoring
 workflow. Hooks documented as normative must not be described as executable
 runtime enforcement unless actual code and tests implement them.
+
+
+The executable runtime contracts live in `open_ielts_strategy.agent_hooks`,
+`open_ielts_strategy.agent_routing`, and `open_ielts_strategy.agent_orchestrator`.
+Use `skills/routing.json` for triggers/exclusions and run
+`python scripts/validate_agent_system.py`. A no-match route must abstain;
+publication requires independent content, rights, and leakage approvals.
