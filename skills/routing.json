@@ -1,0 +1,101 @@
+{
+  "routing_version": 1,
+  "description": "Deterministic phrase routing baseline. A future semantic router may propose routes but must preserve these exclusions and gates.",
+  "routes": [
+    {
+      "skill": "ielts-skill-authoring",
+      "priority": 1,
+      "exclusive": true,
+      "triggers": [
+        "add a new agent skill",
+        "create a new agent skill",
+        "update skill evals",
+        "skill authoring",
+        "skill lockfile",
+        "change skill architecture"
+      ],
+      "exclusions": [
+        "explain an ielts strategy",
+        "give me speaking feedback"
+      ]
+    },
+    {
+      "skill": "ielts-knowledge-curator",
+      "priority": 2,
+      "exclusive": true,
+      "triggers": [
+        "extract knowledge from transcript",
+        "extract all knowledge",
+        "analyze this podcast transcript",
+        "curate transcript",
+        "extract teaching points",
+        "extract every useful point"
+      ],
+      "exclusions": [
+        "summarize this transcript",
+        "transcribe this audio",
+        "translate this transcript"
+      ]
+    },
+    {
+      "skill": "ielts-writing-feedback",
+      "priority": 20,
+      "exclusive": false,
+      "triggers": [
+        "writing feedback",
+        "review my essay",
+        "ielts writing task 1",
+        "ielts writing task 2",
+        "writing band feedback"
+      ],
+      "exclusions": [
+        "write an essay for me without feedback"
+      ]
+    },
+    {
+      "skill": "ielts-speaking-transcript-feedback",
+      "priority": 20,
+      "exclusive": false,
+      "triggers": [
+        "speaking feedback",
+        "review my speaking answer",
+        "pronunciation feedback",
+        "speaking practice",
+        "fluency feedback"
+      ],
+      "exclusions": [
+        "extract knowledge from transcript"
+      ]
+    },
+    {
+      "skill": "ielts-reading-strategy",
+      "priority": 20,
+      "exclusive": false,
+      "triggers": [
+        "reading strategy",
+        "reading practice",
+        "matching headings",
+        "true false not given",
+        "ielts reading",
+        "true false and not given"
+      ],
+      "exclusions": [
+        "extract knowledge from transcript"
+      ]
+    },
+    {
+      "skill": "ielts-listening-strategy",
+      "priority": 20,
+      "exclusive": false,
+      "triggers": [
+        "listening strategy",
+        "listening practice",
+        "listening question",
+        "ielts listening"
+      ],
+      "exclusions": [
+        "extract knowledge from transcript"
+      ]
+    }
+  ]
+}
