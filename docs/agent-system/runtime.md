@@ -6,8 +6,9 @@ the LLM or observe private ChatGPT conversation state.
 
 ## Modules
 
-- `agent_intake.py`: counts transcript chunks and waits for the exact
-  `پایان Transcript` marker. It discards chunk text and retains only counters.
+- `agent_intake.py`: counts transcript chunks and treats one received message
+  as complete by default. Explicitly multi-part input uses `final=False` for
+  earlier chunks and `final=True` for the last; text is discarded.
 - `agent_hooks.py`: validates lifecycle events, rejects sensitive payload
   fields, runs ordered custom hooks, and applies built-in fail-closed gates.
 - `agent_lifecycle.py`: wires transcript intake, private schema validation,
@@ -51,13 +52,15 @@ decision = dispatcher.dispatch(HookEvent(
 assert decision.decision == "deny"
 ```
 
-Use `AgentLifecycle` as the application-facing facade. For transcript intake,
-call `receive_chunk(text)` as each segment arrives, mark each processed segment
-with `mark_segment_accounted(number)`, and call
-`mark_complete("پایان Transcript")` only after the user sends the marker.
-Then call `AgentLifecycle.after_segment(intake)`; it raises unless the marker
-was seen and every received segment has been accounted for. The intake object
-never stores the supplied text.
+Use `AgentLifecycle` as the application-facing facade. For a complete
+single-message transcript, call `receive_chunk(text)` (the default is
+`final=True`), mark the segment with `mark_segment_accounted(number)`, then call
+`AgentLifecycle.after_segment(intake)`. For an explicitly multi-part source,
+call `receive_chunk(text, final=False)` for earlier parts and
+`receive_chunk(text, final=True)` for the last part. Alternatively, a caller
+that knows the stream has ended may call `mark_complete()`; no fixed user-facing
+phrase is required. The gate still requires every received segment to be
+accounted for. The intake object never stores supplied text.
 
 ## Built-in gates
 
