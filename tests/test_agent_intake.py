@@ -1,28 +1,34 @@
 import unittest
 
 from open_ielts_strategy.agent_hooks import HookDispatcher
-from open_ielts_strategy.agent_intake import COMPLETION_MARKER, TranscriptIntake
+from open_ielts_strategy.agent_intake import TranscriptIntake
 
 
 class TranscriptIntakeTests(unittest.TestCase):
-    def test_completion_requires_exact_marker(self):
+    def test_single_message_is_complete_without_a_marker(self):
         intake = TranscriptIntake()
         intake.receive_chunk("private transcript text")
-        self.assertFalse(intake.mark_complete("end"))
-        self.assertFalse(intake.status.complete)
-        self.assertTrue(intake.mark_complete(COMPLETION_MARKER))
+        self.assertTrue(intake.status.complete)
+        intake.mark_segment_accounted(1)
+        self.assertEqual(HookDispatcher().dispatch(intake.completion_event()).decision, "allow")
 
-    def test_completion_gate_waits_for_all_chunks_to_be_accounted(self):
+    def test_multi_message_input_waits_for_explicit_final_chunk(self):
         intake = TranscriptIntake()
-        first = intake.receive_chunk("first private chunk")
-        second = intake.receive_chunk("second private chunk")
-        intake.mark_complete(COMPLETION_MARKER)
+        first = intake.receive_chunk("first private chunk", final=False)
+        self.assertFalse(intake.status.complete)
+        second = intake.receive_chunk("second private chunk", final=True)
         intake.mark_segment_accounted(first)
         report = HookDispatcher().dispatch(intake.completion_event())
         self.assertEqual(report.decision, "deny")
         intake.mark_segment_accounted(second)
         report = HookDispatcher().dispatch(intake.completion_event())
         self.assertEqual(report.decision, "allow")
+
+    def test_multi_message_input_can_be_completed_by_caller(self):
+        intake = TranscriptIntake()
+        intake.receive_chunk("first private chunk", final=False)
+        self.assertTrue(intake.mark_complete())
+        self.assertTrue(intake.status.complete)
 
     def test_raw_text_is_not_retained(self):
         intake = TranscriptIntake()
@@ -34,7 +40,6 @@ class TranscriptIntakeTests(unittest.TestCase):
     def test_cannot_receive_after_completion(self):
         intake = TranscriptIntake()
         intake.receive_chunk("chunk")
-        intake.mark_complete(COMPLETION_MARKER)
         with self.assertRaisesRegex(RuntimeError, "already complete"):
             intake.receive_chunk("late chunk")
 
