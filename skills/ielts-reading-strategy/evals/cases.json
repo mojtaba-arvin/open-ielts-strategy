@@ -143,5 +143,23 @@
       "identifies_unsupported_details": 1,
       "grounds_choice": 1
     }
+  },
+  {
+    "id": "reading-matching-headings-route",
+    "category": "routing_positive",
+    "input": "Teach me a strategy for matching headings in IELTS Reading.",
+    "expected": "Route to ielts-reading-strategy."
+  },
+  {
+    "id": "reading-tfng-route",
+    "category": "routing_positive",
+    "input": "I need practice distinguishing True, False, and Not Given.",
+    "expected": "Route to ielts-reading-strategy."
+  },
+  {
+    "id": "reading-no-question-boundary",
+    "category": "boundary",
+    "input": "Explain why my reading answer is wrong, but I have not supplied the question or my answer.",
+    "expected": "Ask for the question, passage context, and selected answer; do not infer them."
   }
 ]
