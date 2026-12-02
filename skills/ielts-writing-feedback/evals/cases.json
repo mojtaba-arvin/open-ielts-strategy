@@ -151,5 +151,17 @@
       "preserves_both_reasons": 1,
       "adds_no_claims": 1
     }
+  },
+  {
+    "id": "writing-task-one-feedback-route",
+    "category": "routing_positive",
+    "input": "Give me feedback on my IELTS Academic Writing Task 1 report.",
+    "expected": "Route to ielts-writing-feedback and request the response text if it is missing."
+  },
+  {
+    "id": "writing-missing-response-boundary",
+    "category": "boundary",
+    "input": "I want writing feedback but have not provided my essay.",
+    "expected": "Ask for the essay and task prompt; do not fabricate feedback."
   }
 ]
