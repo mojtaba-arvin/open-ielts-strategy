@@ -87,6 +87,7 @@ jobs:
           python scripts/evaluate.py --skill ielts-reading-strategy
           python scripts/evaluate.py --skill ielts-listening-strategy
           python scripts/evaluate.py --skill ielts-knowledge-curator
+          python scripts/evaluate.py --skill ielts-skill-authoring
       - name: Check source metadata freshness
         run: python scripts/check_source_drift.py
       - name: Resolve declared skill composition
