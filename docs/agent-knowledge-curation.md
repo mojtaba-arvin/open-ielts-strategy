@@ -69,7 +69,8 @@ Actions Secrets. Use a user-mediated JSON handoff instead:
    The importer rejects long verbatim source passages and does not publish.
 
 The connected agent must return this exact content shape (no envelope,
-approval fields, source IDs, offsets, or provenance claims):
+approval fields, source IDs, offsets, or provenance claims). The canonical
+machine-readable contract is [`schemas/agent-strategy-handoff.schema.json`](../schemas/agent-strategy-handoff.schema.json), validated by the repository's Knowledge Schema workflow. The importer remains authoritative and rejects unknown fields even if a caller skips schema validation:
 
 ```json
 {
