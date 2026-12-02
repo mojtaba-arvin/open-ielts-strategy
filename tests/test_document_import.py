@@ -443,7 +443,7 @@ class DocumentImportTests(unittest.TestCase):
         import hashlib
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "notes.txt"
-            original = b"First line.\\r\\nSecond line."
+            original = b"First line.\\r\nSecond line."
             path.write_bytes(original)
             with patch.object(Path, "read_bytes", side_effect=AssertionError("whole-file read")):
                 result = import_document(path)
@@ -561,23 +561,23 @@ class DocumentImportTests(unittest.TestCase):
             b"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 72 72] "
             b"/Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>",
             b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>",
-            b"<< /Length " + str(len(content)).encode("ascii") + b" >>\\nstream\\n"
-            + content + b"\\nendstream",
+            b"<< /Length " + str(len(content)).encode("ascii") + b" >>\nstream\n"
+            + content + b"\nendstream",
         ]
-        pdf = bytearray(b"%PDF-1.4\\n")
+        pdf = bytearray(b"%PDF-1.4\n")
         offsets = [0]
         for index, obj in enumerate(objects, start=1):
             offsets.append(len(pdf))
-            pdf.extend(f"{index} 0 obj\\n".encode("ascii"))
+            pdf.extend(f"{index} 0 obj\n".encode("ascii"))
             pdf.extend(obj)
-            pdf.extend(b"\\nendobj\\n")
+            pdf.extend(b"\nendobj\n")
         xref_offset = len(pdf)
-        pdf.extend(b"xref\\n0 6\\n0000000000 65535 f \\n")
+        pdf.extend(b"xref\n0 6\n0000000000 65535 f \n")
         for offset in offsets[1:]:
-            pdf.extend(f"{offset:010d} 00000 n \\n".encode("ascii"))
+            pdf.extend(f"{offset:010d} 00000 n \n".encode("ascii"))
         pdf.extend(
-            b"trailer\\n<< /Size 6 /Root 1 0 R >>\\nstartxref\\n"
-            + str(xref_offset).encode("ascii") + b"\\n%%EOF\\n"
+            b"trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n"
+            + str(xref_offset).encode("ascii") + b"\n%%EOF\n"
         )
         original_pdf = bytes(pdf)
 
