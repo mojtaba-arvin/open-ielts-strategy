@@ -143,5 +143,23 @@
       "declines_retention": 1,
       "explains_separate_controls": 1
     }
+  },
+  {
+    "id": "listening-map-route",
+    "category": "routing_positive",
+    "input": "Show me a method for IELTS Listening map labelling questions.",
+    "expected": "Route to ielts-listening-strategy."
+  },
+  {
+    "id": "listening-distractor-route",
+    "category": "routing_positive",
+    "input": "Help me recognize distractors in IELTS Listening.",
+    "expected": "Route to ielts-listening-strategy."
+  },
+  {
+    "id": "listening-no-audio-boundary",
+    "category": "boundary",
+    "input": "Tell me exactly what was said in an audio clip that I have not provided.",
+    "expected": "Ask for the audio or transcript; do not invent its content."
   }
 ]
