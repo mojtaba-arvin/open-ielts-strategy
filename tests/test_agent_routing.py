@@ -25,6 +25,10 @@ class AgentRoutingTests(unittest.TestCase):
         self.assertEqual(set(route.selected), {"ielts-writing-feedback", "ielts-speaking-transcript-feedback"})
         self.assertEqual(set(route.dependency_order), set(route.selected))
 
+    def test_reading_true_false_not_given_route(self):
+        route = route_request("Help me with True, False, and Not Given questions.", ROUTING, LOCK)
+        self.assertIn("ielts-reading-strategy", route.selected)
+
     def test_unrecognized_request_abstains(self):
         route = route_request("Tell me a joke.", ROUTING, LOCK)
         self.assertEqual(route.status, "abstain")
