@@ -65,6 +65,17 @@ class StrategyDraftTests(unittest.TestCase):
         self.store.close()
         self.tmp.cleanup()
 
+    def test_connected_agent_handoff_schema_matches_import_contract(self):
+        schema_path = Path(__file__).resolve().parents[1] / "schemas" / "agent-strategy-handoff.schema.json"
+        schema = json.loads(schema_path.read_text(encoding="utf-8"))
+        self.assertFalse(schema["additionalProperties"])
+        self.assertEqual(set(schema["required"]), set(valid_content()))
+        self.assertEqual(set(schema["properties"]), set(valid_content()))
+        self.assertEqual(schema["properties"]["relationships"]["properties"]["requires"]["maxItems"], 0)
+        self.assertNotIn("source_id", schema["properties"])
+        self.assertNotIn("review", schema["properties"])
+        self.assertNotIn("provenance", schema["properties"])
+
     def test_only_reviewed_items_are_sent_and_draft_is_private_unapproved(self):
         review_semantic_item(self.store, self.items[0]["item_id"], "user_approved")
         provider = FakeProvider(json.dumps(valid_content()))
