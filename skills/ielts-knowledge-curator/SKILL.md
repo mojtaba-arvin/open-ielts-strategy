@@ -215,6 +215,11 @@ At minimum every item must have: `id`, `title`, `principle`, `knowledge_type`,
 
 ## Output and memory behavior
 
+When producing a connected-agent import handoff, follow the exact field contract
+in `schemas/agent-strategy-handoff.schema.json`. Do not add provenance, private
+source identifiers, approvals, or review fields; the local importer attaches
+private evidence mappings and keeps approval pending.
+
 The source ID is a locator, not a source body. If the user later asks about a
 specific source whose text is unavailable, ask them to resend it by ID.
 Do not store transcript content in GitHub as a convenience. Keep the complete
