@@ -85,7 +85,11 @@ def _policy_outcome(event: HookEvent) -> HookOutcome:
         return HookOutcome("builtin-policy", "deny", code)
 
     if event.name == "before_route":
-        return require_all(("route_confident",), "route_not_confident")
+        if "route_confident" not in facts:
+            return HookOutcome("builtin-policy", "abstain", "route_confidence_missing")
+        if facts.get("route_confident") is not True:
+            return HookOutcome("builtin-policy", "abstain", "route_not_confident")
+        return HookOutcome("builtin-policy", "allow", "route_confident")
     if event.name == "before_execute":
         if facts.get("requires_complete_source") is True:
             return require_all(("source_complete",), "source_incomplete")
@@ -106,8 +110,11 @@ def _policy_outcome(event: HookEvent) -> HookOutcome:
             "publication_not_approved",
         )
     elif event.name == "after_execute":
+        if "private_payload_persisted" not in facts:
+            return HookOutcome("builtin-policy", "abstain", "private_payload_persistence_state_missing")
         if facts.get("private_payload_persisted") is True:
             return HookOutcome("builtin-policy", "deny", "private_payload_persistence_forbidden")
+        return HookOutcome("builtin-policy", "allow", "private_payload_not_persisted")
     elif event.name == "before_skill_change":
         return require_all(("issue_exists", "evals_defined_first", "semver_assessed"), "skill_change_gate_failed")
     elif event.name == "after_skill_change":
