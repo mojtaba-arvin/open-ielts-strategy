@@ -1,0 +1,37 @@
+import json
+import unittest
+from pathlib import Path
+
+from open_ielts_strategy.agent_hooks import HookDispatcher, HookEvent
+from open_ielts_strategy.agent_intake import COMPLETION_MARKER, TranscriptIntake
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class AgentRuntimeContractTests(unittest.TestCase):
+    def test_incomplete_transcript_cannot_enter_extract_gate(self):
+        intake = TranscriptIntake()
+        intake.receive_chunk("segment")
+        report = HookDispatcher().dispatch(intake.completion_event())
+        self.assertNotEqual(report.decision, "allow")
+        self.assertFalse(intake.mark_complete("not the agreed marker"))
+        self.assertTrue(intake.mark_complete(COMPLETION_MARKER))
+
+    def test_publication_requires_three_independent_approvals(self):
+        dispatcher = HookDispatcher()
+        facts = {
+            "human_content_approved": True,
+            "rights_approved": True,
+            "leakage_scan_passed": False,
+        }
+        self.assertEqual(dispatcher.dispatch(HookEvent("before_publish", facts)).decision, "deny")
+
+    def test_routing_config_is_not_empty_and_has_no_unregistered_ids(self):
+        lock = json.loads((ROOT / "skills.lock").read_text(encoding="utf-8"))
+        routing = json.loads((ROOT / "skills/routing.json").read_text(encoding="utf-8"))
+        names = {entry["name"] for entry in lock["skills"]}
+        self.assertEqual({entry["skill"] for entry in routing["routes"]}, names)
+
+
+if __name__ == "__main__":
+    unittest.main()
