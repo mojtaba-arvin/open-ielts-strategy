@@ -6,6 +6,7 @@ private source IDs, secrets, or extracted private payloads to this module.
 from __future__ import annotations
 
 from dataclasses import dataclass
+import re
 from typing import Any, Callable, Mapping
 
 HOOK_NAMES = (
@@ -19,6 +20,20 @@ _FORBIDDEN_FACT_KEYS = {
     "private_payload", "payload", "excerpt", "body", "content", "learner_text",
     "source_id", "private_source_id", "secret", "token", "password",
 }
+_ALLOWED_FACTS = {
+    "before_route": {"route_confident"},
+    "before_execute": {"requires_complete_source", "source_complete", "input_available", "permissions_valid", "prompt_injection_isolated"},
+    "after_segment": {"source_complete", "all_segments_accounted", "chunk_count", "accounted_count"},
+    "after_extract": {"schema_valid", "provenance_valid", "coverage_reported", "atomicity_reviewed", "item_count", "duplicate_count"},
+    "after_enrich": {"originality_checked", "assets_supported", "asset_count"},
+    "before_reuse": {"evidence_available", "matching_evidence_count"},
+    "before_publish": {"human_content_approved", "rights_approved", "leakage_scan_passed"},
+    "after_execute": {"private_payload_persisted", "result_status", "output_count"},
+    "before_skill_change": {"issue_exists", "evals_defined_first", "semver_assessed", "skill_id", "previous_version", "next_version"},
+    "after_skill_change": {"validators_passed", "evals_passed", "lock_consistent", "skill_id", "version"},
+}
+_TEXT_FACTS = {"skill_id", "previous_version", "next_version", "version", "result_status"}
+_SAFE_TOKEN = re.compile(r"^[a-zA-Z0-9._:+-]{1,128}$")
 
 
 @dataclass(frozen=True)
@@ -32,6 +47,16 @@ class HookEvent:
         if not isinstance(self.facts, Mapping):
             raise ValueError("hook facts must be a mapping")
         _reject_sensitive_keys(self.facts)
+        allowed = _ALLOWED_FACTS[self.name]
+        unknown = set(self.facts) - allowed
+        if unknown:
+            raise ValueError(f"unsupported metadata fact for {self.name}")
+        for key, value in self.facts.items():
+            if key in _TEXT_FACTS:
+                if not isinstance(value, str) or not _SAFE_TOKEN.fullmatch(value):
+                    raise ValueError(f"{key} must be a short non-sensitive token")
+            elif type(value) not in (bool, int):
+                raise ValueError(f"{key} must be a boolean or integer fact")
 
 
 @dataclass(frozen=True)
@@ -43,8 +68,8 @@ class HookOutcome:
     def __post_init__(self) -> None:
         if self.decision not in DECISIONS:
             raise ValueError("invalid hook decision")
-        if not self.hook_id or not self.code:
-            raise ValueError("hook_id and code are required")
+        if not self.hook_id or not self.code or not _SAFE_TOKEN.fullmatch(self.hook_id) or not _SAFE_TOKEN.fullmatch(self.code):
+            raise ValueError("hook_id and code must be short non-sensitive tokens")
 
 
 @dataclass(frozen=True)
