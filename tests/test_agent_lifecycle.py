@@ -2,7 +2,7 @@ import unittest
 from pathlib import Path
 
 from open_ielts_strategy.agent_hooks import HookBlocked
-from open_ielts_strategy.agent_intake import COMPLETION_MARKER, TranscriptIntake
+from open_ielts_strategy.agent_intake import TranscriptIntake
 from open_ielts_strategy.agent_lifecycle import AgentLifecycle, ExtractionBlocked
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -32,13 +32,20 @@ class AgentLifecycleTests(unittest.TestCase):
                 prompt_injection_isolated=False,
             )
 
-    def test_transcript_completion_is_enforced(self):
+    def test_single_message_transcript_completes_without_marker(self):
         intake = TranscriptIntake()
-        intake.receive_chunk("segment")
+        intake.receive_chunk("complete transcript message")
+        intake.mark_segment_accounted(1)
+        self.assertTrue(self.lifecycle.after_segment(intake).allowed)
+
+    def test_explicitly_multi_part_transcript_waits_for_final_chunk(self):
+        intake = TranscriptIntake()
+        intake.receive_chunk("first part", final=False)
         with self.assertRaises(HookBlocked):
             self.lifecycle.after_segment(intake)
-        intake.mark_complete(COMPLETION_MARKER)
+        intake.receive_chunk("last part", final=True)
         intake.mark_segment_accounted(1)
+        intake.mark_segment_accounted(2)
         self.assertTrue(self.lifecycle.after_segment(intake).allowed)
 
     def test_extraction_schema_and_attestations_are_enforced(self):
