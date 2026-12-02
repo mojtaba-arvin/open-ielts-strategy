@@ -80,6 +80,8 @@ jobs:
         run: python scripts/validate_kubernetes_manifest.py
       - name: Validate Knowledge Pack JSON Schemas
         run: python scripts/validate_knowledge_schemas.py
+      - name: Validate Agent System routes, eval coverage, and schemas
+        run: python scripts/validate_agent_system.py
       - name: Validate evaluation cases
         run: |
           python scripts/evaluate.py --skill ielts-writing-feedback
@@ -97,6 +99,7 @@ jobs:
           python scripts/compose_skills.py --select ielts-reading-strategy
           python scripts/compose_skills.py --select ielts-listening-strategy
           python scripts/compose_skills.py --select ielts-skill-authoring
+          python scripts/compose_skills.py --select ielts-knowledge-curator
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
       - name: Record main branch protection and rulesets (read-only)
