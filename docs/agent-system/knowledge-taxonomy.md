@@ -38,6 +38,9 @@ confidence in the extraction/interpretation, not truth or official validity.
 `alternative_to`, `conflicts_with`, `example_of`, `applies_to`,
 `derived_from`, `supersedes`, `same_as`.
 
+The machine-readable contract is `schemas/private-knowledge-item.schema.json`.
+It describes private authoring records only and is not a publication approval.
+
 ## Required private record fields
 
 ```json
