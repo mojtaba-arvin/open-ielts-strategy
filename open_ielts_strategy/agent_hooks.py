@@ -57,6 +57,8 @@ class HookEvent:
                     raise ValueError(f"{key} must be a short non-sensitive token")
             elif type(value) not in (bool, int):
                 raise ValueError(f"{key} must be a boolean or integer fact")
+            elif isinstance(value, int) and not isinstance(value, bool) and value < 0:
+                raise ValueError(f"{key} cannot be negative")
 
 
 @dataclass(frozen=True)
@@ -156,8 +158,9 @@ class HookDispatcher:
     def register(self, event_name: str, hook_id: str, callback: Hook, priority: int = 100) -> None:
         if event_name not in HOOK_NAMES:
             raise ValueError(f"unknown lifecycle hook: {event_name}")
-        if not hook_id or not callable(callback):
-            raise ValueError("hook_id and callback are required")
+        if (not isinstance(hook_id, str) or not _SAFE_TOKEN.fullmatch(hook_id)
+                or not callable(callback) or type(priority) is not int):
+            raise ValueError("hook_id, callback, and integer priority are required")
         hooks = self._hooks.setdefault(event_name, [])
         if any(existing_id == hook_id for _, existing_id, _ in hooks):
             raise ValueError(f"duplicate hook id for {event_name}: {hook_id}")
@@ -165,6 +168,8 @@ class HookDispatcher:
         hooks.sort(key=lambda item: (item[0], item[1]))
 
     def dispatch(self, event: HookEvent) -> HookReport:
+        if not isinstance(event, HookEvent):
+            raise TypeError("dispatch requires a HookEvent")
         outcomes = [_policy_outcome(event)]
         for _, hook_id, callback in self._hooks.get(event.name, []):
             try:
