@@ -1,6 +1,6 @@
 # Agent-assisted knowledge curation
 
-> Current fast path: provide transcript chunks directly in the active ChatGPT conversation and end with `پایان Transcript`. Follow `skills/ielts-knowledge-curator/SKILL.md`; wait for the completion marker, then return a granular private inventory. The transcript and private extracted payload stay out of GitHub. See the [Agent System architecture](agent-system/README.md), [knowledge taxonomy](agent-system/knowledge-taxonomy.md), and [skill authoring guide](agent-system/adding-skills.md).
+> Current fast path: provide the complete transcript in one active ChatGPT message. The agent analyzes it immediately; no completion marker is required. If a transcript is intentionally split across messages, the agent waits only for the user's clear indication that the final part has arrived. Follow `skills/ielts-knowledge-curator/SKILL.md`; keep the transcript and private extracted payload out of GitHub. See the [Agent System architecture](agent-system/README.md), [knowledge taxonomy](agent-system/knowledge-taxonomy.md), and [skill authoring guide](agent-system/adding-skills.md).
 
 This workflow supports a GitHub-connected general AI agent (for example, ChatGPT
 connected to this repository) without granting it access to repository secrets
