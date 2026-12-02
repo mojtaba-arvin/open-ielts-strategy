@@ -55,6 +55,39 @@ For an incident: block ingress or revoke affected tokens; preserve minimal metad
 
 The published Knowledge Pack is immutable and should be reproducible from its reviewed Git revision and release artifact. Retain the exact artifact and checksum used by each deployment. Redis rate-limit state is ephemeral and must not contain learner or knowledge content. Retain infrastructure configuration and secret references, not secret values, in backup records. Test restoration of the prior pack/image pair and secret rotation on a schedule set by the operator.
 
+## Record operator acceptance evidence
+
+Use the versioned pending template at
+`docs/deployment/production-evidence.template.json` as a private starting
+point. Copy it outside the repository (for example to
+`.local/production-evidence.json`), replace the environment placeholder, and
+attach evidence references only after the corresponding operator test has
+actually passed. Do not commit credentials, private audit events, learner data,
+or secret-manager values; evidence links should point to access-controlled
+reports.
+
+Install the package and validate the record:
+
+```bash
+python -m pip install -e .
+ielts-production-evidence .local/production-evidence.json
+```
+
+The validator requires all twelve production gates to be represented. A gate
+marked `verified` must include an accountable owner, verifier, timezone-aware
+timestamp, at least one HTTPS evidence reference, and the exact source commit,
+immutable image digest, and Knowledge Pack manifest digest. Exceptions require
+an explicit reason and never count as verified. The command checks structure
+only: it cannot authenticate evidence, verify a cluster, or confer production
+readiness. Keep the record private until an operator has reviewed its contents.
+
+For backup/DR evidence, include the encrypted off-site backup policy, immutable
+retention configuration, independent key-management reference, scheduled-job
+monitoring, latest restore-drill report, and measured RPO/RTO. A backup job
+being configured is not a successful restore drill. Record the tested recovery
+point and elapsed recovery time from the actual drill; do not enter targets as
+measured results.
+
 ## Production acceptance gates
 
 A deployment may be called production-ready only when all of the following have evidence:
