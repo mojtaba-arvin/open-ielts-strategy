@@ -12,6 +12,7 @@ class AgentRuntimeContractTests(unittest.TestCase):
     def test_single_message_is_complete_without_a_marker(self):
         intake = TranscriptIntake()
         intake.receive_chunk("complete transcript")
+        intake.mark_segment_accounted(1)
         self.assertEqual(HookDispatcher().dispatch(intake.completion_event()).decision, "allow")
 
     def test_explicit_multi_part_input_is_not_complete_until_final_chunk(self):
@@ -20,6 +21,8 @@ class AgentRuntimeContractTests(unittest.TestCase):
         report = HookDispatcher().dispatch(intake.completion_event())
         self.assertNotEqual(report.decision, "allow")
         intake.receive_chunk("part two", final=True)
+        intake.mark_segment_accounted(1)
+        intake.mark_segment_accounted(2)
         self.assertEqual(HookDispatcher().dispatch(intake.completion_event()).decision, "allow")
 
     def test_publication_requires_three_independent_approvals(self):
