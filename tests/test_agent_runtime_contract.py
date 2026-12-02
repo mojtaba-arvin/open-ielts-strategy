@@ -3,19 +3,24 @@ import unittest
 from pathlib import Path
 
 from open_ielts_strategy.agent_hooks import HookDispatcher, HookEvent
-from open_ielts_strategy.agent_intake import COMPLETION_MARKER, TranscriptIntake
+from open_ielts_strategy.agent_intake import TranscriptIntake
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 class AgentRuntimeContractTests(unittest.TestCase):
-    def test_incomplete_transcript_cannot_enter_extract_gate(self):
+    def test_single_message_is_complete_without_a_marker(self):
         intake = TranscriptIntake()
-        intake.receive_chunk("segment")
+        intake.receive_chunk("complete transcript")
+        self.assertEqual(HookDispatcher().dispatch(intake.completion_event()).decision, "allow")
+
+    def test_explicit_multi_part_input_is_not_complete_until_final_chunk(self):
+        intake = TranscriptIntake()
+        intake.receive_chunk("part one", final=False)
         report = HookDispatcher().dispatch(intake.completion_event())
         self.assertNotEqual(report.decision, "allow")
-        self.assertFalse(intake.mark_complete("not the agreed marker"))
-        self.assertTrue(intake.mark_complete(COMPLETION_MARKER))
+        intake.receive_chunk("part two", final=True)
+        self.assertEqual(HookDispatcher().dispatch(intake.completion_event()).decision, "allow")
 
     def test_publication_requires_three_independent_approvals(self):
         dispatcher = HookDispatcher()
