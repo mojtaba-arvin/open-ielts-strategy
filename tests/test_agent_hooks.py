@@ -6,10 +6,19 @@ from open_ielts_strategy.agent_hooks import HookBlocked, HookDispatcher, HookEve
 class AgentHookTests(unittest.TestCase):
     def test_incomplete_source_abstains_or_denies(self):
         dispatcher = HookDispatcher()
-        missing = dispatcher.dispatch(HookEvent("before_execute", {"requires_complete_source": True}))
-        incomplete = dispatcher.dispatch(HookEvent("before_execute", {"requires_complete_source": True, "source_complete": False}))
+        safe = {"input_available": True, "permissions_valid": True, "prompt_injection_isolated": True, "requires_complete_source": True}
+        missing = dispatcher.dispatch(HookEvent("before_execute", safe))
+        incomplete = dispatcher.dispatch(HookEvent("before_execute", {**safe, "source_complete": False}))
         self.assertEqual(missing.decision, "abstain")
         self.assertEqual(incomplete.decision, "deny")
+
+    def test_execution_requires_prompt_injection_isolation(self):
+        dispatcher = HookDispatcher()
+        report = dispatcher.dispatch(HookEvent("before_execute", {
+            "input_available": True, "permissions_valid": True,
+            "prompt_injection_isolated": False,
+        }))
+        self.assertEqual(report.decision, "deny")
 
     def test_extract_gate_requires_schema_provenance_coverage_and_atomicity(self):
         dispatcher = HookDispatcher()
