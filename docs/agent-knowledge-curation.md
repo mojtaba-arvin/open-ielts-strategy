@@ -1,5 +1,7 @@
 # Agent-assisted knowledge curation
 
+> Current fast path: provide transcript chunks directly in the active ChatGPT conversation and end with `پایان Transcript`. Follow `skills/ielts-knowledge-curator/SKILL.md`; wait for the completion marker, then return a granular private inventory. The transcript and private extracted payload stay out of GitHub. See the [Agent System architecture](agent-system/README.md), [knowledge taxonomy](agent-system/knowledge-taxonomy.md), and [skill authoring guide](agent-system/adding-skills.md).
+
 This workflow supports a GitHub-connected general AI agent (for example, ChatGPT
 connected to this repository) without granting it access to repository secrets
 or private local databases.
@@ -35,9 +37,11 @@ portable knowledge artifact.
 4. Have it produce strategy drafts with source-supported principles,
    explanations, limitations, and newly authored examples. It must not repeat
    the source transcript in its response or commit raw source material.
-5. Keep private/unreviewed drafts in the local private authoring workspace.
-   Only move eligible records into knowledge/ after actual human content
-   review and separate publication/rights approval.
+5. Keep the complete conversation analysis private. If local persistence is
+   desired, use the private local authoring workspace; do not commit the
+   transcript or private derived payload. Only move eligible, independently
+   authored or rights-cleared records into `knowledge/` after separate human
+   content review and publication/rights approval.
 
 A GitHub-connected chat agent can use repository instructions and published
 files, but repository connection does not expose Actions Secrets. To run the
