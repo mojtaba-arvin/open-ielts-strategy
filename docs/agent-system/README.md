@@ -32,6 +32,7 @@ needed again and is unavailable, ask the user to resend it.
 - [Knowledge taxonomy and item contract](knowledge-taxonomy.md)
 - [Adding and changing skills](adding-skills.md)
 - [Evaluation strategy](eval-strategy.md)
+- [Executable runtime and enforcement](runtime.md)
 
 ## Core patterns
 
