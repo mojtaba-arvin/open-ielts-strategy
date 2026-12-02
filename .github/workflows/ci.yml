@@ -96,6 +96,7 @@ jobs:
           python scripts/compose_skills.py --select ielts-speaking-transcript-feedback
           python scripts/compose_skills.py --select ielts-reading-strategy
           python scripts/compose_skills.py --select ielts-listening-strategy
+          python scripts/compose_skills.py --select ielts-skill-authoring
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
       - name: Record main branch protection and rulesets (read-only)
