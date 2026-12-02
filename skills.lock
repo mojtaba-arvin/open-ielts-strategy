@@ -56,16 +56,32 @@
     },
     {
       "name": "ielts-knowledge-curator",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "skills/ielts-knowledge-curator/SKILL.md",
       "evals": "skills/ielts-knowledge-curator/evals/cases.json",
       "content_origin": "original",
       "source_ids": [],
       "dependencies": [],
       "environment_contracts": [
-        "user-supplied-text-only",
+        "conversation-input-only",
         "no-source-fetch",
+        "no-transcript-commit",
         "human-review-required"
+      ]
+    },
+    {
+      "name": "ielts-skill-authoring",
+      "version": "0.1.0",
+      "path": "skills/ielts-skill-authoring/SKILL.md",
+      "evals": "skills/ielts-skill-authoring/evals/cases.json",
+      "content_origin": "original",
+      "source_ids": [],
+      "dependencies": [],
+      "environment_contracts": [
+        "offline-first",
+        "evals-before-implementation",
+        "semver",
+        "lockfile-required"
       ]
     }
   ]
