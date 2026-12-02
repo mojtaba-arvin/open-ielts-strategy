@@ -207,3 +207,8 @@ The existing MIT license applies to project software code only. Original skill a
 ## Branch naming
 
 Human-authored task branches require a real repository Issue and must follow the exact issue-linked format. See [Branch naming policy](docs/governance/branch-naming.md) and validate a name with `python scripts/validate_branch_name.py <branch-name>`. The required `validate` CI job checks PR heads after branch creation; it does not prevent ref creation.
+
+
+## Agent System and exhaustive transcript knowledge
+
+The shared [Agent System architecture](docs/agent-system/README.md) defines specialist skill composition, lifecycle hooks, the controlled knowledge taxonomy, evaluation layers, and the eval-first process for adding new skills. The [IELTS Knowledge Curator](skills/ielts-knowledge-curator/SKILL.md) is designed for exhaustive, atomic extraction from user-supplied transcripts; the [Skill Authoring meta-skill](skills/ielts-skill-authoring/SKILL.md) governs new skill packages. The current conversation-first path keeps transcripts and private derived knowledge out of GitHub. See [agent-assisted curation](docs/agent-knowledge-curation.md).
