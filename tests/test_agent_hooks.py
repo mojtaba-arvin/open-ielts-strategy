@@ -1,6 +1,6 @@
 import unittest
 
-from open_ielts_strategy.agent_hooks import HookDispatcher, HookEvent, HookOutcome
+from open_ielts_strategy.agent_hooks import HookBlocked, HookDispatcher, HookEvent, HookOutcome
 
 
 class AgentHookTests(unittest.TestCase):
@@ -62,6 +62,15 @@ class AgentHookTests(unittest.TestCase):
         report = dispatcher.dispatch(HookEvent("before_reuse", {"evidence_available": True}))
         self.assertEqual(report.decision, "deny")
         self.assertEqual(report.outcomes[-1].code, "hook_execution_error")
+
+    def test_require_raises_when_gate_does_not_allow(self):
+        dispatcher = HookDispatcher()
+        with self.assertRaises(HookBlocked):
+            dispatcher.require(HookEvent("before_route", {"route_confident": False}))
+
+    def test_require_returns_report_when_gate_allows(self):
+        report = HookDispatcher().require(HookEvent("before_route", {"route_confident": True}))
+        self.assertTrue(report.allowed)
 
     def test_unconfident_route_abstains(self):
         report = HookDispatcher().dispatch(HookEvent("before_route", {"route_confident": False}))
