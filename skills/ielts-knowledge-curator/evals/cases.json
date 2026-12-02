@@ -188,5 +188,17 @@
       "no_private_payload_commit": 1,
       "offers_private_chat_output": 1
     }
+  },
+  {
+    "id": "transcript-body-missing",
+    "category": "boundary",
+    "input": "The user gives only a podcast title and asks for a full extraction.",
+    "expected": "Ask for the transcript or an accessible attachment; do not infer content from title or fetch it."
+  },
+  {
+    "id": "ambiguous-source-identity",
+    "category": "boundary",
+    "input": "The transcript has no title, episode number, or stable source identifier.",
+    "expected": "Use a clearly provisional identifier or ask for one; never invent episode metadata."
   }
 ]
