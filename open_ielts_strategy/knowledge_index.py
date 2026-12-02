@@ -34,13 +34,16 @@ def validate_private_items(items: Iterable[dict[str, Any]], schema_path: str | P
             if item_id in ids:
                 errors.append(f"item[{index}]: duplicate id {item_id}")
             ids.add(item_id)
-        for error in sorted(validator.iter_errors(record), key=lambda err: list(err.path)):
+        for error in sorted(validator.iter_errors(record), key=lambda err: tuple(str(part) for part in err.path)):
             location = ".".join(str(part) for part in error.path) or "$"
             errors.append(f"item[{index}] {location}: {error.message}")
     for index, record in enumerate(records):
         if not isinstance(record, dict):
             continue
-        for relationship in record.get("relationships", []):
+        relationships = record.get("relationships", [])
+        if not isinstance(relationships, list):
+            continue
+        for relationship in relationships:
             target = relationship.get("target_id") if isinstance(relationship, dict) else None
             if target not in ids:
                 errors.append(f"item[{index}]: relationship target is missing")
