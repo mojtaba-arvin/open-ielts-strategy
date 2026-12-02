@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://open-ielts-strategy.local/schemas/learning-asset.schema.json",
+  "title": "Original IELTS Learning Asset",
+  "description": "Original lesson, practice, study-plan, or feedback artifact linked to knowledge IDs. Not a transcript container or publication approval.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "type",
+    "title",
+    "objective",
+    "skill",
+    "content",
+    "knowledge_ids",
+    "evidence_mode",
+    "review_status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._-]*$"
+    },
+    "type": {
+      "enum": [
+        "lesson",
+        "practice",
+        "study_plan",
+        "feedback"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 240
+    },
+    "objective": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1000
+    },
+    "skill": {
+      "enum": [
+        "speaking",
+        "writing",
+        "reading",
+        "listening",
+        "grammar",
+        "vocabulary",
+        "pronunciation",
+        "fluency",
+        "coherence",
+        "test_strategy",
+        "general"
+      ]
+    },
+    "content": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 12000
+    },
+    "knowledge_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_mode": {
+      "enum": [
+        "knowledge_grounded",
+        "general_model_suggestion",
+        "mixed_labeled"
+      ]
+    },
+    "review_status": {
+      "enum": [
+        "draft",
+        "needs_review",
+        "human_reviewed",
+        "rejected"
+      ]
+    },
+    "success_criteria": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "feedback_rubric": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "originality_checked": {
+      "type": "boolean"
+    }
+  }
+}
