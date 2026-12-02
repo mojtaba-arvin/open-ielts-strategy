@@ -7,7 +7,10 @@ from pathlib import Path
 
 from open_ielts_strategy.agent_orchestrator import plan_request
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = next(
+    (candidate for candidate in (Path.cwd(), Path(__file__).resolve().parents[1]) if (candidate / "skills.lock").is_file()),
+    Path.cwd(),
+)
 
 
 def main():
