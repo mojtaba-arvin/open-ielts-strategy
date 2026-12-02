@@ -149,6 +149,14 @@ def _policy_outcome(event: HookEvent) -> HookOutcome:
     return HookOutcome("builtin-policy", "allow", "no_additional_gate")
 
 
+class HookBlocked(RuntimeError):
+    """Raised when a caller attempts to continue through a denied/abstaining gate."""
+
+    def __init__(self, report: HookReport) -> None:
+        self.report = report
+        super().__init__(f"lifecycle gate blocked: {report.event}:{report.decision}")
+
+
 class HookDispatcher:
     """Ordered hook dispatcher; deny dominates abstain, which dominates allow."""
 
@@ -184,3 +192,10 @@ class HookDispatcher:
         decisions = {outcome.decision for outcome in outcomes}
         decision = "deny" if "deny" in decisions else "abstain" if "abstain" in decisions else "allow"
         return HookReport(event.name, decision, tuple(outcomes))
+
+    def require(self, event: HookEvent) -> HookReport:
+        """Dispatch a gate and raise unless every built-in/custom hook allows it."""
+        report = self.dispatch(event)
+        if not report.allowed:
+            raise HookBlocked(report)
+        return report
