@@ -42,11 +42,18 @@ def route_request(
     entries = skill_lock.get("skills") if isinstance(skill_lock, dict) else None
     if not isinstance(entries, list):
         raise ValueError("skill lock must contain a skills list")
-    manifest = {entry.get("name"): entry for entry in entries if isinstance(entry, dict)}
-    if len(manifest) != len(entries) or any(not name for name in manifest):
-        raise ValueError("skill lock contains invalid or duplicate entries")
+    manifest = {}
+    for index, entry in enumerate(entries):
+        if not isinstance(entry, dict):
+            raise ValueError(f"skill lock entry {index} must be an object")
+        name = entry.get("name")
+        if not isinstance(name, str) or not name.strip() or name in manifest:
+            raise ValueError(f"skill lock entry {index} has an invalid or duplicate name")
+        manifest[name] = entry
     if explicit_skills is not None:
-        if not isinstance(explicit_skills, list) or not explicit_skills or any(skill not in manifest for skill in explicit_skills):
+        if (not isinstance(explicit_skills, list) or not explicit_skills
+                or any(not isinstance(skill, str) or skill not in manifest for skill in explicit_skills)
+                or len(explicit_skills) != len(set(explicit_skills))):
             raise ValueError("explicit skills must name registered skills")
         from open_ielts_strategy.composition import resolve_dependencies
         order = resolve_dependencies(explicit_skills, entries)
@@ -67,7 +74,7 @@ def route_request(
         if not isinstance(route, dict):
             raise ValueError("route entry must be an object")
         skill = route.get("skill")
-        if skill not in manifest or skill in seen:
+        if not isinstance(skill, str) or skill not in manifest or skill in seen:
             raise ValueError(f"route references unknown or duplicate skill: {skill}")
         seen.add(skill)
         triggers = route.get("triggers", [])
