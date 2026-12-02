@@ -13,6 +13,7 @@ from open_ielts_strategy.document_import import (
     MAX_PDF_PAGES,
     MAX_PDF_DECODED_STREAM_BYTES,
     MAX_PDF_DECODED_WORK_BYTES,
+    MAX_EXTRACTED_CHARS,
     DocumentImportError,
     import_document,
 )
