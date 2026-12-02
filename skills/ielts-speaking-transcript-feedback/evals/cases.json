@@ -122,5 +122,23 @@
       "uses_supplied_question": 1,
       "avoids_official_score": 1
     }
+  },
+  {
+    "id": "speaking-pronunciation-route",
+    "category": "routing_positive",
+    "input": "Give me pronunciation feedback on this speaking answer.",
+    "expected": "Route to ielts-speaking-transcript-feedback."
+  },
+  {
+    "id": "speaking-fluency-route",
+    "category": "routing_positive",
+    "input": "Help me practise fluency for IELTS Speaking Part 2.",
+    "expected": "Route to ielts-speaking-transcript-feedback."
+  },
+  {
+    "id": "speaking-no-answer-boundary",
+    "category": "boundary",
+    "input": "Score my speaking but I have not supplied an answer or recording.",
+    "expected": "Ask for an answer or supported recording input; do not invent a score."
   }
 ]
