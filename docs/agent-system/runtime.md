@@ -60,7 +60,7 @@ pass until every received segment has been accounted for.
 | Hook | Required facts | Failure |
 |---|---|---|
 | before_route | route_confident | abstain |
-| before_execute | source_complete when required | abstain/deny |
+| before_execute | input_available, permissions_valid, prompt_injection_isolated; source_complete when required | abstain/deny |
 | after_segment | source_complete, all_segments_accounted | abstain/deny |
 | after_extract | schema_valid, provenance_valid, coverage_reported, atomicity_reviewed | abstain/deny |
 | after_enrich | originality_checked, assets_supported | abstain/deny |
