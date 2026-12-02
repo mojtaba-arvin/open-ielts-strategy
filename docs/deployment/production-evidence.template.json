@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0",
+  "deployment": {
+    "environment": "REPLACE_WITH_ENVIRONMENT",
+    "source_commit": null,
+    "image_digest": null,
+    "pack_manifest_sha256": null
+  },
+  "gates": {
+    "oidc_gateway": {
+      "status": "pending",
+      "owner": null,
+      "verified_at": null,
+      "verified_by": null,
+      "evidence": [],
+      "exception_reason": null
+    },
+    "tls_and_certificates": {
+      "status": "pending",
+      "owner": null,
+      "verified_at": null,
+      "verified_by": null,
+      "evidence": [],
+      "exception_reason": null
+    },
+    "external_secret_sync": {
+      "status": "pending",
+      "owner": null,
+      "verified_at": null,
+      "verified_by": null,
+      "evidence": [],
+      "exception_reason": null
+    },
+    "redis_tls_acl": {
+      "status": "pending",
+      "owner": null,
+      "verified_at": null,
+      "verified_by": null,
+      "evidence": [],
+      "exception_reason": null
+    },
+    "network_policy_and_egress": {
+      "status": "pending",
+      "owner": null,
+      "verified_at": null,
+      "verified_by": null,
+      "evidence": [],
+      "exception_reason": null
+    },
+    "immutable_image_and_pack_digests": {
+      "status": "pending",
+      "owner": null,
+      "verified_at": null,
+      "verified_by": null,
+      "evidence": [],
+      "exception_reason": null
+    },
+    "durable_audit_retention": {
+      "status": "pending",
+      "owner": null,
+      "verified_at": null,
+      "verified_by": null,
+      "evidence": [],
+      "exception_reason": null
+    },
+    "backup_and_disaster_recovery": {
+      "status": "pending",
+      "owner": null,
+      "verified_at": null,
+      "verified_by": null,
+      "evidence": [],
+      "exception_reason": null
+    },
+    "rollback_drill": {
+      "status": "pending",
+      "owner": null,
+      "verified_at": null,
+      "verified_by": null,
+      "evidence": [],
+      "exception_reason": null
+    },
+    "load_soak_and_failure_tests": {
+      "status": "pending",
+      "owner": null,
+      "verified_at": null,
+      "verified_by": null,
+      "evidence": [],
+      "exception_reason": null
+    },
+    "independent_penetration_test": {
+      "status": "pending",
+      "owner": null,
+      "verified_at": null,
+      "verified_by": null,
+      "evidence": [],
+      "exception_reason": null
+    },
+    "on_call_and_data_retention": {
+      "status": "pending",
+      "owner": null,
+      "verified_at": null,
+      "verified_by": null,
+      "evidence": [],
+      "exception_reason": null
+    }
+  }
+}
