@@ -62,3 +62,13 @@ or assume access to ignored local files. Keep raw source text and unreviewed
 drafts private; never commit them. Only publish records after genuine human
 content review and separate publication/rights approval. For clone-and-use
 instructions, see `docs/agent-knowledge-curation.md`.
+
+
+## Shared Agent System architecture
+
+Use `docs/agent-system/README.md` as the architecture index and
+`skills/ielts-skill-authoring/SKILL.md` as the mandatory meta-skill whenever
+adding or materially changing an Agent Skill. Follow the shared lifecycle,
+hook contracts, knowledge taxonomy, eval strategy, and eval-first authoring
+workflow. Hooks documented as normative must not be described as executable
+runtime enforcement unless actual code and tests implement them.
