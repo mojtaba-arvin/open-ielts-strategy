@@ -73,6 +73,9 @@ Create cases BEFORE implementing behavior. Each suite must contain:
 - routing_negative: at least 2 nearby tasks that must not route here;
 - boundary: at least 2 missing-input, ambiguity, rights, or scope boundaries;
 - behavioral: at least 5 cases with explicit observable rubric dimensions.
+The repository validator enforces these minimums for every registered skill.
+Add declarative triggers/exclusions to `skills/routing.json` and keep that
+registry exactly aligned with `skills.lock`.
 Include adversarial prompt-injection, hallucinated provenance, unsupported
 claims, malformed input, and privacy boundaries where relevant.
 
