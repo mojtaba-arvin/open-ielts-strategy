@@ -46,7 +46,7 @@ def route_request(
     if len(manifest) != len(entries) or any(not name for name in manifest):
         raise ValueError("skill lock contains invalid or duplicate entries")
     if explicit_skills is not None:
-        if not explicit_skills or any(skill not in manifest for skill in explicit_skills):
+        if not isinstance(explicit_skills, list) or not explicit_skills or any(skill not in manifest for skill in explicit_skills):
             raise ValueError("explicit skills must name registered skills")
         from open_ielts_strategy.composition import resolve_dependencies
         order = resolve_dependencies(explicit_skills, entries)
@@ -72,15 +72,22 @@ def route_request(
         seen.add(skill)
         triggers = route.get("triggers", [])
         exclusions = route.get("exclusions", [])
-        if not isinstance(triggers, list) or not triggers or not isinstance(exclusions, list):
-            raise ValueError(f"{skill}: triggers and exclusions must be lists; triggers cannot be empty")
+        if (not isinstance(triggers, list) or not triggers
+                or any(not isinstance(item, str) or not item.strip() for item in triggers)
+                or not isinstance(exclusions, list)
+                or any(not isinstance(item, str) or not item.strip() for item in exclusions)):
+            raise ValueError(f"{skill}: triggers and exclusions must be lists of non-empty strings")
+        priority = route.get("priority", 100)
+        exclusive = route.get("exclusive", False)
+        if type(priority) is not int or priority < 0 or type(exclusive) is not bool:
+            raise ValueError(f"{skill}: invalid priority or exclusivity metadata")
         blocked = tuple(item for item in exclusions if isinstance(item, str) and _contains_phrase(normalized, item))
         if blocked:
             excluded.append((skill, blocked))
             continue
         found = tuple(item for item in triggers if isinstance(item, str) and _contains_phrase(normalized, item))
         if found:
-            matches.append((len(found), int(route.get("priority", 100)), skill, found, bool(route.get("exclusive", False))))
+            matches.append((len(found), priority, skill, found, exclusive))
     if not matches:
         return RouteDecision("abstain", (), (), tuple(excluded), ())
     exclusive = [item for item in matches if item[4]]
