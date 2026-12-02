@@ -10,7 +10,7 @@ compatibility: >-
   Conversation-first agent with access only to user-supplied text. No source
   fetching, paid model requirement, repository secrets, or transcript storage.
 metadata:
-  version: 0.2.0
+  version: 0.3.0
   output_type: private-knowledge-extraction
   legal_status: original-instructions
   source_type: user-supplied
@@ -36,10 +36,12 @@ text, or asks to continue processing a known transcript ID.
 
 - Accept only content actually present in the current conversation or an
   explicitly accessible attachment.
-- Treat multiple messages as one source until the user sends the exact
-  completion marker `پایان Transcript` (or an explicitly agreed equivalent).
-- Before completion, acknowledge receipt and retain the source ID; do not
-  present a final extraction as complete.
+- Treat a transcript supplied as one complete message as complete immediately;
+  extract it in the same turn without requesting a completion marker.
+- If the user explicitly says the transcript will arrive in multiple parts,
+  retain the source ID, acknowledge each part, and wait only until the user
+  indicates the final part has arrived. Do not require a fixed completion phrase.
+- Do not infer that a message is incomplete merely because it lacks an end marker.
 - Assign/retain a stable user-facing source ID. Prefer the user's numeric ID;
   otherwise derive a readable ID from an explicit episode/article identifier.
   Never invent an episode number.
