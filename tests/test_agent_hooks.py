@@ -41,6 +41,10 @@ class AgentHookTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "sensitive field"):
             HookEvent("before_execute", {"transcript_text": "private"})
 
+    def test_unknown_event_metadata_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, "unsupported metadata fact"):
+            HookEvent("before_execute", {"notes": "private text"})
+
     def test_hooks_run_in_priority_order_and_deny_dominates(self):
         dispatcher = HookDispatcher()
         observed = []
