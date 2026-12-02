@@ -118,8 +118,15 @@ def _policy_outcome(event: HookEvent) -> HookOutcome:
             return HookOutcome("builtin-policy", "abstain", "route_not_confident")
         return HookOutcome("builtin-policy", "allow", "route_confident")
     if event.name == "before_execute":
+        preconditions = require_all(
+            ("input_available", "permissions_valid", "prompt_injection_isolated"),
+            "execution_preconditions_failed",
+        )
+        if preconditions.decision != "allow":
+            return preconditions
         if facts.get("requires_complete_source") is True:
             return require_all(("source_complete",), "source_incomplete")
+        return HookOutcome("builtin-policy", "allow", "execution_preconditions_satisfied")
     elif event.name == "after_segment":
         return require_all(("source_complete", "all_segments_accounted"), "segmentation_incomplete")
     elif event.name == "after_extract":
