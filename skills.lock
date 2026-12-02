@@ -56,7 +56,7 @@
     },
     {
       "name": "ielts-knowledge-curator",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "path": "skills/ielts-knowledge-curator/SKILL.md",
       "evals": "skills/ielts-knowledge-curator/evals/cases.json",
       "content_origin": "original",
