@@ -1,6 +1,9 @@
 import unittest
+from pathlib import Path
 
-from open_ielts_strategy.knowledge_index import KnowledgeIndex
+from open_ielts_strategy.knowledge_index import KnowledgeIndex, validate_private_items
+
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def record(item_id, skill, title, keywords, evidence="source_says"):
@@ -31,6 +34,21 @@ class KnowledgeIndexTests(unittest.TestCase):
     def test_duplicate_ids_are_rejected(self):
         with self.assertRaisesRegex(ValueError, "duplicate"):
             KnowledgeIndex([record("a", "speaking", "One", []), record("a", "writing", "Two", [])])
+
+    def test_private_record_schema_validation_and_relationship_integrity(self):
+        item = {
+            "id": "sample.item", "title": "Sample", "principle": "One useful principle.",
+            "explanation": "A self-contained explanation.", "knowledge_type": "principle",
+            "skills": ["speaking"], "topics": ["fluency"], "evidence_status": "source_says",
+            "applicability": {"when_to_use": [], "steps": [], "when_not_to_use": []},
+            "limitations": [], "original_assets": {},
+            "source_ref": {"source_id": "private-test-source"},
+            "confidence": "medium", "review_status": "needs_review",
+        }
+        schema = ROOT / "schemas" / "private-knowledge-item.schema.json"
+        self.assertEqual(validate_private_items([item], schema), [])
+        item["relationships"] = [{"type": "supports", "target_id": "missing.item"}]
+        self.assertTrue(any("relationship target is missing" in error for error in validate_private_items([item], schema)))
 
     def test_empty_query_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "non-empty"):
