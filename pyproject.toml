@@ -44,6 +44,7 @@ ielts-knowledge-diff = "open_ielts_strategy.knowledge_diff_cli:main"
 ielts-knowledge-release = "open_ielts_strategy.knowledge_release:main"
 ielts-knowledge-benchmark = "open_ielts_strategy.retrieval_benchmark:main"
 ielts-agent-plan = "open_ielts_strategy.agent_plan_cli:main"
+ielts-production-evidence = "open_ielts_strategy.production_evidence:main"
 
 [tool.setuptools]
 packages = ["open_ielts_strategy"]
