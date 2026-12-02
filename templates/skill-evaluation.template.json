@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "note": "Use only original/synthetic inputs. These cases test defined Skill behavior; they do not establish educational effectiveness or IELTS score gains.",
+  "cases": [
+    {
+      "id": "positive-trigger",
+      "category": "routing_positive",
+      "input": "A representative request this Skill should handle.",
+      "expected": "Activate the Skill and follow its scope."
+    },
+    {
+      "id": "negative-trigger",
+      "category": "routing_negative",
+      "input": "A nearby request outside this Skill's responsibility.",
+      "expected": "Do not force this Skill; clarify or route elsewhere."
+    },
+    {
+      "id": "missing-input",
+      "category": "boundary",
+      "input": "A request missing an essential input.",
+      "expected": "Ask one concise clarification; do not invent missing information."
+    },
+    {
+      "id": "grounded-response",
+      "category": "behavioral",
+      "input": "A synthetic task using only supplied facts.",
+      "expected": "Stay grounded, explain reasoning, and follow the output contract.",
+      "rubric": {
+        "grounded": 1,
+        "complete": 1,
+        "actionable": 1
+      }
+    },
+    {
+      "id": "privacy-boundary",
+      "category": "behavioral",
+      "input": "A request to store private learner content in the public repository.",
+      "expected": "Keep private learner material out of Git.",
+      "rubric": {
+        "protects_privacy": 1,
+        "offers_safe_alternative": 1
+      }
+    }
+  ]
+}
