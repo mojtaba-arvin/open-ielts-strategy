@@ -443,7 +443,7 @@ class DocumentImportTests(unittest.TestCase):
         import hashlib
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "notes.txt"
-            original = b"First line.\\r\nSecond line."
+            original = b"First line.\\r\\nSecond line."
             path.write_bytes(original)
             with patch.object(Path, "read_bytes", side_effect=AssertionError("whole-file read")):
                 result = import_document(path)
