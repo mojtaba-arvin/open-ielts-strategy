@@ -80,7 +80,7 @@ def validate_production_evidence(record: Any) -> dict:
         if not isinstance(gate, dict) or set(gate) != GATE_FIELDS:
             raise EvidenceValidationError(f"{gate_id} must contain exactly {sorted(GATE_FIELDS)}")
         status = gate["status"]
-        if status not in {"pending", "verified", "failed", "exception"}:
+        if not isinstance(status, str) or status not in {"pending", "verified", "failed", "exception"}:
             raise EvidenceValidationError(f"{gate_id}.status is invalid")
         owner = gate["owner"]
         if owner is not None and (not isinstance(owner, str) or not owner.strip()):
