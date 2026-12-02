@@ -1,6 +1,4 @@
-import copy
 import unittest
-from pathlib import Path
 
 from open_ielts_strategy.production_evidence import (
     GATE_IDS, EvidenceValidationError, validate_production_evidence,
@@ -88,6 +86,12 @@ class ProductionEvidenceTests(unittest.TestCase):
         record = pending_record()
         record["gates"]["made_up"] = record["gates"].pop("oidc_gateway")
         with self.assertRaisesRegex(EvidenceValidationError, "inventory mismatch"):
+            validate_production_evidence(record)
+
+    def test_invalid_status_is_rejected(self):
+        record = pending_record()
+        record["gates"]["oidc_gateway"]["status"] = "passed"
+        with self.assertRaisesRegex(EvidenceValidationError, "status is invalid"):
             validate_production_evidence(record)
 
     def test_unknown_fields_are_rejected(self):
