@@ -1,4 +1,6 @@
+import json
 import unittest
+from pathlib import Path
 
 from open_ielts_strategy.production_evidence import (
     GATE_IDS, EvidenceValidationError, validate_production_evidence,
@@ -25,6 +27,15 @@ def pending_record():
 
 
 class ProductionEvidenceTests(unittest.TestCase):
+    def test_checked_in_operator_template_is_complete_and_pending(self):
+        template_path = Path(__file__).resolve().parents[1] / "docs" / "deployment" / "production-evidence.template.json"
+        record = json.loads(template_path.read_text(encoding="utf-8"))
+        result = validate_production_evidence(record)
+        self.assertEqual(result["gate_count"], len(GATE_IDS))
+        self.assertEqual(result["verified_count"], 0)
+        self.assertFalse(result["production_ready"])
+        self.assertTrue(all(gate["status"] == "pending" for gate in record["gates"].values()))
+
     def test_pending_template_is_valid_but_not_production_ready(self):
         result = validate_production_evidence(pending_record())
         self.assertTrue(result["valid"])
