@@ -10,6 +10,8 @@ the LLM or observe private ChatGPT conversation state.
   `پایان Transcript` marker. It discards chunk text and retains only counters.
 - `agent_hooks.py`: validates lifecycle events, rejects sensitive payload
   fields, runs ordered custom hooks, and applies built-in fail-closed gates.
+- `agent_lifecycle.py`: wires transcript intake, private schema validation,
+  extraction/enrichment/reuse/publication gates, and skill-change gates.
 - `agent_routing.py`: matches declared trigger/exclusion phrases and returns
   explainable skill IDs.
 - `agent_orchestrator.py`: combines route selection, the `before_route` gate,
@@ -49,11 +51,13 @@ decision = dispatcher.dispatch(HookEvent(
 assert decision.decision == "deny"
 ```
 
-For transcript intake, call `receive_chunk(text)` as each segment arrives,
-mark each processed segment with `mark_segment_accounted(number)`, and call
+Use `AgentLifecycle` as the application-facing facade. For transcript intake,
+call `receive_chunk(text)` as each segment arrives, mark each processed segment
+with `mark_segment_accounted(number)`, and call
 `mark_complete("پایان Transcript")` only after the user sends the marker.
-The intake object never stores the supplied text. Its completion event cannot
-pass until every received segment has been accounted for.
+Then call `AgentLifecycle.after_segment(intake)`; it raises unless the marker
+was seen and every received segment has been accounted for. The intake object
+never stores the supplied text.
 
 ## Built-in gates
 
