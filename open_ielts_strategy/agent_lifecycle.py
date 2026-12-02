@@ -4,9 +4,15 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any, Iterable
 
-from open_ielts_strategy.agent_hooks import HookDispatcher, HookEvent, HookReport
+from open_ielts_strategy.agent_hooks import HookBlocked, HookDispatcher, HookEvent, HookReport
 from open_ielts_strategy.agent_intake import TranscriptIntake
 from open_ielts_strategy.knowledge_index import validate_private_items
+
+
+class ExtractionBlocked(HookBlocked):
+    def __init__(self, errors: list[str], report: HookReport) -> None:
+        self.errors = tuple(errors)
+        super().__init__(report)
 
 
 class AgentLifecycle:
@@ -32,15 +38,21 @@ class AgentLifecycle:
     def after_extract(self, items: Iterable[dict[str, Any]], schema_path: str | Path,
                       *, provenance_valid: bool, coverage_reported: bool,
                       atomicity_reviewed: bool) -> tuple[list[str], HookReport]:
-        errors = validate_private_items(items, schema_path)
+        records = list(items)
+        errors = validate_private_items(records, schema_path)
         facts = {
             "schema_valid": not errors,
             "provenance_valid": provenance_valid,
             "coverage_reported": coverage_reported,
             "atomicity_reviewed": atomicity_reviewed,
-            "item_count": 0 if errors else 1,
+            "item_count": len(records),
         }
-        report = self.dispatcher.require(HookEvent("after_extract", facts))
+        report = self.dispatcher.dispatch(HookEvent("after_extract", facts))
+        if not report.allowed:
+            if errors:
+                raise ExtractionBlocked(errors, report)
+            from open_ielts_strategy.agent_hooks import HookBlocked
+            raise HookBlocked(report)
         return errors, report
 
     def after_enrich(self, *, originality_checked: bool, assets_supported: bool,
