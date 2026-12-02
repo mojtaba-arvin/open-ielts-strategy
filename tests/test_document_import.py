@@ -543,3 +543,78 @@ class DocumentImportTests(unittest.TestCase):
             MAX_PDF_DECODED_WORK_BYTES,
         )
         self.assertEqual(pypdf.get_configuration(), original)
+
+    def test_synthetic_pdf_and_deterministic_mutation_corpus(self):
+        # Exercise the real optional parser with a tiny original PDF fixture.
+        # Mutations are deterministic and bounded; no external corpus is used.
+        try:
+            import pypdf  # noqa: F401
+        except ImportError:
+            self.skipTest("optional pypdf dependency is not installed")
+
+        import random
+
+        content = b"BT /F1 12 Tf 10 30 Td (Synthetic PDF fixture) Tj ET"
+        objects = [
+            b"<< /Type /Catalog /Pages 2 0 R >>",
+            b"<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+            b"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 72 72] "
+            b"/Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>",
+            b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>",
+            b"<< /Length " + str(len(content)).encode("ascii") + b" >>\\nstream\\n"
+            + content + b"\\nendstream",
+        ]
+        pdf = bytearray(b"%PDF-1.4\\n")
+        offsets = [0]
+        for index, obj in enumerate(objects, start=1):
+            offsets.append(len(pdf))
+            pdf.extend(f"{index} 0 obj\\n".encode("ascii"))
+            pdf.extend(obj)
+            pdf.extend(b"\\nendobj\\n")
+        xref_offset = len(pdf)
+        pdf.extend(b"xref\\n0 6\\n0000000000 65535 f \\n")
+        for offset in offsets[1:]:
+            pdf.extend(f"{offset:010d} 00000 n \\n".encode("ascii"))
+        pdf.extend(
+            b"trailer\\n<< /Size 6 /Root 1 0 R >>\\nstartxref\\n"
+            + str(xref_offset).encode("ascii") + b"\\n%%EOF\\n"
+        )
+        original_pdf = bytes(pdf)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            valid_path = Path(tmp) / "synthetic-valid.pdf"
+            valid_path.write_bytes(original_pdf)
+            valid_result = import_document(valid_path)
+            self.assertIn("Synthetic PDF fixture", valid_result["text"])
+
+            mutations = [
+                original_pdf[:1],
+                original_pdf[:4],
+                original_pdf[: len(original_pdf) // 2],
+                original_pdf[:-1],
+                original_pdf[:xref_offset],
+                original_pdf.replace(b"startxref", b"startxreF", 1),
+                original_pdf.replace(b"trailer", b"traileR", 1),
+                original_pdf.replace(b"/Root", b"/RooX", 1),
+                original_pdf.replace(b"/Type /Page", b"/Type /Paxe", 1),
+                original_pdf.replace(b"endobj", b"endobX", 1),
+            ]
+            rng = random.Random(236)
+            for _ in range(24):
+                mutated = bytearray(original_pdf)
+                position = rng.randrange(len(mutated))
+                mutated[position] ^= rng.randrange(1, 256)
+                mutations.append(bytes(mutated))
+
+            for index, payload in enumerate(mutations):
+                with self.subTest(mutation=index):
+                    path = Path(tmp) / f"mutated-{index}.pdf"
+                    path.write_bytes(payload)
+                    try:
+                        result = import_document(path)
+                    except DocumentImportError:
+                        continue
+                    self.assertIsInstance(result["text"], str)
+                    self.assertLessEqual(result["characters"], MAX_EXTRACTED_CHARS)
+                    self.assertEqual(len(result["file_sha256"]), 64)
+
