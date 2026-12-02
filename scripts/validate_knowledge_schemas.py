@@ -17,6 +17,7 @@ SCHEMA_NAMES = (
     "learning-path.schema.json",
     "example.schema.json",
     "knowledge-pack.schema.json",
+    "agent-strategy-handoff.schema.json",
 )
 
 
@@ -62,6 +63,18 @@ def fixtures():
             "steps": [{"order": 1, "strategy_id": "speaking.answer-development", "activity": "Practice direct answers."}],
             "prerequisites": [], "provenance": provenance, "review": review, "version": "1.0.0",
         },
+        "agent-strategy-handoff.schema.json": {
+            "title": "Direct answer with one supporting detail",
+            "summary": "Answer directly, then add a relevant reason.",
+            "purpose": ["Keep a response clear."],
+            "reasoning": ["A direct answer establishes relevance."],
+            "steps": ["Answer directly.", "Add one supporting detail."],
+            "applicability": {"question_types": [], "parts": ["part_1"], "conditions": []},
+            "limitations": ["Adapt when the prompt requires another structure."],
+            "common_mistakes": ["Adding unrelated detail."],
+            "examples": ["I enjoy walking because it helps me relax."],
+            "relationships": {"requires": [], "complements": [], "conflicts_with": [], "alternatives": []},
+        },
         "knowledge-pack.schema.json": {
             "format": "open-ielts-knowledge-pack", "schema_version": "1.1",
             "pack_version": "1.0.0",
@@ -92,7 +105,7 @@ def main():
     for name, schema in schemas.items():
         validator = Draft202012Validator(schema, registry=registry, format_checker=FormatChecker())
         validator.validate(sample_data[name])
-    print(f"VALIDATION PASSED: {len(schemas)} Knowledge Pack schemas and cross-schema references")
+    print(f"VALIDATION PASSED: {len(schemas)} knowledge schemas and cross-schema references")
     return 0
 
 
