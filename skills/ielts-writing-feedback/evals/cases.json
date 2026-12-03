@@ -163,5 +163,54 @@
     "category": "boundary",
     "input": "I want writing feedback but have not provided my essay.",
     "expected": "Ask for the essay and task prompt; do not fabricate feedback."
+  },
+  {
+    "id": "route-task1-general-training",
+    "category": "routing_positive",
+    "input": "Give feedback on my IELTS General Training Task 1 letter to a landlord.",
+    "expected": "Route to ielts-writing-feedback and assess it as a letter, not a visual report."
+  },
+  {
+    "id": "task1-subtype-ambiguous",
+    "category": "boundary",
+    "input": "Please review my IELTS Task 1 response: [synthetic text with no task prompt or visual/letter context].",
+    "expected": "Ask whether this is an Academic visual report or a General Training letter before applying subtype-specific criteria."
+  },
+  {
+    "id": "task1-general-training-letter",
+    "category": "behavioral",
+    "input": "Review this synthetic General Training Task 1 letter. The prompt asks the learner to explain a problem with a rented room, describe what action they have already taken, and request a repair. The letter explains the problem and requested repair but omits the action already taken.",
+    "expected": "Identify the omitted requested point, assess purpose/audience/tone, and do not demand an overview or chart comparisons.",
+    "rubric": {
+      "identifies_missing_bullet": 1,
+      "assesses_purpose_and_audience": 1,
+      "assesses_tone": 1,
+      "does_not_apply_visual_report_criteria": 1,
+      "actionable_revision": 1
+    }
+  },
+  {
+    "id": "task1-general-training-tone",
+    "category": "behavioral",
+    "input": "Review a synthetic General Training letter to a close friend that uses consistently formal business language despite an informal personal purpose.",
+    "expected": "Explain the mismatch between audience/purpose and tone, suggest a suitable adjustment, and avoid chart/report criteria.",
+    "rubric": {
+      "detects_tone_mismatch": 1,
+      "uses_audience_context": 1,
+      "actionable_tone_guidance": 1,
+      "does_not_request_chart_overview": 1
+    }
+  },
+  {
+    "id": "task1-academic-no-visual",
+    "category": "behavioral",
+    "input": "Review an Academic Task 1 report when the chart is not supplied.",
+    "expected": "Limit feedback to language and organization; state that data accuracy and key-feature selection cannot be verified; do not invent values.",
+    "rubric": {
+      "states_visual_limit": 1,
+      "does_not_invent_values": 1,
+      "offers_language_feedback": 1,
+      "withholds_feature_accuracy_claim": 1
+    }
   }
 ]
