@@ -16,11 +16,13 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
-      "source_ids": [],
+      "source_ids": [
+        "TR-1523"
+      ],
       "dependencies": [],
       "environment_contracts": [
         "text-only",
@@ -57,7 +59,7 @@
     },
     {
       "name": "ielts-knowledge-curator",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "path": "skills/ielts-knowledge-curator/SKILL.md",
       "evals": "skills/ielts-knowledge-curator/evals/cases.json",
       "content_origin": "original",
@@ -72,7 +74,7 @@
     },
     {
       "name": "ielts-skill-authoring",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "skills/ielts-skill-authoring/SKILL.md",
       "evals": "skills/ielts-skill-authoring/evals/cases.json",
       "content_origin": "original",
