@@ -20,6 +20,7 @@ The repository is the durable source of truth for Skill files, behavioral cases,
 ## Near-term priorities
 
 ### P0 — Make the first Skill genuinely useful
+- Use [the Writing Skill validation protocol](writing-skill-validation.md) to separate structural checks, synthetic behavior comparisons, and private learner feedback.
 - Validate the existing Writing Feedback Skill against varied learner-authored drafts and realistic practice conversations.
 - Improve feedback specificity, prioritization, explanations, and actionable next steps.
 - Ensure it asks clarifying questions when task context is missing and does not invent official prompts or scoring criteria.
