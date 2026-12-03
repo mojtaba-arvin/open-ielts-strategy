@@ -152,5 +152,17 @@
     "category": "boundary",
     "input": "Score my speaking but I have not supplied a transcript.",
     "expected": "Do not score or invent an answer; explain that this Skill requires a supplied transcript and cannot assess audio."
+  },
+  {
+    "id": "transcript-based-speaking-feedback",
+    "category": "routing_positive",
+    "input": "Please give transcript-based speaking feedback on my own response: [synthetic learner transcript].",
+    "expected": "Select this skill and provide text-only feedback grounded in the supplied transcript."
+  },
+  {
+    "id": "review-my-speaking-transcript",
+    "category": "routing_positive",
+    "input": "Here is my speaking transcript: [synthetic learner response]. Review it for coherence and vocabulary.",
+    "expected": "Select this skill and provide evidence-based feedback on the supplied transcript without inferring audio properties."
   }
 ]
