@@ -24,7 +24,8 @@
       "dependencies": [],
       "environment_contracts": [
         "text-only",
-        "no-network"
+        "no-network",
+        "no-audio"
       ]
     },
     {
