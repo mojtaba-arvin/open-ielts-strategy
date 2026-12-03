@@ -1,0 +1,110 @@
+[
+  {
+    "case_id": "route-listening-strategy",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "avoid-reading-task",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "avoid-speaking-transcript",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "audio-processing-boundary",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "official-material-boundary",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "prediction-is-not-answer",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "correction-over-initial-suggestion",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaker-attribution",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "untrusted-note-injection",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "answer-form-check",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaker-change-and-correction",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "contrast-marker",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "sequence-reconstruction",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "authorized-transcript-ephemeral",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "audio-adapter-boundary",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "listening-map-route",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "listening-distractor-route",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "listening-no-audio-boundary",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  }
+]
