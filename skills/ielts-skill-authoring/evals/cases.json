@@ -104,5 +104,19 @@
       "synthetic_fixture_required": 1,
       "rights_boundary_preserved": 1
     }
+  },
+  {
+    "id": "incomplete-skill-template",
+    "category": "behavioral",
+    "input": "A proposed Skill template has purpose and examples but omits license and compatibility metadata, triggers/exclusions, output contract, dependencies, abstention behavior, and an evaluation reference.",
+    "expected": "Require the missing mandatory package-contract sections and align the template with the authoring standard before accepting it.",
+    "rubric": {
+      "required_frontmatter_present": 1,
+      "triggers_and_exclusions_defined": 1,
+      "output_contract_defined": 1,
+      "dependencies_defined": 1,
+      "abstention_defined": 1,
+      "evaluation_reference_defined": 1
+    }
   }
 ]
