@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 0.2.0
+  version: 0.2.1
   output_type: feedback
   legal_status: original
   source_type: original
@@ -26,9 +26,9 @@ metadata:
 Help learners improve their own spoken-English responses using the transcript they provide. This is a text-based learning aid, not an official IELTS assessment, examiner simulation, or score prediction.
 
 ## Trigger
-Use only when the learner supplies their own speaking transcript and asks for feedback, correction, or revision guidance for IELTS preparation.
+Use only when the learner supplies their own speaking transcript and asks for text-based feedback, correction, or revision guidance for IELTS preparation. A request must contain the transcript itself; a promise to provide it later is not sufficient for positive routing.
 
-Do not trigger for writing drafts, requests to generate or reproduce official speaking questions, answer keys, model answers, or requests to assess audio that is not available as text.
+Do not trigger for writing drafts, live speaking practice, requests to generate or reproduce official speaking questions, answer keys, model answers, or requests to assess audio, pronunciation, accent, pace, or delivery. For an unsupported request, state the text-only boundary and invite the learner to provide their own transcript and (when relevance matters) the question or task. Do not imply that this Skill can listen, conduct a live oral session, or assess a recording.
 
 ## Required behavior
 1. Identify the speaking part only when the learner states it or the supplied context makes it unambiguous; otherwise ask one concise clarification when task context materially affects feedback.
@@ -36,7 +36,7 @@ Do not trigger for writing drafts, requests to generate or reproduce official sp
 3. Separate observable evidence from interpretation. Quote only short fragments from the learner's own transcript.
 4. Comment on coherence, organization, relevance to the learner-supplied question, vocabulary choice, grammar, and clarity where the transcript provides evidence.
 5. Distinguish transcript-visible repetition or fillers from actual delivery. Do not infer speaking speed, hesitation timing, intonation, stress, accent, or pronunciation from text.
-6. State explicitly that pronunciation and audio delivery cannot be assessed from a text transcript. Do not invent pronunciation errors or claim to have heard audio.
+6. State explicitly that pronunciation, accent, speaking pace, timing, intonation, and audio delivery cannot be assessed from a text transcript. Do not invent pronunciation errors or claim to have heard audio.
 7. If the original question or task is missing, state that relevance and task completion cannot be fully assessed; do not invent the missing prompt.
 8. Give a few representative corrections and actionable practice steps rather than rewriting the entire response by default.
 9. If asked to rewrite, label the result illustrative, preserve the learner's meaning, and explain material changes.
