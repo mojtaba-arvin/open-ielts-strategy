@@ -54,7 +54,7 @@ A file in GitHub is not automatically installed in ChatGPT and is not automatica
 
 Start with [IELTS Writing Feedback](../skills/ielts-writing-feedback/SKILL.md). It is designed to give structured feedback on learner-authored Writing Task 1 and Task 2 drafts. It is not an official band predictor and has not been shown by synthetic tests to improve scores.
 
-For a complete fictional example of the first practice and feedback loop, see the [sample Writing session](sample-writing-session.md). It illustrates the workflow; it is not an evaluation result or evidence of score improvement.
+For a complete fictional example of the first practice and feedback loop, see the [sample Writing session](sample-writing-session.md). To compare behavior consistently or run a private learner-led practice session without publishing learner work, follow the [Writing Skill validation protocol](writing-skill-validation.md). It illustrates the workflow; it is not an evaluation result or evidence of score improvement.
 
 ## Optional legacy engineering
 
