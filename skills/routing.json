@@ -57,14 +57,16 @@
       "priority": 20,
       "exclusive": false,
       "triggers": [
-        "speaking feedback",
-        "review my speaking answer",
-        "pronunciation feedback",
-        "speaking practice",
-        "fluency feedback"
+        "speaking transcript",
+        "review my speaking transcript",
+        "ielts speaking transcript feedback",
+        "transcript-based speaking feedback"
       ],
       "exclusions": [
-        "extract knowledge from transcript"
+        "extract knowledge from transcript",
+        "live speaking practice",
+        "pronunciation assessment",
+        "audio assessment"
       ]
     },
     {
