@@ -21,9 +21,25 @@ class AgentRoutingTests(unittest.TestCase):
         self.assertEqual(route.selected, ("ielts-skill-authoring",))
 
     def test_multi_skill_request_composes_specialists(self):
-        route = route_request("Give me writing feedback and speaking feedback.", ROUTING, LOCK)
+        route = route_request("Give me writing feedback and speaking transcript feedback.", ROUTING, LOCK)
         self.assertEqual(set(route.selected), {"ielts-writing-feedback", "ielts-speaking-transcript-feedback"})
         self.assertEqual(set(route.dependency_order), set(route.selected))
+
+    def test_speaking_transcript_feedback_requires_transcript_context(self):
+        route = route_request(
+            "Please review my own IELTS Speaking transcript: [synthetic response].",
+            ROUTING,
+            LOCK,
+        )
+        self.assertIn("ielts-speaking-transcript-feedback", route.selected)
+
+    def test_pronunciation_request_without_transcript_does_not_route(self):
+        route = route_request("Give me pronunciation feedback on this speaking answer.", ROUTING, LOCK)
+        self.assertNotIn("ielts-speaking-transcript-feedback", route.selected)
+
+    def test_live_speaking_practice_does_not_route_to_transcript_feedback(self):
+        route = route_request("Help me practise fluency for IELTS Speaking Part 2.", ROUTING, LOCK)
+        self.assertNotIn("ielts-speaking-transcript-feedback", route.selected)
 
     def test_reading_true_false_not_given_route(self):
         route = route_request("Help me with True, False, and Not Given questions.", ROUTING, LOCK)
