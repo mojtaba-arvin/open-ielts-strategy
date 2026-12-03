@@ -11,10 +11,10 @@ metadata:
   version: 0.3.0
   output_type: feedback
   legal_status: original
-  source_type: original
+  source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
-  source_id: ""
+  source_id: TR-1523
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
