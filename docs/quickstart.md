@@ -54,6 +54,8 @@ A file in GitHub is not automatically installed in ChatGPT and is not automatica
 
 Start with [IELTS Writing Feedback](../skills/ielts-writing-feedback/SKILL.md). It is designed to give structured feedback on learner-authored Writing Task 1 and Task 2 drafts. It is not an official band predictor and has not been shown by synthetic tests to improve scores.
 
+For a complete fictional example of the first practice and feedback loop, see the [sample Writing session](sample-writing-session.md). It illustrates the workflow; it is not an evaluation result or evidence of score improvement.
+
 ## Optional legacy engineering
 
 The repository still contains a local knowledge library, CLI, extraction, retrieval, Knowledge Pack, MCP, and deployment implementation. These are retained for historical/research continuity, not required for this workflow. See [folder disposition](folder-disposition.md) before using any legacy path. The old CLI-specific guide is explicitly marked as legacy: [product CLI](product-cli.md).
