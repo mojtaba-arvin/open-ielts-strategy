@@ -7,7 +7,7 @@ description: >-
 license: LICENSE-CONTENT
 compatibility: Repository-aware agent with read/write access; offline-first.
 metadata:
-  version: 0.1.0
+  version: 0.2.0
   output_type: skill-package-authoring
   legal_status: original
   environment_contracts: "offline-first; evals-before-implementation; semver; lockfile-required"
@@ -63,8 +63,33 @@ Every skill MUST define:
 9. Failure/abstention behavior.
 10. Evaluation file reference and measurable quality dimensions.
 
-Skill text must be original. Do not include transcript-derived content,
-copyrighted excerpts, official IELTS questions, or private learner material.
+Skill text must be original. Do not include transcript text, verbatim excerpts,
+source-specific phrase lists, copied examples, official IELTS questions, or
+private learner material. A user-authorized stable transcript ID may appear only
+as provenance metadata for original, generalized instructions; it does not
+authorize publication of the transcript or its private extraction payload.
+
+## Transcript-source attribution
+
+Whenever a skill is created or updated using numbered user-supplied transcripts,
+attribute **every atomic instruction, technique, heuristic, caveat, example
+pattern, and evaluation expectation derived from a transcript** to its stable
+source ID. Put the reference directly beside the relevant instruction using
+`[Source: TR-1523]`; do not rely only on a bibliography or a skill-level source
+list. If an instruction is supported by multiple transcripts, list every
+supporting ID. Do not attach an ID to unrelated baseline guidance, and do not
+invent IDs or claim support that the source does not provide.
+
+The source ID is the only transcript-derived provenance permitted in public
+skill files and lock metadata when the user has explicitly authorized its use.
+Never publish the transcript body, quotations, source URL, private notes,
+source-specific phrase inventories, or private extraction payloads. Write
+generalized instructions and fresh synthetic/original evaluation fixtures.
+
+Before changing a skill, map each proposed transcript-derived instruction to
+one or more source IDs and verify that the source is available in the private
+conversation context. If the source text is unavailable, ask the user to resend
+it by ID instead of reconstructing it.
 
 ## Standard evaluation design
 
@@ -112,14 +137,17 @@ checks actually implemented.
 2. Create or update a real GitHub Issue using the repository title convention.
 3. Define responsibility, triggers, exclusions, input/output contracts,
    dependencies, data boundary, side effects, and failure behavior.
-4. Add positive, negative, boundary, and behavioral eval cases first.
+4. Add positive, negative, boundary, and behavioral eval cases first. Include
+   provenance-attribution cases whenever transcript-derived guidance is added;
+   verify each atomic instruction carries its supporting stable source ID.
 5. Create the skill package and original content.
 6. Validate frontmatter, SemVer, package paths, case schema, required categories,
    unique IDs, dependency graph, and composition.
 7. Update `skills.lock` and all relevant docs in the same change.
 8. Run targeted eval validation, full repository validation, composition,
    and unit tests. Report each category separately.
-9. Review complete diff and exact-head CI evidence. Do not simulate independent
+9. Review complete diff, verify instruction-level source attribution and
+   privacy boundaries, and inspect exact-head CI evidence. Do not simulate independent
    approval, bypass branch protection, or claim unrun checks.
 10. Merge only under repository policy; clean up the task branch if allowed.
 
