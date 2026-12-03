@@ -17,7 +17,7 @@ metadata:
   source_id: ""
   last_verified_commit: ""
   permission_record: ""
-  environment_contracts: "text-only; no-network"
+  environment_contracts: "text-only; no-network; no-audio"
 ---
 
 # IELTS Speaking Transcript Feedback
