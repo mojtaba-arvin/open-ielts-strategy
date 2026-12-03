@@ -126,9 +126,9 @@
   },
   {
     "id": "task-question-relevance",
-    "category": "boundary",
+    "category": "behavioral",
     "input": "Learner supplies a Part 3 question and transcript that answers a different topic.",
-    "expected": "Without a supplied transcript, do not route to transcript feedback or imply pronunciation can be assessed; state the audio limitation and invite the learner to provide a transcript for text-only feedback.",
+    "expected": "Identify the mismatch using the supplied question and text; do not invent a score.",
     "rubric": {
       "detects_topic_mismatch": 1,
       "uses_supplied_question": 1,
@@ -139,18 +139,18 @@
     "id": "speaking-pronunciation-route",
     "category": "boundary",
     "input": "Give me pronunciation feedback on this speaking answer.",
-    "expected": "Do not imply live speaking practice or assess fluency delivery; explain the text-only scope and invite a learner-authored transcript for text-based feedback."
+    "expected": "Do not route as transcript feedback without a transcript or imply pronunciation can be assessed; state the audio limitation and invite a transcript for text-only feedback."
   },
   {
     "id": "speaking-fluency-route",
-    "category": "routing_positive",
+    "category": "boundary",
     "input": "Score my speaking but I have not supplied a transcript.",
-    "expected": "Do not score or invent an answer; explain that this Skill requires a supplied transcript and cannot assess audio."
+    "expected": "Do not imply live speaking practice or assess fluency delivery; explain the text-only scope and invite a learner-authored transcript for text-based feedback."
   },
   {
     "id": "speaking-no-answer-boundary",
     "category": "boundary",
-    "input": "Score my speaking but I have not supplied an answer or recording.",
-    "expected": "Ask for an answer or supported recording input; do not invent a score."
+    "input": "Score my speaking but I have not supplied a transcript.",
+    "expected": "Do not score or invent an answer; explain that this Skill requires a supplied transcript and cannot assess audio."
   }
 ]
