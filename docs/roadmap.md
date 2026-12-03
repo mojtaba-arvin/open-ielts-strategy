@@ -33,6 +33,7 @@ The repository is the durable source of truth for Skill files, behavioral cases,
 - Make it easy to compare the previous and proposed Skill behavior.
 
 ### P2 — Extend to the other skills
+- Apply the [Speaking, Reading, and Listening validation protocol](speaking-reading-listening-validation.md) to all non-Writing learner-facing Skills.
 - Refine Speaking transcript feedback without implying audio or pronunciation assessment.
 - Refine Reading strategy using learner-provided content and original examples.
 - Refine Listening strategy within its documented text-only limitations; do not imply audio transcription or audio assessment.

@@ -24,6 +24,7 @@ A GitHub file is **not automatically installed or loaded** into ChatGPT conversa
 - [Skill template](templates/SKILL.template.md)
 - [Evaluation-case template](templates/skill-evaluation.template.json)
 - [Writing Skill validation protocol](docs/writing-skill-validation.md) — synthetic comparison and privacy-safe practice
+- [Speaking, Reading, and Listening validation protocol](docs/speaking-reading-listening-validation.md) — module-specific synthetic checks and private practice
 - [Sample Writing practice session](docs/sample-writing-session.md) — a fully synthetic end-to-end example
 
 The Writing Skill is a starting point, not a personalized course or evidence of improved IELTS scores.
