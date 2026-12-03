@@ -118,5 +118,27 @@
       "abstention_defined": 1,
       "evaluation_reference_defined": 1
     }
+  },
+  {
+    "id": "transcript-source-attribution-required",
+    "category": "behavioral",
+    "input": "Update an existing skill using teaching guidance from transcript TR-1523.",
+    "expected": "Every instruction, technique, heuristic, and eval expectation derived from the transcript has an explicit stable source-ID annotation; unrelated baseline rules are not falsely attributed.",
+    "rubric": {
+      "each_derived_instruction_attributed": 1,
+      "stable_id_used": 1,
+      "no_false_attribution": 1
+    }
+  },
+  {
+    "id": "multiple-transcript-provenance",
+    "category": "behavioral",
+    "input": "A single skill section combines distinct guidance from TR-1520 and TR-1523.",
+    "expected": "Attribute each atomic instruction to all and only the transcript IDs that support it; do not collapse provenance into an untraceable section-level note.",
+    "rubric": {
+      "atomic_attribution": 1,
+      "all_supporting_ids_present": 1,
+      "no_unsupported_ids": 1
+    }
   }
 ]
