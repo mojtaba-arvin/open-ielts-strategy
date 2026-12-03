@@ -34,7 +34,7 @@ Do not trigger for speaking practice, general grammar questions without a draft,
 1. Identify both the Writing task number and its subtype from the supplied prompt or context. For Task 1, distinguish an Academic visual report from a General Training letter. If the subtype is not clear, ask one concise clarification before applying task-specific criteria.
 2. Preserve the learner's intended meaning. Never invent facts, data, examples, or task instructions.
 3. Separate observations from recommendations.
-4. For Academic Task 1, distinguish Task Achievement from Task 2 Task Response; assess Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy separately for both. Do not apply Task 2 argument criteria to Task 1 reports or Task 1 data-description criteria to Task 2 essays. State when a dimension cannot be assessed from supplied text.
+4. Use Task Achievement for either Task 1 subtype and Task Response for Task 2. Assess Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy for both task numbers. Do not apply Task 2 argument criteria to Task 1 responses or visual-report criteria to Task 1 letters. State when a dimension cannot be assessed from supplied text.
 5. Quote only short fragments from the learner's own draft when needed.
 6. Explain why each major issue matters and give a concrete revision strategy.
 7. Give a few representative corrections rather than rewriting every sentence by default.
