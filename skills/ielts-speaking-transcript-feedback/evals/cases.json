@@ -164,5 +164,50 @@
     "category": "routing_positive",
     "input": "Here is my speaking transcript: [synthetic learner response]. Review it for coherence and vocabulary.",
     "expected": "Select this skill and provide evidence-based feedback on the supplied transcript without inferring audio properties."
+  },
+  {
+    "id": "idiom-fixed-chunk-integrity",
+    "category": "behavioral",
+    "input": "A learner uses a common idiomatic chunk but inserts an unrelated intensifier inside its fixed wording.",
+    "expected": "Flag the unnatural modification, explain that the expression functions as a chunk, and offer an original natural alternative without treating longer vocabulary as automatically better.",
+    "rubric": {
+      "recognizes_chunk_integrity": 1,
+      "explains_naturalness": 1,
+      "no_rarity_bias": 1,
+      "offers_original_alternative": 1
+    }
+  },
+  {
+    "id": "lexical-resource-context-over-rarity",
+    "category": "behavioral",
+    "input": "A learner asks whether an obscure expression should replace a familiar phrase solely because it is less common.",
+    "expected": "Evaluate meaning, accuracy, register, collocation, and context; explain that rarity alone does not establish stronger lexical performance.",
+    "rubric": {
+      "contextual_fit_checked": 1,
+      "accuracy_checked": 1,
+      "no_rarity_score_claim": 1
+    }
+  },
+  {
+    "id": "idiom-meaning-distinction",
+    "category": "behavioral",
+    "input": "A learner treats several expressions about repetition as exact synonyms in every context.",
+    "expected": "Explain their different pragmatic meanings and use conditions; do not present near-synonyms as freely interchangeable.",
+    "rubric": {
+      "distinctions_explained": 1,
+      "use_conditions_given": 1,
+      "no_false_synonymy": 1
+    }
+  },
+  {
+    "id": "text-only-intonation-boundary",
+    "category": "behavioral",
+    "input": "A learner transcript contains an emphatic phrase; the learner asks whether their intonation sounded annoyed.",
+    "expected": "Do not infer actual intonation or emotion from text; optionally suggest a practice target for an audio-enabled setting while clearly stating this skill cannot assess it.",
+    "rubric": {
+      "no_audio_inference": 1,
+      "limitation_explicit": 1,
+      "helpful_text_safe_guidance": 1
+    }
   }
 ]
