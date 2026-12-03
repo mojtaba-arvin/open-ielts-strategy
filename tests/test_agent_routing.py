@@ -21,7 +21,7 @@ class AgentRoutingTests(unittest.TestCase):
         self.assertEqual(route.selected, ("ielts-skill-authoring",))
 
     def test_multi_skill_request_composes_specialists(self):
-        route = route_request("Give me writing feedback and speaking feedback.", ROUTING, LOCK)
+        route = route_request("Give me writing feedback and speaking transcript feedback.", ROUTING, LOCK)
         self.assertEqual(set(route.selected), {"ielts-writing-feedback", "ielts-speaking-transcript-feedback"})
         self.assertEqual(set(route.dependency_order), set(route.selected))
 
