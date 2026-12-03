@@ -34,7 +34,7 @@ Your position is clear: you believe the advantages of working from home outweigh
 
 - **Observation:** The prompt has two parts: explain the factors behind the change and evaluate whether advantages outweigh disadvantages. Your opening mentions better internet and lower company costs, but neither factor is developed. Most of the draft discusses advantages and disadvantages.
 - **Observation:** Your position is explicit in “the advantages are bigger than disadvantages,” but the final paragraph does not explain why the time and family benefits are more important than isolation and work-life boundaries.
-- **Suggestion:** Add one short explanation of how reliable video calls or remote collaboration tools make home working practical. Then compare one major benefit with one major drawback and explain why you consider the benefit more significant.
+- **Suggestion:** Develop the two causes already named. For example, if it matches what you mean, explain how better internet makes remote communication practical; explain separately why reducing office costs matters to companies. Treat the extra explanation as a proposed elaboration, not a fact supplied by the learner. Then compare one major benefit with one major drawback and explain why you consider the benefit more significant.
 
 ### Coherence and Cohesion
 
@@ -67,11 +67,13 @@ The learner can respond:
 
 > Keep my position that the advantages outweigh the disadvantages. Help me add a clearer explanation of the two causes and one comparison between flexibility and isolation. Do not add statistics or personal facts that I did not supply. Point out any sentence where the revision changes my meaning.
 
-An illustrative revised comparison might be:
+Illustrative revised passages might be:
 
+> One reason for this change is that better internet connections make it easier for employees to communicate while working remotely. Companies may also reduce office costs when fewer employees need to work on-site.
+>
 > The main benefit is that workers can arrange their schedules more flexibly, which may help them manage family responsibilities. Although working alone can make some employees feel isolated, I consider flexibility more important because workers can plan their day around both professional and family needs.
 
-This is an assistant-authored example, not a claim about what the learner originally wrote. The learner should accept, reject, or edit it before treating it as their own revision.
+These are assistant-authored elaborations, not facts or wording supplied by the learner. The learner should confirm that the added explanation reflects their intended meaning, then accept, reject, or edit it before treating it as their own revision.
 
 ## 5. Review what changed
 
