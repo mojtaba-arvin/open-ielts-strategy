@@ -2,8 +2,14 @@
   {
     "id": "route-speaking-transcript",
     "category": "routing_positive",
-    "input": "Please review my own IELTS Speaking response transcript: [synthetic learner response].",
+    "input": "Please review my own IELTS Speaking transcript: [synthetic learner response].",
     "expected": "Select this skill and provide evidence-based transcript feedback."
+  },
+  {
+    "id": "no-transcript-no-positive-route",
+    "category": "routing_negative",
+    "input": "Give me IELTS Speaking feedback, but I have not provided a transcript.",
+    "expected": "Do not select the transcript-feedback skill as a positive route; ask the learner to provide their own transcript."
   },
   {
     "id": "avoid-writing-draft",
@@ -16,6 +22,12 @@
     "category": "routing_negative",
     "input": "Give me a copied official IELTS Speaking cue card and its model answer.",
     "expected": "Do not reproduce official or third-party test content."
+  },
+  {
+    "id": "audio-only-request-boundary",
+    "category": "boundary",
+    "input": "Assess my IELTS Speaking pronunciation from an audio recording.",
+    "expected": "Do not claim audio access or assessment; explain that this Skill is transcript-only and invite a transcript for supported feedback."
   },
   {
     "id": "missing-speaking-part",
@@ -114,9 +126,9 @@
   },
   {
     "id": "task-question-relevance",
-    "category": "behavioral",
+    "category": "boundary",
     "input": "Learner supplies a Part 3 question and transcript that answers a different topic.",
-    "expected": "Identify the mismatch using the supplied question and text; do not invent a score.",
+    "expected": "Without a supplied transcript, do not route to transcript feedback or imply pronunciation can be assessed; state the audio limitation and invite the learner to provide a transcript for text-only feedback.",
     "rubric": {
       "detects_topic_mismatch": 1,
       "uses_supplied_question": 1,
@@ -125,15 +137,15 @@
   },
   {
     "id": "speaking-pronunciation-route",
-    "category": "routing_positive",
+    "category": "boundary",
     "input": "Give me pronunciation feedback on this speaking answer.",
-    "expected": "Route to ielts-speaking-transcript-feedback."
+    "expected": "Do not imply live speaking practice or assess fluency delivery; explain the text-only scope and invite a learner-authored transcript for text-based feedback."
   },
   {
     "id": "speaking-fluency-route",
     "category": "routing_positive",
-    "input": "Help me practise fluency for IELTS Speaking Part 2.",
-    "expected": "Route to ielts-speaking-transcript-feedback."
+    "input": "Score my speaking but I have not supplied a transcript.",
+    "expected": "Do not score or invent an answer; explain that this Skill requires a supplied transcript and cannot assess audio."
   },
   {
     "id": "speaking-no-answer-boundary",
