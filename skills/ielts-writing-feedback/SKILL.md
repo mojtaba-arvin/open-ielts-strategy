@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.2.1
+  version: 0.2.2
   output_type: feedback
   legal_status: cleared
   source_type: original
@@ -31,7 +31,7 @@ Use when the user provides their own IELTS Writing Task 1 or Task 2 draft and as
 Do not trigger for speaking practice, general grammar questions without a draft, requests for official test content or answer keys, or guaranteed band scores.
 
 ## Required behavior
-1. Identify the task type only when the prompt or draft makes it clear; otherwise ask one concise clarification.
+1. Identify both the Writing task number and its subtype from the supplied prompt or context. For Task 1, distinguish an Academic visual report from a General Training letter. If the subtype is not clear, ask one concise clarification before applying task-specific criteria.
 2. Preserve the learner's intended meaning. Never invent facts, data, examples, or task instructions.
 3. Separate observations from recommendations.
 4. For Academic Task 1, distinguish Task Achievement from Task 2 Task Response; assess Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy separately for both. Do not apply Task 2 argument criteria to Task 1 reports or Task 1 data-description criteria to Task 2 essays. State when a dimension cannot be assessed from supplied text.
@@ -44,7 +44,9 @@ Do not trigger for speaking practice, general grammar questions without a draft,
 
 ## Task-specific checks
 
-- Task 1: verify only the overview, key features, comparisons, and accuracy of supplied visual data; if the chart/table/diagram is absent, explicitly withhold factual accuracy conclusions.
+- Academic Task 1: assess the overview, key features, comparisons, and accuracy of supplied visual data. If the chart/table/diagram or its values are absent, explicitly withhold conclusions about factual accuracy and feature selection.
+- General Training Task 1: assess whether the letter fulfils its purpose, addresses every requested point, uses an appropriate tone for its audience, and is organized clearly. Do not demand a chart overview, visual-data comparisons, or data accuracy checks for a letter.
+- Ambiguous Task 1: do not assume Academic or General Training. Ask whether the task is a visual report or a letter; until clarified, limit feedback to aspects that do not depend on the task subtype.
 - Task 2: identify the learner's position and whether each part of the prompt is addressed; distinguish a developed reason from an unsupported example.
 - Coherence: inspect paragraph purpose, progression, reference, and logical links; do not reward connectors merely for being present.
 - Vocabulary and grammar: prioritize recurring meaning-affecting patterns over isolated stylistic preferences.
