@@ -4,7 +4,8 @@ on:
   pull_request:
     types: [opened, synchronize, reopened, edited, labeled, unlabeled]
 
-permissions: {}
+permissions:
+  pull-requests: read
 
 jobs:
   commit-identity:
@@ -23,9 +24,10 @@ jobs:
           git checkout --detach FETCH_HEAD
       - name: Validate policy fixtures
         run: python3 scripts/check_commit_identity.py --self-test
-      - name: Validate pull request commit authors (public API, no token)
+      - name: Validate pull request commit authors (authenticated read-only API)
         env:
           GITHUB_REPOSITORY: ${{ github.repository }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
           PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/check_commit_identity.py
