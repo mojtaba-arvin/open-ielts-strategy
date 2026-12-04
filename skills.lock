@@ -18,11 +18,12 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
       "source_ids": [
+        "TR-1516",
         "TR-1518",
         "TR-1521",
         "TR-1522",
