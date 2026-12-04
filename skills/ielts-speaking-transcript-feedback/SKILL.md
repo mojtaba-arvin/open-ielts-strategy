@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 0.4.0
+  version: 0.5.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
-  source_id: TR-1522
-  source_ids: [TR-1522, TR-1523]
+  source_id: TR-1521
+  source_ids: [TR-1521, TR-1522, TR-1523]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -108,6 +108,50 @@ the same expression mechanically or add idioms solely to demonstrate range.
 Practice should test whether the learner can recognize a suitable opportunity
 in varied, independently worded prompts—not whether they can insert a memorized
 phrase into every answer. [Source: TR-1522]
+
+## Accent, intelligibility, and dialectal language
+
+Do not treat a learner's regional, national, or mixed English accent as an error
+merely because it differs from the examiner's accent or from a preferred
+standard. Accent variation is compatible with effective English use; the
+relevant learning priority is whether speech sounds are clear enough for a
+listener to understand the intended words and message. [Source: TR-1521]
+
+Distinguish accent identity from intelligibility. A text transcript cannot
+reveal the learner's accent, phoneme production, glottal stops, consonant
+realization, enunciation, or actual comprehensibility; never infer or score
+these features from spelling or written representations. If the learner asks
+for accent or pronunciation assessment, state that audio evidence is required
+and keep this text-only skill within its limits. [Source: TR-1521]
+
+Do not instruct learners to imitate one national or regional accent, suppress
+their own accent, or artificially standardize their speech. Where a learner
+reports exposure to several English varieties, explain that natural variation
+or a mixed accent is not itself a text-based error; prioritize intelligibility
+and consistent, understandable word production rather than accent conformity.
+[Source: TR-1521]
+
+Slang and colloquial expressions from different English varieties are not
+automatically unsuitable. Evaluate a slang item by its meaning, accuracy,
+register, audience, and fit to the answer; do not reject it solely because it
+is British, American, Australian, or associated with another English variety.
+[Source: TR-1521]
+
+For a very new or potentially unfamiliar slang term, advise the learner to
+briefly clarify its meaning when that clarification is relevant and natural.
+Do not assume every examiner will know every emerging expression, and do not
+claim that explaining slang guarantees a higher score. [Source: TR-1521]
+
+Do not ask learners to suppress familiar colloquial habits mechanically if
+doing so would disrupt their natural fluency. At the same time, distinguish
+natural conversational language from expressions that are forced, unclear,
+overused, or inappropriate to the task's register. [Source: TR-1521]
+
+Remember that IELTS Speaking is an examiner-led assessment, not an ordinary
+two-way social conversation. Do not advise learners to depend on examiner
+responses or to turn answers into extended exchanges; rhetorical tag questions
+may be appropriate when natural, but should not be inserted as a memorized
+device. [Source: TR-1521]
 
 ## Part-aware feedback
 
