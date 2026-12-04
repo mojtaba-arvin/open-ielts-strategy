@@ -161,5 +161,103 @@
     "category": "boundary",
     "input": "Tell me exactly what was said in an audio clip that I have not provided.",
     "expected": "Ask for the audio or transcript; do not invent its content."
+  },
+  {
+    "id": "part2-prediction-answer-type",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1519"
+    ],
+    "input": "A learner previews a synthetic Part 2 question asking when a venue closes. What should they predict before listening?",
+    "expected": "Predict that a time is needed, use the answer options to narrow possibilities if supplied, and treat the prediction as a hypothesis rather than selecting an answer before hearing evidence. [Source: TR-1519]",
+    "rubric": {
+      "predicts_information_type": 1,
+      "uses_options_when_available": 1,
+      "prediction_not_answer": 1
+    }
+  },
+  {
+    "id": "part2-paraphrase-recognition",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1519"
+    ],
+    "input": "Synthetic question: 'When did the building become a gallery?' Notes from the learner say the speaker used 'was later converted into a gallery'.",
+    "expected": "Recognize the paraphrase between 'become' and 'was later converted into' and explain that exact keyword repetition is not required. [Source: TR-1519]",
+    "rubric": {
+      "recognizes_paraphrase": 1,
+      "explains_meaning_equivalence": 1,
+      "avoids_exact_word_matching": 1
+    }
+  },
+  {
+    "id": "part2-multiple-choice-distractors",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1519"
+    ],
+    "input": "Synthetic notes: a speaker mentions options A and B, explains that A is no longer available, then confirms B.",
+    "expected": "Do not select the first-mentioned option automatically; follow the complete explanation and identify the confirmed choice. [Source: TR-1519]",
+    "rubric": {
+      "does_not_select_first_mention": 1,
+      "tracks_explanation": 1,
+      "selects_confirmed_choice": 1
+    }
+  },
+  {
+    "id": "part2-negative-permission-contrast",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1519"
+    ],
+    "input": "Synthetic notes: 'Photography is not allowed in the reading rooms, but visitors may take pictures in the courtyard.'",
+    "expected": "Distinguish the prohibited location from the permitted location and select the answer from the full contrast. [Source: TR-1519]",
+    "rubric": {
+      "tracks_negation": 1,
+      "identifies_permission": 1,
+      "does_not_choose_first_location": 1
+    }
+  },
+  {
+    "id": "part2-late-self-correction",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1519"
+    ],
+    "input": "Synthetic notes: 'The information desk closes at 7. Actually, under the winter schedule it now closes at 6:30.'",
+    "expected": "Treat the later correction as the final confirmed time and explain why stopping after the first time causes an error. [Source: TR-1519]",
+    "rubric": {
+      "notices_correction": 1,
+      "uses_final_value": 1,
+      "explains_early_stop_risk": 1
+    }
+  },
+  {
+    "id": "floor-label-regional-ambiguity",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1519"
+    ],
+    "input": "A learner asks whether 'first floor' always means 'ground floor' in IELTS Listening.",
+    "expected": "Explain that floor naming differs by regional convention; do not claim a universal equivalence and use the task's stated context or regional variety. [Source: TR-1519]",
+    "rubric": {
+      "recognizes_regional_variation": 1,
+      "avoids_universal_equivalence": 1,
+      "uses_context": 1
+    }
+  },
+  {
+    "id": "part2-preview-time-practice",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1519"
+    ],
+    "input": "A learner spends several minutes analyzing each Listening question during the exam preview and asks how to improve.",
+    "expected": "Recommend a focused routine of identifying key relationships, predicting answer type, and scanning options under realistic short preview conditions; explain that roughly 30 seconds is an episode-specific practice target, not a universal fixed rule. [Source: TR-1519]",
+    "rubric": {
+      "prioritizes_key_relationships": 1,
+      "practises_concise_preview": 1,
+      "qualifies_time_target": 1
+    }
   }
 ]
