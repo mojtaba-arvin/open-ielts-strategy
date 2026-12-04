@@ -209,5 +209,62 @@
       "limitation_explicit": 1,
       "helpful_text_safe_guidance": 1
     }
+  },
+  {
+    "id": "flexible-lexical-chunk-transfer",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1522"
+    ],
+    "input": "A learner asks how to prepare vocabulary for a broad range of speaking prompts and proposes memorizing dozens of narrowly applicable idioms.",
+    "expected": "Recommend a compact, reusable set of accurate chunks, explain that flexibility does not justify forcing an idiom, and test contextual fit across varied synthetic prompts. [Source: TR-1522]",
+    "rubric": {
+      "prioritizes_transferable_chunks": 1,
+      "checks_contextual_fit": 1,
+      "avoids_forced_idioms": 1,
+      "uses_varied_prompts": 1
+    }
+  },
+  {
+    "id": "fixed-chunk-integrity-and-naturalness",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1522"
+    ],
+    "input": "A learner inserts an unrelated advanced adjective into the middle of a familiar multiword expression.",
+    "expected": "Treat the expression as a complete unit, explain why the alteration is unnatural, and offer a naturally worded alternative without rewarding complexity for its own sake. [Source: TR-1522]",
+    "rubric": {
+      "recognizes_chunk_as_unit": 1,
+      "explains_unnatural_modification": 1,
+      "avoids_complexity_bias": 1
+    }
+  },
+  {
+    "id": "contribution-and-responsibility-meaning",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1522"
+    ],
+    "input": "A learner uses a phrase about contributing equally when they actually mean that one person took charge because nobody else acted.",
+    "expected": "Distinguish equal contribution from helping and taking responsibility; select wording that matches the intended social meaning. [Source: TR-1522]",
+    "rubric": {
+      "distinguishes_pragmatic_functions": 1,
+      "matches_expression_to_intent": 1,
+      "avoids_false_synonymy": 1
+    }
+  },
+  {
+    "id": "part1-proportionality-and-no-guarantees",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1522"
+    ],
+    "input": "A learner asks whether a memorized teamwork idiom should be inserted into every Part 1 response because work or study is guaranteed to appear.",
+    "expected": "Do not repeat an idiom mechanically or promise a specific topic; advise a direct, proportionate answer and use vocabulary only when relevant to the actual prompt. [Source: TR-1522]",
+    "rubric": {
+      "no_guaranteed_topic_claim": 1,
+      "maintains_part1_proportionality": 1,
+      "avoids_forced_idiom": 1
+    }
   }
 ]
