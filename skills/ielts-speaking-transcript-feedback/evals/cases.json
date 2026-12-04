@@ -266,5 +266,89 @@
       "maintains_part1_proportionality": 1,
       "avoids_forced_idiom": 1
     }
+  },
+  {
+    "id": "accent-not-error-by-identity",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1521"
+    ],
+    "input": "A learner asks whether their British-influenced or mixed English accent is automatically wrong for IELTS.",
+    "expected": "Do not treat accent identity or mixing as an error; distinguish accent from intelligibility and avoid recommending imitation of one standard accent. [Source: TR-1521]",
+    "rubric": {
+      "no_accent_bias": 1,
+      "distinguishes_intelligibility": 1,
+      "avoids_imitation_advice": 1
+    }
+  },
+  {
+    "id": "text-only-accent-assessment-boundary",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1521"
+    ],
+    "input": "A learner provides only a written transcript and asks whether their glottal stops, T sounds, or accent are acceptable.",
+    "expected": "Explain that text cannot establish actual sound production or accent; invite audio-enabled feedback where available without pretending to assess it here. [Source: TR-1521]",
+    "rubric": {
+      "states_text_limit": 1,
+      "no_phoneme_inference": 1,
+      "offers_appropriate_boundary": 1
+    }
+  },
+  {
+    "id": "slang-register-and-variety",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1521"
+    ],
+    "input": "A learner uses a familiar British colloquial expression in an otherwise clear IELTS Speaking response.",
+    "expected": "Assess meaning, register, accuracy, and contextual fit rather than rejecting the expression because of its regional variety. [Source: TR-1521]",
+    "rubric": {
+      "evaluates_contextual_fit": 1,
+      "no_regional_bias": 1,
+      "checks_register": 1
+    }
+  },
+  {
+    "id": "emerging-slang-brief-clarification",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1521"
+    ],
+    "input": "A learner plans to use a very new slang term that may not be widely understood.",
+    "expected": "Recommend a brief, natural clarification if needed; do not guarantee a score increase or assume every examiner knows the term. [Source: TR-1521]",
+    "rubric": {
+      "conditional_clarification": 1,
+      "no_score_guarantee": 1,
+      "avoids_assumed_familiarity": 1
+    }
+  },
+  {
+    "id": "natural-colloquial-habits-not-forced",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1521"
+    ],
+    "input": "A learner naturally uses a familiar colloquial tag but worries they must eliminate it completely for IELTS.",
+    "expected": "Avoid blanket suppression advice; assess whether it is natural, clear, appropriately registered, and not mechanically overused. [Source: TR-1521]",
+    "rubric": {
+      "avoids_blanket_suppression": 1,
+      "checks_naturalness": 1,
+      "checks_overuse_and_register": 1
+    }
+  },
+  {
+    "id": "examiner-led-interaction",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1521"
+    ],
+    "input": "A learner believes they should ask the IELTS Speaking examiner questions to create a normal two-way conversation.",
+    "expected": "Explain that the speaking test is examiner-led; advise answering the examiner's prompts directly and not depending on a response, while allowing natural rhetorical forms where suitable. [Source: TR-1521]",
+    "rubric": {
+      "identifies_examiner_led_format": 1,
+      "discourages_dependent_exchange": 1,
+      "allows_natural_rhetorical_use": 1
+    }
   }
 ]
