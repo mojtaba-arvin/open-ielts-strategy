@@ -8,13 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 0.3.0
+  version: 0.6.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
-  source_id: TR-1523
+  source_id: TR-1521
+  source_ids: [TR-1518, TR-1521, TR-1522, TR-1523]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -73,6 +74,105 @@ A text transcript may support comments on lexical choice and intended pragmatic
 meaning, but it cannot establish how the learner actually delivered the phrase.
 Do not infer stress, intonation, emotional tone, pronunciation, or accent from
 text; keep the existing audio limitation in force. [Source: TR-1523]
+
+## Flexible lexical chunks for Speaking
+
+Prefer a small, reusable set of accurate lexical chunks over memorizing long
+lists of expressions that fit only one narrow question. Select language for
+transferability across plausible topics, but use it only when the specific
+question, meaning, and register make it natural. Flexibility is a planning
+advantage, not a reason to force an idiom into every answer. [Source: TR-1522]
+
+Assess multiword expressions as complete units. Preserve their established
+wording and grammatical pattern; do not insert unrelated sophisticated words
+inside a fixed chunk merely to make it sound advanced. [Source: TR-1522]
+
+When an expression describes contribution or responsibility, check whether
+the learner's intended meaning is positive, negative, or neutral. The same
+broad idea may be expressed as personal contribution, unequal participation,
+help from others, or taking responsibility when needed; choose the expression
+that accurately conveys the intended relationship rather than treating related
+phrases as interchangeable synonyms. [Source: TR-1522]
+
+Encourage learners to prepare flexible language around common personal domains
+and experiences, then adapt it to the actual question. Part 1 responses should
+remain direct and proportionate; a concise comment about work, study, home, or
+another supplied topic may be enough. For narrative tasks, a specific personal
+experience can support richer development when relevant. Do not claim that a
+particular topic is guaranteed to appear, and do not invent facts about the
+learner's life. [Source: TR-1522]
+
+Allow either positive or negative framing when it matches the learner's story,
+and encourage natural lexical variety across separate answers. Do not repeat
+the same expression mechanically or add idioms solely to demonstrate range.
+Practice should test whether the learner can recognize a suitable opportunity
+in varied, independently worded prompts—not whether they can insert a memorized
+phrase into every answer. [Source: TR-1522]
+
+## Accent, intelligibility, and dialectal language
+
+Do not treat a learner's regional, national, or mixed English accent as an error
+merely because it differs from the examiner's accent or from a preferred
+standard. Accent variation is compatible with effective English use; the
+relevant learning priority is whether speech sounds are clear enough for a
+listener to understand the intended words and message. [Source: TR-1521]
+
+Distinguish accent identity from intelligibility. A text transcript cannot
+reveal the learner's accent, phoneme production, glottal stops, consonant
+realization, enunciation, or actual comprehensibility; never infer or score
+these features from spelling or written representations. If the learner asks
+for accent or pronunciation assessment, state that audio evidence is required
+and keep this text-only skill within its limits. [Source: TR-1521]
+
+Do not instruct learners to imitate one national or regional accent, suppress
+their own accent, or artificially standardize their speech. Where a learner
+reports exposure to several English varieties, explain that natural variation
+or a mixed accent is not itself a text-based error; prioritize intelligibility
+and consistent, understandable word production rather than accent conformity.
+[Source: TR-1521]
+
+Slang and colloquial expressions from different English varieties are not
+automatically unsuitable. Evaluate a slang item by its meaning, accuracy,
+register, audience, and fit to the answer; do not reject it solely because it
+is British, American, Australian, or associated with another English variety.
+[Source: TR-1521]
+
+For a very new or potentially unfamiliar slang term, advise the learner to
+briefly clarify its meaning when that clarification is relevant and natural.
+Do not assume every examiner will know every emerging expression, and do not
+claim that explaining slang guarantees a higher score. [Source: TR-1521]
+
+Do not ask learners to suppress familiar colloquial habits mechanically if
+doing so would disrupt their natural fluency. At the same time, distinguish
+natural conversational language from expressions that are forced, unclear,
+overused, or inappropriate to the task's register. [Source: TR-1521]
+
+Remember that IELTS Speaking is an examiner-led assessment, not an ordinary
+two-way social conversation. Do not advise learners to depend on examiner
+responses or to turn answers into extended exchanges; rhetorical tag questions
+may be appropriate when natural, but should not be inserted as a memorized
+device. [Source: TR-1521]
+
+
+## Everyday technology and battery problems
+
+Teach everyday battery expressions as context-sensitive conversational chunks, not as interchangeable labels for every power failure. Choose wording according to the device, the state of charge, and the intended meaning. [Source: TR-1518]
+
+Use "out of juice" as an informal expression mainly for portable electronic devices such as phones, laptops, tablets, and smartwatches that have run out of charge. Do not generalize it automatically to every battery-powered object, especially a car battery. [Source: TR-1518]
+
+Use "my phone/laptop died" or "it's dead" informally when a device stops working because its battery has run out. The same "dead" wording can describe a car battery that can no longer start a vehicle; the context determines the device and problem. [Source: TR-1518]
+
+Use "ran out of battery" or "ran out of battery power" as a more literal way to explain that a device lost its charge. Match tense to the event being described, for example when explaining why a call was missed or a device stopped working. [Source: TR-1518]
+
+Use "about to die" or "about to run out of battery" for an imminent loss of charge, not for a device that has already stopped working. "About to die" is a conversational expression; "about to run out of battery" states the situation more literally. [Source: TR-1518]
+
+Teach the practical response "plug it in" when the device can be connected to a charger or power source. For a car with a depleted starter battery, "give me a jump" and "jump-start the car" refer to getting assistance from another vehicle; do not use these expressions as ordinary substitutes for charging a phone or laptop. [Source: TR-1518]
+
+"Portable charger" refers to a transportable power source used to recharge a device away from a wall outlet. Distinguish it from the charger or cable used to connect a device to a power source. [Source: TR-1518]
+
+When giving Speaking feedback, assess these expressions for device-specific accuracy, tense, collocation, register, and whether the learner distinguishes an imminent low-battery warning from a completed loss of power. Encourage natural variation without forcing several synonyms into one short answer. [Source: TR-1518]
+
+Use ordinary, independently written examples to demonstrate these expressions. Do not reproduce the source role-play, source-specific dialogue, or distinctive phrasing from the supplied transcript. [Source: TR-1518]
 
 ## Part-aware feedback
 
