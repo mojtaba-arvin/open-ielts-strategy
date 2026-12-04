@@ -16,11 +16,14 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "0.3.0",
+      "version": "0.6.0",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
       "source_ids": [
+        "TR-1518",
+        "TR-1521",
+        "TR-1522",
         "TR-1523"
       ],
       "dependencies": [],
@@ -45,11 +48,13 @@
     },
     {
       "name": "ielts-listening-strategy",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "path": "skills/ielts-listening-strategy/SKILL.md",
       "evals": "skills/ielts-listening-strategy/evals/cases.json",
       "content_origin": "original",
-      "source_ids": [],
+      "source_ids": [
+        "TR-1519"
+      ],
       "dependencies": [],
       "environment_contracts": [
         "text-only",
