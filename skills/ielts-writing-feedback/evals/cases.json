@@ -212,5 +212,105 @@
       "offers_language_feedback": 1,
       "withholds_feature_accuracy_claim": 1
     }
+  },
+  {
+    "id": "task2-central-idea-development",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1517"
+    ],
+    "input": "Synthetic essay paragraph: 'Public libraries should receive more funding because they are useful.' No explanation or supporting detail follows.",
+    "expected": "Identify that the claim is asserted but underdeveloped; ask the learner to explain how the benefit occurs and add a relevant specific detail or example that supports the reason. [Source: TR-1517]",
+    "rubric": {
+      "identifies_underdevelopment": 1,
+      "requests_explanation": 1,
+      "requests_relevant_support": 1,
+      "links_support_to_claim": 1
+    }
+  },
+  {
+    "id": "task2-select-supportable-reason",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1517"
+    ],
+    "input": "A learner brainstorms eight possible reasons for limiting car use but can explain and illustrate only one or two clearly.",
+    "expected": "Recommend selecting the most relevant, supportable line of reasoning and developing it rather than listing all eight reasons without adequate support. [Source: TR-1517]",
+    "rubric": {
+      "prioritizes_supportability": 1,
+      "avoids_idea_count_bias": 1,
+      "provides_development_plan": 1
+    }
+  },
+  {
+    "id": "task2-plural-prompt-coverage",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1517"
+    ],
+    "input": "Synthetic prompt asks for two causes of urban congestion and measures to address them. The essay explains one cause and one measure only.",
+    "expected": "Flag incomplete coverage of the plural requirements; focused development does not justify omitting a requested cause or measure. [Source: TR-1517]",
+    "rubric": {
+      "detects_plural_requirements": 1,
+      "identifies_missing_elements": 1,
+      "balances_depth_and_coverage": 1
+    }
+  },
+  {
+    "id": "task2-vocabulary-precision-over-rarity",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1517"
+    ],
+    "input": "A learner replaces a clear, accurate word with an obscure synonym that changes the intended meaning and sounds unnatural in context.",
+    "expected": "Recommend the precise, natural word; explain that rarity alone is not a reliable measure of lexical quality or a guaranteed band increase. [Source: TR-1517]",
+    "rubric": {
+      "prioritizes_precision": 1,
+      "identifies_meaning_shift": 1,
+      "avoids_rarity_claim": 1
+    }
+  },
+  {
+    "id": "task2-topic-vocabulary-active-learning",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1517"
+    ],
+    "input": "A learner has copied 40 unfamiliar words from one article but cannot use them in original sentences.",
+    "expected": "Recommend selecting a small manageable set of useful topic-related words or collocations and practising accurate active use in original contexts; do not enforce a fixed three-or-four-word quota. [Source: TR-1517]",
+    "rubric": {
+      "reduces_passive_list": 1,
+      "selects_reusable_items": 1,
+      "practises_active_use": 1,
+      "qualifies_item_count": 1
+    }
+  },
+  {
+    "id": "task2-linker-semantic-fit",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1517"
+    ],
+    "input": "Synthetic paragraph: 'Public transport is affordable. Nevertheless, it reduces household costs.' The second sentence adds a supporting benefit rather than contrasting with the first.",
+    "expected": "Explain that the transition signals contrast while the ideas express addition or support; recommend a transition or sentence structure that matches the actual relationship. [Source: TR-1517]",
+    "rubric": {
+      "identifies_semantic_mismatch": 1,
+      "explains_discourse_function": 1,
+      "offers_context_fit": 1
+    }
+  },
+  {
+    "id": "task2-template-not-memorized-essay",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1517"
+    ],
+    "input": "A learner wants to memorize one complete Task 2 essay and reuse its paragraphs for unrelated prompts.",
+    "expected": "Explain that a template should provide an adaptable organizational scaffold, not fixed content; adapt position, reasons, support, and transitions to the actual prompt. [Source: TR-1517]",
+    "rubric": {
+      "distinguishes_structure_from_content": 1,
+      "discourages_memorized_essay": 1,
+      "requires_prompt_adaptation": 1
+    }
   }
 ]
