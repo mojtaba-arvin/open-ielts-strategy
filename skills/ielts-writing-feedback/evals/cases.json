@@ -312,5 +312,117 @@
       "discourages_memorized_essay": 1,
       "requires_prompt_adaptation": 1
     }
+  },
+  {
+    "id": "task1-general-tone-consistency",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1515"
+    ],
+    "input": "Synthetic General Training letter to a familiar colleague: the opening is conversational, but the body switches to stiff corporate phrasing and formal legalistic transitions.",
+    "expected": "Identify the inconsistency between audience/purpose and register; recommend a coherent tone suitable for the relationship without assuming that all letters must be formal. [Source: TR-1515]",
+    "rubric": {
+      "detects_register_shift": 1,
+      "uses_audience_and_purpose": 1,
+      "recommends_consistency": 1
+    }
+  },
+  {
+    "id": "task1-general-all-bullet-points",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1515"
+    ],
+    "input": "Synthetic General Training prompt requests an explanation, a description of action already taken, and a specific request. The letter develops the explanation but only briefly mentions the action and omits the request.",
+    "expected": "Identify insufficient or missing coverage of the requested elements and recommend adequate development; do not impose an arbitrary two-ideas-per-bullet rule. [Source: TR-1515]",
+    "rubric": {
+      "checks_each_requested_element": 1,
+      "identifies_omission_or_underdevelopment": 1,
+      "avoids_fixed_two_idea_rule": 1
+    }
+  },
+  {
+    "id": "task1-general-paragraph-organization",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1515"
+    ],
+    "input": "A synthetic letter alternates between details for three separate requested points across several paragraphs, making each response difficult to locate.",
+    "expected": "Recommend a clearer paragraph plan that groups related information and makes each requested point easy to find; treat one-paragraph-per-point as an option rather than an inflexible rule. [Source: TR-1515]",
+    "rubric": {
+      "identifies_scattered_organization": 1,
+      "recommends_logical_grouping": 1,
+      "avoids_rigid_template": 1
+    }
+  },
+  {
+    "id": "task1-general-paraphrase-with-meaning",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1515"
+    ],
+    "input": "A learner copies several phrases from the letter prompt verbatim, then replaces other prompt words with inaccurate thesaurus synonyms.",
+    "expected": "Recommend natural paraphrasing that preserves the prompt's meaning; avoid both excessive copying and forced inaccurate synonym substitution. [Source: TR-1515]",
+    "rubric": {
+      "identifies_overreliance_on_prompt_wording": 1,
+      "flags_inaccurate_substitution": 1,
+      "preserves_meaning": 1
+    }
+  },
+  {
+    "id": "task1-academic-salient-feature-selection",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1515"
+    ],
+    "input": "A synthetic report lists nearly every value from a supplied chart but does not identify the most notable highs, lows, or changes.",
+    "expected": "Recommend selecting and comparing the most salient supported features rather than listing every datum; treat extremes as a planning aid, not a fixed quota. [Source: TR-1515]",
+    "rubric": {
+      "identifies_data_dump": 1,
+      "prioritizes_salient_features": 1,
+      "avoids_fixed_extremes_quota": 1
+    }
+  },
+  {
+    "id": "task1-academic-overview-big-picture",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1515"
+    ],
+    "input": "A synthetic Academic Task 1 report introduces the chart and then lists figures, but gives no summary of the main trend or defining pattern.",
+    "expected": "Identify the missing overview and ask for a concise, accurate summary of the big picture supported by the visual; do not invent a trend. [Source: TR-1515]",
+    "rubric": {
+      "identifies_missing_overview": 1,
+      "requests_big_picture": 1,
+      "requires_visual_support": 1
+    }
+  },
+  {
+    "id": "task1-academic-logical-grouping",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1515"
+    ],
+    "input": "A chart shows two categories increasing and two decreasing, but the report groups values randomly by date and repeats comparisons across both body paragraphs.",
+    "expected": "Recommend grouping details according to a clear pattern that fits the visual, such as increases and decreases, without imposing a universal paragraph split. [Source: TR-1515]",
+    "rubric": {
+      "identifies_weak_grouping": 1,
+      "recommends_visual_based_structure": 1,
+      "avoids_fixed_split": 1
+    }
+  },
+  {
+    "id": "task1-academic-no-visual-evidence",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1515"
+    ],
+    "input": "A learner submits an Academic Task 1 report but does not provide the chart, table, or process diagram.",
+    "expected": "Give supportable feedback on language and organization, but withhold judgments about feature selection, trends, comparisons, and data accuracy because the visual is unavailable. [Source: TR-1515]",
+    "rubric": {
+      "states_missing_visual_limit": 1,
+      "does_not_infer_data": 1,
+      "offers_supported_feedback": 1
+    }
   }
 ]
