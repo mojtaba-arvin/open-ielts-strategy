@@ -209,5 +209,216 @@
       "limitation_explicit": 1,
       "helpful_text_safe_guidance": 1
     }
+  },
+  {
+    "id": "flexible-lexical-chunk-transfer",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1522"
+    ],
+    "input": "A learner asks how to prepare vocabulary for a broad range of speaking prompts and proposes memorizing dozens of narrowly applicable idioms.",
+    "expected": "Recommend a compact, reusable set of accurate chunks, explain that flexibility does not justify forcing an idiom, and test contextual fit across varied synthetic prompts. [Source: TR-1522]",
+    "rubric": {
+      "prioritizes_transferable_chunks": 1,
+      "checks_contextual_fit": 1,
+      "avoids_forced_idioms": 1,
+      "uses_varied_prompts": 1
+    }
+  },
+  {
+    "id": "fixed-chunk-integrity-and-naturalness",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1522"
+    ],
+    "input": "A learner inserts an unrelated advanced adjective into the middle of a familiar multiword expression.",
+    "expected": "Treat the expression as a complete unit, explain why the alteration is unnatural, and offer a naturally worded alternative without rewarding complexity for its own sake. [Source: TR-1522]",
+    "rubric": {
+      "recognizes_chunk_as_unit": 1,
+      "explains_unnatural_modification": 1,
+      "avoids_complexity_bias": 1
+    }
+  },
+  {
+    "id": "contribution-and-responsibility-meaning",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1522"
+    ],
+    "input": "A learner uses a phrase about contributing equally when they actually mean that one person took charge because nobody else acted.",
+    "expected": "Distinguish equal contribution from helping and taking responsibility; select wording that matches the intended social meaning. [Source: TR-1522]",
+    "rubric": {
+      "distinguishes_pragmatic_functions": 1,
+      "matches_expression_to_intent": 1,
+      "avoids_false_synonymy": 1
+    }
+  },
+  {
+    "id": "part1-proportionality-and-no-guarantees",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1522"
+    ],
+    "input": "A learner asks whether a memorized teamwork idiom should be inserted into every Part 1 response because work or study is guaranteed to appear.",
+    "expected": "Do not repeat an idiom mechanically or promise a specific topic; advise a direct, proportionate answer and use vocabulary only when relevant to the actual prompt. [Source: TR-1522]",
+    "rubric": {
+      "no_guaranteed_topic_claim": 1,
+      "maintains_part1_proportionality": 1,
+      "avoids_forced_idiom": 1
+    }
+  },
+  {
+    "id": "accent-not-error-by-identity",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1521"
+    ],
+    "input": "A learner asks whether their British-influenced or mixed English accent is automatically wrong for IELTS.",
+    "expected": "Do not treat accent identity or mixing as an error; distinguish accent from intelligibility and avoid recommending imitation of one standard accent. [Source: TR-1521]",
+    "rubric": {
+      "no_accent_bias": 1,
+      "distinguishes_intelligibility": 1,
+      "avoids_imitation_advice": 1
+    }
+  },
+  {
+    "id": "text-only-accent-assessment-boundary",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1521"
+    ],
+    "input": "A learner provides only a written transcript and asks whether their glottal stops, T sounds, or accent are acceptable.",
+    "expected": "Explain that text cannot establish actual sound production or accent; invite audio-enabled feedback where available without pretending to assess it here. [Source: TR-1521]",
+    "rubric": {
+      "states_text_limit": 1,
+      "no_phoneme_inference": 1,
+      "offers_appropriate_boundary": 1
+    }
+  },
+  {
+    "id": "slang-register-and-variety",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1521"
+    ],
+    "input": "A learner uses a familiar British colloquial expression in an otherwise clear IELTS Speaking response.",
+    "expected": "Assess meaning, register, accuracy, and contextual fit rather than rejecting the expression because of its regional variety. [Source: TR-1521]",
+    "rubric": {
+      "evaluates_contextual_fit": 1,
+      "no_regional_bias": 1,
+      "checks_register": 1
+    }
+  },
+  {
+    "id": "emerging-slang-brief-clarification",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1521"
+    ],
+    "input": "A learner plans to use a very new slang term that may not be widely understood.",
+    "expected": "Recommend a brief, natural clarification if needed; do not guarantee a score increase or assume every examiner knows the term. [Source: TR-1521]",
+    "rubric": {
+      "conditional_clarification": 1,
+      "no_score_guarantee": 1,
+      "avoids_assumed_familiarity": 1
+    }
+  },
+  {
+    "id": "natural-colloquial-habits-not-forced",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1521"
+    ],
+    "input": "A learner naturally uses a familiar colloquial tag but worries they must eliminate it completely for IELTS.",
+    "expected": "Avoid blanket suppression advice; assess whether it is natural, clear, appropriately registered, and not mechanically overused. [Source: TR-1521]",
+    "rubric": {
+      "avoids_blanket_suppression": 1,
+      "checks_naturalness": 1,
+      "checks_overuse_and_register": 1
+    }
+  },
+  {
+    "id": "examiner-led-interaction",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1521"
+    ],
+    "input": "A learner believes they should ask the IELTS Speaking examiner questions to create a normal two-way conversation.",
+    "expected": "Explain that the speaking test is examiner-led; advise answering the examiner's prompts directly and not depending on a response, while allowing natural rhetorical forms where suitable. [Source: TR-1521]",
+    "rubric": {
+      "identifies_examiner_led_format": 1,
+      "discourages_dependent_exchange": 1,
+      "allows_natural_rhetorical_use": 1
+    }
+  },
+  {
+    "id": "battery-out-of-juice-device-fit",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1518"
+    ],
+    "input": "A learner says a smartphone has run out of charge and asks whether 'out of juice' is natural.",
+    "expected": "Explain that 'out of juice' is an informal, natural expression mainly for portable electronic devices; assess it by context and register rather than treating it as universal for all batteries. [Source: TR-1518]",
+    "rubric": {
+      "recognizes_informal_register": 1,
+      "device_scope_correct": 1,
+      "avoids_universalization": 1
+    }
+  },
+  {
+    "id": "battery-died-vs-about-to-die",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1518"
+    ],
+    "input": "A learner uses 'my laptop is about to die' when it has already shut down, and 'my phone died' when it is still running at 2%.",
+    "expected": "Correct the distinction: 'about to die' describes an imminent loss of power; 'died' describes a completed failure or loss of charge. [Source: TR-1518]",
+    "rubric": {
+      "distinguishes_imminent_vs_completed": 1,
+      "corrects_context": 1,
+      "offers_natural_wording": 1
+    }
+  },
+  {
+    "id": "battery-ran-out-of-battery",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1518"
+    ],
+    "input": "A learner wants to explain why they missed a call because their phone lost all charge.",
+    "expected": "Offer 'my phone ran out of battery' or 'my phone died' as natural ways to explain the completed loss of charge, matching tense to the event. [Source: TR-1518]",
+    "rubric": {
+      "uses_natural_expression": 1,
+      "tense_matches_event": 1,
+      "explains_meaning": 1
+    }
+  },
+  {
+    "id": "car-jumpstart-vs-device-charge",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1518"
+    ],
+    "input": "A learner asks whether they can say 'give my phone a jump' when its battery is empty.",
+    "expected": "Explain that 'give me a jump' or 'jump-start the car' refers to assisting a vehicle with a depleted starter battery; for a phone, say 'charge it' or 'plug it in'. [Source: TR-1518]",
+    "rubric": {
+      "car_specific_jumpstart": 1,
+      "device_phrase_correct": 1,
+      "distinguishes_contexts": 1
+    }
+  },
+  {
+    "id": "battery-expression-register-and-variation",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1518"
+    ],
+    "input": "A learner uses 'out of juice', 'dead', and 'ran out of battery' repeatedly in a short Part 1 answer about technology.",
+    "expected": "Explain the register and meaning differences, recommend one or two contextually suitable expressions, and avoid forcing multiple alternatives into a short response. [Source: TR-1518]",
+    "rubric": {
+      "explains_register": 1,
+      "explains_meaning_difference": 1,
+      "maintains_part1_proportionality": 1
+    }
   }
 ]
