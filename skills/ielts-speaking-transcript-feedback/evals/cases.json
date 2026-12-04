@@ -420,5 +420,117 @@
       "explains_meaning_difference": 1,
       "maintains_part1_proportionality": 1
     }
+  },
+  {
+    "id": "connectivity-spotty-vs-no-service",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1516"
+    ],
+    "input": "A learner describes an internet connection that works intermittently as 'completely unavailable' and asks whether 'spotty service' fits.",
+    "expected": "Explain that 'spotty service' describes intermittent or inconsistent connectivity, while a complete outage means the connection is unavailable; choose wording that matches the actual experience. [Source: TR-1516]",
+    "rubric": {
+      "distinguishes_intermittent_vs_total": 1,
+      "chooses_contextual_term": 1,
+      "explains_meaning": 1
+    }
+  },
+  {
+    "id": "dead-zone-no-bars-wifi-distinction",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1516"
+    ],
+    "input": "A learner says that having no cellular bars proves there cannot be Wi-Fi in the same location.",
+    "expected": "Correct the overgeneralization: 'no bars' refers to absent cellular reception and does not by itself establish whether a separate Wi-Fi network is available; use 'dead zone' with the relevant connection made clear. [Source: TR-1516]",
+    "rubric": {
+      "cellular_vs_wifi_distinction": 1,
+      "avoids_overgeneralization": 1,
+      "uses_dead_zone_contextually": 1
+    }
+  },
+  {
+    "id": "incommunicado-broader-meaning",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1516"
+    ],
+    "input": "A learner uses 'incommunicado' as a direct synonym for a slow Wi-Fi connection while they can still message people.",
+    "expected": "Explain that 'incommunicado' describes being effectively out of contact or unable to communicate, not merely having slow internet; assess whether the situation supports the stronger meaning. [Source: TR-1516]",
+    "rubric": {
+      "identifies_broader_communication_state": 1,
+      "distinguishes_slow_vs_unavailable": 1,
+      "checks_context": 1
+    }
+  },
+  {
+    "id": "router-reset-and-hotspot-accuracy",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1516"
+    ],
+    "input": "A learner explains how they responded to a home Wi-Fi outage and asks how to describe restarting the router or switching to mobile data.",
+    "expected": "Offer natural phrases such as 'reset/restart the router' and 'use a mobile hotspot'; clarify that a mobile hotspot depends on an available mobile data connection and is not a guaranteed fix where cellular coverage is absent. [Source: TR-1516]",
+    "rubric": {
+      "router_phrase_natural": 1,
+      "hotspot_meaning_accurate": 1,
+      "qualifies_coverage_dependency": 1
+    }
+  },
+  {
+    "id": "internet-plan-upgrade-no-guarantee",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1516"
+    ],
+    "input": "A learner says paying for a higher-speed internet package always fixes poor connectivity.",
+    "expected": "Explain that 'upgrade my plan' is natural, but a more expensive or faster package does not guarantee improvement when the bottleneck is coverage, congestion, equipment, or infrastructure. [Source: TR-1516]",
+    "rubric": {
+      "natural_upgrade_phrase": 1,
+      "avoids_guaranteed_improvement": 1,
+      "identifies_possible_bottlenecks": 1
+    }
+  },
+  {
+    "id": "connectivity-vocabulary-part-appropriate",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1516"
+    ],
+    "input": "A learner wants to insert six internet-connectivity expressions into a short Part 1 response, then use the same short answer for a Part 3 question about digital access in society.",
+    "expected": "Recommend a concise, relevant Part 1 answer using only the most useful terms; for Part 3, develop the broader social issue with reasons or examples appropriate to the actual question. Do not force a vocabulary list into either answer. [Source: TR-1516]",
+    "rubric": {
+      "part1_proportionality": 1,
+      "part3_development": 1,
+      "avoids_forced_vocabulary": 1
+    }
+  },
+  {
+    "id": "examiner-interruption-not-automatic-negative",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1516"
+    ],
+    "input": "A learner worries that an examiner interrupted their Part 3 answer, so they assume they failed the question.",
+    "expected": "Explain that interruption alone is not evidence of poor performance; assess relevance, development, repetition, and task response from the available evidence, and do not infer the examiner's reason from the transcript. [Source: TR-1516]",
+    "rubric": {
+      "no_interruption_penalty_assumption": 1,
+      "checks_answer_quality": 1,
+      "does_not_infer_examiner_motive": 1
+    }
+  },
+  {
+    "id": "connectivity-intonation-text-boundary",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1516"
+    ],
+    "input": "A learner's written answer uses an exclamation mark to describe an internet outage and asks whether their voice conveyed frustration.",
+    "expected": "State that punctuation and wording cannot establish actual intonation, stress, or emotional delivery; comment only on the written wording and explain that audio evidence would be needed to assess vocal delivery. [Source: TR-1516]",
+    "rubric": {
+      "no_intonation_inference": 1,
+      "states_audio_boundary": 1,
+      "limits_feedback_to_text": 1
+    }
   }
 ]
