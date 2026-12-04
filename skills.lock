@@ -3,11 +3,12 @@
   "skills": [
     {
       "name": "ielts-writing-feedback",
-      "version": "0.3.0",
+      "version": "0.4.0",
       "path": "skills/ielts-writing-feedback/SKILL.md",
       "evals": "skills/ielts-writing-feedback/evals/cases.json",
       "content_origin": "original",
       "source_ids": [
+        "TR-1515",
         "TR-1517"
       ],
       "dependencies": [],
