@@ -8,13 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 0.3.0
+  version: 0.4.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
-  source_id: TR-1523
+  source_id: TR-1522
+  source_ids: [TR-1522, TR-1523]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -73,6 +74,40 @@ A text transcript may support comments on lexical choice and intended pragmatic
 meaning, but it cannot establish how the learner actually delivered the phrase.
 Do not infer stress, intonation, emotional tone, pronunciation, or accent from
 text; keep the existing audio limitation in force. [Source: TR-1523]
+
+## Flexible lexical chunks for Speaking
+
+Prefer a small, reusable set of accurate lexical chunks over memorizing long
+lists of expressions that fit only one narrow question. Select language for
+transferability across plausible topics, but use it only when the specific
+question, meaning, and register make it natural. Flexibility is a planning
+advantage, not a reason to force an idiom into every answer. [Source: TR-1522]
+
+Assess multiword expressions as complete units. Preserve their established
+wording and grammatical pattern; do not insert unrelated sophisticated words
+inside a fixed chunk merely to make it sound advanced. [Source: TR-1522]
+
+When an expression describes contribution or responsibility, check whether
+the learner's intended meaning is positive, negative, or neutral. The same
+broad idea may be expressed as personal contribution, unequal participation,
+help from others, or taking responsibility when needed; choose the expression
+that accurately conveys the intended relationship rather than treating related
+phrases as interchangeable synonyms. [Source: TR-1522]
+
+Encourage learners to prepare flexible language around common personal domains
+and experiences, then adapt it to the actual question. Part 1 responses should
+remain direct and proportionate; a concise comment about work, study, home, or
+another supplied topic may be enough. For narrative tasks, a specific personal
+experience can support richer development when relevant. Do not claim that a
+particular topic is guaranteed to appear, and do not invent facts about the
+learner's life. [Source: TR-1522]
+
+Allow either positive or negative framing when it matches the learner's story,
+and encourage natural lexical variety across separate answers. Do not repeat
+the same expression mechanically or add idioms solely to demonstrate range.
+Practice should test whether the learner can recognize a suitable opportunity
+in varied, independently worded prompts—not whether they can insert a memorized
+phrase into every answer. [Source: TR-1522]
 
 ## Part-aware feedback
 
