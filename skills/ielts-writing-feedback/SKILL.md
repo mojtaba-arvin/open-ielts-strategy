@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.3.0
+  version: 0.4.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
-  source_id: TR-1517
-  source_ids: [TR-1517]
+  source_id: TR-1515
+  source_ids: [TR-1515, TR-1517]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -48,6 +48,33 @@ Do not trigger for speaking practice, general grammar questions without a draft,
 - Academic Task 1: assess the overview, key features, comparisons, and accuracy of supplied visual data. If the chart/table/diagram or its values are absent, explicitly withhold conclusions about factual accuracy and feature selection.
 - General Training Task 1: assess whether the letter fulfils its purpose, addresses every requested point, uses an appropriate tone for its audience, and is organized clearly. Do not demand a chart overview, visual-data comparisons, or data accuracy checks for a letter.
 - Ambiguous Task 1: do not assume Academic or General Training. Ask whether the task is a visual report or a letter; until clarified, limit feedback to aspects that do not depend on the task subtype.
+
+### General Training Task 1: letters
+
+Identify the letter's purpose, intended reader, and relationship before evaluating tone. The register may be informal, semi-formal, or formal; judge it against the actual audience and communicative purpose rather than assuming every letter should sound formal. Keep the chosen register consistent throughout the letter, including vocabulary, phrasing, and transitions. [Source: TR-1515]
+
+Check that every bullet point or requested element in the prompt is addressed sufficiently. Do not treat one brief mention as automatically adequate, and do not impose a universal requirement for exactly two ideas under every bullet point; evaluate whether the point is relevantly and adequately developed for the task. [Source: TR-1515]
+
+Use a clear paragraph plan that makes the response to each requested point easy to locate. Giving each major bullet point its own paragraph is a useful organizational option when it suits the prompt; avoid mixing unrelated points and jumping back and forth in a way that makes coverage difficult to follow. [Source: TR-1515]
+
+Assess vocabulary and linking expressions for both meaning and register. A transition that sounds appropriate in a formal complaint may be unnatural in a friendly note, and an informal expression may be unsuitable for a formal request. Do not reward a connector merely because it sounds sophisticated. [Source: TR-1515]
+
+Encourage the learner to express the prompt's ideas in their own accurate language rather than repeatedly copying its wording. Paraphrasing should preserve the requested meaning; do not demand an artificial synonym for every repeated word or recommend inaccurate substitutions merely to avoid repetition. [Source: TR-1515]
+
+### Academic Task 1: visual reports
+
+Identify the visual type and the information it actually presents before assessing the report. The learner should select salient features—such as notable highs and lows, meaningful changes, comparisons, or stages—rather than attempting to describe every number or detail. Marking candidate extremes or major increases and decreases during planning can help, but treat this as a selection aid, not a rigid rule to report a fixed number of data points. [Source: TR-1515]
+
+Check that the introduction accurately identifies what the visual presents and that the overview summarizes the main pattern, trend, or defining features. An overview should communicate the big picture, not simply repeat isolated figures; do not invent an overall trend when the visual does not support one. [Source: TR-1515]
+
+Assess whether details are grouped into body paragraphs using a clear, defensible organizing principle. Possible groupings include similar trends, categories, increases versus decreases, or stages in a process. The grouping should fit the supplied visual; do not require a fixed split or assume that every chart can be divided in the same way. [Source: TR-1515]
+
+Check that selected figures, dates, units, categories, and comparisons are reported accurately and that the description distinguishes major features from minor or unchanged details. If the visual or its data are not supplied, assess language and organization only where possible and explicitly withhold claims about feature selection or data accuracy. [Source: TR-1515]
+
+Use precise vocabulary for describing quantities, degree, change, and comparison, but prioritize correct meaning and natural collocation over rare or inflated wording. Vary wording where useful without forcing synonyms that alter the data's meaning. [Source: TR-1515]
+
+Use paragraph-opening expressions and transitions only when they help the reader follow the grouping or comparison. A clear topic sentence and logical sequence matter more than inserting a formulaic linker at the start of every paragraph. [Source: TR-1515]
+
 - Task 2: identify the learner's position and whether each part of the prompt is addressed; distinguish a developed reason from an unsupported example.
 
 ### Task 2: developing ideas and supporting the response
