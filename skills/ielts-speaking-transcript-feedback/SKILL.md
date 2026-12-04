@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 0.6.0
+  version: 0.7.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1521
-  source_ids: [TR-1518, TR-1521, TR-1522, TR-1523]
+  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -173,6 +173,31 @@ Teach the practical response "plug it in" when the device can be connected to a 
 When giving Speaking feedback, assess these expressions for device-specific accuracy, tense, collocation, register, and whether the learner distinguishes an imminent low-battery warning from a completed loss of power. Encourage natural variation without forcing several synonyms into one short answer. [Source: TR-1518]
 
 Use ordinary, independently written examples to demonstrate these expressions. Do not reproduce the source role-play, source-specific dialogue, or distinctive phrasing from the supplied transcript. [Source: TR-1518]
+
+
+## Internet connectivity and communication problems
+
+Teach connectivity vocabulary by distinguishing intermittent service, a complete loss of connection, and the location or circumstances causing the problem. Do not treat these expressions as interchangeable synonyms; select wording that matches what failed and how completely it failed. [Source: TR-1516]
+
+Use "poor service" as a broad description of an unreliable or unsatisfactory connection. "Spotty service" is more specific: the connection is intermittent or inconsistent, with periods of usable service and periods of weak or lost connectivity. It does not necessarily mean the connection is completely unavailable. These expressions can describe mobile reception or Wi-Fi when the context makes the type of service clear. [Source: TR-1516]
+
+Use "a dead zone" for a place where the relevant mobile or internet connection is unavailable or extremely limited. Make the scope clear from context: a location may have no mobile coverage even if a separate Wi-Fi network is available. [Source: TR-1516]
+
+Use "no bars" primarily for a mobile phone showing no cellular reception, and "no signal" for an absent signal where the technology is clear from context. Do not automatically equate no cellular bars with no Wi-Fi or with every form of internet access being unavailable. [Source: TR-1516]
+
+Use "incommunicado" when someone is effectively unable to communicate or be contacted. It describes the broader state of being out of contact, not a technical synonym for weak Wi-Fi; the cause may be absent mobile service, no internet access, or another communication limitation. [Source: TR-1516]
+
+Teach practical, context-appropriate phrases such as "reset/restart the router", "use a mobile hotspot", "have limited internet access", and "have limited access to email". A mobile hotspot provides a local Wi-Fi connection using a mobile data connection; do not imply that it will solve a problem when mobile coverage itself is absent. [Source: TR-1516]
+
+When discussing a paid internet package, learners may say "upgrade my plan" or informally "boost/turbocharge my internet speed". Explain that paying for a faster package does not guarantee a noticeable improvement if the actual bottleneck is coverage, congestion, equipment, or the provider's infrastructure. [Source: TR-1516]
+
+Encourage learners to use relevant real-life experience to make an answer specific: where the connection failed, what they were trying to do, what they did next, and whether the solution worked. Keep Part 1 responses concise and direct; Part 2 can use a coherent personal incident when the supplied cue card calls for one; Part 3 can discuss broader effects on work, education, access, or infrastructure. Do not force every vocabulary item into one answer or assume this topic is guaranteed to appear. [Source: TR-1516]
+
+Do not treat an examiner's interruption by itself as evidence of poor performance or a failed answer. The examiner may need to move through the test questions. Feedback should focus on whether the response addressed the prompt, developed relevant points, and avoided repetition or irrelevant rambling; transcript text alone cannot establish why an examiner interrupted. [Source: TR-1516]
+
+A transcript can show which connectivity terms the learner chose and whether the explanation is logically clear, but it cannot reveal actual intonation, stress, pronunciation, or whether frustration was conveyed through the voice. Do not infer emotional delivery or award a pronunciation judgment from written punctuation or wording. [Source: TR-1516]
+
+Use independently written examples when explaining connectivity language. Do not reproduce source dialogue, source-specific sample answers, or distinctive transcript wording. [Source: TR-1516]
 
 ## Part-aware feedback
 
