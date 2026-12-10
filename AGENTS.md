@@ -79,3 +79,6 @@ The executable runtime contracts live in `open_ielts_strategy.agent_hooks`,
 Use `skills/routing.json` for triggers/exclusions and run
 `python scripts/validate_agent_system.py`. A no-match route must abstain;
 publication requires independent content, rights, and leakage approvals.
+
+Bootstrap Agent Skills: `.agents/skills/README.md`.
+GitHub operation routing: `.github/agent-capabilities.md`.
