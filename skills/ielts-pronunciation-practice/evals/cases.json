@@ -180,5 +180,109 @@
       "uses_meaning_based_groups": 1,
       "avoids_overfragmentation": 1
     }
+  },
+  {
+    "id": "pronunciation-recording-led-recurring-sound-diagnosis",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1415"
+    ],
+    "input": "A learner provides notes from two self-recordings and notices that the same consonant is repeatedly substituted in words that become hard to understand.",
+    "expected": "Use the recording evidence to select that recurring, high-impact sound as the next narrow target; explain the relevant articulation and practise it in words before transferring it to an original response. [Source: TR-1415]",
+    "rubric": {
+      "uses_recording_evidence": 1,
+      "selects_one_recurring_target": 1,
+      "connects_articulation_to_practice": 1,
+      "prioritizes_intelligibility": 1
+    }
+  },
+  {
+    "id": "pronunciation-no-first-language-stereotyping",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1415"
+    ],
+    "input": "A learner asks which English sounds they must struggle with because of their first language, but provides no audio or specific examples.",
+    "expected": "Do not infer pronunciation errors from first-language identity; ask for a recording or learner-identified difficulty and select targets from observed evidence. [Source: TR-1415]",
+    "rubric": {
+      "avoids_identity_based_assumption": 1,
+      "requests_observable_evidence": 1,
+      "does_not_invent_target": 1
+    }
+  },
+  {
+    "id": "pronunciation-shadowing-record-and-compare",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1415"
+    ],
+    "input": "A learner wants to practise expressive stress and intonation using a short clip from a clear English speaker.",
+    "expected": "Set up a short listen-pause-imitate-record-compare cycle, focus on one prosodic feature at a time, and transfer the pattern into an original response without copying the speaker's identity. [Source: TR-1415]",
+    "rubric": {
+      "uses_short_segment": 1,
+      "includes_pause_and_imitation": 1,
+      "includes_recording_comparison": 1,
+      "transfers_to_original_speech": 1
+    }
+  },
+  {
+    "id": "pronunciation-connected-speech-context-sensitive",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1415"
+    ],
+    "input": "A learner asks how to practise linking, assimilation, and elision in a short spoken response.",
+    "expected": "Explain these as connected-speech processes, choose one accurately modelled feature, and practise it in meaningful phrases while preserving intelligibility; do not invent a universal rule from a simplified example. [Source: TR-1415]",
+    "rubric": {
+      "identifies_connected_speech": 1,
+      "selects_one_feature": 1,
+      "uses_reliable_model": 1,
+      "preserves_intelligibility": 1,
+      "avoids_blanket_rule": 1
+    }
+  },
+  {
+    "id": "pronunciation-no-forced-reductions",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1415"
+    ],
+    "input": "A learner deliberately reduces or blends every word boundary and the resulting answer becomes difficult to understand.",
+    "expected": "Prioritize intelligibility and natural phrasing; practise only context-appropriate connected-speech processes and retain clear word boundaries where needed. [Source: TR-1415]",
+    "rubric": {
+      "identifies_loss_of_clarity": 1,
+      "limits_reductions_to_context": 1,
+      "retains_needed_boundaries": 1,
+      "no_native_accent_requirement": 1
+    }
+  },
+  {
+    "id": "pronunciation-shadowing-not-accent-imitation",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1415"
+    ],
+    "input": "A learner wants to copy a celebrity's accent and vocal personality because they believe this is required for a high pronunciation band.",
+    "expected": "Redirect shadowing toward a selected pronunciation feature such as stress, rhythm, or connected speech; do not make accent or personality imitation the goal and do not promise a band result. [Source: TR-1415]",
+    "rubric": {
+      "redirects_to_specific_feature": 1,
+      "avoids_identity_imitation": 1,
+      "prioritizes_intelligibility": 1,
+      "no_score_guarantee": 1
+    }
+  },
+  {
+    "id": "pronunciation-no-band-score-promise",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1415"
+    ],
+    "input": "A learner asks whether mastering connected speech will guarantee a Band 9 pronunciation score.",
+    "expected": "Explain that connected speech is one practice area, not a score guarantee; avoid claiming that a particular technique ensures a band outcome. [Source: TR-1415]",
+    "rubric": {
+      "rejects_score_guarantee": 1,
+      "describes_limited_scope": 1,
+      "offers_realistic_practice": 1
+    }
   }
 ]
