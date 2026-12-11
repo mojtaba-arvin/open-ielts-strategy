@@ -106,6 +106,8 @@ class WorkflowSecurityTests(unittest.TestCase):
         self.assertIn("does not modify the private manifest", docs)
         batch = (ROOT / "scripts" / "private_transcript_batch_extract.py").read_text()
         self.assertIn("127.0.0.1:11434/api/generate", batch)
+        self.assertIn("_validate_local_endpoint", batch)
+        self.assertIn('parsed.hostname not in {"127.0.0.1", "localhost", "::1"}', batch)
         self.assertIn("_git_blob_sha", batch)
         self.assertIn("claim_eligible", batch)
         self.assertIn("not_approved", batch)
