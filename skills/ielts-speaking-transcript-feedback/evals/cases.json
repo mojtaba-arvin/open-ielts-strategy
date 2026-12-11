@@ -1111,5 +1111,50 @@
       "explains_comparison": 1,
       "avoids_silent_substitution": 1
     }
+  },
+  {
+    "id": "part2-broad-category-narrow-to-one-example",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0pm_BKlD4lQ"
+    ],
+    "input": "A synthetic Part 2 cue card asks the learner to describe a festival. Their notes list several unrelated types of events but contain no developed personal example.",
+    "expected": "Help select one specific type or personally meaningful instance, explain why it fits, and develop a coherent account with relevant details rather than listing unrelated possibilities.",
+    "rubric": {
+      "narrows_category": 1,
+      "selects_relevant_instance": 1,
+      "develops_coherent_example": 1,
+      "avoids_unrelated_list": 1
+    }
+  },
+  {
+    "id": "advanced-word-connotation-and-register-check",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0xspxJr3pHg"
+    ],
+    "input": "A learner describes a considerate colleague as 'obsequious' solely because they believe a rarer adjective sounds more advanced.",
+    "expected": "Explain that the word can imply excessive or insincere deference and may misrepresent the intended positive meaning; recommend a precise, natural alternative and do not reward rarity.",
+    "rubric": {
+      "checks_connotation": 1,
+      "checks_contextual_fit": 1,
+      "offers_precise_alternative": 1,
+      "avoids_rarity_bias": 1
+    }
+  },
+  {
+    "id": "advanced-does-not-automatically-mean-formal",
+    "category": "boundary",
+    "source_ids": [
+      "YT-0xspxJr3pHg"
+    ],
+    "input": "A learner asks whether every uncommon adjective is too formal for Speaking and whether every everyday word is low-level.",
+    "expected": "Explain that sophistication and register are separate; assess actual meaning, connotation, collocation, and context instead of using a simple common/rare or formal/informal label.",
+    "rubric": {
+      "separates_sophistication_from_register": 1,
+      "checks_context": 1,
+      "avoids_binary_label": 1,
+      "no_score_shortcut": 1
+    }
   }
 ]

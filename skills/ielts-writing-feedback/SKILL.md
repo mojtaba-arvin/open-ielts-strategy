@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.16.0
+  version: 0.17.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, YT-0GmeoCNA--A, YT-0PSyGd8ahOU, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0_hs78yWck8, YT-1zfgugSTJrM]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, YT-0GmeoCNA--A, YT-0PSyGd8ahOU, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0_hs78yWck8, YT-1zfgugSTJrM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -254,3 +254,12 @@ Do not treat every repeated word as an error. Repeating a key term can preserve 
 ### Using model essays without memorizing them
 
 Use sample essays to study how a response addresses the task, organizes claims, supports ideas, and controls language. Convert those observations into a flexible outline or checklist, then develop original arguments and wording for the actual prompt. Do not memorize or reproduce a complete sample essay, and do not assume that a fixed framework or commercial course guarantees a band outcome. [Source: YT-0PSyGd8ahOU]
+
+
+### Task 2: using a concession when it strengthens the argument
+
+A concession can acknowledge a specific, reasonable point from an opposing perspective before the writer explains why their overall position still stands. State the opposing point fairly, give a concise reason why it may appeal to others, and then return to the writer's own claim with relevant support. The concession may be a sentence or a developed paragraph depending on the prompt and the essay's structure. [Source: TR-1023]
+
+Use a concession when the question invites competing perspectives or when acknowledging a relevant counterpoint makes the argument more balanced and precise. It is not a mandatory feature of every Task 2 essay and is not a score-raising device by itself. Do not insert an irrelevant opposing view merely to follow a template. [Source: TR-1023]
+
+Distinguish opinion prompts from tasks that explicitly ask candidates to discuss both views. In a discuss-both-views task, develop both requested perspectives clearly; a brief concession cannot replace the required treatment of one side. In an opinion task, maintain a clear position even while acknowledging a relevant limitation or counterargument. [Source: TR-1023]

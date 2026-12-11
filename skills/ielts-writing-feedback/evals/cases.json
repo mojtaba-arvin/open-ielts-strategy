@@ -868,5 +868,49 @@
       "requires_original_wording": 1,
       "avoids_score_guarantee": 1
     }
+  },
+  {
+    "id": "task2-concession-supports-clear-opinion",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1023"
+    ],
+    "input": "A synthetic opinion essay asks whether cities should restrict private cars. The learner strongly supports restrictions but ignores a relevant concern about access for people with mobility needs.",
+    "expected": "Suggest acknowledging the legitimate access concern fairly, explaining its relevance, and then clarifying how the writer's position addresses it; keep the overall opinion clear and supported.",
+    "rubric": {
+      "identifies_relevant_counterpoint": 1,
+      "fairly_represents_other_side": 1,
+      "returns_to_position": 1,
+      "uses_relevant_support": 1
+    }
+  },
+  {
+    "id": "task2-concession-not-universal-template",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1023"
+    ],
+    "input": "A learner is writing a direct problem-solution essay about reducing household waste and asks whether they must add an opposing-view concession to every body paragraph.",
+    "expected": "Explain that a concession is optional and useful only when a relevant competing perspective strengthens the response; prioritize the task's requested problems and solutions.",
+    "rubric": {
+      "rejects_mandatory_concession": 1,
+      "prioritizes_task_requirements": 1,
+      "uses_concession_conditionally": 1
+    }
+  },
+  {
+    "id": "task2-discuss-both-views-not-replaced-by-one-concession",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1023"
+    ],
+    "input": "A discuss-both-views prompt asks whether remote work benefits employees and employers. The learner writes only one paragraph for their preferred side and adds a one-sentence concession to the other view.",
+    "expected": "Explain that both requested perspectives need clear development; a brief concession does not replace the required discussion of the other view. The learner may state their own position while addressing both sides.",
+    "rubric": {
+      "covers_both_views": 1,
+      "distinguishes_prompt_type": 1,
+      "does_not_substitute_concession": 1,
+      "maintains_position": 1
+    }
   }
 ]

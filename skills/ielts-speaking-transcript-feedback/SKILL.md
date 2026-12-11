@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.12.0
+  version: 1.13.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, YT-0GmeoCNA--A, YT-0JVx1Eqem6s, YT-0R3jq-uSX1U, YT-0SbcUddoyIM, YT-0bPBjAI8mIo, YT-0i0rIusqR0k]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, YT-0GmeoCNA--A, YT-0JVx1Eqem6s, YT-0R3jq-uSX1U, YT-0SbcUddoyIM, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -374,3 +374,16 @@ Do not manufacture enthusiasm, pretend to hold a view, or assume what the examin
 Prepare for discussion questions by building broad, flexible knowledge of common public themes through varied reading and listening. Collect ideas, causes, effects, and examples that can be explained in the learner's own words; do not memorize complete answers or assume that a predicted topic will appear. [Source: YT-0i0rIusqR0k]
 
 A useful adaptable Part 3 shape is a direct answer or position, a reason, a specific example or consequence, and a brief concluding link where it adds value. Keep the response proportional to the question. If the prompt names a particular place or context and the learner lacks a direct example, acknowledge that and make the closest relevant comparison explicit rather than quietly substituting a different context. [Source: YT-0i0rIusqR0k]
+
+
+## Narrowing broad Part 2 categories
+
+When a cue card names a broad category, help the learner select a precise subtype or one personally meaningful instance rather than listing many unrelated possibilities. Explain briefly why that instance fits the prompt, then develop one coherent experience with relevant details and an outcome. [Source: YT-0pm_BKlD4lQ]
+
+Do not assume the learner must choose the most popular or impressive example. A modest, specific experience is useful when it clearly answers the cue card and gives the learner enough accurate detail to develop. [Source: YT-0pm_BKlD4lQ]
+
+## Lexical sophistication and register are separate
+
+Do not classify a word as formal or informal solely because it is uncommon or advanced. Check its actual connotation, collocation, grammatical role, and suitability for the speaker's intended meaning and context. A sophisticated-looking adjective can be inaccurate or carry an unintended negative implication. [Source: YT-0xspxJr3pHg]
+
+Use a natural, precise word even when it is familiar. Do not instruct learners to insert advanced adjectives throughout every answer or promise that unusual vocabulary will raise a score. [Source: YT-0xspxJr3pHg]
