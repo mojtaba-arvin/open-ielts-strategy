@@ -1156,5 +1156,64 @@
       "avoids_binary_label": 1,
       "no_score_shortcut": 1
     }
+  },
+  {
+    "id": "speaking-part2-personal-experience-past",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-3MLkIGzuz1E"
+    ],
+    "input": "The cue card asks the learner to describe a time they watched a documentary with a friend. The learner narrates the specific viewing experience and asks whether they should use present tense throughout.",
+    "expected": "Use past tense for the completed viewing experience, actions, reactions, and outcome; keep the sequence consistent and do not switch to present solely to show range. [Source: YT-3MLkIGzuz1E]",
+    "rubric": {
+      "identifies_personal_past_experience": 1,
+      "uses_past_for_completed_events": 1,
+      "maintains_timeline": 1,
+      "avoids_forced_tense_switch": 1
+    }
+  },
+  {
+    "id": "speaking-part2-plot-present-backstory-past",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-3MLkIGzuz1E"
+    ],
+    "input": "The learner chooses to summarize the plot of a fictional series in present tense. One sentence refers to the protagonist's childhood, which happened before the main plot.",
+    "expected": "Allow present tense for the main plot narration while keeping the earlier childhood event in an appropriate past form; explain the time distinction and maintain clarity. [Source: YT-3MLkIGzuz1E]",
+    "rubric": {
+      "allows_present_plot_narration": 1,
+      "keeps_earlier_event_past": 1,
+      "distinguishes_time_relationships": 1,
+      "maintains_clarity": 1
+    }
+  },
+  {
+    "id": "speaking-part2-present-perfect-recent-introduction",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-3MLkIGzuz1E"
+    ],
+    "input": "The learner wants to introduce a recent experience by saying they have attended several public lectures lately, then describe one lecture they attended last week.",
+    "expected": "Accept present perfect for the relevant recent-experience frame if natural, then use past tense for the specific completed lecture and its events; do not force the form when the timeframe does not support it. [Source: YT-3MLkIGzuz1E]",
+    "rubric": {
+      "uses_present_perfect_conditionally": 1,
+      "uses_past_for_specific_completed_event": 1,
+      "keeps_time_frame_clear": 1,
+      "avoids_forced_grammar": 1
+    }
+  },
+  {
+    "id": "speaking-part2-no-universal-tense-rule",
+    "category": "boundary",
+    "source_ids": [
+      "YT-3MLkIGzuz1E"
+    ],
+    "input": "The learner asks whether every Speaking Part 2 answer must be entirely in past tense.",
+    "expected": "Reject a universal tense rule; choose tense according to whether the answer describes a personal past experience, a plot summary, a recent experience, or another time frame. [Source: YT-3MLkIGzuz1E]",
+    "rubric": {
+      "rejects_universal_past_rule": 1,
+      "uses_content_to_select_tense": 1,
+      "states_timeline_priority": 1
+    }
   }
 ]
