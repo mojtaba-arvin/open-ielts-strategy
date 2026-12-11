@@ -912,5 +912,52 @@
       "does_not_substitute_concession": 1,
       "maintains_position": 1
     }
+  },
+  {
+    "id": "task2-broad-prompt-scope-control",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1097"
+    ],
+    "input": "Synthetic Task 2 prompt: 'Universities should provide a wider range of services beyond teaching. To what extent do you agree?' The learner brainstorms housing, sports, transport, career advice, social events, food, and health services, and wants to mention all seven in one essay.",
+    "expected": "Help the learner choose one coherent angle or a small number of complementary contexts that directly support the position, then develop each with explanation and a relevant example instead of listing all brainstorm items.",
+    "rubric": {
+      "defines_prompt_scope": 1,
+      "selects_relevant_contexts": 1,
+      "links_contexts_to_position": 1,
+      "develops_with_explanation_or_example": 1,
+      "avoids_unfocused_list": 1
+    }
+  },
+  {
+    "id": "task2-develop-selected-context",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1097"
+    ],
+    "input": "The learner chooses campus career support and access to quiet study spaces as two contexts for the synthetic university-services prompt, but plans to write only one sentence about each.",
+    "expected": "Keep the chosen scope manageable and show how to develop each paragraph with a clear reason, explanation, and specific supporting detail; do not add more unrelated contexts.",
+    "rubric": {
+      "keeps_selected_scope": 1,
+      "one_main_reason_per_paragraph": 1,
+      "adds_explanation": 1,
+      "adds_relevant_support": 1,
+      "does_not_expand_unnecessarily": 1
+    }
+  },
+  {
+    "id": "task2-no-fixed-two-context-formula",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1097"
+    ],
+    "input": "Synthetic Task 2 prompt: 'Should city authorities charge private cars to enter the central business district?' The learner has one clearly relevant, well-supported argument about reducing congestion and asks whether a second unrelated context is compulsory.",
+    "expected": "Explain that one developed line can be sufficient for this focused prompt; do not impose exactly two contexts, examples, or body paragraphs as a universal rule.",
+    "rubric": {
+      "rejects_fixed_two_idea_rule": 1,
+      "judges_scope_from_prompt": 1,
+      "prioritizes_development": 1,
+      "avoids_unrelated_padding": 1
+    }
   }
 ]
