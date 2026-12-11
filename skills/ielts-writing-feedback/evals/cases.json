@@ -1227,5 +1227,101 @@
       "avoids_unsupported_causation": 1,
       "uses_time_reference_precisely": 1
     }
+  },
+  {
+    "id": "writing-uncountable-noun-no-plural-s",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1340",
+      "TR-1152"
+    ],
+    "input": "A learner writes 'The informations from the surveys are useful' in an Academic Task 2 essay.",
+    "expected": "Recognize 'information' as uncountable in this meaning; remove the plural ending and use singular agreement, while preserving the learner's intended point. [Source: TR-1340] [Source: TR-1152]",
+    "rubric": {
+      "identifies_uncountable_use": 1,
+      "removes_plural_suffix": 1,
+      "corrects_agreement": 1,
+      "preserves_meaning": 1
+    }
+  },
+  {
+    "id": "writing-uncountable-noun-no-singular-article",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1340",
+      "TR-1152"
+    ],
+    "input": "A learner writes 'An advice from teachers can help students' and asks for a correction.",
+    "expected": "Explain that 'advice' is uncountable in this use, so it does not take 'a/an' directly; offer a natural form such as 'some advice' or 'a piece of advice'. [Source: TR-1340] [Source: TR-1152]",
+    "rubric": {
+      "identifies_uncountable_use": 1,
+      "removes_inappropriate_article": 1,
+      "offers_measure_phrase": 1,
+      "keeps_sentence_natural": 1
+    }
+  },
+  {
+    "id": "writing-uncountable-subject-verb-agreement",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1340",
+      "TR-1152"
+    ],
+    "input": "A learner writes 'Research show that regular practice improves outcomes' in a formal essay.",
+    "expected": "Treat 'research' as an uncountable subject in this meaning and use singular verb agreement; do not pluralize it as 'researches' when referring generally to the body of study. [Source: TR-1340] [Source: TR-1152]",
+    "rubric": {
+      "identifies_mass_noun_meaning": 1,
+      "uses_singular_agreement": 1,
+      "avoids_false_plural": 1,
+      "explains_rule": 1
+    }
+  },
+  {
+    "id": "writing-countability-depends-on-intended-meaning",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1340",
+      "TR-1152"
+    ],
+    "input": "A learner writes 'There is little hair on the brush' in one sentence and 'I found three hairs on the desk' in another, then asks why the forms differ.",
+    "expected": "Explain that 'hair' can be a mass noun for hair generally or a count noun for individual strands; choose the form according to the intended meaning rather than applying a fixed word list. [Source: TR-1340] [Source: TR-1152]",
+    "rubric": {
+      "distinguishes_mass_and_unit_meanings": 1,
+      "explains_countable_shift": 1,
+      "uses_context": 1,
+      "avoids_absolute_list": 1
+    }
+  },
+  {
+    "id": "writing-uncountable-quantifier-and-measure-phrase",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1340",
+      "TR-1152"
+    ],
+    "input": "A learner asks whether to write 'many equipment' or 'much equipment' when discussing school facilities.",
+    "expected": "Explain that 'equipment' is uncountable in this meaning; use an appropriate quantifier such as 'much' or 'a lot of', or a measure phrase such as 'several pieces of equipment' when counting units. [Source: TR-1340] [Source: TR-1152]",
+    "rubric": {
+      "identifies_uncountable_use": 1,
+      "selects_quantifier": 1,
+      "offers_unit_measure_phrase": 1,
+      "maintains_meaning": 1
+    }
+  },
+  {
+    "id": "writing-uncountable-no-score-guarantee",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1340",
+      "TR-1152"
+    ],
+    "input": "A learner asks whether correcting every uncountable noun in an essay guarantees a particular IELTS band.",
+    "expected": "Explain that accurate countability, article use, and agreement improve grammatical control but cannot guarantee a band; evaluate grammar alongside the complete response and other assessment dimensions. [Source: TR-1340] [Source: TR-1152]",
+    "rubric": {
+      "rejects_score_guarantee": 1,
+      "identifies_grammar_value": 1,
+      "mentions_multiple_dimensions": 1,
+      "avoids_overclaim": 1
+    }
   }
 ]
