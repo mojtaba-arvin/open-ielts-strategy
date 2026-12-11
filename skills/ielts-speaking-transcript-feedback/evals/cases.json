@@ -575,5 +575,47 @@
       "avoids_connector_counting": 1,
       "recommends_contextual_variety": 1
     }
+  },
+  {
+    "id": "speaking-linker-function-selection",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-EicryCXJtY"
+    ],
+    "input": "A learner adds several transitions to a Part 3 answer but uses an example marker before a contrasting claim and a sequencing marker before a conclusion.",
+    "expected": "Identify the mismatch between each marker and the intended discourse relation; suggest a suitable expression or direct sentence only where it improves clarity.",
+    "rubric": {
+      "matches_marker_to_function": 1,
+      "detects_relation_mismatch": 1,
+      "avoids_unnecessary_connectors": 1
+    }
+  },
+  {
+    "id": "speaking-formality-and-naturalness",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-EicryCXJtY"
+    ],
+    "input": "A learner plans to begin every Part 1 and Part 2 answer with a formal opinion formula to sound advanced.",
+    "expected": "Explain that formal opinion language may fit some analytical Part 3 answers but should not be forced into personal or short responses; prioritize natural register and directness.",
+    "rubric": {
+      "distinguishes_part_context": 1,
+      "avoids_forced_formality": 1,
+      "prioritizes_direct_natural_speech": 1
+    }
+  },
+  {
+    "id": "speaking-summary-marker-proportionality",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-EicryCXJtY"
+    ],
+    "input": "A learner wants to end every one-sentence answer with a phrase that signals a summary.",
+    "expected": "Explain that a closing expression can help conclude a developed response but is unnecessary after a short answer; assess proportionality and naturalness.",
+    "rubric": {
+      "recognizes_closing_function": 1,
+      "maintains_answer_proportionality": 1,
+      "avoids_scripted_usage": 1
+    }
   }
 ]

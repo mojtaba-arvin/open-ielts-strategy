@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 0.8.0
+  version: 0.9.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT-3pQNWotMCg]
+  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT-3pQNWotMCg, YT-EicryCXJtY]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -231,3 +231,18 @@ For Part 3, assess linking expressions by their logical function and variety, no
 Review lexical repetition by identifying words that recur without purpose, then suggest a small number of accurate alternatives or rephrasings that preserve meaning, collocation, and register. Do not replace every repeated word mechanically or recommend a thesaurus synonym without checking context. [Source: YT-3pQNWotMCg]
 
 A text transcript can support review of relevance, specificity, repeated wording, visible fillers, and discourse organization. It cannot establish actual speaking pace, pronunciation, intonation, or confidence; do not infer those properties from text. [Source: YT-3pQNWotMCg]
+
+
+## Discourse markers and linking expressions in Speaking
+
+Evaluate linking expressions by the job they perform in the answer: introducing a position, sequencing a point, adding a reason, introducing an example, qualifying a claim, or closing a developed response. Recommend a phrase only when its function matches the intended relationship; a long list of connectors is not evidence of coherent speech. [Source: YT-EicryCXJtY]
+
+For Part 3, learners may use a measured range of expressions to introduce and qualify an opinion. Check that the wording fits the strength of the claim and sounds natural in spoken English. Do not require formal opinion formulas in every answer, and do not treat a phrase as inherently higher-scoring merely because it sounds formal. [Source: YT-EicryCXJtY]
+
+For examples and additional points, distinguish between adding a genuinely new reason, illustrating an existing point, and sequencing ideas. Suggest transitions that make that relationship clear; do not stack several near-synonymous connectors or insert them where a simple pause or direct sentence is clearer. [Source: YT-EicryCXJtY]
+
+A brief framing expression can help a speaker present an idea from a particular angle, and a concise closing expression can signal that a longer response has reached its point. Assess both for register, naturalness, and fit to the answer; avoid teaching them as compulsory scripts or inserting a summary phrase after every short response. [Source: YT-EicryCXJtY]
+
+Use spoken-language practice to test whether a learner can select and adapt a discourse marker while expressing their own idea. Encourage practice with independently written prompts and the learner's own positions, not memorization of a fixed speech or a promise of a particular band outcome. [Source: YT-EicryCXJtY]
+
+When giving transcript-only feedback, assess the chosen words and the visible organization they signal. Do not infer stress, rhythm, intonation, pronunciation, or natural delivery from the written transcript. [Source: YT-EicryCXJtY]
