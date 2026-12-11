@@ -315,5 +315,47 @@
       "allows_concise_notes": 1,
       "adapts_to_task": 1
     }
+  },
+  {
+    "id": "listening-map-preview-and-anchor",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-JJV5gNPFWpc"
+    ],
+    "input": "A learner starts a map-listening task without inspecting the diagram and cannot distinguish the numbered locations.",
+    "expected": "Recommend previewing the map, locating the start/entrance and fixed landmarks, and tracing numbered answer locations before listening.",
+    "rubric": {
+      "previews_diagram": 1,
+      "identifies_fixed_landmarks": 1,
+      "traces_answer_locations": 1
+    }
+  },
+  {
+    "id": "listening-map-directional-vocabulary",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-JJV5gNPFWpc"
+    ],
+    "input": "A learner knows compass directions but struggles with relative locations on a plan.",
+    "expected": "Teach a compact set of spatial relationships such as adjacent, opposite, between, behind, in front of, across, and along, and apply them to the actual map.",
+    "rubric": {
+      "covers_relative_positions": 1,
+      "applies_to_diagram": 1,
+      "avoids_unfocused_vocab_list": 1
+    }
+  },
+  {
+    "id": "listening-map-final-correction-and-order",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-JJV5gNPFWpc"
+    ],
+    "input": "A speaker initially describes one location, then corrects the route and identifies a different final location; the learner assumes answers always follow one fixed sequence.",
+    "expected": "Follow the complete correction and final confirmed location, and treat question order as a tracking aid only when supported by the task format.",
+    "rubric": {
+      "tracks_final_correction": 1,
+      "uses_complete_spatial_relationship": 1,
+      "avoids_universal_order_claim": 1
+    }
   }
 ]

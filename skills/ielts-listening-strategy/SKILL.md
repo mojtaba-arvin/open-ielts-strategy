@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.4.0
+  version: 0.5.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1519, YT-1Q6NcJFTqtw]
+  source_ids: [TR-1519, YT-1Q6NcJFTqtw, YT-JJV5gNPFWpc]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -101,3 +101,16 @@ If one answer is missed, do not keep mentally replaying it while the recording c
 Keep notes proportional to the task. Record a short answer, essential relationship, or correction when useful; avoid trying to transcribe the whole recording. Some tasks benefit from concise notes, while others are better handled by tracking the answer fields directly. Do not teach "never take notes" as a universal rule. [Source: YT-1Q6NcJFTqtw]
 
 Question order can help maintain position when the task type presents information sequentially, but verify the task format rather than assuming every listening item follows one universal order. If a cue does not appear where expected, continue listening for paraphrased evidence instead of forcing an answer. [Source: YT-1Q6NcJFTqtw]
+
+
+## Map and plan questions: orientation before listening
+
+Before the recording, inspect the map or plan and identify the starting point, entrance, compass direction if shown, fixed landmarks, and numbered answer locations. Trace the labels in the order presented by the task so that the learner knows which location they are currently listening for. Do not invent a north direction or starting point when the diagram does not provide one. [Source: YT-JJV5gNPFWpc]
+
+Build a compact location vocabulary set that matches the diagram: directions (north, south, east, west), relative positions (next to, opposite, between, behind, in front of), paths (along, across, through), and landmarks (entrance, corner, corridor, central area). Use the actual diagram as the reference; do not memorize a long list of directional words without applying them to spatial relationships. [Source: YT-JJV5gNPFWpc]
+
+Create a quick mental description of the layout before listening. For example, identify what lies near the entrance, what is at the far side, and which landmarks can help distinguish adjacent spaces. During the recording, match the speaker's directional language and paraphrases to those fixed anchors rather than relying on a single isolated word. [Source: YT-JJV5gNPFWpc]
+
+If the speaker changes direction, corrects a location, or describes a route in stages, keep following the complete relationship and use the final confirmed location. Do not assume answers always follow one universal sequence; use numbered order as a tracking aid only when it matches the task format. [Source: YT-JJV5gNPFWpc]
+
+Practise with original or learner-created simple maps: preview the diagram, describe the route aloud or in notes, then compare the description with a synthetic route key. The assistant may teach vocabulary and review learner-authored notes, but this text-only skill does not process or verify audio. [Source: YT-JJV5gNPFWpc]
