@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.6.0
+  version: 0.7.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT-Ac_uWFRQgc, YT-0tVDoert3lk, YT-34smrIqaCBk, YT--mz91PYbJ5s]
+  source_ids: [YT-Ac_uWFRQgc, YT-0tVDoert3lk, YT-34smrIqaCBk, YT--mz91PYbJ5s, YT-m3cXVJRhMOM]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -114,3 +114,14 @@ For each tempting distractor, explain why it fails: it may contradict the passag
 Review several comparable practice items and record recurring error patterns, such as selecting by keyword overlap, overlooking a qualifier, or making an unsupported inference. Use those patterns to choose the next practice target. Do not infer that answers are always located in a fixed paragraph position or that one shortcut works for every question type. [Source: YT--mz91PYbJ5s]
 
 This backward method is for learning from completed practice, not for looking at answers before attempting a live test. During a timed attempt, use the evidence-led process and timing strategy appropriate to the task. [Source: YT--mz91PYbJ5s]
+
+
+## Summary-completion workflow
+
+Before scanning, read the summary title and the sentences around each blank to understand the topic and local meaning. Check whether the summary appears to cover one section or several parts of the passage; do not assume every task draws all answers from one fixed location. [Source: YT-m3cXVJRhMOM]
+
+Use the words and relationships before and after the blank as search anchors. Predict the likely grammatical form and semantic role before looking for a candidate—for example, whether the blank needs a singular noun, a plural noun, an adjective, or a verb form. Treat this prediction as a guide, not as permission to choose the nearest word automatically. [Source: YT-m3cXVJRhM]
+
+Scan for paraphrased ideas and candidate evidence, then read the complete sentence and surrounding context. Confirm that the candidate fits grammar, meaning, scope, and the task's word limit. Keyword proximity and answer order can help navigation, but neither is guaranteed; if the expected candidate is not found nearby, widen the search instead of forcing a match. [Source: YT-m3cXVJRhM]
+
+Approach a multi-blank summary as a set of connected local completion decisions. Work calmly through one blank at a time, keeping track of the passage area already checked, but verify the overall summary meaning when all blanks are filled. Practise this sequence on original or learner-provided material before relying on it in timed work. [Source: YT-m3cXVJRhM]
