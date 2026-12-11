@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.6.0
+  version: 0.7.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT-Ac_uWFRQgc, YT-0tVDoert3lk, YT-34smrIqaCBk, YT--mz91PYbJ5s]
+  source_ids: [YT-Ac_uWFRQgc, YT-0tVDoert3lk, YT-34smrIqaCBk, YT--mz91PYbJ5s, YT-m3cXVJRhMOM]
   source_url: ""
   source_timestamp: ""
   source_id: ""
