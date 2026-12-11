@@ -429,7 +429,7 @@
     "id": "task2-identify-central-proposition",
     "category": "behavioral",
     "source_ids": [
-      "YT-C7yiY-dOAo"
+      "YT--C7yiY-dOAo"
     ],
     "input": "A synthetic agree/disagree prompt asks whether local authorities should regulate a behavior; the learner plans an essay only about the behavior's general pros and cons.",
     "expected": "Identify the exact proposition to evaluate and redirect the plan to reasons supporting the learner's position on that proposition.",
@@ -443,7 +443,7 @@
     "id": "task2-brainstorm-bounded",
     "category": "behavioral",
     "source_ids": [
-      "YT-C7yiY-dOAo"
+      "YT--C7yiY-dOAo"
     ],
     "input": "A learner spends most of the available writing time listing many undeveloped ideas.",
     "expected": "Recommend a bounded brainstorm that selects a few specific points that can be developed in the available time; do not present a fixed duration as official policy.",
@@ -457,7 +457,7 @@
     "id": "task2-unverified-statistic",
     "category": "behavioral",
     "source_ids": [
-      "YT-C7yiY-dOAo"
+      "YT--C7yiY-dOAo"
     ],
     "input": "A learner proposes an exact percentage from memory but cannot identify a reliable source.",
     "expected": "Do not validate or encourage the invented statistic; suggest a defensible example or qualified claim.",
@@ -703,6 +703,214 @@
       "flags_unverified_precision": 1,
       "removes_or_qualifies_number": 1,
       "maintains_argument": 1
+    }
+  },
+  {
+    "id": "task2-synonym-preserves-claim-strength",
+    "category": "behavioral",
+    "source_ids": [
+      "YT---wivPCMhzE"
+    ],
+    "input": "A synthetic Task 2 essay says a policy may reduce traffic delays. The learner replaces 'reduce' with 'eliminate' solely to sound more advanced, although the argument supports only a partial improvement.",
+    "expected": "Flag the change in claim strength and recommend a precise expression that matches the evidence; do not reward sophistication that distorts meaning.",
+    "rubric": {
+      "detects_strength_change": 1,
+      "preserves_claim_meaning": 1,
+      "checks_contextual_collocation": 1,
+      "avoids_complexity_bias": 1
+    }
+  },
+  {
+    "id": "regional-word-assessed-by-clarity-and-register",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1176"
+    ],
+    "input": "A learner uses a regionally established term in a formal essay. It is understandable from context but may be unfamiliar to some international readers.",
+    "expected": "Assess clarity, conventionality, and formal register rather than automatically labelling regional usage incorrect; suggest a more widely understood alternative only when it improves precision or readability.",
+    "rubric": {
+      "avoids_automatic_rejection": 1,
+      "checks_clarity": 1,
+      "checks_formal_register": 1,
+      "alternative_is_conditional": 1
+    }
+  },
+  {
+    "id": "general-training-letter-plausible-scenario-details",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1438"
+    ],
+    "input": "A learner receives a fictional General Training letter prompt about requesting a change to a shared building arrangement, but has never experienced that situation personally.",
+    "expected": "Explain that the learner may create plausible, internally consistent scenario details to fulfil the task; cover each requested point without presenting invented statistics or external facts as verified evidence.",
+    "rubric": {
+      "allows_plausible_fiction": 1,
+      "maintains_internal_consistency": 1,
+      "covers_prompt_bullets": 1,
+      "no_fabricated_external_evidence": 1
+    }
+  },
+  {
+    "id": "general-training-letter-tone-and-bullet-coverage",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1438"
+    ],
+    "input": "A learner writes to a familiar neighbour about a serious recurring problem. The draft uses either an overly intimate tone or a rigidly formal tone and omits one requested action.",
+    "expected": "Assess tone from the recipient relationship and purpose, allow a consistent semi-formal register where appropriate, and identify the missing requested point. Do not require exactly two details or a fixed paragraph count.",
+    "rubric": {
+      "uses_recipient_and_purpose": 1,
+      "selects_appropriate_register": 1,
+      "detects_missing_bullet": 1,
+      "avoids_fixed_detail_rule": 1
+    }
+  },
+  {
+    "id": "academic-task1-average-series-kept-distinct",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1207"
+    ],
+    "input": "A synthetic line chart compares three regional categories over time and also shows a fourth line labelled 'overall mean', calculated from the three categories. The learner groups the mean line with one region because both decline.",
+    "expected": "Explain that the mean summarizes the component series and should not be treated as an independent regional category. Keep the regions logically grouped and include the mean's main pattern in the overview or a distinct observation.",
+    "rubric": {
+      "identifies_aggregate": 1,
+      "avoids_false_peer_group": 1,
+      "includes_aggregate": 1,
+      "uses_adaptable_placement": 1
+    }
+  },
+  {
+    "id": "academic-task1-aggregate-not-omitted-in-static-table",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1207"
+    ],
+    "input": "A synthetic static table lists four departments and a final column showing the overall average. The draft reports only the four departments and ignores the average.",
+    "expected": "Flag the omitted aggregate if it is a salient feature; include it in the overview or a clearly separated observation without inventing values or forcing it into a department comparison.",
+    "rubric": {
+      "detects_omission": 1,
+      "includes_aggregate": 1,
+      "keeps_comparisons_logical": 1,
+      "no_invented_values": 1
+    }
+  },
+  {
+    "id": "academic-task1-salient-data-not-number-dump",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-07n3jvxpAQo"
+    ],
+    "input": "A synthetic line chart contains six series with monthly values. The learner attempts to report every monthly number and has no clear overview.",
+    "expected": "Recommend selecting the most salient trends, comparisons, and representative figures that support the overview; do not enumerate all values or impose the same fixed figure set on every series.",
+    "rubric": {
+      "selects_salient_features": 1,
+      "avoids_number_dump": 1,
+      "adapts_to_visual": 1,
+      "includes_overview": 1
+    }
+  },
+  {
+    "id": "academic-task1-grouping-not-always-two-groups",
+    "category": "boundary",
+    "source_ids": [
+      "YT-07n3jvxpAQo"
+    ],
+    "input": "A synthetic table has five categories that naturally form three distinct patterns. The learner asks whether exactly two body groups are required.",
+    "expected": "Explain that grouping should follow a clear, defensible pattern in the actual visual; two groups are optional, not a universal requirement.",
+    "rubric": {
+      "uses_visual_logic": 1,
+      "rejects_fixed_two_group_rule": 1,
+      "maintains_clear_organization": 1
+    }
+  },
+  {
+    "id": "academic-task1-lexical-precision-over-dramatic-wording",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-07n3jvxpAQo"
+    ],
+    "input": "A chart shows a modest rise in a fictional index, but the learner describes it with a dramatic verb implying an enormous jump to sound distinctive.",
+    "expected": "Flag the mismatch between word strength and data magnitude; recommend accurate, natural academic wording rather than rarity or drama for its own sake.",
+    "rubric": {
+      "detects_degree_mismatch": 1,
+      "uses_appropriate_register": 1,
+      "avoids_rarity_bias": 1,
+      "no_score_guarantee": 1
+    }
+  },
+  {
+    "id": "task2-lexical-variety-preserves-key-terms",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1609"
+    ],
+    "input": "A Task 2 essay repeats a vague adjective several times, but also repeats a precise technical term that is central to the argument. The learner asks to replace every repeated word.",
+    "expected": "Suggest context-appropriate alternatives for unnecessary generic repetition, while retaining the precise key term where repetition supports clarity; do not force unnatural synonyms.",
+    "rubric": {
+      "detects_vague_repetition": 1,
+      "retains_necessary_key_term": 1,
+      "uses_contextual_alternatives": 1,
+      "avoids_forced_synonyms": 1
+    }
+  },
+  {
+    "id": "model-essay-structure-not-memorized-content",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0PSyGd8ahOU"
+    ],
+    "input": "A learner memorizes a complete sample Task 2 essay and plans to reproduce it with only a few nouns changed, regardless of the actual prompt.",
+    "expected": "Advise studying the sample's organization and development as a flexible model, then writing original ideas and wording that directly address the new prompt; do not reproduce the essay.",
+    "rubric": {
+      "extracts_structural_learning": 1,
+      "requires_prompt_specific_argument": 1,
+      "requires_original_wording": 1,
+      "avoids_score_guarantee": 1
+    }
+  },
+  {
+    "id": "task2-concession-supports-clear-opinion",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1023"
+    ],
+    "input": "A synthetic opinion essay asks whether cities should restrict private cars. The learner strongly supports restrictions but ignores a relevant concern about access for people with mobility needs.",
+    "expected": "Suggest acknowledging the legitimate access concern fairly, explaining its relevance, and then clarifying how the writer's position addresses it; keep the overall opinion clear and supported.",
+    "rubric": {
+      "identifies_relevant_counterpoint": 1,
+      "fairly_represents_other_side": 1,
+      "returns_to_position": 1,
+      "uses_relevant_support": 1
+    }
+  },
+  {
+    "id": "task2-concession-not-universal-template",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1023"
+    ],
+    "input": "A learner is writing a direct problem-solution essay about reducing household waste and asks whether they must add an opposing-view concession to every body paragraph.",
+    "expected": "Explain that a concession is optional and useful only when a relevant competing perspective strengthens the response; prioritize the task's requested problems and solutions.",
+    "rubric": {
+      "rejects_mandatory_concession": 1,
+      "prioritizes_task_requirements": 1,
+      "uses_concession_conditionally": 1
+    }
+  },
+  {
+    "id": "task2-discuss-both-views-not-replaced-by-one-concession",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1023"
+    ],
+    "input": "A discuss-both-views prompt asks whether remote work benefits employees and employers. The learner writes only one paragraph for their preferred side and adds a one-sentence concession to the other view.",
+    "expected": "Explain that both requested perspectives need clear development; a brief concession does not replace the required discussion of the other view. The learner may state their own position while addressing both sides.",
+    "rubric": {
+      "covers_both_views": 1,
+      "distinguishes_prompt_type": 1,
+      "does_not_substitute_concession": 1,
+      "maintains_position": 1
     }
   }
 ]

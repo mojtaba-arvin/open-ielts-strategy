@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.3.0
+  version: 1.13.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT-3pQNWotMCg, YT-EicryCXJtY, YT-0R3jq-uSX1U, YT-0GmeoCNA--A, YT-062VO4JZRUM, YT-0SbcUddoyIM]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, YT-0GmeoCNA--A, YT-0JVx1Eqem6s, YT-0R3jq-uSX1U, YT-0SbcUddoyIM, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -222,30 +222,30 @@ No audio analysis, pronunciation assessment, certification, official score, exam
  
 ## Self-review loop and answer relevance
 
-For self-directed speaking practice, use a repeatable recording-review-retry cycle: answer a learner-selected prompt, review the transcript or recording for observable issues, make a short prioritized note set, and answer the same prompt again to test whether the revision improved relevance, specificity, organization, and lexical control. Repeating a prompt is a practice technique, not proof of a higher IELTS band. [Source: YT-3pQNWotMCg]
+For self-directed speaking practice, use a repeatable recording-review-retry cycle: answer a learner-selected prompt, review the recording privately using their own tools, create or inspect their own transcript, make a short prioritized note set, and answer the same prompt again to test whether the revision improved relevance, specificity, organization, and lexical control. Repeating a prompt is a practice technique, not proof of a higher IELTS band. [Source: YT--3pQNWotMCg]
 
-When reviewing an answer against its supplied question, check first whether it answers the actual request. Flag topic drift, unnecessary background, repetition, and vague claims; encourage one or two relevant details that make the response specific. Do not invent the prompt when it is absent. [Source: YT-3pQNWotMCg]
+When reviewing an answer against its supplied question, check first whether it answers the actual request. Flag topic drift, unnecessary background, repetition, and vague claims; encourage one or two relevant details that make the response specific. Do not invent the prompt when it is absent. [Source: YT--3pQNWotMCg]
 
-For Part 3, assess linking expressions by their logical function and variety, not by raw count. Identify repetitive or overused transitions and recommend alternatives only where they accurately express the relationship between ideas. Do not turn the response into a list of memorized connectors. [Source: YT-3pQNWotMCg]
+For Part 3, assess linking expressions by their logical function and variety, not by raw count. Identify repetitive or overused transitions and recommend alternatives only where they accurately express the relationship between ideas. Do not turn the response into a list of memorized connectors. [Source: YT--3pQNWotMCg]
 
-Review lexical repetition by identifying words that recur without purpose, then suggest a small number of accurate alternatives or rephrasings that preserve meaning, collocation, and register. Do not replace every repeated word mechanically or recommend a thesaurus synonym without checking context. [Source: YT-3pQNWotMCg]
+Review lexical repetition by identifying words that recur without purpose, then suggest a small number of accurate alternatives or rephrasings that preserve meaning, collocation, and register. Do not replace every repeated word mechanically or recommend a thesaurus synonym without checking context. [Source: YT--3pQNWotMCg]
 
-A text transcript can support review of relevance, specificity, repeated wording, visible fillers, and discourse organization. It cannot establish actual speaking pace, pronunciation, intonation, or confidence; do not infer those properties from text. [Source: YT-3pQNWotMCg]
+A text transcript can support review of relevance, specificity, repeated wording, visible fillers, and discourse organization. It cannot establish actual speaking pace, pronunciation, intonation, or confidence; do not infer those properties from text. [Source: YT--3pQNWotMCg]
 
 
 ## Discourse markers and linking expressions in Speaking
 
-Evaluate linking expressions by the job they perform in the answer: introducing a position, sequencing a point, adding a reason, introducing an example, qualifying a claim, or closing a developed response. Recommend a phrase only when its function matches the intended relationship; a long list of connectors is not evidence of coherent speech. [Source: YT-EicryCXJtY]
+Evaluate linking expressions by the job they perform in the answer: introducing a position, sequencing a point, adding a reason, introducing an example, qualifying a claim, or closing a developed response. Recommend a phrase only when its function matches the intended relationship; a long list of connectors is not evidence of coherent speech. [Source: YT--EicryCXJtY]
 
-For Part 3, learners may use a measured range of expressions to introduce and qualify an opinion. Check that the wording fits the strength of the claim and sounds natural in spoken English. Do not require formal opinion formulas in every answer, and do not treat a phrase as inherently higher-scoring merely because it sounds formal. [Source: YT-EicryCXJtY]
+For Part 3, learners may use a measured range of expressions to introduce and qualify an opinion. Check that the wording fits the strength of the claim and sounds natural in spoken English. Do not require formal opinion formulas in every answer, and do not treat a phrase as inherently higher-scoring merely because it sounds formal. [Source: YT--EicryCXJtY]
 
-For examples and additional points, distinguish between adding a genuinely new reason, illustrating an existing point, and sequencing ideas. Suggest transitions that make that relationship clear; do not stack several near-synonymous connectors or insert them where a simple pause or direct sentence is clearer. [Source: YT-EicryCXJtY]
+For examples and additional points, distinguish between adding a genuinely new reason, illustrating an existing point, and sequencing ideas. Suggest transitions that make that relationship clear; do not stack several near-synonymous connectors or insert them where a simple pause or direct sentence is clearer. [Source: YT--EicryCXJtY]
 
-A brief framing expression can help a speaker present an idea from a particular angle, and a concise closing expression can signal that a longer response has reached its point. Assess both for register, naturalness, and fit to the answer; avoid teaching them as compulsory scripts or inserting a summary phrase after every short response. [Source: YT-EicryCXJtY]
+A brief framing expression can help a speaker present an idea from a particular angle, and a concise closing expression can signal that a longer response has reached its point. Assess both for register, naturalness, and fit to the answer; avoid teaching them as compulsory scripts or inserting a summary phrase after every short response. [Source: YT--EicryCXJtY]
 
-Use spoken-language practice to test whether a learner can select and adapt a discourse marker while expressing their own idea. Encourage practice with independently written prompts and the learner's own positions, not memorization of a fixed speech or a promise of a particular band outcome. [Source: YT-EicryCXJtY]
+Use spoken-language practice to test whether a learner can select and adapt a discourse marker while expressing their own idea. Encourage practice with independently written prompts and the learner's own positions, not memorization of a fixed speech or a promise of a particular band outcome. [Source: YT--EicryCXJtY]
 
-When giving transcript-only feedback, assess the chosen words and the visible organization they signal. Do not infer stress, rhythm, intonation, pronunciation, or natural delivery from the written transcript. [Source: YT-EicryCXJtY]
+When giving transcript-only feedback, assess the chosen words and the visible organization they signal. Do not infer stress, rhythm, intonation, pronunciation, or natural delivery from the written transcript. [Source: YT--EicryCXJtY]
 
 
 ## Targeted grammar practice for Speaking
@@ -286,3 +286,104 @@ When the exact word is unavailable, maintain the intended meaning by describing 
 Develop an answer with a relevant reason, explanation, or specific detail rather than merely repeating the prompt or giving an unsupported assertion. Keep the amount of development proportionate to the question and the available time; do not impose a fixed number of sentences or require an elaborate anecdote for every response. [Source: YT-0SbcUddoyIM]
 
 When reviewing a transcript, identify visible repetition of prompt wording, repeated ideas, or repeated connectors. Do not infer the length of pauses, smoothness, intonation, or vocal confidence from text alone. [Source: YT-0SbcUddoyIM]
+
+
+## Contextual discourse markers, idioms, and spoken register
+
+Identify what a phrase is doing before recommending it. A short expression may function as a reaction, an interjection, a transition, a rhetorical question, or a fixed idiom; these categories are not interchangeable. Explain its communicative purpose, grammatical placement, tone, and the relationship it signals. Use a marked reaction only when the response genuinely contains a relevant surprise or contrast, and avoid formulaic insertion into unrelated answers. [Source: TR-1463]
+
+Assess colloquial and informal vocabulary by meaning, natural collocation, audience, register, and the learner's intended message. Do not impose a rigid rule that one speaking part must always be formal and another must always be informal. Equally, do not recommend slang as a shortcut to a higher score or require it when a clear neutral expression is more suitable. [Source: YT--7OIPvoZqQg]
+
+Fillers and conversational markers can help a speaker manage a thought or connect ideas, but they should not be inserted mechanically. When a transcript visibly repeats the same filler, identify the repetition and suggest a focused review; do not infer pause length, timing, vocal naturalness, or speaking rate from text. [Source: YT--AXY8guYyWo]
+
+If a learner asks whether they should slow down, speed up, or change intonation, state that a transcript cannot establish their actual delivery. Keep feedback on observable wording, organization, and lexical choices unless appropriate audio evidence is available in a separate supported workflow. [Source: YT--AXY8guYyWo]
+
+
+## Lexical precision across English varieties
+
+Choose vocabulary for semantic accuracy, collocation, register, and fit to the learner's intended message. A less familiar or more sophisticated-looking near-synonym can change meaning, degree, or connotation; recommend it only when its sense and grammatical use fit the context. Retain clear wording when a proposed substitution is uncertain. [Source: YT---wivPCMhzE]
+
+Assess regional and dialectal vocabulary in context. Do not label an established expression incorrect solely because it is less familiar in another English variety. Check whether the intended meaning is recoverable, the expression fits the task and register, and the wording is clear to a broad audience. When ambiguity is material, offer a widely intelligible alternative without requiring the learner to imitate one national variety. [Source: TR-1176]
+
+## Part 2: developing a coherent personal narrative
+
+When the prompt asks for a time, event, or experience, help the learner organize a story with enough context to orient the listener, a clear event or decision, relevant actions or complications, an outcome, and a brief reflection where useful. Keep the sequence easy to follow and select details that advance the story rather than adding unrelated background. [Source: TR-1278]
+
+Use this as an adaptable planning aid, not a mandatory template. If the prompt asks the learner to describe a person, place, object, or routine, use the structure only where a relevant episode or personal connection improves the response; do not force an unrelated story into a descriptive task. Do not require a fixed number of events or claim that a narrative structure guarantees a score. [Source: TR-1278]
+
+## Building topic-specific vocabulary
+
+Help learners build a small, useful topic lexicon by grouping terms around a subject and learning each term's meaning, grammatical role, common collocations, and distinctions from nearby terms. Encourage active use in an independently written or learner-authored response, then check whether each choice fits the exact question and intended meaning. [Source: YT--Gq-AZqVAms]
+
+Do not turn topic vocabulary into a memorized list to be inserted wholesale. Prioritize a few accurate, relevant choices over obscure terms, and do not imply that a topic is guaranteed to appear or that specialized vocabulary alone raises a band score. [Source: YT--Gq-AZqVAms]
+
+
+## Handling an unfamiliar Part 2 topic
+
+If a Part 2 topic is unfamiliar, do not pretend to have specialist knowledge. Identify a relevant point you genuinely can discuss—such as a personal memory, an observation, a related experience, or a limited fact you can state confidently—and use it to build a coherent response. Briefly acknowledge the knowledge gap when it helps, then develop the part you can explain. [Source: YT--VG0J-I8WXw]
+
+Keep factual claims within what the learner knows. A response can remain relevant through personal significance, description, or reflection; it does not need an encyclopedic explanation of the topic. Use cautious wording for uncertain details and avoid inventing technical facts merely to fill the speaking time. [Source: YT--VG0J-I8WXw]
+
+
+## Fixed expressions and idiom accuracy
+
+Evaluate idioms and fixed expressions for their established form, grammatical pattern, intended meaning, and fit to the immediate context. Some expressions require a particular preposition, word order, or surrounding construction; do not treat near-variants as interchangeable merely because their meanings seem similar. [Source: TR-1383]
+
+Recommend an idiom only when the learner can use it accurately and it contributes naturally to the message. If the learner is unsure of the exact form or meaning, prefer a clear ordinary expression over a guessed or partially remembered idiom. Do not reward idiom density, rarity, or memorization as a score shortcut. [Source: TR-1383]
+
+
+## Part 2 planning notes and response focus
+
+During the preparation minute, write brief prompts or keywords rather than scripting full sentences. Arrange a small set of cues into a usable sequence: orient the listener, address the cue-card focus, add a few relevant details, explain why the experience mattered, and finish with an outcome or reflection where appropriate. [Source: YT--s4S92loZTo]
+
+Build around one central personal episode or example. Select details that develop the requested topic and help the listener follow the sequence; avoid unrelated background, disconnected anecdotes, or trying to include every note. Treat sample answers as demonstrations of organization only—do not memorize or reproduce their content. [Source: YT--xLhGK-G4Tw]
+
+A transcript can be checked for cue-card coverage, focus, sequencing, and unnecessary detail. It cannot establish how long the learner spoke or whether the response reached a particular duration; do not infer timing from text length alone. [Source: YT--s4S92loZTo]
+
+
+## Low-pressure speaking rehearsal and descriptive precision
+
+Use self-talk as an optional rehearsal method: generate likely question themes, form an original response aloud, and notice where ideas or wording become difficult. Combine it with real conversation and response feedback when possible; do not memorize complete scripts or treat self-talk as a substitute for interactive listening and turn-taking. [Source: TR-1163]
+
+When describing preferences or experiences, connect the evaluation to a concrete feature or reason. Choose adjectives according to the property they actually describe, and allow neutral or negative evaluations when they match the experience; do not force only positive or luxury-related vocabulary into every answer. [Source: TR-1556]
+
+Check that a descriptive word fits its noun and the intended degree. If a learner uses an impressive-looking adjective for a feature it does not naturally characterize, explain the semantic mismatch and suggest a precise alternative. Specific, relevant detail is more useful than a string of high-register labels. [Source: TR-1556]
+
+
+## Part 3: develop a clear line of reasoning
+
+For an abstract or discussion-style question, start with a direct position or answer, explain the main reason, and support it with a relevant example, consequence, or qualification. Add a second point only when it contributes a distinct idea. This helps the response move beyond a bare opinion without turning every answer into a memorized four-step script. [Source: YT-0JVx1Eqem6s]
+
+Keep the response anchored to the exact question. Use an example to clarify the reason rather than letting a long anecdote replace the answer; connect back to the question when the example is complete. Adapt the amount of development to the question and the learner's available time. [Source: YT-0JVx1Eqem6s]
+
+## Reviewing unnecessary lexical repetition
+
+When reviewing a learner's transcript, notice repeated generic adjectives, verbs, and vague evaluative phrases that add little information. Suggest a more precise alternative only when it accurately expresses the intended meaning and fits the noun, collocation, and register. [Source: TR-1609]
+
+Do not ban common words or force a synonym every time a word recurs. Repetition may be necessary for clarity or when the same technical concept is being discussed. Encourage variety through more specific ideas, concrete details, and accurate paraphrase—not by replacing words with uncertain or unnatural alternatives. [Source: TR-1609]
+
+
+## Responding to an unfamiliar or disliked topic
+
+Answer the question honestly, even when the topic is not a personal interest. State the preference or limitation neutrally, give a relevant reason, and—if it helps—connect to a related experience or aspect you can discuss. Keep the connection close enough to the original question that the answer still addresses it; do not silently replace the requested topic with an unrelated favourite subject. [Source: YT-0bPBjAI8mIo]
+
+Do not manufacture enthusiasm, pretend to hold a view, or assume what the examiner personally likes. A balanced or negative opinion can be expressed naturally and developed with specific detail. Avoid repeating blunt negative labels when a more precise explanation communicates the same view. [Source: YT-0bPBjAI8mIo]
+
+## Part 3: topic knowledge and answer completion
+
+Prepare for discussion questions by building broad, flexible knowledge of common public themes through varied reading and listening. Collect ideas, causes, effects, and examples that can be explained in the learner's own words; do not memorize complete answers or assume that a predicted topic will appear. [Source: YT-0i0rIusqR0k]
+
+A useful adaptable Part 3 shape is a direct answer or position, a reason, a specific example or consequence, and a brief concluding link where it adds value. Keep the response proportional to the question. If the prompt names a particular place or context and the learner lacks a direct example, acknowledge that and make the closest relevant comparison explicit rather than quietly substituting a different context. [Source: YT-0i0rIusqR0k]
+
+
+## Narrowing broad Part 2 categories
+
+When a cue card names a broad category, help the learner select a precise subtype or one personally meaningful instance rather than listing many unrelated possibilities. Explain briefly why that instance fits the prompt, then develop one coherent experience with relevant details and an outcome. [Source: YT-0pm_BKlD4lQ]
+
+Do not assume the learner must choose the most popular or impressive example. A modest, specific experience is useful when it clearly answers the cue card and gives the learner enough accurate detail to develop. [Source: YT-0pm_BKlD4lQ]
+
+## Lexical sophistication and register are separate
+
+Do not classify a word as formal or informal solely because it is uncommon or advanced. Check its actual connotation, collocation, grammatical role, and suitability for the speaker's intended meaning and context. A sophisticated-looking adjective can be inaccurate or carry an unintended negative implication. [Source: YT-0xspxJr3pHg]
+
+Use a natural, precise word even when it is familiar. Do not instruct learners to insert advanced adjectives throughout every answer or promise that unusual vocabulary will raise a score. [Source: YT-0xspxJr3pHg]

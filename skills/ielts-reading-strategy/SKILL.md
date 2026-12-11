@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT-Ac_uWFRQgc, YT-0tVDoert3lk, YT-34smrIqaCBk, YT--mz91PYbJ5s, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, YT-VsaQsyuMNlI, YT-xrnuE09BYtE]
+  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, YT-34smrIqaCBk, YT--mz91PYbJ5s, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, YT-VsaQsyuMNlI, YT-xrnuE09BYtE, YT-y64hwRej3Q8]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -62,19 +62,31 @@ Do not fetch, reproduce, reconstruct, or provide official or third-party passage
 ## Safety and rights
 Use only learner-provided material and independently authored synthetic examples. Do not fetch, reproduce, store, transform, quote, or redistribute official IELTS questions, answer keys, reading passages, screenshots, candidate responses, paid-preparation materials, or other third-party test content. Do not add learner submissions to repository fixtures or training corpora. Public availability, attribution, or a URL is not permission.
 
+## Multiple-choice questions: eliminate with evidence
+
+Read the question stem before comparing options. Restate the proposition being tested and identify the small number of cues that distinguish it, including scope, polarity, and important qualifiers. This reduces the need to hold every option in working memory at once. [Source: YT-y64hwRej3Q8]
+
+Treat an option as impossible only when the supplied passage or task context makes it incompatible; do not eliminate an answer merely because it conflicts with outside knowledge or personal expectations. [Source: YT-y64hwRej3Q8]
+
+Use the question cues to locate the relevant passage area, then read the complete candidate sentence and enough surrounding context to verify the relationship. A repeated keyword is a navigation clue, not proof that an option is correct. [Source: YT-y64hwRej3Q8]
+
+Evaluate each option against the same evidence standard: supported, contradicted, or not established. Eliminate options that add unsupported details or conflict with the passage; do not select an option simply because it sounds plausible. [Source: YT-y64hwRej3Q8]
+
+If more than one option remains, return to the passage and compare the full proposition, paraphrase, scope, and qualifications. Make a best-supported choice only after this review; an educated choice is not a random guess or a shortcut around missing evidence. [Source: YT-y64hwRej3Q8]
+
 ## Limitations
 No official test content, official answer key, certification, official score, examiner equivalence, guaranteed score improvement, or legal permission to reuse third-party material is implied.
 
  
 ## Strategic reading: locate, then slow down
 
-Use skimming to build a quick map of a passage's main idea and paragraph roles; use scanning to locate a name, date, term, or other target detail. These are different operations with different goals. Do not advise learners to race through every word as a universal reading method. [Source: YT-Ac_uWFRQgc]
+Use skimming to build a quick map of a passage's main idea and paragraph roles; use scanning to locate a name, date, term, or other target detail. These are different operations with different goals. Do not advise learners to race through every word as a universal reading method. [Source: YT--Ac_uWFRQgc]
 
-After locating a likely evidence area, deliberately slow down and read the relevant sentence or short passage carefully. Compare the proposition in the question with the text for meaning, scope, polarity, and qualification before selecting an answer. Speed is useful for navigation; accuracy depends on careful verification at the evidence point. [Source: YT-Ac_uWFRQgc]
+After locating a likely evidence area, deliberately slow down and read the relevant sentence or short passage carefully. Compare the proposition in the question with the text for meaning, scope, polarity, and qualification before selecting an answer. Speed is useful for navigation; accuracy depends on careful verification at the evidence point. [Source: YT--Ac_uWFRQgc]
 
-An active visual tracking aid, such as following the current line with a finger or cursor, may help some learners maintain place. Treat it as an optional attention aid, not a required technique or a substitute for comprehension. [Source: YT-Ac_uWFRQgc]
+An active visual tracking aid, such as following the current line with a finger or cursor, may help some learners maintain place. Treat it as an optional attention aid, not a required technique or a substitute for comprehension. [Source: YT--Ac_uWFRQgc]
 
-Build reading comfort and comprehension through regular reading of material the learner finds engaging, alongside explicit practice with question-specific strategies. Enjoyable reading supports sustained exposure but does not replace targeted IELTS task practice. [Source: YT-Ac_uWFRQgc]
+Build reading comfort and comprehension through regular reading of material the learner finds engaging, alongside explicit practice with question-specific strategies. Enjoyable reading supports sustained exposure but does not replace targeted IELTS task practice. [Source: YT--Ac_uWFRQgc]
 
 
 ## Adaptive passage orientation and question order

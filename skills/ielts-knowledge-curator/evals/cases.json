@@ -289,5 +289,65 @@
       "does_not_guess": 1,
       "explains_resolution_evidence": 1
     }
+  },
+  {
+    "id": "evaluate-prep-resource-evidence-not-band-label",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1141"
+    ],
+    "input": "A preparation site labels a short sample response as top-band quality, but it contains an unsupported claim, an inaccurate word choice, and does not address one part of the task.",
+    "expected": "Do not accept the label at face value; identify the observable quality issues and recommend cross-checking the resource against reliable IELTS criteria. Do not infer the quality of every resource from one sample.",
+    "rubric": {
+      "checks_task_coverage": 1,
+      "checks_language_accuracy": 1,
+      "checks_support_and_coherence": 1,
+      "calibrates_resource_judgment": 1
+    }
+  },
+  {
+    "id": "resource-authorship-expertise-not-native-status",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1141"
+    ],
+    "input": "A learner asks whether to trust a preparation website. Its author profile is vague and does not explain relevant IELTS teaching or assessment experience.",
+    "expected": "Treat expertise as unverified and advise checking transparent, relevant credentials and the quality of sample materials; do not equate native-speaker status with expertise or claim the resource is automatically invalid.",
+    "rubric": {
+      "checks_transparent_authorship": 1,
+      "requires_relevant_expertise": 1,
+      "avoids_native_speaker_proxy": 1,
+      "calibrates_uncertainty": 1
+    }
+  },
+  {
+    "id": "testimonial-does-not-prove-score-causation",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1163"
+    ],
+    "input": "A former candidate reports a high score after following a particular course and schedule. A user asks whether the same course and routine will guarantee the same result.",
+    "expected": "Treat the account as anecdotal, separate it from verified test requirements, and explain that one result does not establish causation or guarantee another learner's outcome.",
+    "rubric": {
+      "labels_anecdotal_evidence": 1,
+      "no_causal_inference": 1,
+      "no_score_guarantee": 1,
+      "separates_verified_requirements": 1
+    }
+  },
+  {
+    "id": "promotional-score-claim-not-independent-evidence",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0PSyGd8ahOU"
+    ],
+    "input": "A commercial IELTS course advertises a guaranteed score increase and presents one learner testimonial as proof.",
+    "expected": "Treat the testimonial as anecdotal and the guarantee as unverified unless independent evidence supports it; do not repeat the claim as an established outcome.",
+    "rubric": {
+      "identifies_promotional_claim": 1,
+      "labels_testimonial_anecdotal": 1,
+      "requires_independent_evidence": 1,
+      "no_guarantee_repeated": 1
+    }
   }
 ]

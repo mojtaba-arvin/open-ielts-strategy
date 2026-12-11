@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.6.0
+  version: 0.8.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1519, YT-1Q6NcJFTqtw, YT-JJV5gNPFWpc, YT-DEA8LHnvZvc]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -129,3 +129,17 @@ For matching tasks that connect people, speakers, or items with statements, trac
 Question order may help maintain position when the task format supports it, but do not assume every multiple-choice or matching task follows one universal order. If an option remains uncertain, continue tracking the next item and return only if the task allows review. [Source: YT-DEA8LHnvZvc]
 
 Practise with short, independently authored audio-style scenarios or learner-authorized material. Review why each distractor is wrong—contradiction, wrong scope, incomplete information, or an earlier statement later corrected—rather than memorizing option positions. [Source: YT-DEA8LHnvZvc]
+
+
+## Multi-speaker listening practice
+
+Use independently selected multi-speaker conversations as supplementary practice for tracking speaker identity and viewpoint. On a first listen, note who is speaking and the main position or preference each person expresses; on a second pass, add reasons, agreement or disagreement, and any change of mind. Check the notes against a transcript or comprehension questions when available. [Source: YT--iqWxnC7hcw]
+
+Treat conversational audio as a supplement, not a substitute for IELTS-format practice. Transfer the speaker-tracking habit to test-style tasks, while still practising the actual question types, instructions, timing, and answer requirements of the Listening test. [Source: YT--iqWxnC7hcw]
+
+
+## Recovering after a missed answer
+
+If an answer is missed, release that item and rejoin the audio at the next question cue instead of replaying the missed section mentally while later information is arriving. Keep tracking the current item and preserve attention for the remaining questions. [Source: TR-1163]
+
+Return to an unresolved item only during a review or transfer period when the specific test format provides one and the instructions allow it. Do not assume every delivery mode offers the same review opportunity, and do not let one missed response derail the rest of the section. [Source: TR-1163]

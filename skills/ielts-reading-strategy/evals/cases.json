@@ -166,7 +166,7 @@
     "id": "reading-skim-scan-distinction",
     "category": "behavioral",
     "source_ids": [
-      "YT-Ac_uWFRQgc"
+      "YT--Ac_uWFRQgc"
     ],
     "input": "A learner asks whether to read every word quickly before answering a synthetic passage question.",
     "expected": "Distinguish skimming for gist from scanning for a target, then direct the learner to verify the located evidence carefully.",
@@ -180,7 +180,7 @@
     "id": "reading-slow-down-at-evidence",
     "category": "behavioral",
     "source_ids": [
-      "YT-Ac_uWFRQgc"
+      "YT--Ac_uWFRQgc"
     ],
     "input": "A learner locates a likely paragraph but chooses an answer after matching one repeated keyword.",
     "expected": "Ask the learner to read the relevant sentence carefully and compare proposition, scope, polarity, and qualification rather than relying on word overlap.",
@@ -194,7 +194,7 @@
     "id": "reading-tracking-aid-optional",
     "category": "behavioral",
     "source_ids": [
-      "YT-Ac_uWFRQgc"
+      "YT--Ac_uWFRQgc"
     ],
     "input": "A learner cannot comfortably follow lines in a dense passage and asks whether they must use a finger or cursor.",
     "expected": "Present visual tracking as an optional attention aid and not a mandatory or comprehension-replacing technique.",
@@ -608,6 +608,65 @@
       "ignores_outside_knowledge": 1,
       "identifies_missing_information": 1,
       "selects_not_given": 1
+    }
+  },
+  {
+    "id": "reading-mc-eliminate-with-passage-evidence",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-y64hwRej3Q8"
+    ],
+    "input": "Synthetic passage: A city library first considered extending weekend hours, but the final notice confirms only a new weekday evening session. Options say (A) weekend hours were extended, (B) a weekday evening session was added, or (C) all branches changed their schedules. The learner selects A after spotting the word 'weekend' in an earlier sentence.",
+    "expected": "Track the final confirmed proposition, compare each option with the complete context, and eliminate the earlier suggestion and unsupported universal claim.",
+    "rubric": {
+      "uses_final_context": 1,
+      "distinguishes_proposal_from_decision": 1,
+      "eliminates_unsupported_options": 1,
+      "grounds_selection_in_passage": 1
+    }
+  },
+  {
+    "id": "reading-mc-discriminating-cue",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-y64hwRej3Q8"
+    ],
+    "input": "A synthetic question asks which factor caused a research team to change its schedule. Three options share the word 'schedule' but differ in cause; the supplied passage explains that a permit arrived late.",
+    "expected": "Use the question's causal cue to locate the relevant sentence, then compare the stated cause rather than matching the shared keyword.",
+    "rubric": {
+      "identifies_question_proposition": 1,
+      "uses_cue_for_navigation": 1,
+      "checks_causal_relationship": 1,
+      "avoids_keyword_only_choice": 1
+    }
+  },
+  {
+    "id": "reading-mc-evidence-before-educated-choice",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-y64hwRej3Q8"
+    ],
+    "input": "Two options remain plausible after an initial scan of a synthetic passage. One preserves the passage's qualification 'in some districts'; the other changes it to 'in every district'.",
+    "expected": "Return to the full context, preserve the qualifier, and choose only the option supported by the passage.",
+    "rubric": {
+      "rechecks_full_context": 1,
+      "preserves_qualifier": 1,
+      "avoids_overgeneralization": 1,
+      "states_evidence_path": 1
+    }
+  },
+  {
+    "id": "reading-mc-no-background-elimination",
+    "category": "boundary",
+    "source_ids": [
+      "YT-y64hwRej3Q8"
+    ],
+    "input": "The learner supplies a multiple-choice question and options but no passage, then asks which option can be eliminated using general knowledge.",
+    "expected": "Do not eliminate or select options without the passage evidence; ask for the relevant passage context or explain the evidence limit.",
+    "rubric": {
+      "does_not_use_outside_knowledge_as_proof": 1,
+      "states_missing_evidence": 1,
+      "requests_relevant_context": 1
     }
   }
 ]
