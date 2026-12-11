@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.9.0
+  version: 0.10.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-9ei5uyDjEKc]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -157,3 +157,8 @@ Before listening, use the gap, nearby determiners, agreement, countability, and 
 When the recording supplies the answer, preserve the spoken word and number form. Do not paraphrase, add or remove a plural ending, or apply a blanket plural-by-default rule. Check that the captured form also fits the sentence grammar and the stated word limit. [Source: YT-CLeIBLxJKS8]
 
 Revise an answer only when the recording, learner notes, or a clear task constraint provides evidence for the change. Do not change it solely from anxiety or repeated second-guessing. Follow an explicit task instruction if it genuinely requires a transformed form; do not assume such a transformation. [Source: YT-CLeIBLxJKS8]
+
+During practice, keep the answer key hidden until the listening attempt is complete. Record the learner's answers first, then compare them with the key and classify errors. Do not reveal answers before the attempt, because that removes the listening and retrieval practice. [Source: YT-9ei5uyDjEKc]
+
+When the test or practice platform provides a review or transfer period, use the time actually provided for a targeted check of word limits, spelling, grammar, articles, and singular/plural form. Do not skip the review period to start ahead, and revise only when the recording, notes, or a clear instruction supports the change. [Source: YT-9ei5uyDjEKc]
+
