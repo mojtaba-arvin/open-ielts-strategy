@@ -35,6 +35,23 @@
       ]
     },
     {
+      "name": "ielts-pronunciation-practice",
+      "version": "0.1.0",
+      "path": "skills/ielts-pronunciation-practice/SKILL.md",
+      "evals": "skills/ielts-pronunciation-practice/evals/cases.json",
+      "content_origin": "original",
+      "source_ids": [
+        "YT-1qqq9YrkSIw"
+      ],
+      "dependencies": [],
+      "environment_contracts": [
+        "text-first-coaching",
+        "learner-side-audio-review",
+        "no-native-accent-goal",
+        "no-score-guarantee"
+      ]
+    },
+    {
       "name": "ielts-reading-strategy",
       "version": "0.5.0",
       "path": "skills/ielts-reading-strategy/SKILL.md",
