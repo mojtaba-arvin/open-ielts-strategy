@@ -532,5 +532,48 @@
       "states_audio_boundary": 1,
       "limits_feedback_to_text": 1
     }
+  },
+  {
+    "id": "speaking-rehearsal-review-cycle",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-3pQNWotMCg"
+    ],
+    "input": "A learner supplies two versions of an answer to the same synthetic prompt and asks how to review progress.",
+    "expected": "Compare direct relevance, specificity, organization, repeated wording, and connector function; do not infer delivery or promise a band increase.",
+    "rubric": {
+      "checks_prompt_relevance": 1,
+      "checks_specificity_and_organization": 1,
+      "checks_lexical_repetition": 1,
+      "no_audio_or_band_claim": 1
+    }
+  },
+  {
+    "id": "speaking-answer-topic-drift",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-3pQNWotMCg"
+    ],
+    "input": "A response to a narrow personal question spends most of its time describing an unrelated location.",
+    "expected": "Identify the mismatch against the supplied question and recommend a direct answer with relevant supporting detail.",
+    "rubric": {
+      "detects_topic_drift": 1,
+      "uses_supplied_prompt": 1,
+      "recommends_relevant_detail": 1
+    }
+  },
+  {
+    "id": "speaking-connectors-not-counted",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-3pQNWotMCg"
+    ],
+    "input": "A learner inserts many linking expressions into a Part 3 answer, including transitions that do not match the logical relationship.",
+    "expected": "Evaluate each connector by discourse function and recommend only accurate, natural variety rather than maximizing connector count.",
+    "rubric": {
+      "checks_logical_function": 1,
+      "avoids_connector_counting": 1,
+      "recommends_contextual_variety": 1
+    }
   }
 ]
