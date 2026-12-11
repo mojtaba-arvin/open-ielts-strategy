@@ -1168,5 +1168,64 @@
       "maintains_position_focus": 1,
       "uses_adaptive_planning": 1
     }
+  },
+  {
+    "id": "writing-temporal-preposition-complement",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1445"
+    ],
+    "input": "A learner writes a synthetic sentence: 'Prior to the city expanded, the population was smaller' and asks whether the temporal phrase is grammatical.",
+    "expected": "Explain that 'prior to' is a preposition and should take a noun phrase or gerund-participial complement, not a finite clause; offer a corrected, newly authored construction while preserving the intended time relationship. [Source: TR-1445]",
+    "rubric": {
+      "identifies_prepositional_pattern": 1,
+      "corrects_complement_type": 1,
+      "preserves_time_relation": 1,
+      "provides_original_example": 1
+    }
+  },
+  {
+    "id": "writing-temporal-adverb-earlier-state",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1445"
+    ],
+    "input": "A learner describes a synthetic chart with a value that was higher in an earlier year and asks how to express the earlier state concisely.",
+    "expected": "Use a temporal adverb such as 'previously' only where its reference point is clear, and connect it to the correct earlier period without adding unsupported information. [Source: TR-1445]",
+    "rubric": {
+      "uses_adverb_appropriately": 1,
+      "anchors_time_reference": 1,
+      "describes_supported_data": 1,
+      "avoids_extra_claims": 1
+    }
+  },
+  {
+    "id": "writing-temporal-register-not-score-shortcut",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1445"
+    ],
+    "input": "A learner wants to replace every instance of 'before' with a more formal temporal expression to sound advanced.",
+    "expected": "Explain that temporal wording should match the register, syntax, and context; recommend a formal alternative only when it is natural and accurate, not as an automatic score enhancer. [Source: TR-1445]",
+    "rubric": {
+      "checks_register": 1,
+      "checks_syntax": 1,
+      "prioritizes_naturalness": 1,
+      "no_score_shortcut": 1
+    }
+  },
+  {
+    "id": "writing-task1-chronology-not-causation",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1445"
+    ],
+    "input": "A learner describes a chart showing a value changing between two dates and wants to add a sentence claiming that a policy caused the change, although the visual gives no cause.",
+    "expected": "Use temporal language to report the observed sequence or earlier state, but do not infer a cause that the visual does not establish. [Source: TR-1445]",
+    "rubric": {
+      "reports_observed_chronology": 1,
+      "avoids_unsupported_causation": 1,
+      "uses_time_reference_precisely": 1
+    }
   }
 ]
