@@ -371,5 +371,61 @@
       "checks_paragraph_meaning": 1,
       "avoids_overgeneralization": 1
     }
+  },
+  {
+    "id": "summary-completion-predict-word-form",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-m3cXVJRhMOM"
+    ],
+    "input": "A synthetic summary blank appears after an article and before a verb, and the learner scans for any repeated noun in the passage.",
+    "expected": "Use the local grammar and meaning to predict the likely word form, then scan for a candidate and verify it in context.",
+    "rubric": {
+      "predicts_word_form": 1,
+      "uses_contextual_anchors": 1,
+      "verifies_candidate": 1
+    }
+  },
+  {
+    "id": "summary-completion-no-nearest-keyword",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-m3cXVJRhMOM"
+    ],
+    "input": "The learner finds a word near a matching keyword but it does not fit the summary sentence's grammar or meaning.",
+    "expected": "Reject proximity-only matching and continue searching for a candidate that fits the full sentence and passage evidence.",
+    "rubric": {
+      "rejects_proximity_only": 1,
+      "checks_grammar": 1,
+      "checks_meaning": 1
+    }
+  },
+  {
+    "id": "summary-completion-order-is-heuristic",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-m3cXVJRhMOM"
+    ],
+    "input": "A learner cannot find the next blank's answer after the previous one and assumes the task must be wrong because answers are always strictly in order.",
+    "expected": "Explain that order can help navigation but is not guaranteed; widen the search and verify evidence instead of forcing a sequential match.",
+    "rubric": {
+      "labels_order_heuristic": 1,
+      "avoids_forced_sequence": 1,
+      "continues_evidence_search": 1
+    }
+  },
+  {
+    "id": "summary-completion-section-scope",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-m3cXVJRhMOM"
+    ],
+    "input": "A learner assumes every summary-completion task draws all blanks from a single paragraph, without checking the summary scope.",
+    "expected": "Use the summary title and local content to determine likely scope; do not assume one fixed passage location for every task.",
+    "rubric": {
+      "checks_summary_scope": 1,
+      "avoids_fixed_location_claim": 1,
+      "uses_local_context": 1
+    }
   }
 ]
