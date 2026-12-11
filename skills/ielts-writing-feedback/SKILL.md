@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.6.0
+  version: 0.7.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1515, TR-1517, TR-1533, YT-0R3jq-uSX1U]
+  source_ids: [TR-1515, TR-1517, TR-1533, YT-0R3jq-uSX1U, YT-0GmeoCNA--A]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -160,3 +160,12 @@ Use grammar tools, teacher feedback, or other reliable review as diagnostic inpu
 Avoid translating a complete sentence mechanically from another language. Help the learner express the intended meaning using natural English grammar and collocations; explain the relevant structure rather than merely replacing the sentence with a polished version. [Source: YT-0R3jq-uSX1U]
 
 Demonstrate grammatical range through accurate control of simple, compound, and complex sentence structures where each fits the meaning. Do not encourage learners to insert a complicated tense or subordinate clause solely to appear advanced. Choose tense according to the time relationship and meaning, and prioritize accuracy over complexity. [Source: YT-0R3jq-uSX1U]
+
+
+### Comparison structures and easily confused forms
+
+For a comparison with a noun phrase, prefer the widely accepted formal construction "different from" in edited academic writing. Some speakers also use "different than", especially in conversational varieties and in constructions followed by a clause; do not label every occurrence a universal grammatical error without considering dialect, syntax, and register. When the learner wants the least disputed option in a formal essay, recommend "different from". [Source: YT-0GmeoCNA--A]
+
+Distinguish the comparison word "than" from the time/order word "then". They are homophones in many varieties of English, so a spoken response cannot show which spelling the learner intends; in writing, check whether the sentence expresses comparison or sequence before correcting it. [Source: YT-0GmeoCNA--A]
+
+When correcting a comparison, preserve the intended relationship and compare like with like. Do not mechanically replace every "than" with "from", because "than" remains necessary in comparative structures such as comparisons of degree. [Source: YT-0GmeoCNA--A]

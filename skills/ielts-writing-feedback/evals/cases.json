@@ -536,5 +536,33 @@
       "avoids_complexity_for_its_own_sake": 1,
       "explains_structural_variety": 1
     }
+  },
+  {
+    "id": "writing-different-from-formal-default",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0GmeoCNA--A"
+    ],
+    "input": "A learner asks which construction to use in a formal essay when comparing two categories with a noun phrase.",
+    "expected": "Recommend 'different from' as the least disputed formal option while acknowledging that 'different than' occurs in some varieties and clause-based constructions.",
+    "rubric": {
+      "recommends_formal_default": 1,
+      "acknowledges_usage_variation": 1,
+      "avoids_universal_error_claim": 1
+    }
+  },
+  {
+    "id": "writing-than-vs-then-spelling",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0GmeoCNA--A"
+    ],
+    "input": "A learner writes 'The second option is cheaper then the first' in a comparison essay.",
+    "expected": "Correct 'then' to 'than' because the sentence expresses comparison, and explain the contrast with temporal sequence.",
+    "rubric": {
+      "corrects_comparison_spelling": 1,
+      "distinguishes_sequence": 1,
+      "explains_context": 1
+    }
   }
 ]

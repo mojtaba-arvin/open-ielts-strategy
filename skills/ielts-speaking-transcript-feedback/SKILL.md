@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT-3pQNWotMCg, YT-EicryCXJtY, YT-0R3jq-uSX1U]
+  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT-3pQNWotMCg, YT-EicryCXJtY, YT-0R3jq-uSX1U, YT-0GmeoCNA--A]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -257,3 +257,10 @@ Recommend targeted practice of the learner's actual recurring errors rather than
 Separate practice goals by activity. A speaking partner or timed speaking rehearsal can prioritize sustained, relevant communication and fluency; focused grammar review can happen before or after that practice using a small number of observed patterns. Avoid interrupting every speaking attempt for correction when the stated goal is fluency practice. [Source: YT-0R3jq-uSX1U]
 
 Where feedback identifies a recurring written grammar pattern, help the learner create a short, independently written practice set and then apply the same structure in a new spoken response. Do not copy a memorized model answer or claim that a text-only transcript demonstrates improved pronunciation, timing, or delivery. [Source: YT-0R3jq-uSX1U]
+
+
+## Comparison grammar in spoken responses
+
+When a learner compares two people, places, or ideas, assess whether the comparison is clear and whether the chosen structure fits the intended meaning. "Different from" is a safe, widely accepted option; "different than" also occurs in spoken English and in some clause-based constructions. Avoid treating every spoken use as an automatic error or confusing conversational variation with a failure of intelligibility. [Source: YT-0GmeoCNA--A]
+
+Do not infer whether a learner intended "than" or "then" from a transcript when the context is ambiguous. In speech these forms are homophones for many speakers; ask for clarification or assess the intended meaning from context rather than inventing a pronunciation distinction. [Source: YT-0GmeoCNA--A]
