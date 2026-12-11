@@ -275,3 +275,14 @@ Distinguish "push someone into doing something" when the intended meaning is pre
 When a learner uses either construction, ask what relationship they intend to describe if the surrounding context does not make it clear. Evaluate meaning, agency, register, and grammatical pattern together rather than rewarding the idiom merely for sounding advanced. [Source: YT-062VO4JZRUM]
 
 Use independently written examples and encourage learners to apply the expression only when it accurately describes their experience. Do not reproduce source scenarios or encourage memorizing a phrase for unrelated prompts. [Source: YT-062VO4JZRUM]
+
+
+## Paraphrasing and repairing lexical gaps
+
+Do not use the question's wording as repeated filler. Identify its central meaning and restate it naturally when a brief rephrasing helps the learner begin an answer; avoid mechanical synonym substitution or a paraphrase that changes the question's scope. [Source: YT-0SbcUddoyIM]
+
+When the exact word is unavailable, maintain the intended meaning by describing the concept, its function, category, or a relevant example. This is a practical repair strategy; it should not become a long detour or an excuse to guess an inaccurate word. [Source: YT-0SbcUddoyIM]
+
+Develop an answer with a relevant reason, explanation, or specific detail rather than merely repeating the prompt or giving an unsupported assertion. Keep the amount of development proportionate to the question and the available time; do not impose a fixed number of sentences or require an elaborate anecdote for every response. [Source: YT-0SbcUddoyIM]
+
+When reviewing a transcript, identify visible repetition of prompt wording, repeated ideas, or repeated connectors. Do not infer the length of pauses, smoothness, intonation, or vocal confidence from text alone. [Source: YT-0SbcUddoyIM]
