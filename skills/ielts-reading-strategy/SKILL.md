@@ -75,3 +75,16 @@ After locating a likely evidence area, deliberately slow down and read the relev
 An active visual tracking aid, such as following the current line with a finger or cursor, may help some learners maintain place. Treat it as an optional attention aid, not a required technique or a substitute for comprehension. [Source: YT-Ac_uWFRQgc]
 
 Build reading comfort and comprehension through regular reading of material the learner finds engaging, alongside explicit practice with question-specific strategies. Enjoyable reading supports sustained exposure but does not replace targeted IELTS task practice. [Source: YT-Ac_uWFRQgc]
+
+
+## Adaptive passage orientation and question order
+
+A brief initial skim can help some learners build a mental map of the topic and paragraph roles before examining questions. Keep this pass selective: identify the broad subject and structure rather than reading the passage line by line. [Source: YT-0tVDoert3lk]
+
+Question-first navigation can also be useful when the task has a clear target or the learner already understands the passage structure. Do not treat either "always skim first" or "always read the questions first" as a universal rule; compare the approaches against the learner's accuracy and time use on comparable practice material. [Source: YT-0tVDoert3lk]
+
+Do not impose a fixed one-minute skim or a fixed time-per-question rule as official IELTS policy. Use any time limit only as a provisional practice constraint, and adjust it when the learner's evidence shows that it causes rushed decisions, excessive rereading, or missed questions. [Source: YT-0tVDoert3lk]
+
+When a learner chooses to orient first, use headings, opening sentences, topic shifts, and paragraph roles to establish gist. When a learner chooses question-first navigation, identify the question's proposition and scan for likely evidence, then slow down at the candidate location and verify the full meaning before answering. [Source: YT-0tVDoert3lk]
+
+Treat advice that claims a particular sequence or timing is guaranteed to improve scores as an unverified source assertion, not an official requirement. The curator should preserve conflicting strategies where they exist and evaluate them through learner-specific practice rather than silently declaring one universally correct. [Source: YT-0tVDoert3lk]
