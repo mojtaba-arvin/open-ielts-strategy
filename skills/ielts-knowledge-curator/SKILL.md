@@ -10,11 +10,11 @@ compatibility: >-
   Conversation-first agent with access only to user-supplied text. No source
   fetching, paid model requirement, repository secrets, or transcript storage.
 metadata:
-  version: 0.5.0
+  version: 0.6.0
   output_type: private-knowledge-extraction
   legal_status: original-instructions
   source_type: user-supplied
-  source_ids: [TR-1401]
+  source_ids: [TR-1141, TR-1401]
   environment_contracts: "conversation-input-only; no-source-fetch; no-transcript-commit; exhaustive-extraction; provenance-required"
 ---
 
@@ -248,3 +248,12 @@ When audio is unavailable, preserve the source's wording as an uncertain transcr
 Separate three questions during review: what the speaker may have intended to say, what the transcript literally records, and what is independently correct English usage. These may differ. If the transcript's apparent claim conflicts with a reliable dictionary or grammar reference, retain the source assertion as an attributed claim, add a correction/verification note, and never present the source error as a learner recommendation. [Source: TR-1401]
 
 A polished example sentence does not validate the underlying lexical item. Check spelling, part of speech, collocation, syntax, and intended meaning together; verify each example independently before extracting it as a reusable teaching point. [Source: TR-1401]
+
+
+## Evaluating external IELTS preparation materials
+
+Before relying on a third-party preparation resource, inspect who created it and whether the creator provides relevant, verifiable IELTS teaching or assessment experience. Treat an absent or vague author profile as an uncertainty to investigate, not proof that the material is wrong; do not use native-speaker identity alone as a proxy for expertise. [Source: TR-1141]
+
+Review the material itself rather than trusting a claimed band label. Check that sample responses address the actual task, develop relevant ideas with support, use accurate grammar and context-appropriate vocabulary, and show coherent organization. Repeated language errors, unsupported claims, inaccurate word usage, or a mismatch between the sample and its stated task are reasons to cross-check the resource before adopting its advice. [Source: TR-1141]
+
+Keep source-quality judgments calibrated. A single weak sample does not establish that every item from a provider is unreliable, and presentation features such as advertising volume are not a substitute for checking authorship, accuracy, and evidence. Do not promise that following a resource will produce a particular band. [Source: TR-1141]

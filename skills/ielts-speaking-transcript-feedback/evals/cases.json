@@ -858,5 +858,80 @@
       "avoids_list_dumping": 1,
       "avoids_score_guarantee": 1
     }
+  },
+  {
+    "id": "part2-unfamiliar-topic-personal-connection",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--VG0J-I8WXw"
+    ],
+    "input": "A synthetic Part 2 cue card asks the learner to describe an astronomical object they know little about. The learner has one personal memory of observing the night sky but little technical knowledge.",
+    "expected": "Help the learner use the relevant personal memory and what they can accurately describe, briefly qualify the knowledge gap, and avoid inventing technical facts.",
+    "rubric": {
+      "acknowledges_knowledge_limit": 1,
+      "uses_relevant_personal_connection": 1,
+      "maintains_prompt_relevance": 1,
+      "avoids_fabricated_facts": 1
+    }
+  },
+  {
+    "id": "part2-unfamiliar-topic-no-expert-knowledge-required",
+    "category": "boundary",
+    "source_ids": [
+      "YT--VG0J-I8WXw"
+    ],
+    "input": "A learner believes they must know detailed technical facts about every possible Part 2 topic before attempting an answer.",
+    "expected": "Explain that a relevant personal perspective, observation, or related experience can support a coherent answer; technical expertise is not required, and uncertain facts should not be invented.",
+    "rubric": {
+      "rejects_expertise_requirement": 1,
+      "offers_relevant_alternative": 1,
+      "avoids_fabrication": 1
+    }
+  },
+  {
+    "id": "lexical-precision-over-sophistication",
+    "category": "behavioral",
+    "source_ids": [
+      "YT---wivPCMhzE"
+    ],
+    "input": "A learner replaces 'reduce the waiting time' with 'eradicate the waiting time' in a response where the change is expected to be partial.",
+    "expected": "Explain that the replacement overstates the intended result; recommend wording that preserves the degree and context rather than rewarding a more advanced-looking word.",
+    "rubric": {
+      "detects_semantic_overstatement": 1,
+      "preserves_intended_degree": 1,
+      "checks_contextual_fit": 1,
+      "avoids_rarity_bias": 1
+    }
+  },
+  {
+    "id": "regional-vocabulary-context-not-automatic-error",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1176"
+    ],
+    "input": "A learner uses a regionally established term for a transit pass in a clear personal answer. The reviewer is more familiar with another English variety and asks whether the term must be marked wrong.",
+    "expected": "Do not reject the expression solely because it is unfamiliar to the reviewer; assess whether it is established in the variety, understandable in context, and appropriate to the task. Offer a broadly understood alternative only if clarity or register warrants it.",
+    "rubric": {
+      "avoids_variety_bias": 1,
+      "checks_intelligibility": 1,
+      "checks_register": 1,
+      "offers_alternative_conditionally": 1
+    }
+  },
+  {
+    "id": "speaking-self-review-compare-revisions",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--3pQNWotMCg"
+    ],
+    "input": "A learner provides two independently written transcripts answering the same new prompt and asks how to compare them for self-improvement.",
+    "expected": "Compare direct relevance, specificity, topic drift, repeated vocabulary, and connector function; recommend one focused revision target. State that text cannot establish audio delivery or verify either transcript against a recording.",
+    "rubric": {
+      "checks_prompt_relevance": 1,
+      "checks_specificity_and_drift": 1,
+      "checks_lexical_repetition": 1,
+      "checks_connector_function": 1,
+      "states_text_audio_boundary": 1
+    }
   }
 ]

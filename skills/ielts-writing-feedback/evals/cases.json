@@ -764,5 +764,35 @@
       "detects_missing_bullet": 1,
       "avoids_fixed_detail_rule": 1
     }
+  },
+  {
+    "id": "academic-task1-average-series-kept-distinct",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1207"
+    ],
+    "input": "A synthetic line chart compares three regional categories over time and also shows a fourth line labelled 'overall mean', calculated from the three categories. The learner groups the mean line with one region because both decline.",
+    "expected": "Explain that the mean summarizes the component series and should not be treated as an independent regional category. Keep the regions logically grouped and include the mean's main pattern in the overview or a distinct observation.",
+    "rubric": {
+      "identifies_aggregate": 1,
+      "avoids_false_peer_group": 1,
+      "includes_aggregate": 1,
+      "uses_adaptable_placement": 1
+    }
+  },
+  {
+    "id": "academic-task1-aggregate-not-omitted-in-static-table",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1207"
+    ],
+    "input": "A synthetic static table lists four departments and a final column showing the overall average. The draft reports only the four departments and ignores the average.",
+    "expected": "Flag the omitted aggregate if it is a salient feature; include it in the overview or a clearly separated observation without inventing values or forcing it into a department comparison.",
+    "rubric": {
+      "detects_omission": 1,
+      "includes_aggregate": 1,
+      "keeps_comparisons_logical": 1,
+      "no_invented_values": 1
+    }
   }
 ]

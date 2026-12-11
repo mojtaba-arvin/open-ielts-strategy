@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.12.0
+  version: 0.13.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1176, TR-1438, TR-1515, TR-1517, TR-1533, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0_hs78yWck8, YT-1zfgugSTJrM]
+  source_ids: [TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0_hs78yWck8, YT-1zfgugSTJrM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -224,3 +224,12 @@ Identify the recipient, relationship, and purpose before choosing the register. 
 Plan against every requested bullet point and develop each sufficiently with relevant details. A separate paragraph for each major point can make coverage easy to follow, but exactly two details per bullet and a fixed paragraph pattern are not universal requirements. [Source: TR-1438]
 
 Use concrete details to explain the situation, its effect, and the requested action. Choose linking expressions for the logical relationship they express; do not increase linker density simply to meet a count target. This preserves the existing function-based cohesion guidance even where advice elsewhere recommends frequent linking phrases. [Source: TR-1438]
+
+
+### Academic Task 1: aggregate and average series
+
+When a visual includes an aggregate measure—such as an average or total alongside its component categories—identify what the aggregate represents before grouping the data. Do not treat it as an independent peer category if it summarizes the other series; explain its overall pattern in the overview or in a distinct sentence/paragraph where that produces a clearer report. [Source: TR-1207]
+
+Do not omit a salient aggregate series merely because it does not fit the grouping used for the component categories. Keep component comparisons logically grouped, then include the aggregate in the report without forcing it into an unrelated body paragraph. Adapt the placement to the visual and the report's organization; do not prescribe one universal paragraph layout. [Source: TR-1207]
+
+Keep the overview focused on the main pattern. Exact values are usually more useful in the detailed comparison, while the aggregate can be described qualitatively in the overview when it helps summarize the whole visual. If the visual is unavailable, do not infer what the aggregate measures or claim that the report selected it correctly. [Source: TR-1207]
