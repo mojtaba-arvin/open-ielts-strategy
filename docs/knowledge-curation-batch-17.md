@@ -6,7 +6,7 @@ This batch adds a post-attempt reverse-review method for difficult Reading quest
 
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
-| YT--mz91PYbJ5s | Reading strategy | Independent attempt first, answer-evidence reconstruction, paraphrase checking, distractor analysis, recurring error review |
+| TR-312 | Reading strategy | Independent attempt first, answer-evidence reconstruction, paraphrase checking, distractor analysis, recurring error review |
 
 ## Quality constraints
 

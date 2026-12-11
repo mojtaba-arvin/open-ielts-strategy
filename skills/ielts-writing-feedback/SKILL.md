@@ -15,7 +15,7 @@ metadata:
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, YT-0GmeoCNA--A, YT-0PSyGd8ahOU, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0_hs78yWck8, YT-1zfgugSTJrM]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -149,54 +149,54 @@ Practise by selecting an independently available chart or table, writing origina
 
 ### Targeted grammar review and editing routine
 
-Reserve a deliberate final review period when planning a timed essay. Proofreading is part of the writing process, not an optional extra to attempt only if time remains; practise the same time allocation in drafts so it becomes a repeatable routine. [Source: YT-0R3jq-uSX1U]
+Reserve a deliberate final review period when planning a timed essay. Proofreading is part of the writing process, not an optional extra to attempt only if time remains; practise the same time allocation in drafts so it becomes a repeatable routine. [Source: TR-1507]
 
-During review, check a small set of error-prone features systematically, including verb tense consistency, punctuation, spelling, and sentence boundaries. A focused pass is more useful than rereading without a target. Do not prescribe a fixed number of minutes as an official IELTS requirement; adapt the review window to the task and available time. [Source: YT-0R3jq-uSX1U]
+During review, check a small set of error-prone features systematically, including verb tense consistency, punctuation, spelling, and sentence boundaries. A focused pass is more useful than rereading without a target. Do not prescribe a fixed number of minutes as an official IELTS requirement; adapt the review window to the task and available time. [Source: TR-1507]
 
-Maintain a private error log of recurring grammar patterns across the learner's own drafts. Use the log to prioritize the next practice target and to make proofreading more specific; do not treat a single automated correction as proof that the learner has mastered or misunderstood a rule. [Source: YT-0R3jq-uSX1U]
+Maintain a private error log of recurring grammar patterns across the learner's own drafts. Use the log to prioritize the next practice target and to make proofreading more specific; do not treat a single automated correction as proof that the learner has mastered or misunderstood a rule. [Source: TR-1507]
 
-Use grammar tools, teacher feedback, or other reliable review as diagnostic input. Check proposed corrections against the intended meaning and context, then practise the recurring pattern in original sentences. Do not outsource judgment to a tool or imply that any named service is required. [Source: YT-0R3jq-uSX1U]
+Use grammar tools, teacher feedback, or other reliable review as diagnostic input. Check proposed corrections against the intended meaning and context, then practise the recurring pattern in original sentences. Do not outsource judgment to a tool or imply that any named service is required. [Source: TR-1507]
 
-Avoid translating a complete sentence mechanically from another language. Help the learner express the intended meaning using natural English grammar and collocations; explain the relevant structure rather than merely replacing the sentence with a polished version. [Source: YT-0R3jq-uSX1U]
+Avoid translating a complete sentence mechanically from another language. Help the learner express the intended meaning using natural English grammar and collocations; explain the relevant structure rather than merely replacing the sentence with a polished version. [Source: TR-1507]
 
-Demonstrate grammatical range through accurate control of simple, compound, and complex sentence structures where each fits the meaning. Do not encourage learners to insert a complicated tense or subordinate clause solely to appear advanced. Choose tense according to the time relationship and meaning, and prioritize accuracy over complexity. [Source: YT-0R3jq-uSX1U]
+Demonstrate grammatical range through accurate control of simple, compound, and complex sentence structures where each fits the meaning. Do not encourage learners to insert a complicated tense or subordinate clause solely to appear advanced. Choose tense according to the time relationship and meaning, and prioritize accuracy over complexity. [Source: TR-1507]
 
 
 ### Comparison structures and easily confused forms
 
-For a comparison with a noun phrase, prefer the widely accepted formal construction "different from" in edited academic writing. Some speakers also use "different than", especially in conversational varieties and in constructions followed by a clause; do not label every occurrence a universal grammatical error without considering dialect, syntax, and register. When the learner wants the least disputed option in a formal essay, recommend "different from". [Source: YT-0GmeoCNA--A]
+For a comparison with a noun phrase, prefer the widely accepted formal construction "different from" in edited academic writing. Some speakers also use "different than", especially in conversational varieties and in constructions followed by a clause; do not label every occurrence a universal grammatical error without considering dialect, syntax, and register. When the learner wants the least disputed option in a formal essay, recommend "different from". [Source: TR-1349]
 
-Distinguish the comparison word "than" from the time/order word "then". They are homophones in many varieties of English, so a spoken response cannot show which spelling the learner intends; in writing, check whether the sentence expresses comparison or sequence before correcting it. [Source: YT-0GmeoCNA--A]
+Distinguish the comparison word "than" from the time/order word "then". They are homophones in many varieties of English, so a spoken response cannot show which spelling the learner intends; in writing, check whether the sentence expresses comparison or sequence before correcting it. [Source: TR-1349]
 
-When correcting a comparison, preserve the intended relationship and compare like with like. Do not mechanically replace every "than" with "from", because "than" remains necessary in comparative structures such as comparisons of degree. [Source: YT-0GmeoCNA--A]
+When correcting a comparison, preserve the intended relationship and compare like with like. Do not mechanically replace every "than" with "from", because "than" remains necessary in comparative structures such as comparisons of degree. [Source: TR-1349]
 
 
 ### Task 2: prompt paraphrase and introduction alignment
 
-Read the full prompt carefully before paraphrasing it. Identify its central topic, proposition, scope, and requested task; then express that meaning in clear original language. A word-for-word synonym swap can distort the task or introduce an off-topic interpretation. [Source: YT-0UK-Op4pLrM]
+Read the full prompt carefully before paraphrasing it. Identify its central topic, proposition, scope, and requested task; then express that meaning in clear original language. A word-for-word synonym swap can distort the task or introduce an off-topic interpretation. [Source: TR-1426]
 
-Keep the opening focused. A concise paraphrase of the prompt's central idea is often sufficient to introduce the topic; add background only when it contributes relevant context rather than as an automatic extra sentence. Do not prescribe one fixed sentence count for every Task 2 introduction. [Source: YT-0UK-Op4pLrM]
+Keep the opening focused. A concise paraphrase of the prompt's central idea is often sufficient to introduce the topic; add background only when it contributes relevant context rather than as an automatic extra sentence. Do not prescribe one fixed sentence count for every Task 2 introduction. [Source: TR-1426]
 
-For prompts that ask the learner to take or explain a position, make the position clear in the introduction. Where the task requires discussion of alternative views, signal which views will be considered; where it asks for the learner's own position, ensure the thesis states that position accurately. Adapt the introduction to the exact instruction rather than applying one formula to all prompt types. [Source: YT-0UK-Op4pLrM]
+For prompts that ask the learner to take or explain a position, make the position clear in the introduction. Where the task requires discussion of alternative views, signal which views will be considered; where it asks for the learner's own position, ensure the thesis states that position accurately. Adapt the introduction to the exact instruction rather than applying one formula to all prompt types. [Source: TR-1426]
 
-Use the thesis as a concise guide to the essay's actual direction. It should preview the approach and main line of response without promising body paragraphs that the essay does not deliver. Check alignment again after reviewing the completed draft. [Source: YT-0UK-Op4pLrM]
+Use the thesis as a concise guide to the essay's actual direction. It should preview the approach and main line of response without promising body paragraphs that the essay does not deliver. Check alignment again after reviewing the completed draft. [Source: TR-1426]
 
-When paraphrasing, preserve qualifiers, comparisons, conditions, and the strength of the original claim. If the learner's paraphrase changes the proposition, explain the meaning shift and correct it before evaluating the essay's argument. [Source: YT-0UK-Op4pLrM]
+When paraphrasing, preserve qualifiers, comparisons, conditions, and the strength of the original claim. If the learner's paraphrase changes the proposition, explain the meaning shift and correct it before evaluating the essay's argument. [Source: TR-1426]
 
 
 ### Task 2: develop and support ideas before drafting
 
-Use a short planning phase to select the main points and identify how each will be developed. A useful outline records the claim, why it matters, the explanation or mechanism, and the supporting example or consequence. This reduces the risk of generating a succession of undeveloped points while drafting. [Source: YT-0_hs78yWck8]
+Use a short planning phase to select the main points and identify how each will be developed. A useful outline records the claim, why it matters, the explanation or mechanism, and the supporting example or consequence. This reduces the risk of generating a succession of undeveloped points while drafting. [Source: TR-1331]
 
-Prefer a small number of relevant ideas that can be explained clearly over a long list of points with no support. For each body paragraph, ask whether the reader can follow why the claim is true or relevant to the exact prompt. Do not treat idea quantity as a substitute for development. [Source: YT-0_hs78yWck8]
+Prefer a small number of relevant ideas that can be explained clearly over a long list of points with no support. For each body paragraph, ask whether the reader can follow why the claim is true or relevant to the exact prompt. Do not treat idea quantity as a substitute for development. [Source: TR-1331]
 
-Make support concrete. Where appropriate, specify the people or groups affected, the setting, the circumstances, and the mechanism linking the example to the claim. A specific, relevant example is more useful than a vague reference to "people" or "society"; detail must still serve the argument rather than becoming an unrelated story. [Source: YT-0_hs78yWck8]
+Make support concrete. Where appropriate, specify the people or groups affected, the setting, the circumstances, and the mechanism linking the example to the claim. A specific, relevant example is more useful than a vague reference to "people" or "society"; detail must still serve the argument rather than becoming an unrelated story. [Source: TR-1331]
 
-If a general reason is difficult to generate, start with a plausible example or a situation the learner genuinely knows, then ask what broader reason the example illustrates. This can help move from an isolated anecdote to a clear argument. Do not present an invented anecdote, statistic, study, or personal experience as a verified fact. Hypothetical examples must be framed as hypothetical. [Source: YT-0_hs78yWck8]
+If a general reason is difficult to generate, start with a plausible example or a situation the learner genuinely knows, then ask what broader reason the example illustrates. This can help move from an isolated anecdote to a clear argument. Do not present an invented anecdote, statistic, study, or personal experience as a verified fact. Hypothetical examples must be framed as hypothetical. [Source: TR-1331]
 
-Brainstorming should usually happen before the main draft, but allow a learner to refine an idea if the act of writing reveals a gap or contradiction. The goal is to avoid uncontrolled idea generation, not to prohibit thoughtful revision. [Source: YT-0_hs78yWck8]
+Brainstorming should usually happen before the main draft, but allow a learner to refine an idea if the act of writing reveals a gap or contradiction. The goal is to avoid uncontrolled idea generation, not to prohibit thoughtful revision. [Source: TR-1331]
 
-Check the prompt's number and scope carefully. If it asks for one consequence, one reason, or a specific set of views, make sure the plan answers that requirement rather than expanding into a generic list of loosely related points. [Source: YT-0_hs78yWck8]
+Check the prompt's number and scope carefully. If it asks for one consequence, one reason, or a specific set of views, make sure the plan answers that requirement rather than expanding into a generic list of loosely related points. [Source: TR-1331]
 
 
 ### Factual integrity in examples and supporting evidence

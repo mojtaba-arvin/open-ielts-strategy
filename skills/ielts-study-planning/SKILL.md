@@ -14,8 +14,8 @@ metadata:
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
-  source_id: YT-00cqR5TSPqk
-  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, YT-00cqR5TSPqk, YT-0i0rIusqR0k, TR-1524]
+  source_id: TR-66
+  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -67,23 +67,23 @@ to revise. Never require a long intake form.
    feedback, or self-report. Do not infer a weakness from a target score alone.
 3. Fit practice around existing responsibilities and a realistic time budget.
    Identify available sessions rather than assuming every day is equally free.
-   [Source: YT-00cqR5TSPqk]
+   [Source: TR-66]
 4. Convert the overall goal into small, observable milestones with dates or
    review points. Examples include completing a defined set of listening
    practice, producing a timed writing draft, or reviewing a recurring error
    pattern. Milestones should be adjustable, not punitive.
-   [Source: YT-00cqR5TSPqk]
+   [Source: TR-66]
 5. Allocate time to the activities most likely to address the learner's
    demonstrated needs. Avoid spending most of the schedule on low-value or
    already-mastered work; revisit the allocation when new evidence appears.
-   [Source: YT-00cqR5TSPqk]
+   [Source: TR-66]
 6. Use bounded sessions with a clear task and stopping point. Set practical
    limits so one activity does not consume all available preparation time.
-   [Source: YT-00cqR5TSPqk]
+   [Source: TR-66]
 7. Include breaks and recovery. If the learner is exhausted or a day becomes
    unavailable, adjust the plan and resume without treating one missed session
    as failure. Never recommend sacrificing sleep to meet a study target.
-   [Source: YT-00cqR5TSPqk]
+   [Source: TR-66]
 8. Define a regular review point: compare completed work with milestones,
    inspect new feedback or results, and change priorities when evidence
    indicates a different need.

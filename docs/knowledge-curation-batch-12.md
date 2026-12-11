@@ -6,7 +6,7 @@ This batch clarifies the distinct roles of skimming, scanning, and detailed read
 
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
-| YT-34smrIqaCBk | Reading strategy | Gist skimming, target scanning, contextual detailed reading, isolated drills, integrated timed practice |
+| TR-70 | Reading strategy | Gist skimming, target scanning, contextual detailed reading, isolated drills, integrated timed practice |
 
 ## Quality constraints
 

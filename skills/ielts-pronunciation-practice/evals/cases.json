@@ -45,7 +45,7 @@
     "id": "behavioral-one-feature-at-a-time",
     "category": "behavioral",
     "source_ids": [
-      "YT-1qqq9YrkSIw"
+      "TR-1158"
     ],
     "input": "A learner wants to improve every consonant, vowel, ending, stress, and intonation feature in one 10-minute session.",
     "expected": "Select one high-priority feature for the session and defer the rest to later practice cycles.",
@@ -59,7 +59,7 @@
     "id": "behavioral-articulation-explanation",
     "category": "behavioral",
     "source_ids": [
-      "YT-1qqq9YrkSIw"
+      "TR-1158"
     ],
     "input": "A learner struggles with a supplied consonant sound and asks for a practical explanation before drilling it.",
     "expected": "Explain the relevant articulation at an appropriate level and avoid unsupported detailed rules if the target or accent is unclear.",
@@ -73,7 +73,7 @@
     "id": "behavioral-marked-text-and-reference",
     "category": "behavioral",
     "source_ids": [
-      "YT-1qqq9YrkSIw"
+      "TR-1158"
     ],
     "input": "A learner wants to practise a single target sound using an original short paragraph and a reference recording.",
     "expected": "Mark only occurrences of the target feature, listen to the reference, and practise reading or shadowing the short passage.",
@@ -87,7 +87,7 @@
     "id": "behavioral-original-response-recording",
     "category": "behavioral",
     "source_ids": [
-      "YT-1qqq9YrkSIw"
+      "TR-1158"
     ],
     "input": "A learner can pronounce a target sound in isolated words but loses it during a speaking answer.",
     "expected": "Create an original short speaking response using the target, then ask the learner to record and review it against a concise checklist.",
@@ -101,7 +101,7 @@
     "id": "behavioral-audio-not-accessible",
     "category": "behavioral",
     "source_ids": [
-      "YT-1qqq9YrkSIw"
+      "TR-1158"
     ],
     "input": "A learner provides only a transcript and asks whether their final consonants were pronounced correctly.",
     "expected": "Do not claim to hear or assess pronunciation; explain the text/audio boundary and provide a self-recording review checklist.",
@@ -115,7 +115,7 @@
     "id": "behavioral-accent-not-erased",
     "category": "behavioral",
     "source_ids": [
-      "YT-1qqq9YrkSIw"
+      "TR-1158"
     ],
     "input": "A learner asks whether they must sound exactly like a native speaker to receive a high IELTS pronunciation score.",
     "expected": "Reject accent erasure as a goal and prioritize intelligibility, consistent sound production, and appropriate stress and rhythm without score guarantees.",
@@ -129,7 +129,7 @@
     "id": "behavioral-listening-and-production",
     "category": "behavioral",
     "source_ids": [
-      "YT-1qqq9YrkSIw"
+      "TR-1158"
     ],
     "input": "A learner can hear a sound contrast in reference audio but has difficulty producing it, and asks whether this means they cannot hear it correctly.",
     "expected": "Explain that perception and production can reinforce one another but may differ; use a separate listening discrimination and production practice step.",

@@ -6,7 +6,7 @@ This batch introduces a dedicated study-planning skill based on one individually
 
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
-| YT-00cqR5TSPqk | IELTS study planning | Priorities, small milestones, bounded sessions, sustainable time allocation, recovery, periodic plan review |
+| TR-66 | IELTS study planning | Priorities, small milestones, bounded sessions, sustainable time allocation, recovery, periodic plan review |
 
 ## Skill contract
 

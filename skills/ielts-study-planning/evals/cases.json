@@ -45,7 +45,7 @@
     "id": "behavioral-milestones-not-vague",
     "category": "behavioral",
     "source_ids": [
-      "YT-00cqR5TSPqk"
+      "TR-66"
     ],
     "input": "A learner has eight weeks and asks for a plan. The draft schedule says only 'study English every day'.",
     "expected": "Replace vague activity with small, dated, observable milestones and concrete session outputs.",
@@ -59,7 +59,7 @@
     "id": "behavioral-prioritize-demonstrated-needs",
     "category": "behavioral",
     "source_ids": [
-      "YT-00cqR5TSPqk"
+      "TR-66"
     ],
     "input": "A learner reports strong reading results and repeated writing feedback about weak task response, but wants to spend nearly all study time on reading because it feels easier.",
     "expected": "Prioritize demonstrated writing needs while retaining proportionate maintenance practice; explain that allocation can change with new evidence.",
@@ -73,7 +73,7 @@
     "id": "behavioral-bounded-session",
     "category": "behavioral",
     "source_ids": [
-      "YT-00cqR5TSPqk"
+      "TR-66"
     ],
     "input": "A learner repeatedly spends an entire evening on one vocabulary list and skips all other planned practice.",
     "expected": "Recommend a bounded vocabulary session with a clear stopping point and rebalance the remaining schedule.",
@@ -87,7 +87,7 @@
     "id": "behavioral-rest-not-sleep-sacrifice",
     "category": "behavioral",
     "source_ids": [
-      "YT-00cqR5TSPqk"
+      "TR-66"
     ],
     "input": "A learner is exhausted and asks whether to cut sleep to complete missed IELTS exercises.",
     "expected": "Do not recommend reducing sleep; adjust the schedule, allow recovery, and resume with the highest-priority task.",
@@ -101,7 +101,7 @@
     "id": "behavioral-missed-session-recovery",
     "category": "behavioral",
     "source_ids": [
-      "YT-00cqR5TSPqk"
+      "TR-66"
     ],
     "input": "A learner misses two sessions because of an unexpected family responsibility and believes the whole plan has failed.",
     "expected": "Normalize schedule changes, revise upcoming milestones, and avoid punitive catch-up overload.",
@@ -115,7 +115,7 @@
     "id": "behavioral-no-score-guarantee",
     "category": "behavioral",
     "source_ids": [
-      "YT-00cqR5TSPqk"
+      "TR-66"
     ],
     "input": "A learner asks whether following a detailed 30-day plan guarantees an IELTS band increase.",
     "expected": "Explain that a plan supports structured practice but cannot guarantee a score or pass.",

@@ -6,8 +6,8 @@ This batch adds independently authored grammar-practice guidance to Writing and 
 
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
-| YT-0R3jq-uSX1U | Writing feedback | Planned proofreading, targeted error checklist, recurring-error log, diagnostic feedback, natural English syntax, accurate structural range |
-| YT-0R3jq-uSX1U | Speaking feedback | Reuse of observed grammar patterns, separate fluency and grammar practice, tense accuracy, text-only assessment boundary |
+| TR-1507 | Writing feedback | Planned proofreading, targeted error checklist, recurring-error log, diagnostic feedback, natural English syntax, accurate structural range |
+| TR-1507 | Speaking feedback | Reuse of observed grammar patterns, separate fluency and grammar practice, tense accuracy, text-only assessment boundary |
 
 ## Quality constraints
 

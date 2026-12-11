@@ -12,7 +12,7 @@ metadata:
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, YT-34smrIqaCBk, YT--mz91PYbJ5s, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, YT-VsaQsyuMNlI, YT-xrnuE09BYtE, YT-y64hwRej3Q8]
+  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -64,15 +64,15 @@ Use only learner-provided material and independently authored synthetic examples
 
 ## Multiple-choice questions: eliminate with evidence
 
-Read the question stem before comparing options. Restate the proposition being tested and identify the small number of cues that distinguish it, including scope, polarity, and important qualifiers. This reduces the need to hold every option in working memory at once. [Source: YT-y64hwRej3Q8]
+Read the question stem before comparing options. Restate the proposition being tested and identify the small number of cues that distinguish it, including scope, polarity, and important qualifiers. This reduces the need to hold every option in working memory at once. [Source: TR-114]
 
-Treat an option as impossible only when the supplied passage or task context makes it incompatible; do not eliminate an answer merely because it conflicts with outside knowledge or personal expectations. [Source: YT-y64hwRej3Q8]
+Treat an option as impossible only when the supplied passage or task context makes it incompatible; do not eliminate an answer merely because it conflicts with outside knowledge or personal expectations. [Source: TR-114]
 
-Use the question cues to locate the relevant passage area, then read the complete candidate sentence and enough surrounding context to verify the relationship. A repeated keyword is a navigation clue, not proof that an option is correct. [Source: YT-y64hwRej3Q8]
+Use the question cues to locate the relevant passage area, then read the complete candidate sentence and enough surrounding context to verify the relationship. A repeated keyword is a navigation clue, not proof that an option is correct. [Source: TR-114]
 
-Evaluate each option against the same evidence standard: supported, contradicted, or not established. Eliminate options that add unsupported details or conflict with the passage; do not select an option simply because it sounds plausible. [Source: YT-y64hwRej3Q8]
+Evaluate each option against the same evidence standard: supported, contradicted, or not established. Eliminate options that add unsupported details or conflict with the passage; do not select an option simply because it sounds plausible. [Source: TR-114]
 
-If more than one option remains, return to the passage and compare the full proposition, paraphrase, scope, and qualifications. Make a best-supported choice only after this review; an educated choice is not a random guess or a shortcut around missing evidence. [Source: YT-y64hwRej3Q8]
+If more than one option remains, return to the passage and compare the full proposition, paraphrase, scope, and qualifications. Make a best-supported choice only after this review; an educated choice is not a random guess or a shortcut around missing evidence. [Source: TR-114]
 
 ## Limitations
 No official test content, official answer key, certification, official score, examiner equivalence, guaranteed score improvement, or legal permission to reuse third-party material is implied.
@@ -104,28 +104,28 @@ Treat advice that claims a particular sequence or timing is guaranteed to improv
 
 ## Three reading modes and transfer practice
 
-Use skimming to identify the broad topic and main idea without processing every sentence. The goal is orientation: understand what the text is generally about and how its sections are organized. [Source: YT-34smrIqaCBk]
+Use skimming to identify the broad topic and main idea without processing every sentence. The goal is orientation: understand what the text is generally about and how its sections are organized. [Source: TR-70]
 
-Use scanning to locate a specific item such as a name, date, number, or target concept. Scanning is a search operation, not a substitute for understanding the sentence where the item appears. [Source: YT-34smrIqaCBk]
+Use scanning to locate a specific item such as a name, date, number, or target concept. Scanning is a search operation, not a substitute for understanding the sentence where the item appears. [Source: TR-70]
 
-Use detailed reading after locating a likely evidence area. Read the relevant sentence and surrounding context carefully enough to understand the proposition, qualification, relationship, and any contrast before choosing an answer. Do not read the entire passage word by word when the task only requires a local evidence check. [Source: YT-34smrIqaCBk]
+Use detailed reading after locating a likely evidence area. Read the relevant sentence and surrounding context carefully enough to understand the proposition, qualification, relationship, and any contrast before choosing an answer. Do not read the entire passage word by word when the task only requires a local evidence check. [Source: TR-70]
 
-Practise the modes separately before combining them in a timed IELTS-style task. For example, skim an independently available article and state its main idea; scan a schedule or webpage for a specified item; then read a short selected section closely and explain its meaning. These activities strengthen component skills, while timed practice is needed to apply them together under task conditions. [Source: YT-34smrIqaCBk]
+Practise the modes separately before combining them in a timed IELTS-style task. For example, skim an independently available article and state its main idea; scan a schedule or webpage for a specified item; then read a short selected section closely and explain its meaning. These activities strengthen component skills, while timed practice is needed to apply them together under task conditions. [Source: TR-70]
 
-When reviewing an attempt, check whether the learner chose the right reading mode for the immediate goal. If they scanned to find a keyword but answered without reading the surrounding context, direct them to a short detailed-reading check rather than telling them to reread the whole passage. [Source: YT-34smrIqaCBk]
+When reviewing an attempt, check whether the learner chose the right reading mode for the immediate goal. If they scanned to find a keyword but answered without reading the surrounding context, direct them to a short detailed-reading check rather than telling them to reread the whole passage. [Source: TR-70]
 
 
 ## Reverse-engineering answer evidence during review
 
-Use backward analysis as a post-attempt learning method for difficult question types. First complete the practice task independently and record the chosen answer and the evidence you believe supports it. Only then consult a legitimate answer key or explanation and work backward to locate the relevant passage evidence. [Source: YT--mz91PYbJ5s]
+Use backward analysis as a post-attempt learning method for difficult question types. First complete the practice task independently and record the chosen answer and the evidence you believe supports it. Only then consult a legitimate answer key or explanation and work backward to locate the relevant passage evidence. [Source: TR-312]
 
-Compare the wording of the question and the passage for meaning-preserving paraphrase, scope, polarity, and qualification. Mark the exact sentence or connected evidence that supports the answer; do not rely on a repeated keyword alone. [Source: YT--mz91PYbJ5s]
+Compare the wording of the question and the passage for meaning-preserving paraphrase, scope, polarity, and qualification. Mark the exact sentence or connected evidence that supports the answer; do not rely on a repeated keyword alone. [Source: TR-312]
 
-For each tempting distractor, explain why it fails: it may contradict the passage, go beyond what is stated, change the scope, or match a keyword while changing the meaning. If the answer explanation does not identify defensible evidence, keep the item unresolved rather than forcing a rationale. [Source: YT--mz91PYbJ5s]
+For each tempting distractor, explain why it fails: it may contradict the passage, go beyond what is stated, change the scope, or match a keyword while changing the meaning. If the answer explanation does not identify defensible evidence, keep the item unresolved rather than forcing a rationale. [Source: TR-312]
 
-Review several comparable practice items and record recurring error patterns, such as selecting by keyword overlap, overlooking a qualifier, or making an unsupported inference. Use those patterns to choose the next practice target. Do not infer that answers are always located in a fixed paragraph position or that one shortcut works for every question type. [Source: YT--mz91PYbJ5s]
+Review several comparable practice items and record recurring error patterns, such as selecting by keyword overlap, overlooking a qualifier, or making an unsupported inference. Use those patterns to choose the next practice target. Do not infer that answers are always located in a fixed paragraph position or that one shortcut works for every question type. [Source: TR-312]
 
-This backward method is for learning from completed practice, not for looking at answers before attempting a live test. During a timed attempt, use the evidence-led process and timing strategy appropriate to the task. [Source: YT--mz91PYbJ5s]
+This backward method is for learning from completed practice, not for looking at answers before attempting a live test. During a timed attempt, use the evidence-led process and timing strategy appropriate to the task. [Source: TR-312]
 
 
 ## Summary-completion workflow
@@ -154,13 +154,13 @@ Practise the sequence without a timer until the evidence checks are consistent. 
 
 ## Matching paragraph headings vs locating specific information
 
-Treat matching headings as a main-idea task. Read for the paragraph's overall purpose and central point, not for one attractive detail or repeated keyword. A heading should represent the paragraph as a whole; reject an option that describes only a minor example or one supporting fact. [Source: YT-VsaQsyuMNlI]
+Treat matching headings as a main-idea task. Read for the paragraph's overall purpose and central point, not for one attractive detail or repeated keyword. A heading should represent the paragraph as a whole; reject an option that describes only a minor example or one supporting fact. [Source: TR-644]
 
-Treat finding specific information as a detail-location task. The requested fact, example, reason, or reference may appear anywhere in the relevant paragraph, not only in its opening or closing sentence. Scan for distinctive concepts and paraphrases, then read the candidate sentence and surrounding context to confirm the exact statement. [Source: YT-VsaQsyuMNlI]
+Treat finding specific information as a detail-location task. The requested fact, example, reason, or reference may appear anywhere in the relevant paragraph, not only in its opening or closing sentence. Scan for distinctive concepts and paraphrases, then read the candidate sentence and surrounding context to confirm the exact statement. [Source: TR-644]
 
-Do not transfer a strategy mechanically between these question types. Main-idea matching requires a gist-level view of paragraph purpose; information location requires a targeted search for a particular detail. Choose the reading depth and evidence check that match the question's actual goal. [Source: YT-VsaQsyuMNlI]
+Do not transfer a strategy mechanically between these question types. Main-idea matching requires a gist-level view of paragraph purpose; information location requires a targeted search for a particular detail. Choose the reading depth and evidence check that match the question's actual goal. [Source: TR-644]
 
-Do not assume every test groups or orders these question types in the same way, or that one type must always be completed last. Use the actual instructions, the learner's accuracy, and the remaining time to decide the sequence. Allocate enough time for detail-location items when evidence is harder to locate, but keep the plan adaptable rather than following a rigid order rule. [Source: YT-VsaQsyuMNlI]
+Do not assume every test groups or orders these question types in the same way, or that one type must always be completed last. Use the actual instructions, the learner's accuracy, and the remaining time to decide the sequence. Allocate enough time for detail-location items when evidence is harder to locate, but keep the plan adaptable rather than following a rigid order rule. [Source: TR-644]
 
 
 ## True / False / Not Given and Yes / No / Not Given

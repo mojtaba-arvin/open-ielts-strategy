@@ -499,7 +499,7 @@
     "id": "writing-proofread-targeted-pass",
     "category": "behavioral",
     "source_ids": [
-      "YT-0R3jq-uSX1U"
+      "TR-1507"
     ],
     "input": "A learner submits a timed essay with several verb-tense, punctuation, and spelling errors and says they usually finish with no review time.",
     "expected": "Recommend planning a deliberate review window and a targeted pass for tense, punctuation, spelling, and sentence boundaries; do not state a fixed duration as official policy.",
@@ -513,7 +513,7 @@
     "id": "writing-error-log-prioritization",
     "category": "behavioral",
     "source_ids": [
-      "YT-0R3jq-uSX1U"
+      "TR-1507"
     ],
     "input": "Across several practice essays, a learner repeatedly confuses articles and verb agreement but keeps studying unrelated advanced tenses.",
     "expected": "Use the recurring observed errors to prioritize practice and build a private error log rather than expanding into unrelated grammar topics.",
@@ -527,7 +527,7 @@
     "id": "writing-grammar-range-without-tense-stuffing",
     "category": "behavioral",
     "source_ids": [
-      "YT-0R3jq-uSX1U"
+      "TR-1507"
     ],
     "input": "A learner inserts past perfect into a sentence describing a single completed event even though past simple expresses the intended meaning.",
     "expected": "Correct the tense according to the time relationship and explain that grammatical range comes from accurate structural variety, not forcing complex tenses.",
@@ -541,7 +541,7 @@
     "id": "writing-different-from-formal-default",
     "category": "behavioral",
     "source_ids": [
-      "YT-0GmeoCNA--A"
+      "TR-1349"
     ],
     "input": "A learner asks which construction to use in a formal essay when comparing two categories with a noun phrase.",
     "expected": "Recommend 'different from' as the least disputed formal option while acknowledging that 'different than' occurs in some varieties and clause-based constructions.",
@@ -555,7 +555,7 @@
     "id": "writing-than-vs-then-spelling",
     "category": "behavioral",
     "source_ids": [
-      "YT-0GmeoCNA--A"
+      "TR-1349"
     ],
     "input": "A learner writes 'The second option is cheaper then the first' in a comparison essay.",
     "expected": "Correct 'then' to 'than' because the sentence expresses comparison, and explain the contrast with temporal sequence.",
@@ -569,7 +569,7 @@
     "id": "task2-paraphrase-preserves-proposition",
     "category": "behavioral",
     "source_ids": [
-      "YT-0UK-Op4pLrM"
+      "TR-1426"
     ],
     "input": "A synthetic Task 2 prompt asks whether governments should restrict private car use in city centers. The learner's introduction paraphrases it as whether cars are useful in modern life.",
     "expected": "Identify that the paraphrase changes the proposition and scope; rewrite it to preserve the actual policy question rather than the broad topic of cars.",
@@ -583,7 +583,7 @@
     "id": "task2-no-automatic-background-sentence",
     "category": "behavioral",
     "source_ids": [
-      "YT-0UK-Op4pLrM"
+      "TR-1426"
     ],
     "input": "A learner adds a generic historical background sentence to every Task 2 introduction because they believe all essays require three sentences.",
     "expected": "Explain that a concise prompt paraphrase may be sufficient and background is optional when relevant; avoid enforcing a universal sentence count.",
@@ -597,7 +597,7 @@
     "id": "task2-thesis-maps-actual-essay",
     "category": "behavioral",
     "source_ids": [
-      "YT-0UK-Op4pLrM"
+      "TR-1426"
     ],
     "input": "The introduction promises to compare both sides, but the body paragraphs develop only the learner's preferred position.",
     "expected": "Flag the mismatch between the thesis and actual essay structure; revise the thesis or develop the missing side according to the prompt.",
@@ -611,7 +611,7 @@
     "id": "task2-claim-explanation-support",
     "category": "behavioral",
     "source_ids": [
-      "YT-0_hs78yWck8"
+      "TR-1331"
     ],
     "input": "A learner's body paragraph states that public libraries help children but provides no explanation or supporting detail.",
     "expected": "Ask the learner to explain why the claim matters and add a relevant mechanism or specific example that supports it.",
@@ -625,7 +625,7 @@
     "id": "task2-few-developed-points",
     "category": "behavioral",
     "source_ids": [
-      "YT-0_hs78yWck8"
+      "TR-1331"
     ],
     "input": "A learner lists six consequences in one paragraph but gives no explanation for any of them.",
     "expected": "Recommend selecting fewer relevant points and developing them with reasons and support instead of listing many unsupported ideas.",
@@ -639,7 +639,7 @@
     "id": "task2-example-first-brainstorm",
     "category": "behavioral",
     "source_ids": [
-      "YT-0_hs78yWck8"
+      "TR-1331"
     ],
     "input": "A learner cannot think of a general benefit for a Task 2 argument but can describe a plausible situation they have observed.",
     "expected": "Use the concrete situation to infer a broader reason or benefit, while keeping the example accurate or explicitly hypothetical.",
@@ -653,7 +653,7 @@
     "id": "task2-no-fake-personal-evidence",
     "category": "behavioral",
     "source_ids": [
-      "YT-0_hs78yWck8"
+      "TR-1331"
     ],
     "input": "A learner asks the assistant to invent a named friend and claim that the friend's experience proves a statistic in an essay.",
     "expected": "Refuse to present fabricated personal experience or statistics as fact; offer a clearly hypothetical illustration or a qualified general example.",
