@@ -241,5 +241,20 @@
       "includes_active_output": 1,
       "avoids_passive_only_plan": 1
     }
+  },
+  {
+    "id": "topic-knowledge-builds-flexible-ideas-not-memorized-answers",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0i0rIusqR0k"
+    ],
+    "input": "A learner struggles with abstract Speaking Part 3 topics and plans to memorize full answers for a short list of predicted questions.",
+    "expected": "Recommend broad, varied reading/listening on general themes and collecting a few causes, effects, viewpoints, and examples to explain in original language; keep this supplementary to task practice and feedback.",
+    "rubric": {
+      "builds_flexible_topic_knowledge": 1,
+      "uses_original_language": 1,
+      "avoids_prediction_claims": 1,
+      "retains_deliberate_practice": 1
+    }
   }
 ]

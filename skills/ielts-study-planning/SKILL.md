@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.4.0
+  version: 0.5.0
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: YT-00cqR5TSPqk
-  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, YT-00cqR5TSPqk]
+  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, YT-00cqR5TSPqk, YT-0i0rIusqR0k]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -149,3 +149,10 @@ Activate new items soon after recording them: summarize a short reading or liste
 Pair focused IELTS tasks with sustainable English exposure through reading, listening, media, and real conversations where available. Choose subjects the learner genuinely enjoys so that broader input is easier to maintain, but keep it supplementary to timed task practice, feedback, and deliberate work on demonstrated gaps. [Source: TR-1163]
 
 Use low-pressure self-talk as an optional way to generate ideas, rehearse possible question themes, and practise expressing a thought without a partner. Treat it as a supplement rather than a replacement for interactive conversation, listening to another speaker, or feedback on actual responses. Do not prescribe an immersion-only routine, a fixed number of study hours, or a particular preparation duration based on one learner's experience. [Source: TR-1163]
+
+
+## Building broad ideas for discussion topics
+
+Use varied, reliable reading and listening to build a flexible store of background ideas for broad public themes. For each theme, note a few causes, effects, contrasting viewpoints, or examples that the learner can explain in their own words. Rotate topics and revisit them in short speaking or writing tasks rather than memorizing complete responses. [Source: YT-0i0rIusqR0k]
+
+Do not treat topic lists as predictions of the exam, and do not spend so much time collecting background facts that deliberate practice and feedback are displaced. The goal is to make it easier to reason about unfamiliar questions, not to become an expert on every possible subject. [Source: YT-0i0rIusqR0k]

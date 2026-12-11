@@ -1081,5 +1081,35 @@
       "retains_necessary_terms": 1,
       "avoids_forced_synonyms": 1
     }
+  },
+  {
+    "id": "disliked-topic-honest-answer-with-relevant-bridge",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0bPBjAI8mIo"
+    ],
+    "input": "A learner is asked about a leisure activity they do not enjoy. Their draft repeatedly calls it terrible and then changes to an unrelated hobby without answering why they dislike it.",
+    "expected": "Help state the preference honestly and neutrally, explain a relevant reason, and optionally connect to a related interest while still addressing the original activity; do not force positivity or assume examiner preferences.",
+    "rubric": {
+      "answers_original_question": 1,
+      "expresses_honest_view": 1,
+      "uses_neutral_precise_language": 1,
+      "keeps_related_bridge_relevant": 1
+    }
+  },
+  {
+    "id": "part3-specific-context-not-silently-substituted",
+    "category": "boundary",
+    "source_ids": [
+      "YT-0i0rIusqR0k"
+    ],
+    "input": "A Part 3 question asks about changes in the learner's hometown. The learner has no clear example and switches to describing a different city without explaining the change of context.",
+    "expected": "Advise answering the named context where possible; if using a comparison or another place, explicitly explain the limitation and connect the example back to the question.",
+    "rubric": {
+      "preserves_prompt_context": 1,
+      "acknowledges_limitation": 1,
+      "explains_comparison": 1,
+      "avoids_silent_substitution": 1
+    }
   }
 ]
