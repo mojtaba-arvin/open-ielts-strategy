@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.19.0
+  version: 0.20.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -266,7 +266,7 @@ Distinguish opinion prompts from tasks that explicitly ask candidates to discuss
 
 ### Academic Task 1: map reports
 
-Classify a map task before planning. If the maps show the same place at different times, treat the task as a change-over-time comparison and choose tense and change language accordingly. If the visual compares alternative sites or one static layout, describe spatial relationships and contrasts rather than inventing a timeline. [Source: YT-FDPXgD-sGZ0]
+Classify a map task before planning. If the maps show the same place at different times, treat the task as a change-over-time comparison and choose tense and change language accordingly. If the visual compares alternative sites or one static layout, describe spatial relationships and contrasts rather than inventing a timeline. [Source: YT-FDPXgD-sGZ0] [Source: YT-3egZ9sBTMl4]
 
 For temporal maps, inventory major additions, removals, relocations, and transformations, then note any important features that remain unchanged. Select the most consequential changes for the report; include unchanged features only when they help explain the overall picture. The overview should summarize the dominant transformation, not repeat a list of details. [Source: YT-FDPXgD-sGZ0]
 
@@ -275,4 +275,15 @@ For static alternative-site maps, compare the salient surroundings, access route
 Choose the simplest organization that makes the visual easy to compare. Grouping by time period, location, or feature may each work depending on the map; do not force one paragraph per map or an exact number of body paragraphs. [Source: YT-FDPXgD-sGZ0]
 
 Use map labels accurately. Paraphrase common feature categories when a natural equivalent preserves the meaning, but retain exact labels when they name a specific facility or when a substitute could change the feature. Do not force synonyms merely to avoid repeating a correct label. [Source: YT-FDPXgD-sGZ0]
+
+
+### Academic Task 1: process diagrams
+
+Treat a process diagram as an ordered sequence of stages, not as a time-series chart or a spatial map. Follow the stages and connections shown, describe the progression from input to output where visible, and do not invent missing steps or agents. [Source: YT-3egZ9sBTMl4]
+
+Choose active or passive voice according to the diagram. Use passive constructions when the actor is not shown or is irrelevant to the process; use active voice when a named person or agent performs an important action. Do not make every sentence passive by default. [Source: YT-BD4zJ2Jp48E]
+
+Use verbs that describe the actual stage precisely. Vary generic verbs when a more exact verb is available, but do not replace a simple accurate word with an advanced synonym that changes the meaning or does not fit the process. [Source: YT-BD4zJ2Jp48E]
+
+Paraphrase common labels naturally when the meaning is clear. Preserve technical or specific labels when no safe equivalent exists, and do not guess the meaning of an unfamiliar label. Accurate naming is more important than avoiding every repeated word. [Source: YT-3egZ9sBTMl4]
 

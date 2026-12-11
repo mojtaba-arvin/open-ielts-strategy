@@ -996,6 +996,7 @@
     "id": "task1-map-label-precision",
     "category": "behavioral",
     "source_ids": [
+      "YT-3egZ9sBTMl4",
       "YT-FDPXgD-sGZ0"
     ],
     "input": "A supplied map labels a building 'community centre'. The learner wants to replace every occurrence with 'civic hall' even though the map does not establish that the terms are equivalent.",
@@ -1019,6 +1020,78 @@
       "avoids_inventing_map_features": 1,
       "limits_feedback_appropriately": 1,
       "requests_visual": 1
+    }
+  },
+  {
+    "id": "task1-process-sequence-and-stage-order",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-3egZ9sBTMl4"
+    ],
+    "input": "A synthetic process diagram shows used glass being collected, sorted by colour, crushed, melted, moulded into new containers, and cooled. The learner's draft changes the order and adds an unshown washing stage.",
+    "expected": "Describe only the stages shown and preserve their sequence and connections; do not insert an unshown stage or reorder the process. [Source: YT-3egZ9sBTMl4]",
+    "rubric": {
+      "preserves_stage_order": 1,
+      "describes_shown_connections": 1,
+      "does_not_invent_steps": 1,
+      "uses_clear_sequence": 1
+    }
+  },
+  {
+    "id": "task1-process-passive-unknown-agent",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-BD4zJ2Jp48E"
+    ],
+    "input": "A process diagram shows a material being heated, filtered, and transferred to a storage tank. No person or machine operator is identified as the actor.",
+    "expected": "Use passive constructions where the process is the focus and the agent is unknown or irrelevant; keep the stages and verbs accurate. [Source: YT-BD4zJ2Jp48E]",
+    "rubric": {
+      "uses_passive_when_agent_unknown": 1,
+      "keeps_stage_sequence": 1,
+      "uses_accurate_verbs": 1
+    }
+  },
+  {
+    "id": "task1-process-active-when-agent-matters",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-BD4zJ2Jp48E"
+    ],
+    "input": "A synthetic diagram explicitly shows a technician measuring a sample before an automated unit seals the container.",
+    "expected": "Use active voice for the technician's identified action and passive voice for the automated stage if the agent is not relevant; select voice according to the diagram rather than applying one form everywhere. [Source: YT-BD4zJ2Jp48E]",
+    "rubric": {
+      "uses_active_for_relevant_agent": 1,
+      "uses_passive_when_agent_irrelevant": 1,
+      "voice_matches_diagram": 1
+    }
+  },
+  {
+    "id": "task1-process-vocabulary-precision",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-BD4zJ2Jp48E"
+    ],
+    "input": "A learner describes liquid changing into vapour but chooses an impressive verb that actually means assembling separate parts.",
+    "expected": "Replace the inaccurate advanced verb with a precise verb for the actual stage; prioritize semantic accuracy over lexical display. [Source: YT-BD4zJ2Jp48E]",
+    "rubric": {
+      "identifies_semantic_mismatch": 1,
+      "chooses_precise_verb": 1,
+      "prioritizes_accuracy": 1,
+      "avoids_forced_advanced_vocabulary": 1
+    }
+  },
+  {
+    "id": "task1-process-technical-label-preservation",
+    "category": "boundary",
+    "source_ids": [
+      "YT-3egZ9sBTMl4"
+    ],
+    "input": "A process diagram contains a specific technical label that the learner cannot confidently interpret. The learner wants to replace it with a guessed synonym.",
+    "expected": "Do not guess a synonym or claim an unsupported meaning; retain the exact label where necessary or describe only the function that is clearly shown. [Source: YT-3egZ9sBTMl4]",
+    "rubric": {
+      "avoids_guessed_synonym": 1,
+      "preserves_technical_label_when_needed": 1,
+      "limits_claims_to_visible_evidence": 1
     }
   }
 ]
