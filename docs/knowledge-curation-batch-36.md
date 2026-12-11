@@ -6,7 +6,7 @@ This batch adds a question-specific multiple-choice process for Reading and a sh
 
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
-| YT-y64hwRej3Q8 | Reading strategy | Discriminating question cues, evidence-led elimination, full-context verification, calibrated best-supported choice |
+| TR-114 | Reading strategy | Discriminating question cues, evidence-led elimination, full-context verification, calibrated best-supported choice |
 | TR-1524 | Study planning | Prioritization across demonstrated needs, active grammar noticing, linking input to original output |
 
 ## Quality constraints

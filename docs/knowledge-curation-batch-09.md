@@ -6,7 +6,7 @@ This batch extends Speaking feedback with original guidance for paraphrasing, le
 
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
-| YT-0SbcUddoyIM | Speaking feedback | Avoiding prompt echo, meaning-preserving rephrasing, circumlocution, relevant answer development, transcript-only limits |
+| TR-1461 | Speaking feedback | Avoiding prompt echo, meaning-preserving rephrasing, circumlocution, relevant answer development, transcript-only limits |
 
 ## Quality constraints
 

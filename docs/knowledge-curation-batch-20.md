@@ -6,7 +6,7 @@ This batch distinguishes paragraph main-idea matching from specific-information 
 
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
-| YT-VsaQsyuMNlI | Reading strategy | Main-idea vs detail goals, paragraph purpose, information anywhere in a paragraph, question-type-aware navigation, flexible sequencing |
+| TR-644 | Reading strategy | Main-idea vs detail goals, paragraph purpose, information anywhere in a paragraph, question-type-aware navigation, flexible sequencing |
 
 ## Quality constraints
 

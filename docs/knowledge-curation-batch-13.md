@@ -6,7 +6,7 @@ This batch extends Task 2 writing feedback with a structured method for planning
 
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
-| YT-0_hs78yWck8 | Writing feedback | Pre-draft planning, fewer developed ideas, concrete support, example-first brainstorming, prompt scope, factual integrity |
+| TR-1331 | Writing feedback | Pre-draft planning, fewer developed ideas, concrete support, example-first brainstorming, prompt scope, factual integrity |
 
 ## Quality constraints
 

@@ -13,7 +13,7 @@ metadata:
   output_type: pronunciation-practice
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT-1qqq9YrkSIw, YT-hV0mjc23PLY]
+  source_ids: [TR-1158, YT-hV0mjc23PLY]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -69,39 +69,39 @@ the learner select one feature to practise first.
 1. **Choose one target.** Define one sound or prosodic feature for the session:
    for example, a consonant contrast, a vowel, a grammatical ending, word
    stress, sentence stress, or thought grouping. Keep the target narrow enough
-   to notice and repeat. [Source: YT-1qqq9YrkSIw]
+   to notice and repeat. [Source: TR-1158]
 2. **Understand the production.** Explain the relevant articulation or
    prosodic pattern at an appropriate level. Where needed, describe the role
    of the tongue, lips, teeth, voicing, airflow, or syllable prominence. Do not
    invent a detailed phonetic rule when the target or accent is unclear.
-   [Source: YT-1qqq9YrkSIw]
+   [Source: TR-1158]
 3. **Mark the target in text.** Use a learner-owned or original short passage.
    Highlight only the words or positions that contain the target feature.
    Practise one feature at a time rather than marking every possible sound.
-   [Source: YT-1qqq9YrkSIw]
+   [Source: TR-1158]
 4. **Listen to a reference.** Use a reliable pronunciation model or audio
    supplied by the learner. Listen for the target in context, then repeat or
    shadow a short segment. Focus on the target feature and intelligibility,
-   not copying the speaker's identity or accent. [Source: YT-1qqq9YrkSIw]
+   not copying the speaker's identity or accent. [Source: TR-1158]
 5. **Apply it in an original response.** Create or use an independently
    authored short answer relevant to an IELTS speaking task. Mark the target
    words, say the response aloud, and focus on producing the feature while
-   preserving natural meaning and pace. [Source: YT-1qqq9YrkSIw]
+   preserving natural meaning and pace. [Source: TR-1158]
 6. **Record and review.** Ask the learner to record their response and replay
    it against the target checklist or reference. Review whether the target
    was produced consistently and whether the words remained intelligible.
    If the assistant cannot access or analyse the audio, say so plainly and
    provide a self-review checklist rather than claiming to have heard it.
-   [Source: YT-1qqq9YrkSIw]
+   [Source: TR-1158]
 7. **Repeat and transfer.** Repeat the short practice until the target is more
    stable, then use it in a new, less scripted response. Change one practice
    variable at a time and revisit the target if the issue reappears.
-   [Source: YT-1qqq9YrkSIw]
+   [Source: TR-1158]
 8. **Connect listening and speaking.** Include a short perception task when
    useful, such as distinguishing two supplied or reliably modelled sounds.
    Listening awareness and production practice can support one another, but
    do not assume that difficulty in one automatically proves difficulty in
-   the other. [Source: YT-1qqq9YrkSIw]
+   the other. [Source: TR-1158]
 
 ## Output contract
 

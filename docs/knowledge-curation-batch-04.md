@@ -6,8 +6,8 @@ This batch adds context-aware comparison grammar guidance to Writing and Speakin
 
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
-| YT-0GmeoCNA--A | Writing feedback | Formal comparison default, dialect and construction variation, than/then spelling by meaning |
-| YT-0GmeoCNA--A | Speaking feedback | Context-aware comparison language, spoken variation, homophone boundary in text transcripts |
+| TR-1349 | Writing feedback | Formal comparison default, dialect and construction variation, than/then spelling by meaning |
+| TR-1349 | Speaking feedback | Context-aware comparison language, spoken variation, homophone boundary in text transcripts |
 
 ## Quality constraints
 

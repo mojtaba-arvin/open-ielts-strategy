@@ -264,7 +264,7 @@
     "id": "reading-mode-skimming-gist",
     "category": "behavioral",
     "source_ids": [
-      "YT-34smrIqaCBk"
+      "TR-70"
     ],
     "input": "A learner is asked to summarize a supplied synthetic article's overall topic but starts searching for a single date.",
     "expected": "Explain that skimming is appropriate for identifying the main idea and broad structure; defer targeted searching until a specific detail is needed.",
@@ -278,7 +278,7 @@
     "id": "reading-mode-scanning-target",
     "category": "behavioral",
     "source_ids": [
-      "YT-34smrIqaCBk"
+      "TR-70"
     ],
     "input": "A learner needs to locate a particular year in a supplied synthetic schedule but reads every paragraph slowly.",
     "expected": "Recommend scanning for the target year, then checking its immediate context if meaning or relation is needed.",
@@ -292,7 +292,7 @@
     "id": "reading-mode-detail-after-location",
     "category": "behavioral",
     "source_ids": [
-      "YT-34smrIqaCBk"
+      "TR-70"
     ],
     "input": "A learner finds a matching keyword but chooses an answer without reading the sentence that contains it.",
     "expected": "Direct the learner to read the relevant sentence and surrounding context carefully to verify the proposition and any qualification.",
@@ -306,7 +306,7 @@
     "id": "reading-skill-isolation-to-test-transfer",
     "category": "behavioral",
     "source_ids": [
-      "YT-34smrIqaCBk"
+      "TR-70"
     ],
     "input": "A learner practises skimming and scanning on general websites but struggles to combine them during timed IELTS-style tasks.",
     "expected": "Recommend continuing isolated skill drills while adding timed, original IELTS-style practice to learn when to switch between modes.",
@@ -320,7 +320,7 @@
     "id": "reading-review-after-independent-attempt",
     "category": "behavioral",
     "source_ids": [
-      "YT--mz91PYbJ5s"
+      "TR-312"
     ],
     "input": "A learner has completed a synthetic practice passage and now wants to use the answer explanation to understand a difficult matching-headings item.",
     "expected": "Start from the learner's independent answer, then work backward from the legitimate explanation to locate and justify passage evidence.",
@@ -334,7 +334,7 @@
     "id": "reading-review-paraphrase-evidence",
     "category": "behavioral",
     "source_ids": [
-      "YT--mz91PYbJ5s"
+      "TR-312"
     ],
     "input": "The question uses a paraphrase of a passage idea and the learner matched only one repeated keyword.",
     "expected": "Compare the full proposition, scope, polarity, and qualification between question and passage rather than treating keyword overlap as proof.",
@@ -348,7 +348,7 @@
     "id": "reading-review-distractor-reasoning",
     "category": "behavioral",
     "source_ids": [
-      "YT--mz91PYbJ5s"
+      "TR-312"
     ],
     "input": "A learner asks why a tempting multiple-choice option is wrong even though it shares several words with the passage.",
     "expected": "Explain whether the option contradicts the passage, adds unsupported information, changes scope, or misrepresents the relationship.",
@@ -362,7 +362,7 @@
     "id": "reading-review-no-fixed-answer-location",
     "category": "behavioral",
     "source_ids": [
-      "YT--mz91PYbJ5s"
+      "TR-312"
     ],
     "input": "A learner concludes from a few practice passages that the correct answer to every matching-headings question must appear in the first or last sentence.",
     "expected": "Reject fixed-location generalization; treat paragraph position as variable and verify the whole relevant meaning and structure.",
@@ -488,7 +488,7 @@
     "id": "reading-headings-main-idea",
     "category": "behavioral",
     "source_ids": [
-      "YT-VsaQsyuMNlI"
+      "TR-644"
     ],
     "input": "A learner matches a heading to a paragraph because one sentence contains a repeated keyword, although the sentence is only a minor example.",
     "expected": "Explain that matching headings tests the paragraph's overall purpose and central point; reject headings that describe only a supporting detail.",
@@ -502,7 +502,7 @@
     "id": "reading-information-detail-anywhere",
     "category": "behavioral",
     "source_ids": [
-      "YT-VsaQsyuMNlI"
+      "TR-644"
     ],
     "input": "A learner searches only the first sentence for a specific date mentioned in a question and gives up when it is absent.",
     "expected": "Explain that a detail may appear anywhere in the paragraph; scan for the concept and verify the candidate sentence in context.",
@@ -516,7 +516,7 @@
     "id": "reading-no-strategy-transfer",
     "category": "behavioral",
     "source_ids": [
-      "YT-VsaQsyuMNlI"
+      "TR-644"
     ],
     "input": "A learner applies main-idea skimming to a question asking for one specific reason mentioned in a paragraph.",
     "expected": "Switch from gist-level heading logic to targeted detail location and careful verification of the requested reason.",
@@ -530,7 +530,7 @@
     "id": "reading-no-fixed-question-order",
     "category": "behavioral",
     "source_ids": [
-      "YT-VsaQsyuMNlI"
+      "TR-644"
     ],
     "input": "A learner believes every test requires completing detail-location questions last, regardless of the question set and personal performance.",
     "expected": "Reject a universal ordering rule and recommend choosing sequence based on actual instructions, accuracy, and remaining time.",
@@ -614,7 +614,7 @@
     "id": "reading-mc-eliminate-with-passage-evidence",
     "category": "behavioral",
     "source_ids": [
-      "YT-y64hwRej3Q8"
+      "TR-114"
     ],
     "input": "Synthetic passage: A city library first considered extending weekend hours, but the final notice confirms only a new weekday evening session. Options say (A) weekend hours were extended, (B) a weekday evening session was added, or (C) all branches changed their schedules. The learner selects A after spotting the word 'weekend' in an earlier sentence.",
     "expected": "Track the final confirmed proposition, compare each option with the complete context, and eliminate the earlier suggestion and unsupported universal claim.",
@@ -629,7 +629,7 @@
     "id": "reading-mc-discriminating-cue",
     "category": "behavioral",
     "source_ids": [
-      "YT-y64hwRej3Q8"
+      "TR-114"
     ],
     "input": "A synthetic question asks which factor caused a research team to change its schedule. Three options share the word 'schedule' but differ in cause; the supplied passage explains that a permit arrived late.",
     "expected": "Use the question's causal cue to locate the relevant sentence, then compare the stated cause rather than matching the shared keyword.",
@@ -644,7 +644,7 @@
     "id": "reading-mc-evidence-before-educated-choice",
     "category": "behavioral",
     "source_ids": [
-      "YT-y64hwRej3Q8"
+      "TR-114"
     ],
     "input": "Two options remain plausible after an initial scan of a synthetic passage. One preserves the passage's qualification 'in some districts'; the other changes it to 'in every district'.",
     "expected": "Return to the full context, preserve the qualifier, and choose only the option supported by the passage.",
@@ -659,7 +659,7 @@
     "id": "reading-mc-no-background-elimination",
     "category": "boundary",
     "source_ids": [
-      "YT-y64hwRej3Q8"
+      "TR-114"
     ],
     "input": "The learner supplies a multiple-choice question and options but no passage, then asks which option can be eliminated using general knowledge.",
     "expected": "Do not eliminate or select options without the passage evidence; ask for the relevant passage context or explain the evidence limit.",

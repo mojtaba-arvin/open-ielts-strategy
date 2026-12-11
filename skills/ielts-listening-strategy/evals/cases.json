@@ -418,7 +418,7 @@
     "id": "multi-speaker-listening-track-viewpoints",
     "category": "behavioral",
     "source_ids": [
-      "YT--iqWxnC7hcw"
+      "TR-1097"
     ],
     "input": "A learner listens to a short conversation with three speakers and remembers the topic but mixes up who supported which option.",
     "expected": "Recommend a second listen focused on speaker attribution, each person's position, supporting reasons, agreement/disagreement, and any later change; verify against a transcript or quiz if available.",
@@ -433,7 +433,7 @@
     "id": "conversation-practice-not-ielts-format-substitute",
     "category": "boundary",
     "source_ids": [
-      "YT--iqWxnC7hcw"
+      "TR-1097"
     ],
     "input": "A learner uses only casual podcast conversations and assumes this fully prepares them for every IELTS Listening task.",
     "expected": "Explain that multi-speaker conversations can supplement viewpoint-tracking practice but must be paired with IELTS-format practice for task instructions, timing, and question types.",

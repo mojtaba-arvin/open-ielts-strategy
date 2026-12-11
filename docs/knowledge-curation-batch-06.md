@@ -6,7 +6,7 @@ This batch adds Task 2 introduction guidance to Writing feedback from one indivi
 
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
-| YT-0UK-Op4pLrM | Writing feedback | Meaning-preserving prompt paraphrase, concise openings, task-specific position framing, thesis-to-body alignment |
+| TR-1426 | Writing feedback | Meaning-preserving prompt paraphrase, concise openings, task-specific position framing, thesis-to-body alignment |
 
 ## Quality constraints
 

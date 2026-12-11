@@ -6,7 +6,7 @@ This batch introduces a dedicated pronunciation-practice skill from one individu
 
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
-| YT-1qqq9YrkSIw | IELTS pronunciation practice | One-feature focus, articulation awareness, marked-text practice, reference listening, original response practice, recording and review |
+| TR-1158 | IELTS pronunciation practice | One-feature focus, articulation awareness, marked-text practice, reference listening, original response practice, recording and review |
 
 ## Skill contract
 

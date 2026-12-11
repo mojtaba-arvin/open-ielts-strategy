@@ -7,7 +7,7 @@ This batch extends vocabulary-learning routines, multi-speaker Listening practic
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
 | TR-1505 | Study planning | Topic-based vocabulary records, contextual meaning, active use, review and recycling |
-| YT--iqWxnC7hcw | Listening strategy | Tracking speaker identity, viewpoints, reasons, and changes in multi-speaker audio |
+| TR-1097 | Listening strategy | Tracking speaker identity, viewpoints, reasons, and changes in multi-speaker audio |
 | TR-1383 | Speaking feedback | Fixed-expression integrity, grammatical form, contextual fit, avoiding idiom-as-score-shortcut advice |
 
 ## Quality constraints

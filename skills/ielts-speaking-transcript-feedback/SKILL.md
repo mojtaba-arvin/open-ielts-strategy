@@ -15,7 +15,7 @@ metadata:
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, YT-0GmeoCNA--A, YT-0JVx1Eqem6s, YT-0R3jq-uSX1U, YT-0SbcUddoyIM, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -250,20 +250,20 @@ When giving transcript-only feedback, assess the chosen words and the visible or
 
 ## Targeted grammar practice for Speaking
 
-Review recurring grammar patterns across the learner's own writing and speaking practice when both are available. A written speaking sample can help identify tense, agreement, article, or sentence-structure patterns that may also appear in speech, but it does not establish how the learner produced them orally. [Source: YT-0R3jq-uSX1U]
+Review recurring grammar patterns across the learner's own writing and speaking practice when both are available. A written speaking sample can help identify tense, agreement, article, or sentence-structure patterns that may also appear in speech, but it does not establish how the learner produced them orally. [Source: TR-1507]
 
-Recommend targeted practice of the learner's actual recurring errors rather than an indiscriminate review of every advanced tense. Grammatical range can be developed through accurate simple, compound, and complex sentences; do not advise inserting a tense or clause that does not fit the intended time relationship or meaning. [Source: YT-0R3jq-uSX1U]
+Recommend targeted practice of the learner's actual recurring errors rather than an indiscriminate review of every advanced tense. Grammatical range can be developed through accurate simple, compound, and complex sentences; do not advise inserting a tense or clause that does not fit the intended time relationship or meaning. [Source: TR-1507]
 
-Separate practice goals by activity. A speaking partner or timed speaking rehearsal can prioritize sustained, relevant communication and fluency; focused grammar review can happen before or after that practice using a small number of observed patterns. Avoid interrupting every speaking attempt for correction when the stated goal is fluency practice. [Source: YT-0R3jq-uSX1U]
+Separate practice goals by activity. A speaking partner or timed speaking rehearsal can prioritize sustained, relevant communication and fluency; focused grammar review can happen before or after that practice using a small number of observed patterns. Avoid interrupting every speaking attempt for correction when the stated goal is fluency practice. [Source: TR-1507]
 
-Where feedback identifies a recurring written grammar pattern, help the learner create a short, independently written practice set and then apply the same structure in a new spoken response. Do not copy a memorized model answer or claim that a text-only transcript demonstrates improved pronunciation, timing, or delivery. [Source: YT-0R3jq-uSX1U]
+Where feedback identifies a recurring written grammar pattern, help the learner create a short, independently written practice set and then apply the same structure in a new spoken response. Do not copy a memorized model answer or claim that a text-only transcript demonstrates improved pronunciation, timing, or delivery. [Source: TR-1507]
 
 
 ## Comparison grammar in spoken responses
 
-When a learner compares two people, places, or ideas, assess whether the comparison is clear and whether the chosen structure fits the intended meaning. "Different from" is a safe, widely accepted option; "different than" also occurs in spoken English and in some clause-based constructions. Avoid treating every spoken use as an automatic error or confusing conversational variation with a failure of intelligibility. [Source: YT-0GmeoCNA--A]
+When a learner compares two people, places, or ideas, assess whether the comparison is clear and whether the chosen structure fits the intended meaning. "Different from" is a safe, widely accepted option; "different than" also occurs in spoken English and in some clause-based constructions. Avoid treating every spoken use as an automatic error or confusing conversational variation with a failure of intelligibility. [Source: TR-1349]
 
-Do not infer whether a learner intended "than" or "then" from a transcript when the context is ambiguous. In speech these forms are homophones for many speakers; ask for clarification or assess the intended meaning from context rather than inventing a pronunciation distinction. [Source: YT-0GmeoCNA--A]
+Do not infer whether a learner intended "than" or "then" from a transcript when the context is ambiguous. In speech these forms are homophones for many speakers; ask for clarification or assess the intended meaning from context rather than inventing a pronunciation distinction. [Source: TR-1349]
 
 
 ## Context-sensitive idiom: encouragement and pressure
@@ -279,13 +279,13 @@ Use independently written examples and encourage learners to apply the expressio
 
 ## Paraphrasing and repairing lexical gaps
 
-Do not use the question's wording as repeated filler. Identify its central meaning and restate it naturally when a brief rephrasing helps the learner begin an answer; avoid mechanical synonym substitution or a paraphrase that changes the question's scope. [Source: YT-0SbcUddoyIM]
+Do not use the question's wording as repeated filler. Identify its central meaning and restate it naturally when a brief rephrasing helps the learner begin an answer; avoid mechanical synonym substitution or a paraphrase that changes the question's scope. [Source: TR-1461]
 
-When the exact word is unavailable, maintain the intended meaning by describing the concept, its function, category, or a relevant example. This is a practical repair strategy; it should not become a long detour or an excuse to guess an inaccurate word. [Source: YT-0SbcUddoyIM]
+When the exact word is unavailable, maintain the intended meaning by describing the concept, its function, category, or a relevant example. This is a practical repair strategy; it should not become a long detour or an excuse to guess an inaccurate word. [Source: TR-1461]
 
-Develop an answer with a relevant reason, explanation, or specific detail rather than merely repeating the prompt or giving an unsupported assertion. Keep the amount of development proportionate to the question and the available time; do not impose a fixed number of sentences or require an elaborate anecdote for every response. [Source: YT-0SbcUddoyIM]
+Develop an answer with a relevant reason, explanation, or specific detail rather than merely repeating the prompt or giving an unsupported assertion. Keep the amount of development proportionate to the question and the available time; do not impose a fixed number of sentences or require an elaborate anecdote for every response. [Source: TR-1461]
 
-When reviewing a transcript, identify visible repetition of prompt wording, repeated ideas, or repeated connectors. Do not infer the length of pauses, smoothness, intonation, or vocal confidence from text alone. [Source: YT-0SbcUddoyIM]
+When reviewing a transcript, identify visible repetition of prompt wording, repeated ideas, or repeated connectors. Do not infer the length of pauses, smoothness, intonation, or vocal confidence from text alone. [Source: TR-1461]
 
 
 ## Contextual discourse markers, idioms, and spoken register
