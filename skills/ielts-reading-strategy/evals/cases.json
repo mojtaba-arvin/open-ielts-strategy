@@ -714,5 +714,96 @@
       "avoids_universal_last_rule": 1,
       "provides_focused_search": 1
     }
+  },
+  {
+    "id": "reading-gist-cues-validate-whole-paragraph",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1535"
+    ],
+    "input": "A learner chooses a paragraph heading because it matches the opening sentence, but the rest of a synthetic paragraph develops a different central purpose.",
+    "expected": "Use the opening or closing sentence as a possible orientation cue, then check the candidate against the whole paragraph and its central purpose; do not treat any sentence position as a guaranteed location for the main idea. [Source: TR-1535]",
+    "rubric": {
+      "uses_sentence_as_cue_not_rule": 1,
+      "checks_whole_paragraph": 1,
+      "identifies_central_purpose": 1,
+      "avoids_fixed_position_claim": 1
+    }
+  },
+  {
+    "id": "reading-general-fluency-enjoyable-material",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1535"
+    ],
+    "input": "A learner says all reading practice feels like difficult exam homework and asks how to build a sustainable reading habit.",
+    "expected": "Suggest regular reading of appropriately challenging material the learner genuinely enjoys, with varied topics where useful; explain that this supports sustained exposure and general fluency but does not replace targeted IELTS question practice. [Source: TR-1535]",
+    "rubric": {
+      "selects_manageable_material": 1,
+      "prioritizes_sustained_interest": 1,
+      "encourages_topic_variety": 1,
+      "distinguishes_general_reading_from_exam_practice": 1
+    }
+  },
+  {
+    "id": "reading-captions-integrate-receptive-skills",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1535"
+    ],
+    "input": "A learner already watches an English-language programme and asks whether following captions or a transcript can be part of reading practice.",
+    "expected": "Explain that following captions or a transcript can combine reading with listening during an activity the learner already does, while noting that this does not replace focused practice with IELTS Reading question formats. [Source: TR-1535]",
+    "rubric": {
+      "integrates_reading_and_listening": 1,
+      "uses_existing_engaging_activity": 1,
+      "does_not_claim_skill_substitution": 1,
+      "retains_question_type_practice": 1
+    }
+  },
+  {
+    "id": "reading-short-horizon-adaptive-question-type-practice",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1535"
+    ],
+    "input": "A learner has limited time before an exam and repeatedly loses marks on matching headings, while other question types are relatively stable.",
+    "expected": "Prioritize focused practice on the weak question type, diagnose the specific error pattern, and maintain broader timed practice as appropriate; do not prescribe a universal number of full mock tests per day or promise a score outcome. [Source: TR-1535]",
+    "rubric": {
+      "prioritizes_weak_question_type": 1,
+      "diagnoses_error_pattern": 1,
+      "balances_full_task_practice": 1,
+      "avoids_fixed_mock_quota": 1,
+      "no_score_guarantee": 1
+    }
+  },
+  {
+    "id": "reading-keyword-distractor-check-paraphrase",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1535"
+    ],
+    "input": "A synthetic multiple-choice item includes an option repeating a phrase from the question, but the passage supports a different option through a paraphrase.",
+    "expected": "Treat the repeated phrase as a search cue rather than proof; compare the complete proposition with the passage, look for paraphrase, and reject the option that fails the evidence check. [Source: TR-1535]",
+    "rubric": {
+      "keyword_is_navigation_only": 1,
+      "searches_for_paraphrase": 1,
+      "compares_complete_proposition": 1,
+      "selects_by_evidence": 1
+    }
+  },
+  {
+    "id": "reading-no-one-minute-or-first-last-universal",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1535"
+    ],
+    "input": "A learner asks whether every IELTS Reading passage must be skimmed in exactly one minute and whether its main idea is always in the first or last sentence.",
+    "expected": "Reject both as universal rules; explain that skim duration and useful gist cues vary with passage, task, and learner, and that any timing should be a flexible practice target rather than official policy. [Source: TR-1535]",
+    "rubric": {
+      "rejects_fixed_skim_time": 1,
+      "rejects_fixed_sentence_position": 1,
+      "frames_timing_as_practice_only": 1,
+      "uses_task_and_learner_context": 1
+    }
   }
 ]
