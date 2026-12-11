@@ -1696,5 +1696,80 @@
       "prioritizes_relevance": 1,
       "avoids_forced_structure": 1
     }
+  },
+  {
+    "id": "speaking-first-conditional-plausible-future",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1629"
+    ],
+    "input": "A learner says, 'If local councils invest in cycling lanes, traffic will become safer,' and asks why the verb after 'if' is not 'will invest'.",
+    "expected": "Explain the standard first conditional pattern for a plausible future result: present simple in the if-clause and will/can/may plus the base verb in the result clause. [Source: TR-1629]",
+    "rubric": {
+      "identifies_plausible_future": 1,
+      "uses_present_simple_in_if_clause": 1,
+      "uses_modal_plus_base_in_result": 1,
+      "explains_form_function": 1
+    }
+  },
+  {
+    "id": "speaking-second-conditional-hypothetical-present",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1629"
+    ],
+    "input": "A learner answers a question about changing their town with, 'If I had more influence, I would improve the public library,' and asks whether 'had' means the influence existed in the past.",
+    "expected": "Explain that the past simple form marks a hypothetical or unreal present/future condition in the second conditional; it does not necessarily describe a past event. [Source: TR-1629]",
+    "rubric": {
+      "identifies_hypothetical_condition": 1,
+      "distinguishes_form_from_past_time": 1,
+      "uses_would_result": 1,
+      "connects_condition_and_result": 1
+    }
+  },
+  {
+    "id": "speaking-conditional-no-will-or-would-in-if-clause",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1629"
+    ],
+    "input": "A learner writes, 'If the city would build more parks, residents will exercise more' and asks for a standard conditional correction.",
+    "expected": "Identify the mismatch and offer a coherent standard pattern, such as first conditional with present simple after 'if' or second conditional with past simple and a matching would-result; preserve the intended meaning. [Source: TR-1629]",
+    "rubric": {
+      "identifies_if_clause_mismatch": 1,
+      "offers_coherent_pattern": 1,
+      "maintains_meaning": 1,
+      "explains_choice": 1
+    }
+  },
+  {
+    "id": "speaking-conditional-develops-relevant-consequence",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1629"
+    ],
+    "input": "A learner gives a short answer about a possible improvement to their neighbourhood and asks how to explain its likely effect.",
+    "expected": "Use a relevant conditional to connect the proposed change with a plausible consequence or imagined result; keep the added idea tied to the question rather than using a conditional as filler. [Source: TR-1629]",
+    "rubric": {
+      "connects_change_to_consequence": 1,
+      "chooses_appropriate_conditional": 1,
+      "maintains_prompt_relevance": 1,
+      "avoids_filler": 1
+    }
+  },
+  {
+    "id": "speaking-conditionals-no-score-shortcut",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1629"
+    ],
+    "input": "A learner asks whether they should add a first or second conditional to every IELTS Speaking answer to guarantee a higher grammar score.",
+    "expected": "Reject the guarantee and explain that conditionals are optional structures to express a real or hypothetical relationship; use them only when accurate, natural, and relevant. [Source: TR-1629]",
+    "rubric": {
+      "rejects_score_guarantee": 1,
+      "explains_optional_function": 1,
+      "prioritizes_accuracy": 1,
+      "prioritizes_relevance": 1
+    }
   }
 ]
