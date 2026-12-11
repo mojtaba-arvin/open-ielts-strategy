@@ -591,5 +591,66 @@
       "uses_available_time": 1,
       "prioritizes_high_value_checks": 1
     }
+  },
+  {
+    "id": "listening-varied-accent-active-practice",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-3Dy0XOfh3VI"
+    ],
+    "input": "A learner understands one familiar speaker well but struggles with unfamiliar English voices. They ask for a practical audio-only routine using material they enjoy.",
+    "expected": "Recommend a rotating mix of English voices and varieties, one clear listening purpose per segment, an initial no-caption attempt where feasible, a short learner-authored summary, and targeted review of specific gaps. Explain that accent variety is exposure, not a single correct model. [Source: YT-3Dy0XOfh3VI]",
+    "rubric": {
+      "uses_varied_voices": 1,
+      "sets_active_listening_goal": 1,
+      "starts_without_captions_when_feasible": 1,
+      "targets_comprehension_gaps": 1,
+      "avoids_accent_hierarchy": 1
+    }
+  },
+  {
+    "id": "listening-captions-as-temporary-scaffold",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-3Dy0XOfh3VI"
+    ],
+    "input": "A learner follows a short audio segment only when captions are visible and wants to become less dependent on reading.",
+    "expected": "Use captions as a temporary diagnostic scaffold: attempt the audio first when feasible, consult captions to locate missed language, then replay without them and gradually reduce support. Do not shame the learner or make caption use an absolute rule. [Source: YT-3Dy0XOfh3VI]",
+    "rubric": {
+      "scaffold_is_conditional": 1,
+      "uses_caption_check_after_attempt": 1,
+      "includes_replay_without_captions": 1,
+      "avoids_absolute_caption_rule": 1
+    }
+  },
+  {
+    "id": "listening-passive-exposure-not-sufficient",
+    "category": "boundary",
+    "source_ids": [
+      "YT-3Dy0XOfh3VI"
+    ],
+    "input": "A learner plays English videos in the background while doing unrelated work and assumes this alone is enough to improve focused listening.",
+    "expected": "Explain that passive exposure may provide familiarity but should be supplemented with deliberate listening: choose a segment, set a purpose, summarize, and review specific gaps. Avoid fixed daily quotas or guaranteed outcomes. [Source: YT-3Dy0XOfh3VI]",
+    "rubric": {
+      "distinguishes_passive_from_active": 1,
+      "provides_deliberate_routine": 1,
+      "avoids_fixed_quota": 1,
+      "avoids_score_guarantee": 1
+    }
+  },
+  {
+    "id": "listening-no-single-accent-standard",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-3Dy0XOfh3VI"
+    ],
+    "input": "A learner asks whether they must train only with one national accent because other English accents are unsuitable for IELTS.",
+    "expected": "Reject a single-accent hierarchy; recommend exposure to varied English voices and focus on understanding meaning rather than imitating or replacing the learner's own accent. Keep IELTS-format practice as a separate requirement. [Source: YT-3Dy0XOfh3VI]",
+    "rubric": {
+      "rejects_single_accent_rule": 1,
+      "encourages_varied_exposure": 1,
+      "does_not_require_imitation": 1,
+      "retains_test_format_practice": 1
+    }
   }
 ]
