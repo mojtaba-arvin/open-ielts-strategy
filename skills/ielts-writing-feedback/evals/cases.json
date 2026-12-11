@@ -709,7 +709,7 @@
     "id": "task2-synonym-preserves-claim-strength",
     "category": "behavioral",
     "source_ids": [
-      "YT--wivPCMhzE"
+      "YT---wivPCMhzE"
     ],
     "input": "A synthetic Task 2 essay says a policy may reduce traffic delays. The learner replaces 'reduce' with 'eliminate' solely to sound more advanced, although the argument supports only a partial improvement.",
     "expected": "Flag the change in claim strength and recommend a precise expression that matches the evidence; do not reward sophistication that distorts meaning.",
@@ -733,6 +733,36 @@
       "checks_clarity": 1,
       "checks_formal_register": 1,
       "alternative_is_conditional": 1
+    }
+  },
+  {
+    "id": "general-training-letter-plausible-scenario-details",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1438"
+    ],
+    "input": "A learner receives a fictional General Training letter prompt about requesting a change to a shared building arrangement, but has never experienced that situation personally.",
+    "expected": "Explain that the learner may create plausible, internally consistent scenario details to fulfil the task; cover each requested point without presenting invented statistics or external facts as verified evidence.",
+    "rubric": {
+      "allows_plausible_fiction": 1,
+      "maintains_internal_consistency": 1,
+      "covers_prompt_bullets": 1,
+      "no_fabricated_external_evidence": 1
+    }
+  },
+  {
+    "id": "general-training-letter-tone-and-bullet-coverage",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1438"
+    ],
+    "input": "A learner writes to a familiar neighbour about a serious recurring problem. The draft uses either an overly intimate tone or a rigidly formal tone and omits one requested action.",
+    "expected": "Assess tone from the recipient relationship and purpose, allow a consistent semi-formal register where appropriate, and identify the missing requested point. Do not require exactly two details or a fixed paragraph count.",
+    "rubric": {
+      "uses_recipient_and_purpose": 1,
+      "selects_appropriate_register": 1,
+      "detects_missing_bullet": 1,
+      "avoids_fixed_detail_rule": 1
     }
   }
 ]

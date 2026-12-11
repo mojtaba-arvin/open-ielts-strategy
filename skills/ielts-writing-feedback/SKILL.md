@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.11.0
+  version: 0.12.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1515, TR-1517, TR-1533, TR-1176, YT-0R3jq-uSX1U, YT-0GmeoCNA--A, YT-0UK-Op4pLrM, YT-0_hs78yWck8, YT-1zfgugSTJrM, YT--wivPCMhzE]
+  source_ids: [TR-1176, TR-1438, TR-1515, TR-1517, TR-1533, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0_hs78yWck8, YT-1zfgugSTJrM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -210,6 +210,17 @@ When a claim would benefit from empirical support but the learner has no verifia
 
 ### Task 2: lexical precision and regional usage
 
-Prefer precise, natural vocabulary over substitutions chosen only because they appear more advanced or less common. Before accepting a synonym, check whether it preserves the original claim's meaning, degree, connotation, grammatical pattern, collocation, and register. If a replacement changes the strength or implication of the argument, retain or restore the clearer term. [Source: YT--wivPCMhzE]
+Prefer precise, natural vocabulary over substitutions chosen only because they appear more advanced or less common. Before accepting a synonym, check whether it preserves the original claim's meaning, degree, connotation, grammatical pattern, collocation, and register. If a replacement changes the strength or implication of the argument, retain or restore the clearer term. [Source: YT---wivPCMhzE]
 
 Evaluate established regional English expressions in context rather than treating unfamiliarity as proof of error. In formal writing, prioritize clarity, conventional usage, and an appropriate register; where a regional term could be misunderstood by a broad readership, explain the ambiguity and offer a clear alternative without claiming that all regional variation is invalid. [Source: TR-1176]
+
+
+### General Training Task 1: scenario construction and bullet coverage
+
+Treat a General Training letter prompt as a communication scenario. The learner does not need to have personally experienced the situation; they may create plausible, internally consistent details that help fulfil the requested purpose and bullet points. Keep invented details within the fictional task context and do not present invented statistics or external facts as verified evidence. [Source: TR-1438]
+
+Identify the recipient, relationship, and purpose before choosing the register. A semi-formal letter may combine respectful, direct language with a familiar tone when the recipient is known but the matter is still a serious request or complaint. Keep the register consistent with the relationship and purpose rather than copying one sample opening. [Source: TR-1438]
+
+Plan against every requested bullet point and develop each sufficiently with relevant details. A separate paragraph for each major point can make coverage easy to follow, but exactly two details per bullet and a fixed paragraph pattern are not universal requirements. [Source: TR-1438]
+
+Use concrete details to explain the situation, its effect, and the requested action. Choose linking expressions for the logical relationship they express; do not increase linker density simply to meet a count target. This preserves the existing function-based cohesion guidance even where advice elsewhere recommends frequent linking phrases. [Source: TR-1438]

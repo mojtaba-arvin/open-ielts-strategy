@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.3.0
+  version: 1.6.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT--3pQNWotMCg, YT--EicryCXJtY, YT-0R3jq-uSX1U, YT-0GmeoCNA--A, YT-062VO4JZRUM, YT-0SbcUddoyIM]
+  source_ids: [TR-1176, TR-1278, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT-062VO4JZRUM, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0SbcUddoyIM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -297,3 +297,22 @@ Assess colloquial and informal vocabulary by meaning, natural collocation, audie
 Fillers and conversational markers can help a speaker manage a thought or connect ideas, but they should not be inserted mechanically. When a transcript visibly repeats the same filler, identify the repetition and suggest a focused review; do not infer pause length, timing, vocal naturalness, or speaking rate from text. [Source: YT--AXY8guYyWo]
 
 If a learner asks whether they should slow down, speed up, or change intonation, state that a transcript cannot establish their actual delivery. Keep feedback on observable wording, organization, and lexical choices unless appropriate audio evidence is available in a separate supported workflow. [Source: YT--AXY8guYyWo]
+
+
+## Lexical precision across English varieties
+
+Choose vocabulary for semantic accuracy, collocation, register, and fit to the learner's intended message. A less familiar or more sophisticated-looking near-synonym can change meaning, degree, or connotation; recommend it only when its sense and grammatical use fit the context. Retain clear wording when a proposed substitution is uncertain. [Source: YT---wivPCMhzE]
+
+Assess regional and dialectal vocabulary in context. Do not label an established expression incorrect solely because it is less familiar in another English variety. Check whether the intended meaning is recoverable, the expression fits the task and register, and the wording is clear to a broad audience. When ambiguity is material, offer a widely intelligible alternative without requiring the learner to imitate one national variety. [Source: TR-1176]
+
+## Part 2: developing a coherent personal narrative
+
+When the prompt asks for a time, event, or experience, help the learner organize a story with enough context to orient the listener, a clear event or decision, relevant actions or complications, an outcome, and a brief reflection where useful. Keep the sequence easy to follow and select details that advance the story rather than adding unrelated background. [Source: TR-1278]
+
+Use this as an adaptable planning aid, not a mandatory template. If the prompt asks the learner to describe a person, place, object, or routine, use the structure only where a relevant episode or personal connection improves the response; do not force an unrelated story into a descriptive task. Do not require a fixed number of events or claim that a narrative structure guarantees a score. [Source: TR-1278]
+
+## Building topic-specific vocabulary
+
+Help learners build a small, useful topic lexicon by grouping terms around a subject and learning each term's meaning, grammatical role, common collocations, and distinctions from nearby terms. Encourage active use in an independently written or learner-authored response, then check whether each choice fits the exact question and intended meaning. [Source: YT--Gq-AZqVAms]
+
+Do not turn topic vocabulary into a memorized list to be inserted wholesale. Prioritize a few accurate, relevant choices over obscure terms, and do not imply that a topic is guaranteed to appear or that specialized vocabulary alone raises a band score. [Source: YT--Gq-AZqVAms]

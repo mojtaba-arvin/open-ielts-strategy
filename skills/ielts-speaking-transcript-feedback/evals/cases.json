@@ -814,5 +814,49 @@
       "does_not_infer_timing": 1,
       "offers_text_supported_feedback": 1
     }
+  },
+  {
+    "id": "part2-story-arc-for-experience-prompt",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1278"
+    ],
+    "input": "A learner answers a synthetic Part 2 prompt about a time they solved an unexpected problem. Their notes list details without a clear sequence.",
+    "expected": "Suggest an adaptable narrative sequence with brief context, the event or decision, relevant actions or complication, outcome, and a concise reflection; keep every detail relevant to the prompt.",
+    "rubric": {
+      "establishes_context": 1,
+      "organizes_event_sequence": 1,
+      "includes_relevant_outcome": 1,
+      "avoids_unrelated_detail": 1
+    }
+  },
+  {
+    "id": "part2-descriptive-prompt-not-forced-story",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1278"
+    ],
+    "input": "A learner must describe a useful object and asks whether every Part 2 answer must follow a chronological story structure.",
+    "expected": "Explain that a narrative arc is useful for experience prompts but should not be forced into a descriptive task; organize around the object's relevant features and personal connection instead.",
+    "rubric": {
+      "distinguishes_prompt_type": 1,
+      "avoids_rigid_template": 1,
+      "keeps_description_relevant": 1
+    }
+  },
+  {
+    "id": "topic-vocabulary-learned-in-context",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--Gq-AZqVAms"
+    ],
+    "input": "A learner memorizes a long list of specialist terms for one topic and plans to insert all of them into any speaking response on that topic.",
+    "expected": "Recommend learning a manageable topic lexicon with meanings, grammatical roles, collocations, and distinctions; use only terms that accurately fit the actual question and intended message.",
+    "rubric": {
+      "teaches_contextual_meaning": 1,
+      "checks_collocation_and_grammar": 1,
+      "avoids_list_dumping": 1,
+      "avoids_score_guarantee": 1
+    }
   }
 ]

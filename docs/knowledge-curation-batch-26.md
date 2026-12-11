@@ -2,13 +2,12 @@
 
 ## Scope and evidence
 
-This batch adds independently worded lexical-precision guidance for Writing and Speaking, context-sensitive handling of regional English vocabulary, and a text-bounded self-review routine for Speaking.
+This batch adds independently worded lexical-precision guidance for Writing and Speaking, plus context-sensitive handling of regional English vocabulary.
 
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
-| YT--wivPCMhzE | Writing and Speaking feedback | Semantic precision, collocation, register, avoiding misleading synonym substitution |
+| YT---wivPCMhzE | Writing and Speaking feedback | Semantic precision, collocation, register, avoiding misleading synonym substitution |
 | TR-1176 | Writing and Speaking feedback | Contextual evaluation of regional vocabulary, intelligibility, register, avoiding variety-based overcorrection |
-| YT--3pQNWotMCg | Speaking feedback | Independent response review, relevance, specificity, repetition, connector function, revision comparison |
 
 ## Quality constraints
 
@@ -20,4 +19,4 @@ This batch adds independently worded lexical-precision guidance for Writing and 
 
 ## Coverage status
 
-This is a partial curation batch. The three listed sources were individually reviewed for this batch. It does not imply full collection coverage.
+This is a partial curation batch. The two listed sources were individually reviewed for this batch. It does not imply full collection coverage.
