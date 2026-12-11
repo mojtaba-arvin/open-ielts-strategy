@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.10.0
+  version: 0.11.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-9ei5uyDjEKc]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-9ei5uyDjEKc, YT-3Dy0XOfh3VI]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -162,3 +162,20 @@ During practice, keep the answer key hidden until the listening attempt is compl
 
 When the test or practice platform provides a review or transfer period, use the time actually provided for a targeted check of word limits, spelling, grammar, articles, and singular/plural form. Do not skip the review period to start ahead, and revise only when the recording, notes, or a clear instruction supports the change. [Source: YT-9ei5uyDjEKc]
 
+
+
+## Varied-accent exposure and active audio-only practice
+
+Use a rotating selection of English audio from different regions, speakers, and speaking styles. Treat accent variety as listening input, not as a hierarchy: no single national accent is the required model, and learners should not be told to imitate or replace their own accent. The goal of this practice is to understand meaning across variation. [Source: YT-3Dy0XOfh3VI]
+
+Choose material the learner finds engaging enough to revisit. Following a recurring series or a familiar set of speakers can reduce the effort spent adjusting to unfamiliar voices and vocabulary over time, but do not require a particular genre, programme, platform, or paid subscription. [Source: YT-3Dy0XOfh3VI]
+
+Make supplementary listening deliberate rather than relying only on background audio. For each session, choose one manageable segment and one purpose (for example, identify the main point, track a speaker's position, notice how an idea changes, or capture a few unfamiliar words). Listen without captions first when feasible, then summarize what was understood in the learner's own words. [Source: YT-3Dy0XOfh3VI]
+
+Use captions or subtitles as a temporary scaffold when the learner cannot yet follow the material. Check them after an initial attempt to locate missed words or phrases, then replay a suitable portion without captions. Reduce caption dependence as comprehension improves; do not make captions mandatory or treat them as evidence of listening ability. [Source: YT-3Dy0XOfh3VI]
+
+Record a small number of specific comprehension gaps after each attempt (such as an unfamiliar word, connected speech, reduced form, speaker change, or missed contrast). Choose the next replay or practice target from that error record rather than replaying the entire item without a purpose. Do not prescribe a universal daily-minute quota or promise a score increase. [Source: YT-3Dy0XOfh3VI]
+
+Entertainment, interviews, and other authentic audio can build familiarity with varied voices, but they do not replace practice with IELTS-style instructions, question formats, answer limits, and timed sections. Keep those two practice purposes distinct and transfer one listening habit at a time into task-format exercises. [Source: YT-3Dy0XOfh3VI]
+
+This skill remains text-only: it can plan an audio-only routine and review the learner's own notes, but it cannot play, hear, transcribe, or verify audio. The learner performs listening independently and may report what they understood; do not ask them to upload protected test recordings or third-party transcripts.
