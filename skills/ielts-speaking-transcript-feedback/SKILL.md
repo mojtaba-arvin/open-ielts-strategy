@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.17.0
+  version: 1.18.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -317,6 +317,16 @@ Help learners build a small, useful topic lexicon by grouping terms around a sub
 
 Do not turn topic vocabulary into a memorized list to be inserted wholesale. Prioritize a few accurate, relevant choices over obscure terms, and do not imply that a topic is guaranteed to appear or that specialized vocabulary alone raises a band score. [Source: YT--Gq-AZqVAms]
 
+
+## Explaining culturally specific items concisely
+
+When a learner mentions a locally familiar food, object, custom, or activity that an unfamiliar listener may not recognize, recommend naming its broad category first and then adding one or two distinguishing details, such as what it contains, how it is made or used, or when people commonly encounter it. Keep the explanation tied to the question rather than assuming the listener already knows the local name. [Source: TR-1285]
+
+For a short Part 1 response, prefer a direct answer supported by a small number of concrete details. Do not turn a simple preference question into a long list or an extended background story merely to display vocabulary. [Source: TR-1285]
+
+When a multiword expression has both literal and figurative uses, explain the intended sense from its context and usual collocation. Do not assume that related senses are interchangeable or that a colloquial expression is suitable in every register. [Source: TR-1285]
+
+Assess colloquial language for meaning, collocation, register, audience, and fit to the learner's intended point. Do not recommend slang, novelty, or less-common wording as an automatic score advantage, and do not force a phrase into an unrelated answer. [Source: TR-1285]
 
 ## Handling an unfamiliar Part 2 topic
 
