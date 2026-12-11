@@ -21,12 +21,13 @@
     },
     {
       "name": "ielts-listening-strategy",
-      "version": "0.6.0",
+      "version": "0.7.0",
       "path": "skills/ielts-listening-strategy/SKILL.md",
       "evals": "skills/ielts-listening-strategy/evals/cases.json",
       "content_origin": "original",
       "source_ids": [
         "TR-1519",
+        "YT--iqWxnC7hcw",
         "YT-1Q6NcJFTqtw",
         "YT-DEA8LHnvZvc",
         "YT-JJV5gNPFWpc"
@@ -95,13 +96,14 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "1.7.0",
+      "version": "1.8.0",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
       "source_ids": [
         "TR-1176",
         "TR-1278",
+        "TR-1383",
         "TR-1463",
         "TR-1516",
         "TR-1518",
@@ -129,11 +131,12 @@
     },
     {
       "name": "ielts-study-planning",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "path": "skills/ielts-study-planning/SKILL.md",
       "evals": "skills/ielts-study-planning/evals/cases.json",
       "content_origin": "original",
       "source_ids": [
+        "TR-1505",
         "YT--zH5LznlJro",
         "YT-00cqR5TSPqk"
       ],

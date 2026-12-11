@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.2.0
+  version: 0.3.0
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: YT-00cqR5TSPqk
-  source_ids: [YT-00cqR5TSPqk, YT--zH5LznlJro]
+  source_ids: [TR-1505, YT--zH5LznlJro, YT-00cqR5TSPqk]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -133,3 +133,12 @@ Balance task-specific practice with broader English exposure where it supports t
 Include opportunities to produce work and receive useful feedback, especially for writing and speaking. Practice volume alone is not enough if the learner cannot identify recurring errors or whether the response meets the task. Use feedback to revise the next cycle's priorities rather than adding more undirected exercises. [Source: YT--zH5LznlJro]
 
 Adapt the balance across sections to the learner's current evidence. A short plan should not automatically allocate equal time to every section if the learner's results show different needs; retain enough maintenance practice to avoid neglecting other sections. [Source: YT--zH5LznlJro]
+
+
+## Topic-based vocabulary development
+
+Use a manageable vocabulary record organized by topic. For each selected word or phrase, capture the context in which it was encountered, a concise meaning, its grammatical role, useful collocations or register notes, and an original learner-authored sentence that makes the meaning personally relevant. A synonym can help only when it preserves the intended sense; do not treat thesaurus proximity as proof of interchangeability. [Source: TR-1505]
+
+Select vocabulary for relevance and usefulness across likely communication tasks rather than collecting every unfamiliar item. Keep the active learning set small enough to practise meaningfully, but do not impose a universal number of words per session or a fixed quota per input source. Prioritize accurate, retrievable language over rarity. [Source: TR-1505]
+
+Activate new items soon after recording them: summarize a short reading or listening input, then use suitable items in a new Speaking response or Writing draft without looking at the notebook. Review whether the wording fits the new context and revise any inaccurate use. Mark items as mastered when they can be used independently, then recycle them periodically so they remain accessible. [Source: TR-1505]

@@ -933,5 +933,49 @@
       "checks_connector_function": 1,
       "states_text_audio_boundary": 1
     }
+  },
+  {
+    "id": "fixed-idiom-form-and-construction",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1383"
+    ],
+    "input": "A learner uses a familiar idiom but changes its required preposition and word order, making the expression non-standard or unclear.",
+    "expected": "Explain the fixed form and its grammatical pattern, then offer a clear alternative if the learner cannot recall it accurately; do not reward the attempt merely for being idiomatic.",
+    "rubric": {
+      "identifies_fixed_form": 1,
+      "explains_construction": 1,
+      "offers_safe_alternative": 1,
+      "avoids_complexity_bias": 1
+    }
+  },
+  {
+    "id": "idiom-contextual-fit-not-score-shortcut",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1383"
+    ],
+    "input": "A learner inserts a memorized idiom into an answer where its meaning does not match the situation, believing that any idiom improves the vocabulary score.",
+    "expected": "Explain the mismatch between idiom meaning and context; recommend a natural expression that preserves the intended message and reject any guaranteed score claim.",
+    "rubric": {
+      "detects_context_mismatch": 1,
+      "preserves_intended_meaning": 1,
+      "avoids_idiom_density_bias": 1,
+      "no_score_guarantee": 1
+    }
+  },
+  {
+    "id": "uncertain-long-expression-use-clear-wording",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1383"
+    ],
+    "input": "A learner remembers only part of a long fixed expression and asks whether to guess the remaining words in the speaking test.",
+    "expected": "Recommend using the full expression only if its form and meaning are known; otherwise use concise, accurate ordinary wording.",
+    "rubric": {
+      "rejects_guessing": 1,
+      "prioritizes_accuracy": 1,
+      "offers_clear_alternative": 1
+    }
   }
 ]

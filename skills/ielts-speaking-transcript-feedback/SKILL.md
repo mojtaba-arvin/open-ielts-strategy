@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.7.0
+  version: 1.8.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1176, TR-1278, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT-062VO4JZRUM, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0SbcUddoyIM]
+  source_ids: [TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT-062VO4JZRUM, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0SbcUddoyIM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -323,3 +323,10 @@ Do not turn topic vocabulary into a memorized list to be inserted wholesale. Pri
 If a Part 2 topic is unfamiliar, do not pretend to have specialist knowledge. Identify a relevant point you genuinely can discuss—such as a personal memory, an observation, a related experience, or a limited fact you can state confidently—and use it to build a coherent response. Briefly acknowledge the knowledge gap when it helps, then develop the part you can explain. [Source: YT--VG0J-I8WXw]
 
 Keep factual claims within what the learner knows. A response can remain relevant through personal significance, description, or reflection; it does not need an encyclopedic explanation of the topic. Use cautious wording for uncertain details and avoid inventing technical facts merely to fill the speaking time. [Source: YT--VG0J-I8WXw]
+
+
+## Fixed expressions and idiom accuracy
+
+Evaluate idioms and fixed expressions for their established form, grammatical pattern, intended meaning, and fit to the immediate context. Some expressions require a particular preposition, word order, or surrounding construction; do not treat near-variants as interchangeable merely because their meanings seem similar. [Source: TR-1383]
+
+Recommend an idiom only when the learner can use it accurately and it contributes naturally to the message. If the learner is unsure of the exact form or meaning, prefer a clear ordinary expression over a guessed or partially remembered idiom. Do not reward idiom density, rarity, or memorization as a score shortcut. [Source: TR-1383]

@@ -166,5 +166,50 @@
       "uses_error_patterns": 1,
       "avoids_volume_only_plan": 1
     }
+  },
+  {
+    "id": "vocabulary-notebook-context-and-personal-example",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1505"
+    ],
+    "input": "A learner adds an unfamiliar term to a vocabulary notebook with no context or example and later uses it in an unrelated sentence.",
+    "expected": "Recommend recording the original context, a concise meaning, grammatical role/collocation, and a fresh learner-authored sentence; check that the new use preserves the intended meaning.",
+    "rubric": {
+      "records_context": 1,
+      "records_meaning_and_usage": 1,
+      "creates_original_sentence": 1,
+      "checks_transfer_accuracy": 1
+    }
+  },
+  {
+    "id": "vocabulary-selection-manageable-not-fixed-quota",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1505"
+    ],
+    "input": "A learner collects every unfamiliar word from a long article and asks how many words they must learn from every 30 minutes of study.",
+    "expected": "Recommend selecting a small, relevant, manageable set based on usefulness and ability to practise; do not impose a fixed numeric quota or reward rare words by themselves.",
+    "rubric": {
+      "prioritizes_relevance": 1,
+      "keeps_active_set_manageable": 1,
+      "no_fixed_quota": 1,
+      "avoids_rarity_bias": 1
+    }
+  },
+  {
+    "id": "vocabulary-activation-and-recycling",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1505"
+    ],
+    "input": "A learner has a large vocabulary notebook but cannot recall the words during speaking or writing practice.",
+    "expected": "Create an activation cycle: summarize a source, use selected items in a new response or draft without notes, check contextual accuracy, and revisit previously mastered items periodically.",
+    "rubric": {
+      "includes_active_retrieval": 1,
+      "uses_multiple_output_modes": 1,
+      "checks_contextual_accuracy": 1,
+      "includes_recycling": 1
+    }
   }
 ]
