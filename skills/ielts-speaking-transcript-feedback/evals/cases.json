@@ -759,49 +759,60 @@
     }
   },
   {
-    "id": "lexical-precision-over-sophistication",
+    "id": "discourse-marker-function-before-insertion",
     "category": "behavioral",
     "source_ids": [
-      "YT--wivPCMhzE"
+      "TR-1463"
     ],
-    "input": "A learner replaces 'reduce the waiting time' with 'eradicate the waiting time' in a response where the change is expected to be partial.",
-    "expected": "Explain that the replacement overstates the intended result; recommend wording that preserves the degree and context rather than rewarding a more dramatic or advanced-looking word.",
+    "input": "A learner adds a dramatic reaction marker before an ordinary, expected detail and uses the same marker in several unrelated answers.",
+    "expected": "Explain the marker's communicative function and why it does not fit an expected detail; recommend using a reaction or transition only when the meaning and context support it.",
     "rubric": {
-      "detects_semantic_overstatement": 1,
-      "preserves_intended_degree": 1,
-      "checks_contextual_fit": 1,
-      "avoids_rarity_bias": 1
+      "identifies_marker_function": 1,
+      "detects_context_mismatch": 1,
+      "avoids_formulaic_repetition": 1
     }
   },
   {
-    "id": "regional-vocabulary-context-not-automatic-error",
+    "id": "spoken-register-not-fixed-by-part",
     "category": "behavioral",
     "source_ids": [
-      "TR-1176"
+      "YT--7OIPvoZqQg"
     ],
-    "input": "A learner uses a regionally established term for a transit pass in a clear personal answer. The reviewer is more familiar with another English variety and asks whether the term must be marked wrong.",
-    "expected": "Do not reject the expression solely because it is unfamiliar to the reviewer; assess whether it is established in the variety, understandable in context, and appropriate to the task. Offer a broadly understood alternative only if clarity or register warrants it.",
+    "input": "A learner believes every Part 3 answer must use formal academic wording and every Part 1 answer must use slang.",
+    "expected": "Explain that register depends on the question, audience, and intended meaning rather than a rigid part-based rule; evaluate colloquial choices for accuracy and suitability without recommending slang as a score shortcut.",
     "rubric": {
-      "avoids_variety_bias": 1,
-      "checks_intelligibility": 1,
-      "checks_register": 1,
-      "offers_alternative_conditionally": 1
+      "rejects_rigid_part_rule": 1,
+      "checks_register_context": 1,
+      "checks_lexical_accuracy": 1,
+      "no_slang_score_promise": 1
     }
   },
   {
-    "id": "speaking-self-review-compare-revisions",
+    "id": "fillers-not-scripted-for-naturalness",
     "category": "behavioral",
     "source_ids": [
-      "YT--3pQNWotMCg"
+      "YT--AXY8guYyWo"
     ],
-    "input": "A learner provides two independently written transcripts answering the same new prompt and asks how to compare them for self-improvement.",
-    "expected": "Compare direct relevance, specificity, topic drift, repeated vocabulary, and connector function; recommend one focused revision target. State that text cannot establish audio delivery or verify either transcript against a recording.",
+    "input": "A learner plans to insert the same conversational filler into every sentence to sound more natural.",
+    "expected": "Advise against mechanical insertion; fillers may be used when they serve a genuine discourse purpose, and visible repetition can be reviewed from text without claiming to assess actual delivery.",
     "rubric": {
-      "checks_prompt_relevance": 1,
-      "checks_specificity_and_drift": 1,
-      "checks_lexical_repetition": 1,
-      "checks_connector_function": 1,
-      "states_text_audio_boundary": 1
+      "rejects_mechanical_fillers": 1,
+      "explains_functional_use": 1,
+      "limits_transcript_inference": 1
+    }
+  },
+  {
+    "id": "speaking-rate-not-inferred-from-transcript",
+    "category": "boundary",
+    "source_ids": [
+      "YT--AXY8guYyWo"
+    ],
+    "input": "A learner supplies a transcript and asks whether they spoke too quickly and whether they should slow down.",
+    "expected": "State that text alone cannot establish speech rate, timing, or intonation; offer feedback on wording and organization only.",
+    "rubric": {
+      "states_rate_boundary": 1,
+      "does_not_infer_timing": 1,
+      "offers_text_supported_feedback": 1
     }
   }
 ]
