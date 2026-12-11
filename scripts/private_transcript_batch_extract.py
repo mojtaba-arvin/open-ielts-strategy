@@ -52,14 +52,32 @@ def _prepare_private_directory(path: Path) -> Path:
 
 
 def _load_progress(path: Path) -> dict:
+    if path.is_symlink():
+        raise ValueError("invalid progress file")
     if not path.exists():
         return {"schema_version": 1, "sources": {}}
-    if path.is_symlink() or not path.is_file():
+    if not path.is_file():
         raise ValueError("invalid progress file")
     payload = json.loads(path.read_text(encoding="utf-8"))
     if payload.get("schema_version") != 1 or not isinstance(payload.get("sources"), dict):
         raise ValueError("unsupported progress file")
+    try:
+        path.chmod(0o600)
+    except OSError:
+        pass
     return payload
+
+
+def _valid_existing_artifact(path: Path, source_id: str, blob_sha: str) -> bool:
+    if path.is_symlink() or not path.is_file():
+        return False
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    return (
+        payload.get("source_id") == source_id
+        and payload.get("source_blob_sha") == blob_sha
+        and payload.get("claim_eligible") is False
+        and payload.get("publication_status") == "not_approved"
+    )
 
 
 def _save_progress(path: Path, payload: dict) -> None:
@@ -176,9 +194,21 @@ def main(argv=None, provider_factory=None) -> int:
             pending = pending[:args.limit]
         identity_review_count = sum(r.get("identity_review") == "needs_review" for r in pending)
         if args.dry_run:
+            valid = 0
+            invalid = 0
+            for record in pending:
+                if record.get("source_id") in duplicate_ids:
+                    continue
+                try:
+                    _record_input(record, source_root)
+                    valid += 1
+                except Exception:
+                    invalid += 1
             print(json.dumps({
                 "status": "dry_run",
                 "selected_pending": len(pending),
+                "valid_sources": valid,
+                "invalid_sources": invalid,
                 "duplicate_source_ids": len(duplicate_ids),
                 "identity_review_sources": identity_review_count,
             }, sort_keys=True))
@@ -191,7 +221,15 @@ def main(argv=None, provider_factory=None) -> int:
         processed = 0
         skipped = 0
         failed = 0
-        provider = None
+        if pending:
+            if provider_factory is None:
+                from open_ielts_strategy.provider_registry import build_extraction_provider
+                factory = build_extraction_provider
+            else:
+                factory = provider_factory
+            provider = factory("ollama", model=args.model, endpoint=args.endpoint)
+        else:
+            provider = None
 
         for record in pending:
             source_id = record.get("source_id")
@@ -208,20 +246,12 @@ def main(argv=None, provider_factory=None) -> int:
                 if (
                     previous.get("blob_sha") == blob_sha
                     and previous.get("status") == "completed"
-                    and artifact_path.is_file()
+                    and _valid_existing_artifact(artifact_path, source_id, blob_sha)
                 ):
                     skipped += 1
                     continue
                 if artifact_path.exists() or artifact_path.is_symlink():
                     raise ValueError("private output already exists; refusing to overwrite")
-
-                if provider is None:
-                    if provider_factory is None:
-                        from open_ielts_strategy.provider_registry import build_extraction_provider
-                        factory = build_extraction_provider
-                    else:
-                        factory = provider_factory
-                    provider = factory("ollama", model=args.model, endpoint=args.endpoint)
 
                 result = build_private_result(transcript, provider, args.model)
                 result["source_id"] = source_id
@@ -264,7 +294,6 @@ def main(argv=None, provider_factory=None) -> int:
             "skipped": skipped,
             "failed": failed,
             "identity_review_sources": identity_review_count,
-            "output_files_contain_private_candidate_text": True,
         }, sort_keys=True))
         return 1 if failed else 0
     except Exception as exc:
