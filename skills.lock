@@ -3,13 +3,14 @@
   "skills": [
     {
       "name": "ielts-writing-feedback",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "path": "skills/ielts-writing-feedback/SKILL.md",
       "evals": "skills/ielts-writing-feedback/evals/cases.json",
       "content_origin": "original",
       "source_ids": [
         "TR-1515",
-        "TR-1517"
+        "TR-1517",
+        "TR-1533"
       ],
       "dependencies": [],
       "environment_contracts": [
@@ -19,7 +20,7 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
@@ -28,7 +29,8 @@
         "TR-1518",
         "TR-1521",
         "TR-1522",
-        "TR-1523"
+        "TR-1523",
+        "YT-3pQNWotMCg"
       ],
       "dependencies": [],
       "environment_contracts": [
@@ -39,11 +41,13 @@
     },
     {
       "name": "ielts-reading-strategy",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "path": "skills/ielts-reading-strategy/SKILL.md",
       "evals": "skills/ielts-reading-strategy/evals/cases.json",
       "content_origin": "original",
-      "source_ids": [],
+      "source_ids": [
+        "YT-Ac_uWFRQgc"
+      ],
       "dependencies": [],
       "environment_contracts": [
         "text-only",
