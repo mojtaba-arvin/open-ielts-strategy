@@ -182,3 +182,18 @@ For prompts that ask the learner to take or explain a position, make the positio
 Use the thesis as a concise guide to the essay's actual direction. It should preview the approach and main line of response without promising body paragraphs that the essay does not deliver. Check alignment again after reviewing the completed draft. [Source: YT-0UK-Op4pLrM]
 
 When paraphrasing, preserve qualifiers, comparisons, conditions, and the strength of the original claim. If the learner's paraphrase changes the proposition, explain the meaning shift and correct it before evaluating the essay's argument. [Source: YT-0UK-Op4pLrM]
+
+
+### Task 2: develop and support ideas before drafting
+
+Use a short planning phase to select the main points and identify how each will be developed. A useful outline records the claim, why it matters, the explanation or mechanism, and the supporting example or consequence. This reduces the risk of generating a succession of undeveloped points while drafting. [Source: YT-0_hs78yWck8]
+
+Prefer a small number of relevant ideas that can be explained clearly over a long list of points with no support. For each body paragraph, ask whether the reader can follow why the claim is true or relevant to the exact prompt. Do not treat idea quantity as a substitute for development. [Source: YT-0_hs78yWck8]
+
+Make support concrete. Where appropriate, specify the people or groups affected, the setting, the circumstances, and the mechanism linking the example to the claim. A specific, relevant example is more useful than a vague reference to "people" or "society"; detail must still serve the argument rather than becoming an unrelated story. [Source: YT-0_hs78yWck8]
+
+If a general reason is difficult to generate, start with a plausible example or a situation the learner genuinely knows, then ask what broader reason the example illustrates. This can help move from an isolated anecdote to a clear argument. Do not present an invented anecdote, statistic, study, or personal experience as a verified fact. Hypothetical examples must be framed as hypothetical. [Source: YT-0_hs78yWck8]
+
+Brainstorming should usually happen before the main draft, but allow a learner to refine an idea if the act of writing reveals a gap or contradiction. The goal is to avoid uncontrolled idea generation, not to prohibit thoughtful revision. [Source: YT-0_hs78yWck8]
+
+Check the prompt's number and scope carefully. If it asks for one consequence, one reason, or a specific set of views, make sure the plan answers that requirement rather than expanding into a generic list of loosely related points. [Source: YT-0_hs78yWck8]
