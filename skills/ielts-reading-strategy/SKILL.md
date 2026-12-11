@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.8.0
+  version: 0.9.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT-Ac_uWFRQgc, YT-0tVDoert3lk, YT-34smrIqaCBk, YT--mz91PYbJ5s, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q]
+  source_ids: [YT-Ac_uWFRQgc, YT-0tVDoert3lk, YT-34smrIqaCBk, YT--mz91PYbJ5s, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, YT-VsaQsyuMNlI]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -138,3 +138,14 @@ After matching the halves, read the completed sentence as a whole. Check that th
 Do not assume matching sentence halves follow passage order. Use the evidence for each item independently, and do not assume the answer must appear immediately beside a keyword. If the candidate sentence does not support a complete, coherent match, widen the search or reconsider the option. [Source: YT-QE6QqGkQl8Q]
 
 Practise the sequence without a timer until the evidence checks are consistent. Add timing only after the learner can reliably identify and verify matches; any time target is a flexible practice measure, not an official rule. [Source: YT-QE6QqGkQl8Q]
+
+
+## Matching paragraph headings vs locating specific information
+
+Treat matching headings as a main-idea task. Read for the paragraph's overall purpose and central point, not for one attractive detail or repeated keyword. A heading should represent the paragraph as a whole; reject an option that describes only a minor example or one supporting fact. [Source: YT-VsaQsyuMNlI]
+
+Treat finding specific information as a detail-location task. The requested fact, example, reason, or reference may appear anywhere in the relevant paragraph, not only in its opening or closing sentence. Scan for distinctive concepts and paraphrases, then read the candidate sentence and surrounding context to confirm the exact statement. [Source: YT-VsaQsyuMNlI]
+
+Do not transfer a strategy mechanically between these question types. Main-idea matching requires a gist-level view of paragraph purpose; information location requires a targeted search for a particular detail. Choose the reading depth and evidence check that match the question's actual goal. [Source: YT-VsaQsyuMNlI]
+
+Do not assume every test groups or orders these question types in the same way, or that one type must always be completed last. Use the actual instructions, the learner's accuracy, and the remaining time to decide the sequence. Allocate enough time for detail-location items when evidence is harder to locate, but keep the plan adaptable rather than following a rigid order rule. [Source: YT-VsaQsyuMNlI]
