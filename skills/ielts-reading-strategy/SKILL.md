@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 1.3.0
+  version: 1.4.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535]
+  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -188,6 +188,15 @@ When information-location questions are consuming disproportionate time, conside
 Use headings and paragraph-opening or closing sentences as possible clues when orienting to a passage. Treat them as starting points, not fixed rules: a paragraph may develop its central purpose elsewhere, qualify its opening, or use an example before stating its broader point. Check the paragraph as a whole before assigning a heading or summarizing its role. [Source: TR-1535]
 
 Keep the skim selective. The purpose is to build a useful map of the topic and paragraph roles, not to read every line quickly or to force a predetermined time limit. If the learner's initial skim does not produce a reliable gist, adjust the approach and use the task's actual question goals to guide the next pass. Any timing target is a flexible practice measure, not an official requirement. [Source: TR-1535]
+
+
+## Following pronoun references beyond named entities
+
+In matching-name or matching-place questions, do not stop automatically at the sentence containing the proper name. The relevant claim may appear in the next sentence, where a personal pronoun or another referential expression points back to that person or place. Follow the local reference chain before deciding whether the statement matches. [Source: TR-1271]
+
+Track references to people, places, and things across adjacent sentences. Resolve the antecedent using grammatical number, the sentence's meaning, and the wider context; do not assume that a pronoun always refers to the nearest noun. Locative and demonstrative expressions can also point back to a previously introduced place or idea. [Source: TR-1271]
+
+Treat a pronoun as a navigation clue, not as proof that an answer is correct. Once the referent is clear, verify the complete proposition against the passage and the question wording, including its scope and qualification. This can help with matching statements and evidence checks in other question types without requiring the learner to reread the entire passage. [Source: TR-1271]
 
 ## Sustaining general reading fluency
 
