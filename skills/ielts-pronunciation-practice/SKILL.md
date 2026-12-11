@@ -9,11 +9,11 @@ compatibility: >-
   Text-first coaching with learner-side audio practice; no external tools,
   audio storage, or automatic pronunciation scoring required.
 metadata:
-  version: 0.2.0
+  version: 0.3.0
   output_type: pronunciation-practice
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [TR-1158, YT-hV0mjc23PLY]
+  source_ids: [TR-1158, YT-hV0mjc23PLY, TR-1415]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -102,6 +102,20 @@ the learner select one feature to practise first.
    Listening awareness and production practice can support one another, but
    do not assume that difficulty in one automatically proves difficulty in
    the other. [Source: TR-1158]
+
+
+## Recording-led target selection
+
+When the learner is unsure which sound to practise, use a short learner-side recording of an original response as evidence. Listen for recurring substitutions or omissions that affect intelligibility, then choose one high-impact target for the next practice cycle. Do not infer a target from the learner's first-language identity, spelling, or accent alone. [Source: TR-1415]
+
+For the selected target, combine an accurate reference model with a concise explanation of the relevant articulation. Practise the sound in a small set of words, then in meaningful phrases, and finally in a new speaking response. Review whether the intended contrast remains clear in connected speech rather than judging success only from isolated repetition. [Source: TR-1415]
+
+## Shadowing and connected-speech practice
+
+Use a short segment from a clear, natural speaker as a model for one feature such as stress, intonation, rhythm, or connected speech. Have the learner listen, pause, imitate, record their attempt, and compare it with the reference. Transfer the selected feature into an original response; do not ask the learner to copy the speaker's accent, identity, or personality. [Source: TR-1415]
+
+Introduce linking, assimilation, and elision as connected-speech processes that can change how sounds meet across word boundaries. Practise one process at a time with an accurate phonetic model and meaningful examples. Do not turn a simplified illustration into a universal rule, and do not force reductions where they make the message less intelligible. [Source: TR-1415]
+
 
 ## Output contract
 
