@@ -483,5 +483,61 @@
       "searches_independently": 1,
       "uses_evidence_per_item": 1
     }
+  },
+  {
+    "id": "reading-headings-main-idea",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-VsaQsyuMNlI"
+    ],
+    "input": "A learner matches a heading to a paragraph because one sentence contains a repeated keyword, although the sentence is only a minor example.",
+    "expected": "Explain that matching headings tests the paragraph's overall purpose and central point; reject headings that describe only a supporting detail.",
+    "rubric": {
+      "targets_main_idea": 1,
+      "rejects_minor_detail": 1,
+      "checks_paragraph_purpose": 1
+    }
+  },
+  {
+    "id": "reading-information-detail-anywhere",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-VsaQsyuMNlI"
+    ],
+    "input": "A learner searches only the first sentence for a specific date mentioned in a question and gives up when it is absent.",
+    "expected": "Explain that a detail may appear anywhere in the paragraph; scan for the concept and verify the candidate sentence in context.",
+    "rubric": {
+      "searches_beyond_topic_sentence": 1,
+      "scans_for_specific_detail": 1,
+      "verifies_context": 1
+    }
+  },
+  {
+    "id": "reading-no-strategy-transfer",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-VsaQsyuMNlI"
+    ],
+    "input": "A learner applies main-idea skimming to a question asking for one specific reason mentioned in a paragraph.",
+    "expected": "Switch from gist-level heading logic to targeted detail location and careful verification of the requested reason.",
+    "rubric": {
+      "distinguishes_question_goal": 1,
+      "selects_detail_search": 1,
+      "verifies_requested_fact": 1
+    }
+  },
+  {
+    "id": "reading-no-fixed-question-order",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-VsaQsyuMNlI"
+    ],
+    "input": "A learner believes every test requires completing detail-location questions last, regardless of the question set and personal performance.",
+    "expected": "Reject a universal ordering rule and recommend choosing sequence based on actual instructions, accuracy, and remaining time.",
+    "rubric": {
+      "rejects_rigid_order": 1,
+      "uses_task_context": 1,
+      "uses_time_and_accuracy": 1
+    }
   }
 ]
