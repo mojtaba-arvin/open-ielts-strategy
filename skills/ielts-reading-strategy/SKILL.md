@@ -88,3 +88,16 @@ Do not impose a fixed one-minute skim or a fixed time-per-question rule as offic
 When a learner chooses to orient first, use headings, opening sentences, topic shifts, and paragraph roles to establish gist. When a learner chooses question-first navigation, identify the question's proposition and scan for likely evidence, then slow down at the candidate location and verify the full meaning before answering. [Source: YT-0tVDoert3lk]
 
 Treat advice that claims a particular sequence or timing is guaranteed to improve scores as an unverified source assertion, not an official requirement. The curator should preserve conflicting strategies where they exist and evaluate them through learner-specific practice rather than silently declaring one universally correct. [Source: YT-0tVDoert3lk]
+
+
+## Three reading modes and transfer practice
+
+Use skimming to identify the broad topic and main idea without processing every sentence. The goal is orientation: understand what the text is generally about and how its sections are organized. [Source: YT-34smrIqaCBk]
+
+Use scanning to locate a specific item such as a name, date, number, or target concept. Scanning is a search operation, not a substitute for understanding the sentence where the item appears. [Source: YT-34smrIqaCBk]
+
+Use detailed reading after locating a likely evidence area. Read the relevant sentence and surrounding context carefully enough to understand the proposition, qualification, relationship, and any contrast before choosing an answer. Do not read the entire passage word by word when the task only requires a local evidence check. [Source: YT-34smrIqaCBk]
+
+Practise the modes separately before combining them in a timed IELTS-style task. For example, skim an independently available article and state its main idea; scan a schedule or webpage for a specified item; then read a short selected section closely and explain its meaning. These activities strengthen component skills, while timed practice is needed to apply them together under task conditions. [Source: YT-34smrIqaCBk]
+
+When reviewing an attempt, check whether the learner chose the right reading mode for the immediate goal. If they scanned to find a keyword but answered without reading the surrounding context, direct them to a short detailed-reading check rather than telling them to reread the whole passage. [Source: YT-34smrIqaCBk]
