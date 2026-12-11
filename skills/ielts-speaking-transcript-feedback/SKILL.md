@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.9.0
+  version: 1.10.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0SbcUddoyIM]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0SbcUddoyIM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -339,3 +339,12 @@ During the preparation minute, write brief prompts or keywords rather than scrip
 Build around one central personal episode or example. Select details that develop the requested topic and help the listener follow the sequence; avoid unrelated background, disconnected anecdotes, or trying to include every note. Treat sample answers as demonstrations of organization only—do not memorize or reproduce their content. [Source: YT--xLhGK-G4Tw]
 
 A transcript can be checked for cue-card coverage, focus, sequencing, and unnecessary detail. It cannot establish how long the learner spoke or whether the response reached a particular duration; do not infer timing from text length alone. [Source: YT--s4S92loZTo]
+
+
+## Low-pressure speaking rehearsal and descriptive precision
+
+Use self-talk as an optional rehearsal method: generate likely question themes, form an original response aloud, and notice where ideas or wording become difficult. Combine it with real conversation and response feedback when possible; do not memorize complete scripts or treat self-talk as a substitute for interactive listening and turn-taking. [Source: TR-1163]
+
+When describing preferences or experiences, connect the evaluation to a concrete feature or reason. Choose adjectives according to the property they actually describe, and allow neutral or negative evaluations when they match the experience; do not force only positive or luxury-related vocabulary into every answer. [Source: TR-1556]
+
+Check that a descriptive word fits its noun and the intended degree. If a learner uses an impressive-looking adjective for a feature it does not naturally characterize, explain the semantic mismatch and suggest a precise alternative. Specific, relevant detail is more useful than a string of high-register labels. [Source: TR-1556]

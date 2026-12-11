@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.3.0
+  version: 0.4.0
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: YT-00cqR5TSPqk
-  source_ids: [TR-1505, YT--zH5LznlJro, YT-00cqR5TSPqk]
+  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, YT-00cqR5TSPqk]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -142,3 +142,10 @@ Use a manageable vocabulary record organized by topic. For each selected word or
 Select vocabulary for relevance and usefulness across likely communication tasks rather than collecting every unfamiliar item. Keep the active learning set small enough to practise meaningfully, but do not impose a universal number of words per session or a fixed quota per input source. Prioritize accurate, retrievable language over rarity. [Source: TR-1505]
 
 Activate new items soon after recording them: summarize a short reading or listening input, then use suitable items in a new Speaking response or Writing draft without looking at the notebook. Review whether the wording fits the new context and revise any inaccurate use. Mark items as mastered when they can be used independently, then recycle them periodically so they remain accessible. [Source: TR-1505]
+
+
+## Combining focused preparation with everyday English
+
+Pair focused IELTS tasks with sustainable English exposure through reading, listening, media, and real conversations where available. Choose subjects the learner genuinely enjoys so that broader input is easier to maintain, but keep it supplementary to timed task practice, feedback, and deliberate work on demonstrated gaps. [Source: TR-1163]
+
+Use low-pressure self-talk as an optional way to generate ideas, rehearse possible question themes, and practise expressing a thought without a partner. Treat it as a supplement rather than a replacement for interactive conversation, listening to another speaker, or feedback on actual responses. Do not prescribe an immersion-only routine, a fixed number of study hours, or a particular preparation duration based on one learner's experience. [Source: TR-1163]

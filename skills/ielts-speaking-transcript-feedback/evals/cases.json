@@ -1021,5 +1021,35 @@
       "does_not_estimate_duration": 1,
       "offers_text_supported_feedback": 1
     }
+  },
+  {
+    "id": "self-talk-as-speaking-rehearsal-not-script",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1163"
+    ],
+    "input": "A learner wants to practise Speaking alone and plans to memorize full answers to a list of predicted questions.",
+    "expected": "Suggest self-talk with varied, independently generated prompts to practise expressing ideas aloud; treat it as supplementary to real conversation and feedback, not as memorized scripts.",
+    "rubric": {
+      "uses_self_talk_as_rehearsal": 1,
+      "uses_varied_prompts": 1,
+      "avoids_memorized_scripts": 1,
+      "includes_interactive_practice": 1
+    }
+  },
+  {
+    "id": "descriptive-adjective-matches-feature",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1556"
+    ],
+    "input": "A learner describes a hotel's wireless connection as 'luxurious' because they want to use an advanced adjective.",
+    "expected": "Explain that the adjective does not naturally match the feature; choose a precise description and support an evaluation with a concrete relevant detail.",
+    "rubric": {
+      "detects_semantic_mismatch": 1,
+      "selects_precise_wording": 1,
+      "adds_relevant_detail": 1,
+      "avoids_rarity_bias": 1
+    }
   }
 ]

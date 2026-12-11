@@ -442,5 +442,20 @@
       "retains_test_format_practice": 1,
       "avoids_overclaim": 1
     }
+  },
+  {
+    "id": "listening-recover-after-missed-answer",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1163"
+    ],
+    "input": "During a synthetic Listening exercise, a learner misses one answer and keeps thinking about it, causing them to miss the next two items.",
+    "expected": "Advise releasing the missed item, rejoining at the next question cue, and returning only during a review period if the test format and instructions permit it.",
+    "rubric": {
+      "releases_missed_item": 1,
+      "rejoins_current_item": 1,
+      "review_is_conditional": 1,
+      "avoids_panic_spiral": 1
+    }
   }
 ]

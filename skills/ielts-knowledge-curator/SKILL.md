@@ -10,11 +10,11 @@ compatibility: >-
   Conversation-first agent with access only to user-supplied text. No source
   fetching, paid model requirement, repository secrets, or transcript storage.
 metadata:
-  version: 0.6.0
+  version: 0.7.0
   output_type: private-knowledge-extraction
   legal_status: original-instructions
   source_type: user-supplied
-  source_ids: [TR-1141, TR-1401]
+  source_ids: [TR-1141, TR-1163, TR-1401]
   environment_contracts: "conversation-input-only; no-source-fetch; no-transcript-commit; exhaustive-extraction; provenance-required"
 ---
 
@@ -257,3 +257,8 @@ Before relying on a third-party preparation resource, inspect who created it and
 Review the material itself rather than trusting a claimed band label. Check that sample responses address the actual task, develop relevant ideas with support, use accurate grammar and context-appropriate vocabulary, and show coherent organization. Repeated language errors, unsupported claims, inaccurate word usage, or a mismatch between the sample and its stated task are reasons to cross-check the resource before adopting its advice. [Source: TR-1141]
 
 Keep source-quality judgments calibrated. A single weak sample does not establish that every item from a provider is unreliable, and presentation features such as advertising volume are not a substitute for checking authorship, accuracy, and evidence. Do not promise that following a resource will produce a particular band. [Source: TR-1141]
+
+
+### Treat learner testimonials as anecdotal evidence
+
+A learner's reported result and description of their preparation can suggest questions for further investigation, but a single testimonial does not establish that a course, timetable, strategy, or amount of practice caused the result. Preserve the learner's account as an anecdote, separate it from verified IELTS requirements, and do not generalize it into a guaranteed outcome for other candidates. [Source: TR-1163]

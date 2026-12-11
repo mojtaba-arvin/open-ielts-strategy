@@ -319,5 +319,20 @@
       "avoids_native_speaker_proxy": 1,
       "calibrates_uncertainty": 1
     }
+  },
+  {
+    "id": "testimonial-does-not-prove-score-causation",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1163"
+    ],
+    "input": "A former candidate reports a high score after following a particular course and schedule. A user asks whether the same course and routine will guarantee the same result.",
+    "expected": "Treat the account as anecdotal, separate it from verified test requirements, and explain that one result does not establish causation or guarantee another learner's outcome.",
+    "rubric": {
+      "labels_anecdotal_evidence": 1,
+      "no_causal_inference": 1,
+      "no_score_guarantee": 1,
+      "separates_verified_requirements": 1
+    }
   }
 ]

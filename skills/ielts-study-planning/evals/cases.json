@@ -211,5 +211,35 @@
       "checks_contextual_accuracy": 1,
       "includes_recycling": 1
     }
+  },
+  {
+    "id": "study-plan-fits-real-life-constraints",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1163"
+    ],
+    "input": "A learner works full time and has family commitments. They ask whether they must copy another student's intensive daily schedule and fixed preparation horizon.",
+    "expected": "Build a sustainable plan around the learner's actual available sessions and goals; do not copy a testimonial's timetable or prescribe a universal number of hours or days.",
+    "rubric": {
+      "uses_learner_constraints": 1,
+      "creates_sustainable_sessions": 1,
+      "no_universal_schedule": 1,
+      "no_score_guarantee": 1
+    }
+  },
+  {
+    "id": "everyday-english-supplements-task-practice",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1163"
+    ],
+    "input": "A learner enjoys English films and podcasts and wants to replace all IELTS practice with passive media exposure.",
+    "expected": "Use enjoyable English input as supplementary exposure, while retaining deliberate task practice, active output, and feedback on demonstrated gaps.",
+    "rubric": {
+      "uses_interest_based_input": 1,
+      "retains_task_specific_practice": 1,
+      "includes_active_output": 1,
+      "avoids_passive_only_plan": 1
+    }
   }
 ]

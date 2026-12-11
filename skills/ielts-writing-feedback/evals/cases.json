@@ -794,5 +794,49 @@
       "keeps_comparisons_logical": 1,
       "no_invented_values": 1
     }
+  },
+  {
+    "id": "academic-task1-salient-data-not-number-dump",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-07n3jvxpAQo"
+    ],
+    "input": "A synthetic line chart contains six series with monthly values. The learner attempts to report every monthly number and has no clear overview.",
+    "expected": "Recommend selecting the most salient trends, comparisons, and representative figures that support the overview; do not enumerate all values or impose the same fixed figure set on every series.",
+    "rubric": {
+      "selects_salient_features": 1,
+      "avoids_number_dump": 1,
+      "adapts_to_visual": 1,
+      "includes_overview": 1
+    }
+  },
+  {
+    "id": "academic-task1-grouping-not-always-two-groups",
+    "category": "boundary",
+    "source_ids": [
+      "YT-07n3jvxpAQo"
+    ],
+    "input": "A synthetic table has five categories that naturally form three distinct patterns. The learner asks whether exactly two body groups are required.",
+    "expected": "Explain that grouping should follow a clear, defensible pattern in the actual visual; two groups are optional, not a universal requirement.",
+    "rubric": {
+      "uses_visual_logic": 1,
+      "rejects_fixed_two_group_rule": 1,
+      "maintains_clear_organization": 1
+    }
+  },
+  {
+    "id": "academic-task1-lexical-precision-over-dramatic-wording",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-07n3jvxpAQo"
+    ],
+    "input": "A chart shows a modest rise in a fictional index, but the learner describes it with a dramatic verb implying an enormous jump to sound distinctive.",
+    "expected": "Flag the mismatch between word strength and data magnitude; recommend accurate, natural academic wording rather than rarity or drama for its own sake.",
+    "rubric": {
+      "detects_degree_mismatch": 1,
+      "uses_appropriate_register": 1,
+      "avoids_rarity_bias": 1,
+      "no_score_guarantee": 1
+    }
   }
 ]

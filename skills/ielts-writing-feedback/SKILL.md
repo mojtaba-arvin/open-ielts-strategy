@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.13.0
+  version: 0.14.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0_hs78yWck8, YT-1zfgugSTJrM]
+  source_ids: [TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0_hs78yWck8, YT-1zfgugSTJrM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -233,3 +233,12 @@ When a visual includes an aggregate measure—such as an average or total alongs
 Do not omit a salient aggregate series merely because it does not fit the grouping used for the component categories. Keep component comparisons logically grouped, then include the aggregate in the report without forcing it into an unrelated body paragraph. Adapt the placement to the visual and the report's organization; do not prescribe one universal paragraph layout. [Source: TR-1207]
 
 Keep the overview focused on the main pattern. Exact values are usually more useful in the detailed comparison, while the aggregate can be described qualitatively in the overview when it helps summarize the whole visual. If the visual is unavailable, do not infer what the aggregate measures or claim that the report selected it correctly. [Source: TR-1207]
+
+
+### Academic Task 1: salient features, logical grouping, and lexical restraint
+
+Select the figures and comparisons that communicate the visual's main features. Do not list every value simply because it appears in the chart; choose data that supports the overview and meaningful comparisons, adapting the selection to whether the visual is a line chart, static chart, table, map, or process. [Source: YT-07n3jvxpAQo]
+
+Do not turn a useful planning aid—such as checking starting and ending values or notable highs and lows—into a universal rule that every series must report exactly the same set of numbers. Likewise, group information by a defensible pattern or category; two body groups may work for some visuals, but an exact two-group structure is not mandatory for every task. [Source: YT-07n3jvxpAQo]
+
+Use accurate, natural, appropriately formal vocabulary to describe the data. Do not choose an unusual or dramatic word merely to sound distinctive, and do not exaggerate a small change. The word must match the direction, size, and nature of the feature being described; no vocabulary choice guarantees a particular band. [Source: YT-07n3jvxpAQo]
