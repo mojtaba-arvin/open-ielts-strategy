@@ -1621,5 +1621,80 @@
       "avoids_topic_substitution": 1,
       "maintains_relevance": 1
     }
+  },
+  {
+    "id": "speaking-unreal-if-were-not-past-time",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1153"
+    ],
+    "input": "A learner says 'If I were to take a longer holiday, I would visit several small towns' and asks why the verb form looks past even though the trip is hypothetical.",
+    "expected": "Explain that the past-shaped form marks an unreal or hypothetical condition rather than a past event; connect it to the imagined result and preserve the learner's intended meaning. [Source: TR-1153]",
+    "rubric": {
+      "distinguishes_mood_from_time": 1,
+      "identifies_hypothetical_condition": 1,
+      "connects_condition_and_result": 1,
+      "avoids_past_time_misreading": 1
+    }
+  },
+  {
+    "id": "speaking-wish-were-unreal-present",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1153"
+    ],
+    "input": "A learner writes 'I wish my neighbourhood was quieter' and asks how to express a present situation they want to be different in a more formal style.",
+    "expected": "Explain the unreal-present wish pattern and offer a formal alternative using 'were' where appropriate, while acknowledging that 'was' is common in informal usage rather than declaring every occurrence universally wrong. [Source: TR-1153]",
+    "rubric": {
+      "identifies_unreal_present_wish": 1,
+      "offers_contextual_were_form": 1,
+      "acknowledges_usage_variation": 1,
+      "avoids_false_universal_rule": 1
+    }
+  },
+  {
+    "id": "speaking-high-time-past-form-overdue-action",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1153"
+    ],
+    "input": "A learner sees 'It's high time I joined a local club' and thinks the sentence describes an action that happened in the past.",
+    "expected": "Explain that the past form in this construction marks an action considered overdue or desirable now; it does not place the joining in past time. [Source: TR-1153]",
+    "rubric": {
+      "explains_high_time_pattern": 1,
+      "identifies_overdue_meaning": 1,
+      "distinguishes_form_from_past_time": 1,
+      "provides_contextual_explanation": 1
+    }
+  },
+  {
+    "id": "speaking-unreal-form-register-choice",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1153"
+    ],
+    "input": "A learner wants to insert a formal hypothetical construction into a casual Part 1 answer even though a simpler conditional already communicates the idea clearly.",
+    "expected": "Explain the meaning and register of the more formal construction, but recommend it only when it fits naturally; a simpler accurate conditional is also acceptable and should not be treated as inferior by default. [Source: TR-1153]",
+    "rubric": {
+      "checks_contextual_fit": 1,
+      "explains_register": 1,
+      "accepts_simple_accurate_alternative": 1,
+      "no_complexity_score_shortcut": 1
+    }
+  },
+  {
+    "id": "speaking-subjunctive-no-band-guarantee",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1153"
+    ],
+    "input": "A learner asks whether adding one subjunctive sentence to every answer guarantees a higher IELTS speaking band.",
+    "expected": "Reject the guarantee and explain that grammatical variety is useful only when accurate, relevant, and natural; do not advise inserting a structure into an answer where its meaning does not fit. [Source: TR-1153]",
+    "rubric": {
+      "rejects_score_guarantee": 1,
+      "prioritizes_accuracy": 1,
+      "prioritizes_relevance": 1,
+      "avoids_forced_structure": 1
+    }
   }
 ]

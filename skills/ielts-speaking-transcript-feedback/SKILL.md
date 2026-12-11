@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.19.0
+  version: 1.20.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -448,3 +448,15 @@ Use a personal-experience frame only when it introduces a genuine, relevant expe
 Use a contrast transition only when the response contains a real contrast or qualification. When both sides matter to the question, develop each with relevant explanation rather than attaching a contrast marker to an unsupported second clause. A contrast marker may connect ideas within an answer; it need not be used as an opening formula. [Source: TR-1636]
 
 A transcript can reveal repeated wording, sentence frames, and the logical relationship expressed by a transition. It cannot establish whether the learner's intonation or vocal delivery successfully signalled that relationship; retain the text-only assessment boundary. [Source: TR-1636]
+
+## Unreal and hypothetical past forms
+
+Explain that a past-shaped verb form can express an unreal or hypothetical situation rather than an event in past time. In a hypothetical conditional such as `if I were to...`, the form helps mark a situation imagined rather than asserted as fact; connect it to the result clause so the learner understands the complete meaning. [Source: TR-1153]
+
+For a present wish about a situation the speaker wants to be different, a form such as `I wish it were...` expresses an unreal present state. In more formal or careful usage, `were` is a conventional option with different subjects; acknowledge that `was` also occurs in informal speech rather than treating every instance as universally unacceptable. [Source: TR-1153]
+
+In the pattern `it's high time + subject + past form`, the past-shaped verb indicates that an action is overdue or should happen now. Do not interpret it as a report that the action occurred in the past. [Source: TR-1153]
+
+Teach these structures for meaning and contextual fit, not as decorative complexity. A simpler conditional may communicate the idea accurately; do not advise inserting a subjunctive or hypothetical construction into every answer or promise that one complex sentence will raise a band score. [Source: TR-1153]
+
+A transcript can support feedback on the written verb form and its apparent grammatical context. It cannot establish pronunciation, intonation, or how the speaker delivered the construction; retain the text-only assessment boundary. [Source: TR-1153]
