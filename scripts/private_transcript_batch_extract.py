@@ -184,7 +184,6 @@ def main(argv=None, provider_factory=None) -> int:
             raise ValueError("source directory or manifest is unavailable")
         if output_path == source_root or source_root in output_path.parents or output_path in source_root.parents:
             raise ValueError("output directory must be separate from the source directory")
-        output_path = _prepare_private_directory(output_path)
         manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
         selected_ids = set(args.source_id)
         pending, duplicate_ids = _manifest_records(manifest, selected_ids)
@@ -214,6 +213,7 @@ def main(argv=None, provider_factory=None) -> int:
             }, sort_keys=True))
             return 0
 
+        output_path = _prepare_private_directory(output_path)
         progress_path = output_path / "progress.json"
         progress = _load_progress(progress_path)
         sources = progress["sources"]
