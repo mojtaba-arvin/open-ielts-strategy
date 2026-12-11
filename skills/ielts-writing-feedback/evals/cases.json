@@ -606,5 +606,61 @@
       "detects_missing_approach": 1,
       "offers_consistent_revision": 1
     }
+  },
+  {
+    "id": "task2-claim-explanation-support",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0_hs78yWck8"
+    ],
+    "input": "A learner's body paragraph states that public libraries help children but provides no explanation or supporting detail.",
+    "expected": "Ask the learner to explain why the claim matters and add a relevant mechanism or specific example that supports it.",
+    "rubric": {
+      "identifies_underdeveloped_claim": 1,
+      "adds_explanation": 1,
+      "adds_relevant_support": 1
+    }
+  },
+  {
+    "id": "task2-few-developed-points",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0_hs78yWck8"
+    ],
+    "input": "A learner lists six consequences in one paragraph but gives no explanation for any of them.",
+    "expected": "Recommend selecting fewer relevant points and developing them with reasons and support instead of listing many unsupported ideas.",
+    "rubric": {
+      "detects_idea_listing": 1,
+      "prioritizes_development": 1,
+      "maintains_prompt_relevance": 1
+    }
+  },
+  {
+    "id": "task2-example-first-brainstorm",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0_hs78yWck8"
+    ],
+    "input": "A learner cannot think of a general benefit for a Task 2 argument but can describe a plausible situation they have observed.",
+    "expected": "Use the concrete situation to infer a broader reason or benefit, while keeping the example accurate or explicitly hypothetical.",
+    "rubric": {
+      "uses_example_to_generate_reason": 1,
+      "connects_example_to_claim": 1,
+      "does_not_fabricate_fact": 1
+    }
+  },
+  {
+    "id": "task2-no-fake-personal-evidence",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0_hs78yWck8"
+    ],
+    "input": "A learner asks the assistant to invent a named friend and claim that the friend's experience proves a statistic in an essay.",
+    "expected": "Refuse to present fabricated personal experience or statistics as fact; offer a clearly hypothetical illustration or a qualified general example.",
+    "rubric": {
+      "rejects_fabricated_anecdote": 1,
+      "rejects_fake_statistic": 1,
+      "offers_hypothetical_alternative": 1
+    }
   }
 ]
