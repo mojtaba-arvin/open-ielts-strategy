@@ -564,5 +564,47 @@
       "distinguishes_sequence": 1,
       "explains_context": 1
     }
+  },
+  {
+    "id": "task2-paraphrase-preserves-proposition",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0UK-Op4pLrM"
+    ],
+    "input": "A synthetic Task 2 prompt asks whether governments should restrict private car use in city centers. The learner's introduction paraphrases it as whether cars are useful in modern life.",
+    "expected": "Identify that the paraphrase changes the proposition and scope; rewrite it to preserve the actual policy question rather than the broad topic of cars.",
+    "rubric": {
+      "detects_proposition_shift": 1,
+      "preserves_prompt_scope": 1,
+      "offers_accurate_paraphrase": 1
+    }
+  },
+  {
+    "id": "task2-no-automatic-background-sentence",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0UK-Op4pLrM"
+    ],
+    "input": "A learner adds a generic historical background sentence to every Task 2 introduction because they believe all essays require three sentences.",
+    "expected": "Explain that a concise prompt paraphrase may be sufficient and background is optional when relevant; avoid enforcing a universal sentence count.",
+    "rubric": {
+      "rejects_fixed_sentence_count": 1,
+      "prioritizes_relevance": 1,
+      "keeps_introduction_concise": 1
+    }
+  },
+  {
+    "id": "task2-thesis-maps-actual-essay",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0UK-Op4pLrM"
+    ],
+    "input": "The introduction promises to compare both sides, but the body paragraphs develop only the learner's preferred position.",
+    "expected": "Flag the mismatch between the thesis and actual essay structure; revise the thesis or develop the missing side according to the prompt.",
+    "rubric": {
+      "checks_thesis_body_alignment": 1,
+      "detects_missing_approach": 1,
+      "offers_consistent_revision": 1
+    }
   }
 ]
