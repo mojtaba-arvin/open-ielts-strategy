@@ -659,5 +659,33 @@
       "avoids_forced_complexity": 1,
       "explains_structure_variety": 1
     }
+  },
+  {
+    "id": "speaking-different-than-dialect-aware",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0GmeoCNA--A"
+    ],
+    "input": "A learner says 'My current role is different than my previous one' in a spoken answer and asks whether this is automatically wrong.",
+    "expected": "Explain that 'different from' is a safe option, while 'different than' is also used in spoken varieties and certain constructions; assess clarity and register without declaring every occurrence wrong.",
+    "rubric": {
+      "offers_safe_alternative": 1,
+      "acknowledges_spoken_variation": 1,
+      "avoids_absolute_error_claim": 1
+    }
+  },
+  {
+    "id": "speaking-than-then-transcript-boundary",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0GmeoCNA--A"
+    ],
+    "input": "A transcript contains 'then' in a sentence where either temporal sequence or comparison might be intended.",
+    "expected": "Do not infer the spoken distinction from text alone; use context or ask a concise clarification because the forms are homophones for many speakers.",
+    "rubric": {
+      "states_homophone_boundary": 1,
+      "avoids_invented_pronunciation": 1,
+      "uses_context_or_clarification": 1
+    }
   }
 ]
