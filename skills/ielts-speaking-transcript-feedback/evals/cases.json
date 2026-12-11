@@ -1846,5 +1846,80 @@
       "avoids_filler": 1,
       "avoids_fabrication": 1
     }
+  },
+  {
+    "id": "speaking-even-if-concessive-condition",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-875"
+    ],
+    "input": "A learner wants to say that they will continue exercising despite bad weather and asks whether 'even if' fits.",
+    "expected": "Use 'even if' to introduce a possible or hypothetical condition that does not change the stated result; ensure the main clause expresses the outcome that holds despite that condition. [Source: TR-875]",
+    "rubric": {
+      "identifies_concessive_relation": 1,
+      "uses_even_if_appropriately": 1,
+      "connects_condition_and_result": 1,
+      "maintains_intended_meaning": 1
+    }
+  },
+  {
+    "id": "speaking-whether-or-not-covers-both-possibilities",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-875"
+    ],
+    "input": "A learner wants to express that a community meeting will happen regardless of whether it rains and asks how 'whether or not' works.",
+    "expected": "Explain that 'whether or not' explicitly covers both alternatives and that the result applies in either case; note that it can overlap with 'even if' in some contexts but is not universally interchangeable. [Source: TR-875]",
+    "rubric": {
+      "covers_both_alternatives": 1,
+      "states_result_independence": 1,
+      "avoids_false_interchangeability": 1,
+      "maintains_coherence": 1
+    }
+  },
+  {
+    "id": "speaking-only-if-necessary-condition",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-875"
+    ],
+    "input": "A learner wants to say that applicants can receive a grant only when they meet the eligibility requirements.",
+    "expected": "Use 'only if' to mark the eligibility requirement as necessary for the result; do not treat it as a synonym for 'even if' or a general hypothetical. [Source: TR-875]",
+    "rubric": {
+      "identifies_necessary_condition": 1,
+      "uses_only_if_appropriately": 1,
+      "distinguishes_concession": 1,
+      "expresses_logic_precisely": 1
+    }
+  },
+  {
+    "id": "speaking-only-if-vs-if-only",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-875"
+    ],
+    "input": "A learner confuses 'only if the deadline changes' with 'if only the deadline had changed' and asks whether they mean the same thing.",
+    "expected": "Distinguish 'only if' as a necessary condition from 'if only' as an expression of wish or regret; explain the different clause meanings and verb patterns. [Source: TR-875]",
+    "rubric": {
+      "distinguishes_word_order": 1,
+      "explains_necessary_condition": 1,
+      "explains_wish_or_regret": 1,
+      "avoids_conflation": 1
+    }
+  },
+  {
+    "id": "speaking-conditional-adverb-intonation-text-limit",
+    "category": "boundary",
+    "source_ids": [
+      "TR-875"
+    ],
+    "input": "A learner provides a written answer with 'even if' and asks whether their stress and intonation made the phrase sound natural.",
+    "expected": "Explain that the transcript can show the phrase and its logical relation but cannot establish stress, intonation, or vocal delivery; keep feedback to text-visible meaning and grammar. [Source: TR-875]",
+    "rubric": {
+      "identifies_text_visible_relation": 1,
+      "states_audio_limit": 1,
+      "does_not_infer_intonation": 1,
+      "offers_text_safe_feedback": 1
+    }
   }
 ]
