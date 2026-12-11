@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.9.0
+  version: 1.0.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT-Ac_uWFRQgc, YT-0tVDoert3lk, YT-34smrIqaCBk, YT--mz91PYbJ5s, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, YT-VsaQsyuMNlI]
+  source_ids: [YT-Ac_uWFRQgc, YT-0tVDoert3lk, YT-34smrIqaCBk, YT--mz91PYbJ5s, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, YT-VsaQsyuMNlI, YT-xrnuE09BYtE]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -149,3 +149,18 @@ Treat finding specific information as a detail-location task. The requested fact
 Do not transfer a strategy mechanically between these question types. Main-idea matching requires a gist-level view of paragraph purpose; information location requires a targeted search for a particular detail. Choose the reading depth and evidence check that match the question's actual goal. [Source: YT-VsaQsyuMNlI]
 
 Do not assume every test groups or orders these question types in the same way, or that one type must always be completed last. Use the actual instructions, the learner's accuracy, and the remaining time to decide the sequence. Allocate enough time for detail-location items when evidence is harder to locate, but keep the plan adaptable rather than following a rigid order rule. [Source: YT-VsaQsyuMNlI]
+
+
+## True / False / Not Given and Yes / No / Not Given
+
+Read the task instructions before answering and use the exact label set requested. True/False/Not Given questions evaluate factual statements; Yes/No/Not Given questions evaluate views or claims. Do not mix the answer labels or assume the familiar format without checking the instructions. [Source: YT-xrnuE09BYtE]
+
+Break each statement into its essential parts: who or what it concerns, the action or claim, scope, polarity, time, quantity, and any comparison or qualification. Search for paraphrased evidence, not just identical wording, and read the complete relevant sentence and surrounding context. [Source: YT-xrnuE09BYtE]
+
+Choose True or Yes when the passage supports the complete proposition with the same meaning. Choose False or No when the passage addresses the same proposition but explicitly contradicts at least one essential part. A difference in date, quantity, subject, polarity, or stated relationship can change the answer even when many keywords match. [Source: YT-xrnuE09BYtE]
+
+Choose Not Given only when the passage neither supports nor contradicts a necessary part of the proposition after a reasonable evidence search. The absence of an exact keyword is not enough: look for synonyms and paraphrases. Conversely, do not use outside knowledge to fill a gap that the passage itself leaves unstated. [Source: YT-xrnuE09BYtE]
+
+A useful mental check is to compare the statement and passage as two claims about the same subject: do they agree, do they conflict, or does the passage leave a required point unanswered? Use this as a reasoning aid, not as a substitute for locating textual evidence. [Source: YT-xrnuE09BYtE]
+
+During review, record which element caused the decision: explicit support, explicit contradiction, or missing information. This helps distinguish a genuine Not Given case from a missed paraphrase or overlooked negative/qualifier. [Source: YT-xrnuE09BYtE]
