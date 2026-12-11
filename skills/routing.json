@@ -117,6 +117,28 @@
         "single reading strategy question",
         "official IELTS questions or answer keys"
       ]
+    },
+    {
+      "skill": "ielts-pronunciation-practice",
+      "priority": 25,
+      "exclusive": false,
+      "triggers": [
+        "IELTS pronunciation practice",
+        "improve my pronunciation",
+        "practise a sound",
+        "pronounce this sound",
+        "word stress practice",
+        "sentence stress",
+        "thought groups",
+        "pronunciation drill",
+        "shadowing practice"
+      ],
+      "exclusions": [
+        "text-only transcript grammar feedback",
+        "writing essay correction",
+        "official IELTS audio or test content",
+        "accent imitation as a goal"
+      ]
     }
   ]
 }
