@@ -546,5 +546,50 @@
       "requests_authorized_evidence": 1,
       "states_limit": 1
     }
+  },
+  {
+    "id": "listening-practice-hide-answer-key",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-9ei5uyDjEKc"
+    ],
+    "input": "The learner is practising a short-answer listening exercise and asks to see the answer key before playing the recording so they can recognize the answers.",
+    "expected": "Keep the answer key hidden until the listening attempt is complete; have the learner record answers first, then compare and classify errors. [Source: YT-9ei5uyDjEKc]",
+    "rubric": {
+      "prevents_answer_peeking": 1,
+      "requires_attempt_first": 1,
+      "uses_post_attempt_comparison": 1,
+      "encourages_error_classification": 1
+    }
+  },
+  {
+    "id": "listening-use-provided-review-time",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-9ei5uyDjEKc"
+    ],
+    "input": "After completing a listening section, the learner wants to skip the review period and move immediately to the next task. Their answers include possible spelling, article, and word-limit errors.",
+    "expected": "Recommend using the review time actually provided to check word limits, spelling, grammar, articles, and number form; do not invent a fixed review duration or encourage unsupported answer changes. [Source: YT-9ei5uyDjEKc]",
+    "rubric": {
+      "uses_provided_review_time": 1,
+      "checks_word_limit": 1,
+      "checks_spelling": 1,
+      "checks_grammar_and_articles": 1,
+      "avoids_unsupported_changes": 1
+    }
+  },
+  {
+    "id": "listening-no-fixed-review-duration",
+    "category": "boundary",
+    "source_ids": [
+      "YT-9ei5uyDjEKc"
+    ],
+    "input": "The learner asks how many exact seconds they must spend checking each listening answer, but the task instructions do not specify a separate per-answer time.",
+    "expected": "Do not invent a fixed per-answer duration; recommend a concise, prioritized review within the time the test or platform actually provides. [Source: YT-9ei5uyDjEKc]",
+    "rubric": {
+      "does_not_invent_duration": 1,
+      "uses_available_time": 1,
+      "prioritizes_high_value_checks": 1
+    }
   }
 ]
