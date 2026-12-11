@@ -668,5 +668,51 @@
       "states_missing_evidence": 1,
       "requests_relevant_context": 1
     }
+  },
+  {
+    "id": "reading-heading-opening-ending-cues-not-proof",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-n3KbAnl28bw"
+    ],
+    "input": "Synthetic paragraph: the opening introduces a community garden, the middle gives examples of weekend classes and shared tools, and the final sentence explains how the garden gives residents a common space. Candidate headings include 'Weekend classes' and 'A shared community resource'.",
+    "expected": "Use the opening and closing as cues, then compare each heading with the whole paragraph; choose the heading that captures the central purpose rather than one supporting example. [Source: YT-n3KbAnl28bw]",
+    "rubric": {
+      "uses_opening_or_closing_as_cue": 1,
+      "checks_whole_paragraph": 1,
+      "identifies_central_purpose": 1,
+      "rejects_detail_only_heading": 1
+    }
+  },
+  {
+    "id": "reading-information-location-conditional-deferral",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-n3KbAnl28bw"
+    ],
+    "input": "A learner is slow on a group of specific-information location questions but has not yet completed other question types that may help them map the passage. There is enough time to return to the group.",
+    "expected": "Suggest a conditional deferral: complete other useful question types first, build passage familiarity, then return to the detail search; explain that the sequence depends on the task and available time. [Source: YT-n3KbAnl28bw]",
+    "rubric": {
+      "recognizes_detail_search_cost": 1,
+      "offers_conditional_deferral": 1,
+      "uses_other_questions_for_orientation": 1,
+      "retains_return_plan": 1,
+      "states_sequence_is_not_universal": 1
+    }
+  },
+  {
+    "id": "reading-question-order-not-universal",
+    "category": "boundary",
+    "source_ids": [
+      "YT-n3KbAnl28bw"
+    ],
+    "input": "The learner has little time left and the remaining task instructions require them to complete the current information-location group before moving on.",
+    "expected": "Do not insist on postponing the group; prioritize the explicit task structure and remaining time, and give a focused scan-and-verify approach. [Source: YT-n3KbAnl28bw]",
+    "rubric": {
+      "respects_task_structure": 1,
+      "uses_remaining_time": 1,
+      "avoids_universal_last_rule": 1,
+      "provides_focused_search": 1
+    }
   }
 ]
