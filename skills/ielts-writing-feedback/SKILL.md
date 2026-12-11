@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.25.0
+  version: 0.26.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -342,3 +342,13 @@ Use quantifiers and measure phrases that fit uncountable nouns, such as `some`, 
 Distinguish a mass reference from individual countable items where English permits both. For example, `hair` can refer to hair collectively or to individual strands; the appropriate article, plural form, and verb agreement follow the chosen meaning. Do not mark a valid count use as wrong merely because the same noun is often uncountable. [Source: TR-1340] [Source: TR-1152]
 
 Treat accurate countability and agreement as part of grammatical control, not as a score shortcut. Do not promise a band outcome from correcting one noun class; assess the complete response and preserve the writer's intended meaning. [Source: TR-1340] [Source: TR-1152]
+
+## Article choice: countability, specificity, and shared reference
+
+For a singular countable noun that is not yet identifiable to the reader, use an indefinite article. Choose `a` or `an` according to the initial sound of the following word, not simply its first written letter. The indefinite article introduces one non-specific instance; it is not used directly with an uncountable noun. [Source: TR-871]
+
+Use `the` when the reader can identify the intended noun from prior mention, shared context, a defining phrase, a superlative, or another clear signal. A common pattern is to introduce a non-specific item with `a/an` and use `the` when referring back to that same identifiable item, but do not turn this sequence into a mechanical rule. Context determines whether the referent is specific. [Source: TR-871]
+
+Use zero article when referring generally to plural count nouns or uncountable nouns. Use `the` with those same noun types when the sentence refers to a particular identifiable group, quantity, or body of material. Distinguish generic statements from references to a specific set before adding or removing the article. [Source: TR-871]
+
+Check article choice together with noun countability and number. A singular countable noun normally needs a determiner; an uncountable noun in its mass meaning does not take `a/an`; and a plural noun may take zero article for a general category or `the` for a specific group. Preserve the intended scope and meaning when correcting the sentence. [Source: TR-871]
