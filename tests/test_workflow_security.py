@@ -95,51 +95,17 @@ class WorkflowSecurityTests(unittest.TestCase):
             self.assertRegex(content, r"(?m)^permissions:\s*$", name)
 
 
-    def test_private_transcript_secret_is_scoped_to_manual_workflow(self):
-        private = (WORKFLOWS / "private-transcript-audit.yml").read_text()
-        self.assertRegex(private, r"(?m)^  workflow_dispatch:\s*$")
-        self.assertNotRegex(private, r"(?m)^  (pull_request|push|schedule):")
-        self.assertIn("PRIVATE_TRANSCRIPT_1517: ${{ secrets.PRIVATE_TRANSCRIPT_1517 }}", private)
-        self.assertIn("python scripts/private_transcript_audit.py", private)
-        self.assertNotIn("upload-artifact", private)
-        self.assertNotIn("actions/cache", private)
-        extraction = (WORKFLOWS / "private-transcript-ollama-extraction.yml").read_text()
-        self.assertRegex(extraction, r"(?m)^  push:\s*$")
-        self.assertRegex(extraction, r"(?m)^      - main\s*$")
-        self.assertNotRegex(extraction, r"(?m)^  (pull_request|pull_request_target|schedule):")
-        self.assertIn("PRIVATE_TRANSCRIPT_1517", extraction)
+    def test_legacy_single_input_transcript_workflows_are_retired(self):
+        self.assertFalse((WORKFLOWS / "private-transcript-audit.yml").exists())
+        self.assertFalse((WORKFLOWS / "private-transcript-ollama-extraction.yml").exists())
+        docs = (ROOT / "docs" / "private-transcript-extraction.md").read_text()
+        self.assertIn("one transcript per invocation", docs)
+        self.assertIn("does not discover a private repository tree", docs)
+        self.assertIn("orchestrate resumable processing across a corpus", docs)
+        self.assertNotIn("PRIVATE_TRANSCRIPT_ARTIFACT_KEY", docs)
+        self.assertNotIn("workflow_dispatch", docs)
         for path in WORKFLOWS.glob("*.yml"):
-            if path.name not in {"private-transcript-audit.yml", "private-transcript-ollama-extraction.yml"}:
-                self.assertNotIn("PRIVATE_TRANSCRIPT_1517", path.read_text(), path.name)
-
-    def test_private_transcript_artifact_uses_an_independent_random_key(self):
-        extraction = (WORKFLOWS / "private-transcript-ollama-extraction.yml").read_text()
-        self.assertIn("artifact_key_secret_name:", extraction)
-        self.assertIn("PRIVATE_TRANSCRIPT_ARTIFACT_KEY", extraction)
-        self.assertIn("ARTIFACT_KEY: ${{ secrets[inputs.artifact_key_secret_name || 'PRIVATE_TRANSCRIPT_ARTIFACT_KEY'] }}", extraction)
-        self.assertIn("=~ ^[0-9a-f]{64}$", extraction)
-        self.assertIn("Validate selected secret names", extraction)
-        self.assertIn("Encrypt candidates using the independent artifact key", extraction)
-        encryption = extraction.split("      - name: Encrypt candidates using the independent artifact key", 1)[1].split(
-            "      - name: Store encrypted extraction artifact", 1
-        )[0]
-        self.assertNotIn("PRIVATE_TRANSCRIPT_1517", encryption)
-        self.assertNotIn("sha256sum", encryption)
-        self.assertIn("retention-days: 1", extraction)
-        preflight = extraction.split("      - name: Validate selected secret names", 1)[1].split(
-            "      - name: Validate private transcript metadata", 1
-        )[0]
-        self.assertIn("ARTIFACT_KEY", preflight)
-        self.assertIn("=~ ^[0-9a-f]{64}$", preflight)
-        self.assertLess(
-            extraction.index("Validate selected secret names"),
-            extraction.index("Install and start Ollama"),
-        )
-        artifact_step = extraction.split("      - name: Store encrypted extraction artifact", 1)[1].split(
-            "      - name: Publish non-sensitive run summary", 1
-        )[0]
-        self.assertIn("/tmp/private-transcript-candidates.json.gpg", artifact_step)
-        self.assertNotIn("/tmp/private-transcript-candidates.json\n", artifact_step)
+            self.assertNotIn("PRIVATE_TRANSCRIPT_1517", path.read_text(), path.name)
 
     def test_private_transcript_skill_allows_ciphertext_only_with_independent_key(self):
         skill = (ROOT / "skills" / "private-transcript-learning" / "SKILL.md").read_text()
@@ -147,12 +113,6 @@ class WorkflowSecurityTests(unittest.TestCase):
         self.assertIn("256-bit", skill)
         self.assertIn("fails closed", skill)
         self.assertIn("Never put source or derived plaintext", skill)
-
-    def test_private_transcript_workflow_has_read_only_permissions(self):
-        private = (WORKFLOWS / "private-transcript-audit.yml").read_text()
-        self.assertIn("permissions:", private)
-        self.assertIn("contents: read", private)
-        self.assertNotIn("contents: write", private)
 
     def test_nightly_installs_shared_test_dependencies(self):
         content = (WORKFLOWS / "nightly.yml").read_text()
