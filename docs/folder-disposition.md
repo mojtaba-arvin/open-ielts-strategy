@@ -1,5 +1,7 @@
 # Repository folder disposition
 
+> Navigation: see the [documentation map](README.md) for the canonical, audience-oriented index of all documentation. This document remains the source of truth for active versus retained repository areas.
+
 This document defines which parts of the repository support the current Chat-first Skill Workshop and which are retained legacy engineering. “Legacy” means not part of the default learner journey; it does not mean safe to delete without further work.
 
 ## Active product surface

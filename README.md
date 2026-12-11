@@ -37,6 +37,10 @@ The Writing Skill is a starting point, not a personalized course or evidence of 
 - Synthetic tests check Skill structure, routing, and defined behavior. They do not prove learning gains, official band accuracy, or examiner agreement.
 - Speaking feedback is text/transcript-based; it does not assess pronunciation or audio. Listening functionality must be understood within its documented text-only limits.
 
+## Documentation guide
+
+Start with the [documentation map](docs/README.md) for a role-based guide to learner, contributor, maintainer, evaluation, governance, and retained legacy documentation.
+
 ## Repository map
 
 - `skills/`: reusable IELTS Skills and their behavioral test cases.
