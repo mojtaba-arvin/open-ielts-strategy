@@ -178,7 +178,7 @@
     },
     {
       "name": "ielts-writing-feedback",
-      "version": "0.20.0",
+      "version": "0.21.0",
       "path": "skills/ielts-writing-feedback/SKILL.md",
       "evals": "skills/ielts-writing-feedback/evals/cases.json",
       "content_origin": "original",
@@ -203,7 +203,8 @@
         "YT-1zfgugSTJrM",
         "YT-3egZ9sBTMl4",
         "YT-BD4zJ2Jp48E",
-        "YT-FDPXgD-sGZ0"
+        "YT-FDPXgD-sGZ0",
+        "TR-1577"
       ],
       "dependencies": [],
       "environment_contracts": [
