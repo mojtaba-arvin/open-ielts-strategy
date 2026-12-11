@@ -64,7 +64,7 @@
     },
     {
       "name": "ielts-reading-strategy",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "skills/ielts-reading-strategy/SKILL.md",
       "evals": "skills/ielts-reading-strategy/evals/cases.json",
       "content_origin": "original",
@@ -77,6 +77,7 @@
         "YT-0tVDoert3lk",
         "YT-QE6QqGkQl8Q",
         "YT-m3cXVJRhMOM",
+        "YT-n3KbAnl28bw",
         "YT-xrnuE09BYtE"
       ],
       "dependencies": [],

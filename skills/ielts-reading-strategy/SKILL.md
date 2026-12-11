@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114]
+  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -176,3 +176,10 @@ Choose Not Given only when the passage neither supports nor contradicts a necess
 A useful mental check is to compare the statement and passage as two claims about the same subject: do they agree, do they conflict, or does the passage leave a required point unanswered? Use this as a reasoning aid, not as a substitute for locating textual evidence. [Source: YT-xrnuE09BYtE]
 
 During review, record which element caused the decision: explicit support, explicit contradiction, or missing information. This helps distinguish a genuine Not Given case from a missed paraphrase or overlooked negative/qualifier. [Source: YT-xrnuE09BYtE]
+
+## Matching headings and information-location timing
+
+For matching headings, use the paragraph's opening and closing sentences as efficient starting cues for its main idea, then verify the candidate heading against the whole paragraph. Do not select a heading merely because it matches one example, repeated word, or supporting detail. [Source: YT-n3KbAnl28bw]
+
+When information-location questions are consuming disproportionate time, consider postponing that group until after other question types that may build familiarity with the passage and its likely evidence areas. Apply this only when the task structure and remaining time allow it; do not make "answer this type last" a universal rule. [Source: YT-n3KbAnl28bw]
+
