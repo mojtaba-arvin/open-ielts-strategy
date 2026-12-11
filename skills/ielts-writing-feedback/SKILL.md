@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.23.0
+  version: 0.24.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -135,6 +135,17 @@ For agree/disagree prompts, make the position being evaluated explicit in the pl
 Keep brainstorming bounded by the time available and by the content needed to develop the planned paragraphs. Prefer a few specific, usable points over a large list of undeveloped ideas. Any suggested planning duration is a flexible practice heuristic, not an official IELTS rule. [Source: YT--C7yiY-dOAo]
 
 When a brainstorm includes statistics, research findings, or factual claims, distinguish illustrative placeholders from verified evidence. Never encourage a learner to invent a percentage or present an unverified statistic as fact; use a defensible general example or qualify the claim instead. [Source: YT--C7yiY-dOAo]
+
+### Task 2: example-first brainstorming when abstract ideas stall
+
+If the learner cannot generate a clear reason for an unfamiliar topic, offer example-first brainstorming as an alternative route. Start with a concrete, relevant example drawn from a truthful personal observation, accurate general knowledge, or a clearly identified hypothetical; then ask what broader reason or principle the example demonstrates. Connect that reason explicitly to the prompt and the position being developed. [Source: TR-1376]
+
+Check the example before using it. It must genuinely illustrate the argument and address the task, not merely share the same broad topic. If the connection is weak, explain the missing link, select a more relevant example, or discard it rather than forcing an anecdote into the essay. [Source: TR-1376]
+
+The learner may reconsider an initial position during planning if a different, prompt-aligned position is more supportable. Once drafting begins, keep the selected position coherent and develop it with reasons and evidence. Example-first brainstorming is optional; it does not replace reading the full task, identifying all requested elements, or checking the final argument against the prompt. [Source: TR-1376]
+
+Never advise inventing a personal event, statistic, or factual detail to make an example fit. Use a defensible observation or clearly framed hypothetical and represent it honestly. [Source: TR-1376]
+
 
 ### Academic Task 1: describing time and change
 
