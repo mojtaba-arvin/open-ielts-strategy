@@ -137,6 +137,8 @@ def _record_input(record: dict, source_root: Path) -> tuple[str, str, str]:
         raise ValueError("invalid identity review state")
     if identity_review == "needs_review" and not source_id.startswith("YT-"):
         raise ValueError("ambiguous identity must retain its video identifier")
+    if source_id.startswith("YT-") and record.get("video_id") != source_id[3:]:
+        raise ValueError("video identifier does not match the manifest source ID")
 
     paths = record.get("file_paths")
     shas = record.get("git_blob_shas")
