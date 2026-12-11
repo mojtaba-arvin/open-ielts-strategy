@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.20.0
+  version: 1.23.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -460,3 +460,35 @@ In the pattern `it's high time + subject + past form`, the past-shaped verb indi
 Teach these structures for meaning and contextual fit, not as decorative complexity. A simpler conditional may communicate the idea accurately; do not advise inserting a subjunctive or hypothetical construction into every answer or promise that one complex sentence will raise a band score. [Source: TR-1153]
 
 A transcript can support feedback on the written verb form and its apparent grammatical context. It cannot establish pronunciation, intonation, or how the speaker delivered the construction; retain the text-only assessment boundary. [Source: TR-1153]
+
+## First and second conditionals for consequences and hypotheticals
+
+Use the first conditional when the learner describes a plausible future condition and its likely result: an `if`-clause with the present simple, followed by a result clause using `will`, `can`, or `may` plus the base verb as appropriate. Choose the modal that matches the degree of certainty or possibility rather than inserting `will` automatically. [Source: TR-1629]
+
+Use the second conditional for an imagined or unreal present/future situation: an `if`-clause with the past simple and a result clause using `would`, `could`, or `might` plus the base verb. The past-shaped form marks the hypothetical distance; it does not necessarily place the condition in past time. [Source: TR-1629]
+
+In these standard predictive and hypothetical patterns, do not normally place `will` or `would` in the `if`-clause. Check that the condition and result form a coherent pair, and choose first or second conditional according to the intended meaning. Preserve exceptions for other meanings, such as willingness or polite requests, rather than turning this pattern into an absolute rule for every sentence containing `if`. [Source: TR-1629]
+
+A conditional can help develop an answer by explaining what may happen if a change occurs or what the learner would do in an imagined situation. Use it only when that relationship answers the question; do not add a hypothetical simply to lengthen a response or to display complex grammar. [Source: TR-1629]
+
+Conditionals are tools for expressing meaning, not score guarantees. A simpler accurate sentence is preferable to a complex conditional with mismatched verb forms or an unclear relationship. [Source: TR-1629]
+
+## Third conditional and past-regret constructions
+
+Use the third conditional to describe an unreal past condition and its imagined past result: `if` plus the past perfect, followed by `would/could/might have` plus the past participle. This pattern expresses how a completed past situation could have been different; it is distinct from a second conditional about an unreal present or future. [Source: TR-885]
+
+For a past regret, standard exam-oriented forms include `if only + past perfect` and `I wish + past perfect`. Keep the verb pattern aligned with the time being regretted; do not copy non-standard `would have` forms into the if-only or wish clause as a recommended formal pattern. [Source: TR-885]
+
+Use a past counterfactual only when the cue or response naturally invites reflection on what might have happened differently. It may add a relevant consequence or regret to a narrative, but it is not required in every Part 2 answer and should never be used to invent a personal event or pad a response. [Source: TR-885]
+
+Do not present the third conditional as a band-score shortcut. Accuracy, relevance, and natural control matter more than inserting a complex structure into an unrelated answer. [Source: TR-885]
+
+## Concessive and necessary conditional expressions
+
+Use `even if` when the speaker wants to show that a result remains true despite a possible or hypothetical condition. The main clause should express the outcome that holds regardless of whether the condition occurs. [Source: TR-875]
+
+Use `whether or not` when explicitly covering both alternatives and stating that the result applies in either case. It may overlap with `even if` in some contexts, but the two expressions are not interchangeable in every sentence; choose according to whether the intended relationship is concession or a pair of alternatives. [Source: TR-875]
+
+Use `only if` to introduce a necessary condition: the result is available or valid only when that condition is met. Distinguish this from `if only`, which expresses a wish or regret. Check the word order and intended logic rather than treating the two sequences as variants of the same conditional. [Source: TR-875]
+
+A transcript can show which expression was chosen and the logical relation expressed by the words. It cannot establish whether the speaker used appropriate stress, intonation, or vocal emphasis; do not infer delivery from text alone. [Source: TR-875]

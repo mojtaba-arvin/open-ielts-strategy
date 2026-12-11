@@ -1696,5 +1696,230 @@
       "prioritizes_relevance": 1,
       "avoids_forced_structure": 1
     }
+  },
+  {
+    "id": "speaking-first-conditional-plausible-future",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1629"
+    ],
+    "input": "A learner says, 'If local councils invest in cycling lanes, traffic will become safer,' and asks why the verb after 'if' is not 'will invest'.",
+    "expected": "Explain the standard first conditional pattern for a plausible future result: present simple in the if-clause and will/can/may plus the base verb in the result clause. [Source: TR-1629]",
+    "rubric": {
+      "identifies_plausible_future": 1,
+      "uses_present_simple_in_if_clause": 1,
+      "uses_modal_plus_base_in_result": 1,
+      "explains_form_function": 1
+    }
+  },
+  {
+    "id": "speaking-second-conditional-hypothetical-present",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1629"
+    ],
+    "input": "A learner answers a question about changing their town with, 'If I had more influence, I would improve the public library,' and asks whether 'had' means the influence existed in the past.",
+    "expected": "Explain that the past simple form marks a hypothetical or unreal present/future condition in the second conditional; it does not necessarily describe a past event. [Source: TR-1629]",
+    "rubric": {
+      "identifies_hypothetical_condition": 1,
+      "distinguishes_form_from_past_time": 1,
+      "uses_would_result": 1,
+      "connects_condition_and_result": 1
+    }
+  },
+  {
+    "id": "speaking-conditional-no-will-or-would-in-if-clause",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1629"
+    ],
+    "input": "A learner writes, 'If the city would build more parks, residents will exercise more' and asks for a standard conditional correction.",
+    "expected": "Identify the mismatch and offer a coherent standard pattern, such as first conditional with present simple after 'if' or second conditional with past simple and a matching would-result; preserve the intended meaning. [Source: TR-1629]",
+    "rubric": {
+      "identifies_if_clause_mismatch": 1,
+      "offers_coherent_pattern": 1,
+      "maintains_meaning": 1,
+      "explains_choice": 1
+    }
+  },
+  {
+    "id": "speaking-conditional-develops-relevant-consequence",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1629"
+    ],
+    "input": "A learner gives a short answer about a possible improvement to their neighbourhood and asks how to explain its likely effect.",
+    "expected": "Use a relevant conditional to connect the proposed change with a plausible consequence or imagined result; keep the added idea tied to the question rather than using a conditional as filler. [Source: TR-1629]",
+    "rubric": {
+      "connects_change_to_consequence": 1,
+      "chooses_appropriate_conditional": 1,
+      "maintains_prompt_relevance": 1,
+      "avoids_filler": 1
+    }
+  },
+  {
+    "id": "speaking-conditionals-no-score-shortcut",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1629"
+    ],
+    "input": "A learner asks whether they should add a first or second conditional to every IELTS Speaking answer to guarantee a higher grammar score.",
+    "expected": "Reject the guarantee and explain that conditionals are optional structures to express a real or hypothetical relationship; use them only when accurate, natural, and relevant. [Source: TR-1629]",
+    "rubric": {
+      "rejects_score_guarantee": 1,
+      "explains_optional_function": 1,
+      "prioritizes_accuracy": 1,
+      "prioritizes_relevance": 1
+    }
+  },
+  {
+    "id": "speaking-third-conditional-past-counterfactual",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-885"
+    ],
+    "input": "A learner says, 'If I had started practising earlier, I would have felt more confident on test day,' and asks what time relationship the sentence expresses.",
+    "expected": "Explain that the third conditional links an unreal past condition in the past perfect with an imagined past result using would/could/might have plus the past participle. [Source: TR-885]",
+    "rubric": {
+      "identifies_unreal_past_condition": 1,
+      "uses_past_perfect_if_clause": 1,
+      "uses_modal_have_participle_result": 1,
+      "explains_past_result": 1
+    }
+  },
+  {
+    "id": "speaking-third-vs-second-conditional-time",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-885"
+    ],
+    "input": "A learner compares 'If I had more time, I would study' with 'If I had had more time, I would have studied' and asks why the verb patterns differ.",
+    "expected": "Distinguish the second conditional's hypothetical present/future meaning from the third conditional's unreal past condition and result; explain the form–time relationship without treating the past-shaped second conditional as a past event. [Source: TR-885]",
+    "rubric": {
+      "distinguishes_second_and_third": 1,
+      "identifies_present_future_hypothesis": 1,
+      "identifies_past_counterfactual": 1,
+      "explains_form_meaning": 1
+    }
+  },
+  {
+    "id": "speaking-if-only-past-regret-standard-form",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-885"
+    ],
+    "input": "A learner writes, 'If only I would have prepared more carefully, I would have felt calmer' and asks for a standard formal version.",
+    "expected": "Offer the standard past-regret form 'If only I had prepared more carefully, I would have felt calmer'; explain that the if-only clause uses past perfect in this pattern. [Source: TR-885]",
+    "rubric": {
+      "corrects_if_only_clause": 1,
+      "uses_past_perfect": 1,
+      "retains_result_clause": 1,
+      "explains_regret_meaning": 1
+    }
+  },
+  {
+    "id": "speaking-wish-past-perfect-regret",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-885"
+    ],
+    "input": "A learner wants to express regret about not visiting a friend last year and writes, 'I wish I would have visited her'.",
+    "expected": "Recommend the standard formal past-regret pattern 'I wish I had visited her', distinguishing regret about a completed past situation from a present wish. [Source: TR-885]",
+    "rubric": {
+      "identifies_past_regret": 1,
+      "uses_wish_plus_past_perfect": 1,
+      "distinguishes_present_wish": 1,
+      "maintains_intended_meaning": 1
+    }
+  },
+  {
+    "id": "speaking-past-regret-not-filler-or-score-hack",
+    "category": "boundary",
+    "source_ids": [
+      "TR-885"
+    ],
+    "input": "A learner wants to add an imagined regret to every Part 2 story because they believe third conditionals guarantee a higher score.",
+    "expected": "Reject the guarantee and recommend a past counterfactual only when it genuinely clarifies a relevant consequence or regret; do not extend an answer with unrelated or fabricated events. [Source: TR-885]",
+    "rubric": {
+      "rejects_score_guarantee": 1,
+      "checks_relevance": 1,
+      "avoids_filler": 1,
+      "avoids_fabrication": 1
+    }
+  },
+  {
+    "id": "speaking-even-if-concessive-condition",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-875"
+    ],
+    "input": "A learner wants to say that they will continue exercising despite bad weather and asks whether 'even if' fits.",
+    "expected": "Use 'even if' to introduce a possible or hypothetical condition that does not change the stated result; ensure the main clause expresses the outcome that holds despite that condition. [Source: TR-875]",
+    "rubric": {
+      "identifies_concessive_relation": 1,
+      "uses_even_if_appropriately": 1,
+      "connects_condition_and_result": 1,
+      "maintains_intended_meaning": 1
+    }
+  },
+  {
+    "id": "speaking-whether-or-not-covers-both-possibilities",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-875"
+    ],
+    "input": "A learner wants to express that a community meeting will happen regardless of whether it rains and asks how 'whether or not' works.",
+    "expected": "Explain that 'whether or not' explicitly covers both alternatives and that the result applies in either case; note that it can overlap with 'even if' in some contexts but is not universally interchangeable. [Source: TR-875]",
+    "rubric": {
+      "covers_both_alternatives": 1,
+      "states_result_independence": 1,
+      "avoids_false_interchangeability": 1,
+      "maintains_coherence": 1
+    }
+  },
+  {
+    "id": "speaking-only-if-necessary-condition",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-875"
+    ],
+    "input": "A learner wants to say that applicants can receive a grant only when they meet the eligibility requirements.",
+    "expected": "Use 'only if' to mark the eligibility requirement as necessary for the result; do not treat it as a synonym for 'even if' or a general hypothetical. [Source: TR-875]",
+    "rubric": {
+      "identifies_necessary_condition": 1,
+      "uses_only_if_appropriately": 1,
+      "distinguishes_concession": 1,
+      "expresses_logic_precisely": 1
+    }
+  },
+  {
+    "id": "speaking-only-if-vs-if-only",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-875"
+    ],
+    "input": "A learner confuses 'only if the deadline changes' with 'if only the deadline had changed' and asks whether they mean the same thing.",
+    "expected": "Distinguish 'only if' as a necessary condition from 'if only' as an expression of wish or regret; explain the different clause meanings and verb patterns. [Source: TR-875]",
+    "rubric": {
+      "distinguishes_word_order": 1,
+      "explains_necessary_condition": 1,
+      "explains_wish_or_regret": 1,
+      "avoids_conflation": 1
+    }
+  },
+  {
+    "id": "speaking-conditional-adverb-intonation-text-limit",
+    "category": "boundary",
+    "source_ids": [
+      "TR-875"
+    ],
+    "input": "A learner provides a written answer with 'even if' and asks whether their stress and intonation made the phrase sound natural.",
+    "expected": "Explain that the transcript can show the phrase and its logical relation but cannot establish stress, intonation, or vocal delivery; keep feedback to text-visible meaning and grammar. [Source: TR-875]",
+    "rubric": {
+      "identifies_text_visible_relation": 1,
+      "states_audio_limit": 1,
+      "does_not_infer_intonation": 1,
+      "offers_text_safe_feedback": 1
+    }
   }
 ]
