@@ -1473,5 +1473,95 @@
       "avoids_rigid_template": 1,
       "maintains_coherence": 1
     }
+  },
+  {
+    "id": "writing-indefinite-article-new-singular-countable",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-871"
+    ],
+    "input": "A learner writes 'Public transport is useful because city needs reliable routes' in a Task 2 essay, intending to refer to any city in general.",
+    "expected": "Use an indefinite article before the singular countable noun when it is non-specific, while preserving the general meaning of the sentence. [Source: TR-871]",
+    "rubric": {
+      "identifies_singular_countable": 1,
+      "identifies_non_specific_reference": 1,
+      "adds_indefinite_article": 1,
+      "preserves_meaning": 1
+    }
+  },
+  {
+    "id": "writing-definite-article-identifiable-reference",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-871"
+    ],
+    "input": "A learner first introduces 'a community centre' and then writes 'community centre offers evening classes' when referring to the same centre.",
+    "expected": "Use the definite article when referring back to the identifiable centre already introduced; explain that the listener can now identify which centre is meant. [Source: TR-871]",
+    "rubric": {
+      "recognizes_prior_mention": 1,
+      "identifies_specific_referent": 1,
+      "adds_definite_article": 1,
+      "explains_reference": 1
+    }
+  },
+  {
+    "id": "writing-zero-article-generic-plural",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-871"
+    ],
+    "input": "A learner writes 'The public libraries provide important services' while making a general claim about public libraries as a category.",
+    "expected": "Remove the definite article for a generic plural reference; retain 'the' only if the sentence refers to a particular identifiable set of libraries. [Source: TR-871]",
+    "rubric": {
+      "identifies_generic_plural": 1,
+      "uses_zero_article": 1,
+      "distinguishes_specific_set": 1,
+      "maintains_intended_scope": 1
+    }
+  },
+  {
+    "id": "writing-zero-article-generic-uncountable",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-871"
+    ],
+    "input": "A learner writes 'The information is essential for good decisions' as a general statement about information, not a particular dataset.",
+    "expected": "Use zero article for the generic uncountable reference; explain that 'the' is appropriate when a particular identifiable body of information is meant. [Source: TR-871]",
+    "rubric": {
+      "identifies_generic_uncountable": 1,
+      "uses_zero_article": 1,
+      "distinguishes_specific_information": 1,
+      "maintains_scope": 1
+    }
+  },
+  {
+    "id": "writing-a-an-by-initial-sound",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-871"
+    ],
+    "input": "A learner writes 'a hour' and 'an university' and asks how to choose between 'a' and 'an'.",
+    "expected": "Choose the indefinite article according to the initial sound of the following word, not simply its first written letter: use 'an' before a vowel sound and 'a' before a consonant sound. [Source: TR-871]",
+    "rubric": {
+      "uses_initial_sound_rule": 1,
+      "corrects_hour_example": 1,
+      "corrects_university_example": 1,
+      "explains_not_letter_based": 1
+    }
+  },
+  {
+    "id": "writing-article-choice-is-contextual-not-mechanical",
+    "category": "boundary",
+    "source_ids": [
+      "TR-871"
+    ],
+    "input": "A learner asks whether every noun must use 'a' on first mention and 'the' on second mention, regardless of context.",
+    "expected": "Explain that first-mention/second-mention is a useful pattern, not an absolute rule; article choice depends on countability, specificity, shared context, and whether the referent is identifiable. [Source: TR-871]",
+    "rubric": {
+      "rejects_absolute_sequence": 1,
+      "checks_countability": 1,
+      "checks_specificity": 1,
+      "uses_shared_context": 1
+    }
   }
 ]
