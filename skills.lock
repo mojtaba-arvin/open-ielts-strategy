@@ -2,22 +2,64 @@
   "lockfile_version": 1,
   "skills": [
     {
-      "name": "ielts-writing-feedback",
-      "version": "0.7.0",
-      "path": "skills/ielts-writing-feedback/SKILL.md",
-      "evals": "skills/ielts-writing-feedback/evals/cases.json",
+      "name": "ielts-knowledge-curator",
+      "version": "0.4.0",
+      "path": "skills/ielts-knowledge-curator/SKILL.md",
+      "evals": "skills/ielts-knowledge-curator/evals/cases.json",
+      "content_origin": "original",
+      "source_ids": [],
+      "dependencies": [],
+      "environment_contracts": [
+        "conversation-input-only",
+        "no-source-fetch",
+        "no-transcript-commit",
+        "human-review-required"
+      ]
+    },
+    {
+      "name": "ielts-listening-strategy",
+      "version": "0.3.0",
+      "path": "skills/ielts-listening-strategy/SKILL.md",
+      "evals": "skills/ielts-listening-strategy/evals/cases.json",
       "content_origin": "original",
       "source_ids": [
-        "TR-1515",
-        "TR-1517",
-        "TR-1533",
-        "YT-0GmeoCNA--A",
-        "YT-0R3jq-uSX1U"
+        "TR-1519"
+      ],
+      "dependencies": [],
+      "environment_contracts": [
+        "text-only",
+        "no-network",
+        "no-audio"
+      ]
+    },
+    {
+      "name": "ielts-reading-strategy",
+      "version": "0.3.0",
+      "path": "skills/ielts-reading-strategy/SKILL.md",
+      "evals": "skills/ielts-reading-strategy/evals/cases.json",
+      "content_origin": "original",
+      "source_ids": [
+        "YT-Ac_uWFRQgc"
       ],
       "dependencies": [],
       "environment_contracts": [
         "text-only",
         "no-network"
+      ]
+    },
+    {
+      "name": "ielts-skill-authoring",
+      "version": "0.2.0",
+      "path": "skills/ielts-skill-authoring/SKILL.md",
+      "evals": "skills/ielts-skill-authoring/evals/cases.json",
+      "content_origin": "original",
+      "source_ids": [],
+      "dependencies": [],
+      "environment_contracts": [
+        "offline-first",
+        "evals-before-implementation",
+        "semver",
+        "lockfile-required"
       ]
     },
     {
@@ -45,64 +87,38 @@
       ]
     },
     {
-      "name": "ielts-reading-strategy",
-      "version": "0.3.0",
-      "path": "skills/ielts-reading-strategy/SKILL.md",
-      "evals": "skills/ielts-reading-strategy/evals/cases.json",
+      "name": "ielts-study-planning",
+      "version": "0.1.0",
+      "path": "skills/ielts-study-planning/SKILL.md",
+      "evals": "skills/ielts-study-planning/evals/cases.json",
       "content_origin": "original",
       "source_ids": [
-        "YT-Ac_uWFRQgc"
+        "YT-00cqR5TSPqk"
+      ],
+      "dependencies": [],
+      "environment_contracts": [
+        "conversation-input-only",
+        "no-network",
+        "no-score-guarantee"
+      ]
+    },
+    {
+      "name": "ielts-writing-feedback",
+      "version": "0.7.0",
+      "path": "skills/ielts-writing-feedback/SKILL.md",
+      "evals": "skills/ielts-writing-feedback/evals/cases.json",
+      "content_origin": "original",
+      "source_ids": [
+        "TR-1515",
+        "TR-1517",
+        "TR-1533",
+        "YT-0GmeoCNA--A",
+        "YT-0R3jq-uSX1U"
       ],
       "dependencies": [],
       "environment_contracts": [
         "text-only",
         "no-network"
-      ]
-    },
-    {
-      "name": "ielts-listening-strategy",
-      "version": "0.3.0",
-      "path": "skills/ielts-listening-strategy/SKILL.md",
-      "evals": "skills/ielts-listening-strategy/evals/cases.json",
-      "content_origin": "original",
-      "source_ids": [
-        "TR-1519"
-      ],
-      "dependencies": [],
-      "environment_contracts": [
-        "text-only",
-        "no-network",
-        "no-audio"
-      ]
-    },
-    {
-      "name": "ielts-knowledge-curator",
-      "version": "0.4.0",
-      "path": "skills/ielts-knowledge-curator/SKILL.md",
-      "evals": "skills/ielts-knowledge-curator/evals/cases.json",
-      "content_origin": "original",
-      "source_ids": [],
-      "dependencies": [],
-      "environment_contracts": [
-        "conversation-input-only",
-        "no-source-fetch",
-        "no-transcript-commit",
-        "human-review-required"
-      ]
-    },
-    {
-      "name": "ielts-skill-authoring",
-      "version": "0.2.0",
-      "path": "skills/ielts-skill-authoring/SKILL.md",
-      "evals": "skills/ielts-skill-authoring/evals/cases.json",
-      "content_origin": "original",
-      "source_ids": [],
-      "dependencies": [],
-      "environment_contracts": [
-        "offline-first",
-        "evals-before-implementation",
-        "semver",
-        "lockfile-required"
       ]
     }
   ]

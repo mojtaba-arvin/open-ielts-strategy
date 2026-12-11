@@ -98,6 +98,25 @@
       "exclusions": [
         "extract knowledge from transcript"
       ]
+    },
+    {
+      "skill": "ielts-study-planning",
+      "priority": 20,
+      "exclusive": false,
+      "triggers": [
+        "IELTS study plan",
+        "IELTS study schedule",
+        "IELTS preparation roadmap",
+        "organize IELTS practice",
+        "revise my IELTS schedule",
+        "IELTS time management"
+      ],
+      "exclusions": [
+        "review my IELTS essay",
+        "speaking transcript feedback",
+        "single reading strategy question",
+        "official IELTS questions or answer keys"
+      ]
     }
   ]
 }
