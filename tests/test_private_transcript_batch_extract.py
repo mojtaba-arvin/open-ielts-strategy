@@ -157,6 +157,21 @@ class PrivateTranscriptBatchExtractTests(unittest.TestCase):
             self.assertEqual(factory_calls, [])
             self.assertFalse(output_dir.exists())
 
+    def test_remote_model_endpoint_is_rejected_before_provider_initialization(self):
+        with tempfile.TemporaryDirectory() as directory:
+            source_dir, manifest, output_dir, _, _ = self.make_corpus(directory)
+            factory_calls = []
+            code, stdout, stderr = self.run_batch(
+                source_dir, manifest, output_dir,
+                lambda *args, **kwargs: factory_calls.append(args),
+                ["--endpoint", "https://example.invalid/api/generate"],
+            )
+            self.assertEqual(code, 2)
+            self.assertEqual(stdout, "")
+            self.assertNotIn("example.invalid", stderr)
+            self.assertEqual(factory_calls, [])
+            self.assertFalse(output_dir.exists())
+
     def test_output_inside_public_repository_is_rejected(self):
         with tempfile.TemporaryDirectory() as directory:
             source_dir, manifest, _, _, _ = self.make_corpus(directory)
