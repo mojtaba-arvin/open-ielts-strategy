@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 0.7.0
+  version: 0.8.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523]
+  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT-3pQNWotMCg]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -218,3 +218,16 @@ Use only the learner's supplied transcript and task context. Do not fetch, repro
 
 ## Limitations
 No audio analysis, pronunciation assessment, certification, official score, examiner equivalence, guaranteed improvement, or legal permission to reuse third-party content is implied.
+
+ 
+## Self-review loop and answer relevance
+
+For self-directed speaking practice, use a repeatable recording-review-retry cycle: answer a learner-selected prompt, review the transcript or recording for observable issues, make a short prioritized note set, and answer the same prompt again to test whether the revision improved relevance, specificity, organization, and lexical control. Repeating a prompt is a practice technique, not proof of a higher IELTS band. [Source: YT-3pQNWotMCg]
+
+When reviewing an answer against its supplied question, check first whether it answers the actual request. Flag topic drift, unnecessary background, repetition, and vague claims; encourage one or two relevant details that make the response specific. Do not invent the prompt when it is absent. [Source: YT-3pQNWotMCg]
+
+For Part 3, assess linking expressions by their logical function and variety, not by raw count. Identify repetitive or overused transitions and recommend alternatives only where they accurately express the relationship between ideas. Do not turn the response into a list of memorized connectors. [Source: YT-3pQNWotMCg]
+
+Review lexical repetition by identifying words that recur without purpose, then suggest a small number of accurate alternatives or rephrasings that preserve meaning, collocation, and register. Do not replace every repeated word mechanically or recommend a thesaurus synonym without checking context. [Source: YT-3pQNWotMCg]
+
+A text transcript can support review of relevance, specificity, repeated wording, visible fillers, and discourse organization. It cannot establish actual speaking pace, pronunciation, intonation, or confidence; do not infer those properties from text. [Source: YT-3pQNWotMCg]
