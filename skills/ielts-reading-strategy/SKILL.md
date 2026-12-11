@@ -101,3 +101,16 @@ Use detailed reading after locating a likely evidence area. Read the relevant se
 Practise the modes separately before combining them in a timed IELTS-style task. For example, skim an independently available article and state its main idea; scan a schedule or webpage for a specified item; then read a short selected section closely and explain its meaning. These activities strengthen component skills, while timed practice is needed to apply them together under task conditions. [Source: YT-34smrIqaCBk]
 
 When reviewing an attempt, check whether the learner chose the right reading mode for the immediate goal. If they scanned to find a keyword but answered without reading the surrounding context, direct them to a short detailed-reading check rather than telling them to reread the whole passage. [Source: YT-34smrIqaCBk]
+
+
+## Reverse-engineering answer evidence during review
+
+Use backward analysis as a post-attempt learning method for difficult question types. First complete the practice task independently and record the chosen answer and the evidence you believe supports it. Only then consult a legitimate answer key or explanation and work backward to locate the relevant passage evidence. [Source: YT--mz91PYbJ5s]
+
+Compare the wording of the question and the passage for meaning-preserving paraphrase, scope, polarity, and qualification. Mark the exact sentence or connected evidence that supports the answer; do not rely on a repeated keyword alone. [Source: YT--mz91PYbJ5s]
+
+For each tempting distractor, explain why it fails: it may contradict the passage, go beyond what is stated, change the scope, or match a keyword while changing the meaning. If the answer explanation does not identify defensible evidence, keep the item unresolved rather than forcing a rationale. [Source: YT--mz91PYbJ5s]
+
+Review several comparable practice items and record recurring error patterns, such as selecting by keyword overlap, overlooking a qualifier, or making an unsupported inference. Use those patterns to choose the next practice target. Do not infer that answers are always located in a fixed paragraph position or that one shortcut works for every question type. [Source: YT--mz91PYbJ5s]
+
+This backward method is for learning from completed practice, not for looking at answers before attempting a live test. During a timed attempt, use the evidence-led process and timing strategy appropriate to the task. [Source: YT--mz91PYbJ5s]
