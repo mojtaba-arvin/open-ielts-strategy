@@ -10,11 +10,11 @@ compatibility: >-
   Conversation-first agent with access only to user-supplied text. No source
   fetching, paid model requirement, repository secrets, or transcript storage.
 metadata:
-  version: 0.7.0
+  version: 0.8.0
   output_type: private-knowledge-extraction
   legal_status: original-instructions
   source_type: user-supplied
-  source_ids: [TR-1141, TR-1163, TR-1401]
+  source_ids: [TR-1141, TR-1163, TR-1401, YT-0PSyGd8ahOU]
   environment_contracts: "conversation-input-only; no-source-fetch; no-transcript-commit; exhaustive-extraction; provenance-required"
 ---
 
@@ -262,3 +262,10 @@ Keep source-quality judgments calibrated. A single weak sample does not establis
 ### Treat learner testimonials as anecdotal evidence
 
 A learner's reported result and description of their preparation can suggest questions for further investigation, but a single testimonial does not establish that a course, timetable, strategy, or amount of practice caused the result. Preserve the learner's account as an anecdote, separate it from verified IELTS requirements, and do not generalize it into a guaranteed outcome for other candidates. [Source: TR-1163]
+
+
+### Separate promotional claims from learning evidence
+
+When a preparation resource uses learner testimonials or promotional score claims, treat the reported outcome as an individual account rather than proof that the provider or its method caused the result. Check whether independent evidence supports the claimed effectiveness, and do not repeat guarantees in learner-facing guidance. [Source: YT-0PSyGd8ahOU]
+
+Model responses may be examined to understand organization, task coverage, and language choices, but memorizing or reproducing complete essays is not a transferable learning method. Extract general structural lessons and require original ideas and wording in practice outputs. [Source: YT-0PSyGd8ahOU]

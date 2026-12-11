@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.14.0
+  version: 0.16.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0_hs78yWck8, YT-1zfgugSTJrM]
+  source_ids: [TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, YT-0GmeoCNA--A, YT-0PSyGd8ahOU, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0_hs78yWck8, YT-1zfgugSTJrM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -242,3 +242,15 @@ Select the figures and comparisons that communicate the visual's main features. 
 Do not turn a useful planning aid—such as checking starting and ending values or notable highs and lows—into a universal rule that every series must report exactly the same set of numbers. Likewise, group information by a defensible pattern or category; two body groups may work for some visuals, but an exact two-group structure is not mandatory for every task. [Source: YT-07n3jvxpAQo]
 
 Use accurate, natural, appropriately formal vocabulary to describe the data. Do not choose an unusual or dramatic word merely to sound distinctive, and do not exaggerate a small change. The word must match the direction, size, and nature of the feature being described; no vocabulary choice guarantees a particular band. [Source: YT-07n3jvxpAQo]
+
+
+### Task 2: lexical variety without forced synonym replacement
+
+Review repeated generic adjectives and vague evaluative wording, especially when they recur without adding a new point. Replace them only when a more precise expression fits the intended meaning, grammatical pattern, collocation, and academic register. [Source: TR-1609]
+
+Do not treat every repeated word as an error. Repeating a key term can preserve clarity and cohesion; do not replace it with a near-synonym that changes the claim or sounds unnatural. Improve lexical variety through precise nouns, verbs, and supporting details rather than synonym substitution for its own sake. [Source: TR-1609]
+
+
+### Using model essays without memorizing them
+
+Use sample essays to study how a response addresses the task, organizes claims, supports ideas, and controls language. Convert those observations into a flexible outline or checklist, then develop original arguments and wording for the actual prompt. Do not memorize or reproduce a complete sample essay, and do not assume that a fixed framework or commercial course guarantees a band outcome. [Source: YT-0PSyGd8ahOU]

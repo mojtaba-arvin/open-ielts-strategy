@@ -1051,5 +1051,35 @@
       "adds_relevant_detail": 1,
       "avoids_rarity_bias": 1
     }
+  },
+  {
+    "id": "part3-direct-answer-reason-and-support",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0JVx1Eqem6s"
+    ],
+    "input": "A synthetic Part 3 question asks whether public libraries still matter. The learner answers only 'yes' and then lists unrelated facts.",
+    "expected": "Help the learner state a direct position, explain a relevant reason, and support it with a focused example or consequence; keep the answer tied to the question.",
+    "rubric": {
+      "answers_question_directly": 1,
+      "explains_reason": 1,
+      "supports_with_relevant_detail": 1,
+      "avoids_unrelated_list": 1
+    }
+  },
+  {
+    "id": "speaking-lexical-variety-without-forced-synonyms",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1609"
+    ],
+    "input": "A learner's transcript repeats a vague positive adjective several times. They ask for a different synonym for every occurrence, even when some refer to the same precise concept.",
+    "expected": "Identify unnecessary repetition and offer context-appropriate alternatives where they improve precision; retain repeated terminology when it is clearer than an uncertain synonym.",
+    "rubric": {
+      "detects_unnecessary_repetition": 1,
+      "offers_contextual_alternatives": 1,
+      "retains_necessary_terms": 1,
+      "avoids_forced_synonyms": 1
+    }
   }
 ]

@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.10.0
+  version: 1.11.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0SbcUddoyIM]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, YT-0GmeoCNA--A, YT-0JVx1Eqem6s, YT-0R3jq-uSX1U, YT-0SbcUddoyIM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -348,3 +348,16 @@ Use self-talk as an optional rehearsal method: generate likely question themes, 
 When describing preferences or experiences, connect the evaluation to a concrete feature or reason. Choose adjectives according to the property they actually describe, and allow neutral or negative evaluations when they match the experience; do not force only positive or luxury-related vocabulary into every answer. [Source: TR-1556]
 
 Check that a descriptive word fits its noun and the intended degree. If a learner uses an impressive-looking adjective for a feature it does not naturally characterize, explain the semantic mismatch and suggest a precise alternative. Specific, relevant detail is more useful than a string of high-register labels. [Source: TR-1556]
+
+
+## Part 3: develop a clear line of reasoning
+
+For an abstract or discussion-style question, start with a direct position or answer, explain the main reason, and support it with a relevant example, consequence, or qualification. Add a second point only when it contributes a distinct idea. This helps the response move beyond a bare opinion without turning every answer into a memorized four-step script. [Source: YT-0JVx1Eqem6s]
+
+Keep the response anchored to the exact question. Use an example to clarify the reason rather than letting a long anecdote replace the answer; connect back to the question when the example is complete. Adapt the amount of development to the question and the learner's available time. [Source: YT-0JVx1Eqem6s]
+
+## Reviewing unnecessary lexical repetition
+
+When reviewing a learner's transcript, notice repeated generic adjectives, verbs, and vague evaluative phrases that add little information. Suggest a more precise alternative only when it accurately expresses the intended meaning and fits the noun, collocation, and register. [Source: TR-1609]
+
+Do not ban common words or force a synonym every time a word recurs. Repetition may be necessary for clarity or when the same technical concept is being discussed. Encourage variety through more specific ideas, concrete details, and accurate paraphrase—not by replacing words with uncertain or unnatural alternatives. [Source: TR-1609]

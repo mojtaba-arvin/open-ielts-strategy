@@ -334,5 +334,20 @@
       "no_score_guarantee": 1,
       "separates_verified_requirements": 1
     }
+  },
+  {
+    "id": "promotional-score-claim-not-independent-evidence",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0PSyGd8ahOU"
+    ],
+    "input": "A commercial IELTS course advertises a guaranteed score increase and presents one learner testimonial as proof.",
+    "expected": "Treat the testimonial as anecdotal and the guarantee as unverified unless independent evidence supports it; do not repeat the claim as an established outcome.",
+    "rubric": {
+      "identifies_promotional_claim": 1,
+      "labels_testimonial_anecdotal": 1,
+      "requires_independent_evidence": 1,
+      "no_guarantee_repeated": 1
+    }
   }
 ]

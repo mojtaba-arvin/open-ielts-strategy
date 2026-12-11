@@ -838,5 +838,35 @@
       "avoids_rarity_bias": 1,
       "no_score_guarantee": 1
     }
+  },
+  {
+    "id": "task2-lexical-variety-preserves-key-terms",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1609"
+    ],
+    "input": "A Task 2 essay repeats a vague adjective several times, but also repeats a precise technical term that is central to the argument. The learner asks to replace every repeated word.",
+    "expected": "Suggest context-appropriate alternatives for unnecessary generic repetition, while retaining the precise key term where repetition supports clarity; do not force unnatural synonyms.",
+    "rubric": {
+      "detects_vague_repetition": 1,
+      "retains_necessary_key_term": 1,
+      "uses_contextual_alternatives": 1,
+      "avoids_forced_synonyms": 1
+    }
+  },
+  {
+    "id": "model-essay-structure-not-memorized-content",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0PSyGd8ahOU"
+    ],
+    "input": "A learner memorizes a complete sample Task 2 essay and plans to reproduce it with only a few nouns changed, regardless of the actual prompt.",
+    "expected": "Advise studying the sample's organization and development as a flexible model, then writing original ideas and wording that directly address the new prompt; do not reproduce the essay.",
+    "rubric": {
+      "extracts_structural_learning": 1,
+      "requires_prompt_specific_argument": 1,
+      "requires_original_wording": 1,
+      "avoids_score_guarantee": 1
+    }
   }
 ]
