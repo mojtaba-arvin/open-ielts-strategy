@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.18.0
+  version: 0.19.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -263,3 +263,16 @@ A concession can acknowledge a specific, reasonable point from an opposing persp
 Use a concession when the question invites competing perspectives or when acknowledging a relevant counterpoint makes the argument more balanced and precise. It is not a mandatory feature of every Task 2 essay and is not a score-raising device by itself. Do not insert an irrelevant opposing view merely to follow a template. [Source: TR-1023]
 
 Distinguish opinion prompts from tasks that explicitly ask candidates to discuss both views. In a discuss-both-views task, develop both requested perspectives clearly; a brief concession cannot replace the required treatment of one side. In an opinion task, maintain a clear position even while acknowledging a relevant limitation or counterargument. [Source: TR-1023]
+
+### Academic Task 1: map reports
+
+Classify a map task before planning. If the maps show the same place at different times, treat the task as a change-over-time comparison and choose tense and change language accordingly. If the visual compares alternative sites or one static layout, describe spatial relationships and contrasts rather than inventing a timeline. [Source: YT-FDPXgD-sGZ0]
+
+For temporal maps, inventory major additions, removals, relocations, and transformations, then note any important features that remain unchanged. Select the most consequential changes for the report; include unchanged features only when they help explain the overall picture. The overview should summarize the dominant transformation, not repeat a list of details. [Source: YT-FDPXgD-sGZ0]
+
+For static alternative-site maps, compare the salient surroundings, access routes, nearby facilities, and constraints for each option. State the clearest overall contrast when the task calls for comparison or selection, then group supporting details by site or by a coherent spatial pattern. [Source: YT-FDPXgD-sGZ0]
+
+Choose the simplest organization that makes the visual easy to compare. Grouping by time period, location, or feature may each work depending on the map; do not force one paragraph per map or an exact number of body paragraphs. [Source: YT-FDPXgD-sGZ0]
+
+Use map labels accurately. Paraphrase common feature categories when a natural equivalent preserves the meaning, but retain exact labels when they name a specific facility or when a substitute could change the feature. Do not force synonyms merely to avoid repeating a correct label. [Source: YT-FDPXgD-sGZ0]
+
