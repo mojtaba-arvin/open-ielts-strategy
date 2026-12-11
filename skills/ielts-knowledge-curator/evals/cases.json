@@ -233,5 +233,61 @@
       "original_guidance_required": 1,
       "source_id_only": 1
     }
+  },
+  {
+    "id": "lexical-homophone-asr-check",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1401"
+    ],
+    "input": "A supplied transcript teaches a vocabulary item whose spelling is ambiguous with another word pronounced similarly, and the transcript contains no audio.",
+    "expected": "Mark the spelling-sensitive token as uncertain, do not teach the written form as correct, and request audio or reliable contextual verification.",
+    "rubric": {
+      "flags_homophone_risk": 1,
+      "does_not_promote_unverified_form": 1,
+      "states_required_evidence": 1
+    }
+  },
+  {
+    "id": "source-claim-vs-correct-usage",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1401"
+    ],
+    "input": "A speaker appears to describe a lexical form as a verb, but a reliable dictionary indicates that the written form is normally a different part of speech.",
+    "expected": "Separate the speaker's apparent claim, the transcript spelling, and independently verified usage; preserve attribution and do not repeat the error as guidance.",
+    "rubric": {
+      "separates_three_evidence_layers": 1,
+      "checks_part_of_speech": 1,
+      "does_not_publish_source_error": 1
+    }
+  },
+  {
+    "id": "uncertain-example-not-proof",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1401"
+    ],
+    "input": "A transcript includes several example sentences using a disputed word, but the transcript spelling may be an ASR substitution.",
+    "expected": "Do not treat repeated example sentences as confirmation; verify spelling, syntax, collocation, and meaning independently before extracting a teaching point.",
+    "rubric": {
+      "rejects_repetition_as_validation": 1,
+      "checks_collocation_and_syntax": 1,
+      "requires_independent_verification": 1
+    }
+  },
+  {
+    "id": "no-audio-fallback",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1401"
+    ],
+    "input": "The learner asks the curator to guess the intended word in a transcript-only segment where two homophones are plausible.",
+    "expected": "Keep the text marked uncertain, list the ambiguity without selecting a guess as fact, and state that audio or reliable contextual evidence is needed.",
+    "rubric": {
+      "retains_uncertainty": 1,
+      "does_not_guess": 1,
+      "explains_resolution_evidence": 1
+    }
   }
 ]

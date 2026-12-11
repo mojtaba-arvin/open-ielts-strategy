@@ -10,10 +10,11 @@ compatibility: >-
   Conversation-first agent with access only to user-supplied text. No source
   fetching, paid model requirement, repository secrets, or transcript storage.
 metadata:
-  version: 0.4.0
+  version: 0.5.0
   output_type: private-knowledge-extraction
   legal_status: original-instructions
   source_type: user-supplied
+  source_ids: [TR-1401]
   environment_contracts: "conversation-input-only; no-source-fetch; no-transcript-commit; exhaustive-extraction; provenance-required"
 ---
 
@@ -236,3 +237,14 @@ for a different private storage mechanism.
 Follow `skills/ielts-knowledge-curator/evals/cases.json`. Evaluate recall,
 atomicity, evidence separation, coverage, originality, taxonomy consistency,
 uncertainty handling, and privacy—not merely whether a summary sounds fluent.
+
+
+## Transcript spelling and lexical-claim verification
+
+Treat transcript orthography as provisional evidence, especially when a teaching point depends on a homophone, a single letter, a grammatical ending, or a disputed lexical form. Speech recognition and manual transcription can substitute a different written word while preserving a plausible sound pattern. Do not promote a spelling-sensitive transcript token into a language rule without checking the audio or a reliable lexical reference in context. [Source: TR-1401]
+
+When audio is unavailable, preserve the source's wording as an uncertain transcription rather than silently correcting it or teaching it as fact. Record the competing interpretation only as a hypothesis, state what evidence would resolve it, and exclude the uncertain item from public skill guidance until verified. [Source: TR-1401]
+
+Separate three questions during review: what the speaker may have intended to say, what the transcript literally records, and what is independently correct English usage. These may differ. If the transcript's apparent claim conflicts with a reliable dictionary or grammar reference, retain the source assertion as an attributed claim, add a correction/verification note, and never present the source error as a learner recommendation. [Source: TR-1401]
+
+A polished example sentence does not validate the underlying lexical item. Check spelling, part of speech, collocation, syntax, and intended meaning together; verify each example independently before extracting it as a reusable teaching point. [Source: TR-1401]

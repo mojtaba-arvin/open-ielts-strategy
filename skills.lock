@@ -3,11 +3,13 @@
   "skills": [
     {
       "name": "ielts-knowledge-curator",
-      "version": "0.4.0",
+      "version": "0.5.0",
       "path": "skills/ielts-knowledge-curator/SKILL.md",
       "evals": "skills/ielts-knowledge-curator/evals/cases.json",
       "content_origin": "original",
-      "source_ids": [],
+      "source_ids": [
+        "TR-1401"
+      ],
       "dependencies": [],
       "environment_contracts": [
         "conversation-input-only",
