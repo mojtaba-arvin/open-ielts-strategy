@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.24.0
+  version: 0.25.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -167,6 +167,17 @@ A temporal adverb such as `previously` can refer to an earlier state or period. 
 Keep register natural. An informal time expression may suit conversational speech but not a formal essay or Academic Task 1 report; a more formal alternative is useful only when its syntax and meaning fit. Do not recommend uncommon or formal wording as an automatic way to improve a score. [Source: TR-1445]
 
 When describing a chart or table, use temporal language to report the chronology and values that the visual actually shows. Do not infer a cause for a change unless the task material explicitly provides that causal relationship. [Source: TR-1445]
+
+
+### Academic Task 1: selecting and comparing bar-chart data
+
+For a bar chart, first identify the groups or periods being compared and the overall pattern. Then select representative values that make the most informative comparisons visible, such as a clear high or low, a tie, a notable gap, or a meaningful change. Use those details to support the overview rather than narrating every bar in order. [Source: TR-1402]
+
+Report tied extremes accurately. If two categories share the highest or lowest value, state the tie; include a second-ranked value only when it adds a useful comparison. Do not invent a ranking or force a fixed number of figures into each paragraph. The number of details depends on the chart's complexity and the comparisons needed for a clear report. [Source: TR-1402]
+
+Choose the grouping that best explains the visual—by category, time period, or another coherent comparison pattern. Keep the report easy to follow and make sure each selected figure supports a relevant comparison rather than appearing as an isolated number. [Source: TR-1402]
+
+Use comparative vocabulary that matches the measure. Prefer precise descriptions such as `highest proportion`, `largest value`, or `lowest figure` when appropriate; avoid exaggerated or semantically unsuitable adjectives that do not describe the data accurately. [Source: TR-1402]
 
 
 ### Targeted grammar review and editing routine
