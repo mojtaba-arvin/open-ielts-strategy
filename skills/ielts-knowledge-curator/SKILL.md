@@ -10,10 +10,11 @@ compatibility: >-
   Conversation-first agent with access only to user-supplied text. No source
   fetching, paid model requirement, repository secrets, or transcript storage.
 metadata:
-  version: 0.4.0
+  version: 0.5.0
   output_type: private-knowledge-extraction
   legal_status: original-instructions
   source_type: user-supplied
+  source_ids: [TR-1401]
   environment_contracts: "conversation-input-only; no-source-fetch; no-transcript-commit; exhaustive-extraction; provenance-required"
 ---
 
