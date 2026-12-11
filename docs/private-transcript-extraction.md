@@ -19,6 +19,10 @@ PRIVATE_TRANSCRIPT_1517="$(cat /private/path/to/transcript.txt)" \
     --output /private/path/to/candidates.json
 ~~~
 
+Avoid exposing transcript contents through shell history, process inspection,
+or terminal logs. Prefer a protected local environment file or another
+short-lived secure mechanism for supplying the single-input value.
+
 ## Resumable batch utility
 
 scripts/private_transcript_batch_extract.py processes pending records from
