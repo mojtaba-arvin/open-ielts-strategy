@@ -259,5 +259,61 @@
       "uses_accuracy_and_time": 1,
       "avoids_universal_claim": 1
     }
+  },
+  {
+    "id": "reading-mode-skimming-gist",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-34smrIqaCBk"
+    ],
+    "input": "A learner is asked to summarize a supplied synthetic article's overall topic but starts searching for a single date.",
+    "expected": "Explain that skimming is appropriate for identifying the main idea and broad structure; defer targeted searching until a specific detail is needed.",
+    "rubric": {
+      "selects_skimming_for_gist": 1,
+      "distinguishes_gist_from_detail": 1,
+      "explains_purpose": 1
+    }
+  },
+  {
+    "id": "reading-mode-scanning-target",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-34smrIqaCBk"
+    ],
+    "input": "A learner needs to locate a particular year in a supplied synthetic schedule but reads every paragraph slowly.",
+    "expected": "Recommend scanning for the target year, then checking its immediate context if meaning or relation is needed.",
+    "rubric": {
+      "selects_scanning_for_target": 1,
+      "avoids_unnecessary_full_read": 1,
+      "checks_context_after_location": 1
+    }
+  },
+  {
+    "id": "reading-mode-detail-after-location",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-34smrIqaCBk"
+    ],
+    "input": "A learner finds a matching keyword but chooses an answer without reading the sentence that contains it.",
+    "expected": "Direct the learner to read the relevant sentence and surrounding context carefully to verify the proposition and any qualification.",
+    "rubric": {
+      "requires_local_detailed_read": 1,
+      "checks_qualification": 1,
+      "avoids_keyword_only_decision": 1
+    }
+  },
+  {
+    "id": "reading-skill-isolation-to-test-transfer",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-34smrIqaCBk"
+    ],
+    "input": "A learner practises skimming and scanning on general websites but struggles to combine them during timed IELTS-style tasks.",
+    "expected": "Recommend continuing isolated skill drills while adding timed, original IELTS-style practice to learn when to switch between modes.",
+    "rubric": {
+      "keeps_component_practice": 1,
+      "adds_integrated_task_practice": 1,
+      "explains_transfer": 1
+    }
   }
 ]
