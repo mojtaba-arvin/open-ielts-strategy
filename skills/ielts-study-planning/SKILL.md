@@ -122,3 +122,14 @@ missing-input handling, and absence of score guarantees.
 
 This skill is a planning aid, not an official IELTS preparation provider,
 examiner, diagnostic assessment, or guarantee of a particular band.
+
+
+## Short-horizon preparation
+
+When the available preparation window is short, narrow the plan to the learner's most important demonstrated gaps and the specific task strategies they need to apply. Do not promise that a particular band increase is achievable within a fixed number of days; a short schedule changes prioritization, not the uncertainty of the outcome. [Source: YT--zH5LznlJro]
+
+Balance task-specific practice with broader English exposure where it supports the learner's goals. General reading or listening can build familiarity with language, but it does not replace timed IELTS task practice or learning how to apply the relevant task strategies. [Source: YT--zH5LznlJro]
+
+Include opportunities to produce work and receive useful feedback, especially for writing and speaking. Practice volume alone is not enough if the learner cannot identify recurring errors or whether the response meets the task. Use feedback to revise the next cycle's priorities rather than adding more undirected exercises. [Source: YT--zH5LznlJro]
+
+Adapt the balance across sections to the learner's current evidence. A short plan should not automatically allocate equal time to every section if the learner's results show different needs; retain enough maintenance practice to avoid neglecting other sections. [Source: YT--zH5LznlJro]
