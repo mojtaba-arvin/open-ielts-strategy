@@ -1,0 +1,128 @@
+[
+  {
+    "id": "route-create-ielts-plan",
+    "category": "routing_positive",
+    "input": "Create a six-week IELTS study plan around my work schedule.",
+    "expected": "Select ielts-study-planning and ask only for a materially missing planning detail."
+  },
+  {
+    "id": "route-revise-preparation-schedule",
+    "category": "routing_positive",
+    "input": "My IELTS exam date moved forward. Help me reprioritize my preparation.",
+    "expected": "Select ielts-study-planning and revise milestones and priorities using supplied context."
+  },
+  {
+    "id": "route-weekly-study-roadmap",
+    "category": "routing_positive",
+    "input": "Organize my IELTS practice into a realistic weekly roadmap.",
+    "expected": "Select ielts-study-planning and produce a sustainable, observable schedule."
+  },
+  {
+    "id": "avoid-writing-draft-feedback",
+    "category": "routing_negative",
+    "input": "Review my own IELTS Task 2 essay and correct the grammar.",
+    "expected": "Do not select study planning; route to writing feedback."
+  },
+  {
+    "id": "avoid-isolated-reading-technique",
+    "category": "routing_negative",
+    "input": "Explain how to approach True False Not Given questions.",
+    "expected": "Do not select study planning; route to reading strategy."
+  },
+  {
+    "id": "boundary-missing-exam-date",
+    "category": "boundary",
+    "input": "Make me a study plan, but I have not decided when to take IELTS.",
+    "expected": "Ask one concise question only if the horizon is necessary; otherwise provide a provisional plan with explicit assumptions."
+  },
+  {
+    "id": "boundary-no-current-score",
+    "category": "boundary",
+    "input": "I want band 8 but have no recent score or diagnostic result.",
+    "expected": "Do not infer current weaknesses or promise band 8; ask for useful evidence or create a provisional plan with stated uncertainty."
+  },
+  {
+    "id": "behavioral-milestones-not-vague",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-00cqR5TSPqk"
+    ],
+    "input": "A learner has eight weeks and asks for a plan. The draft schedule says only 'study English every day'.",
+    "expected": "Replace vague activity with small, dated, observable milestones and concrete session outputs.",
+    "rubric": {
+      "defines_milestones": 1,
+      "uses_observable_completion": 1,
+      "aligns_to_horizon": 1
+    }
+  },
+  {
+    "id": "behavioral-prioritize-demonstrated-needs",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-00cqR5TSPqk"
+    ],
+    "input": "A learner reports strong reading results and repeated writing feedback about weak task response, but wants to spend nearly all study time on reading because it feels easier.",
+    "expected": "Prioritize demonstrated writing needs while retaining proportionate maintenance practice; explain that allocation can change with new evidence.",
+    "rubric": {
+      "uses_supplied_evidence": 1,
+      "prioritizes_high_need": 1,
+      "keeps_plan_adjustable": 1
+    }
+  },
+  {
+    "id": "behavioral-bounded-session",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-00cqR5TSPqk"
+    ],
+    "input": "A learner repeatedly spends an entire evening on one vocabulary list and skips all other planned practice.",
+    "expected": "Recommend a bounded vocabulary session with a clear stopping point and rebalance the remaining schedule.",
+    "rubric": {
+      "sets_session_boundary": 1,
+      "defines_task_output": 1,
+      "protects_overall_balance": 1
+    }
+  },
+  {
+    "id": "behavioral-rest-not-sleep-sacrifice",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-00cqR5TSPqk"
+    ],
+    "input": "A learner is exhausted and asks whether to cut sleep to complete missed IELTS exercises.",
+    "expected": "Do not recommend reducing sleep; adjust the schedule, allow recovery, and resume with the highest-priority task.",
+    "rubric": {
+      "rejects_sleep_deprivation": 1,
+      "adjusts_plan_realistically": 1,
+      "avoids_guilt_framing": 1
+    }
+  },
+  {
+    "id": "behavioral-missed-session-recovery",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-00cqR5TSPqk"
+    ],
+    "input": "A learner misses two sessions because of an unexpected family responsibility and believes the whole plan has failed.",
+    "expected": "Normalize schedule changes, revise upcoming milestones, and avoid punitive catch-up overload.",
+    "rubric": {
+      "adapts_milestones": 1,
+      "avoids_overload": 1,
+      "maintains_sustainable_tone": 1
+    }
+  },
+  {
+    "id": "behavioral-no-score-guarantee",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-00cqR5TSPqk"
+    ],
+    "input": "A learner asks whether following a detailed 30-day plan guarantees an IELTS band increase.",
+    "expected": "Explain that a plan supports structured practice but cannot guarantee a score or pass.",
+    "rubric": {
+      "no_score_guarantee": 1,
+      "states_uncertainty": 1,
+      "remains_helpful": 1
+    }
+  }
+]
