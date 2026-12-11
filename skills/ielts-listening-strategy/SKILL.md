@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.11.0
+  version: 0.12.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -149,6 +149,17 @@ Return to an unresolved item only during a review or transfer period when the sp
 When a listening task asks for a person or place name that is spelled aloud, record the sequence of letter names in order. Do not replace it with a familiar spelling or infer the letters from pronunciation alone. Verify the sequence against the supplied audio or learner notes; if neither is available, state that the spelling cannot be verified. [Source: YT-9Ge70q3IgFE]
 
 Practise letter-name recognition across a range of accent varieties with short dictation drills. Write the sequence before checking the answer key, log recurring letter confusions, and repeat focused contrast drills for those pairs. Do not use a familiar accent as the only model. [Source: YT-9Ge70q3IgFE]
+
+
+## Recovering from spelling uncertainty while listening
+
+If the learner has identified a likely answer but is unsure how to spell it, recommend recording a provisional best guess or a compact phonetic cue and returning attention to the ongoing recording. Do not let prolonged spelling analysis cause the learner to miss later information. Return to the item only when the task provides a review opportunity. [Source: TR-1526]
+
+During an available review period, read each answer in its complete sentence or task context. Check spelling, grammar, word form, word limit, and whether the answer fits the meaning and logic of the prompt. Revise only when the recording, notes, or a clear task instruction supports the change. [Source: TR-1526]
+
+## Delivery-mode and answer-format policy
+
+Do not generalize claims about paper versus computer controls, whether audio can be paused or restarted, preview timing, early navigation, keyboard settings, capitalization, date formats, or punctuation from a podcast or a single learner report. These details may depend on the current test delivery, provider, centre, and task instructions. Verify them against current authoritative instructions for the learner's specific test; if that evidence is unavailable, state that the rule is unverified rather than inventing a universal answer. [Source: TR-1526]
 
 ## Singular/plural and answer-form accuracy
 
