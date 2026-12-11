@@ -11,6 +11,7 @@ from pathlib import Path
 import re
 import stat
 import sys
+from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
@@ -31,6 +32,20 @@ def _outside_repository(path: Path, label: str) -> Path:
     if resolved == ROOT or ROOT in resolved.parents:
         raise ValueError(f"{label} must be outside the public repository")
     return resolved
+
+
+def _validate_local_endpoint(value: str) -> str:
+    parsed = urlparse(value)
+    if (
+        parsed.scheme != "http"
+        or parsed.hostname not in {"127.0.0.1", "localhost", "::1"}
+        or parsed.username
+        or parsed.password
+        or parsed.query
+        or parsed.fragment
+    ):
+        raise ValueError("model endpoint must be a loopback HTTP URL")
+    return value
 
 
 def _git_blob_sha(data: bytes) -> str:
@@ -179,6 +194,7 @@ def main(argv=None, provider_factory=None) -> int:
     args = parser.parse_args(argv)
 
     try:
+        endpoint = _validate_local_endpoint(args.endpoint)
         source_root = _outside_repository(Path(args.source_dir), "source directory")
         manifest_path = _outside_repository(Path(args.manifest), "private manifest")
         output_path = _outside_repository(Path(args.output_dir), "output directory")
@@ -229,7 +245,7 @@ def main(argv=None, provider_factory=None) -> int:
                 factory = build_extraction_provider
             else:
                 factory = provider_factory
-            provider = factory("ollama", model=args.model, endpoint=args.endpoint)
+            provider = factory("ollama", model=args.model, endpoint=endpoint)
         else:
             provider = None
 
