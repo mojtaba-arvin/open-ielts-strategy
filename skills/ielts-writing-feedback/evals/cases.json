@@ -959,5 +959,66 @@
       "prioritizes_development": 1,
       "avoids_unrelated_padding": 1
     }
+  },
+  {
+    "id": "task1-temporal-map-major-changes-overview",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-FDPXgD-sGZ0"
+    ],
+    "input": "Synthetic maps show a riverside district in 1990 and 2020. A warehouse area becomes housing, a footbridge is added, a small clinic remains in the same place, and several minor paths are unchanged.",
+    "expected": "Classify the visual as temporal, select the major transformation and bridge addition, mention the unchanged clinic only if it helps the overview, and organize the report around the clearest time or spatial grouping without listing every path. [Source: YT-FDPXgD-sGZ0]",
+    "rubric": {
+      "classifies_temporal_map": 1,
+      "selects_salient_changes": 1,
+      "uses_unchanged_feature_selectively": 1,
+      "writes_overview_of_dominant_change": 1,
+      "uses_coherent_grouping": 1
+    }
+  },
+  {
+    "id": "task1-static-map-alternative-sites",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-FDPXgD-sGZ0"
+    ],
+    "input": "A synthetic static map compares two possible locations for a public clinic. Site A is close to a bus route but has limited road access; Site B is near a car park and existing shops but farther from the bus stop.",
+    "expected": "Treat the map as a static comparison, identify the main access trade-off, compare relevant surroundings for each site, and avoid change-over-time language.",
+    "rubric": {
+      "classifies_static_map": 1,
+      "compares_access": 1,
+      "uses_relevant_surroundings": 1,
+      "states_clear_overall_contrast": 1,
+      "avoids_temporal_language": 1
+    }
+  },
+  {
+    "id": "task1-map-label-precision",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-FDPXgD-sGZ0"
+    ],
+    "input": "A supplied map labels a building 'community centre'. The learner wants to replace every occurrence with 'civic hall' even though the map does not establish that the terms are equivalent.",
+    "expected": "Retain the precise label where needed or use a natural paraphrase only when it preserves the feature's meaning; do not force an inaccurate synonym.",
+    "rubric": {
+      "preserves_feature_identity": 1,
+      "uses_paraphrase_conditionally": 1,
+      "avoids_forced_synonym": 1
+    }
+  },
+  {
+    "id": "task1-no-map-no-factual-claims",
+    "category": "boundary",
+    "source_ids": [
+      "YT-FDPXgD-sGZ0"
+    ],
+    "input": "The learner asks for feedback on a map report but supplies only the written response, not the map or task prompt.",
+    "expected": "Assess language and organization where possible, but withhold claims about which changes, stable features, or site differences are accurate; ask for the visual to assess factual coverage.",
+    "rubric": {
+      "states_visual_evidence_limit": 1,
+      "avoids_inventing_map_features": 1,
+      "limits_feedback_appropriately": 1,
+      "requests_visual": 1
+    }
   }
 ]
