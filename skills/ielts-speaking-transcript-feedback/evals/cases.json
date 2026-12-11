@@ -1771,5 +1771,80 @@
       "prioritizes_accuracy": 1,
       "prioritizes_relevance": 1
     }
+  },
+  {
+    "id": "speaking-third-conditional-past-counterfactual",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-885"
+    ],
+    "input": "A learner says, 'If I had started practising earlier, I would have felt more confident on test day,' and asks what time relationship the sentence expresses.",
+    "expected": "Explain that the third conditional links an unreal past condition in the past perfect with an imagined past result using would/could/might have plus the past participle. [Source: TR-885]",
+    "rubric": {
+      "identifies_unreal_past_condition": 1,
+      "uses_past_perfect_if_clause": 1,
+      "uses_modal_have_participle_result": 1,
+      "explains_past_result": 1
+    }
+  },
+  {
+    "id": "speaking-third-vs-second-conditional-time",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-885"
+    ],
+    "input": "A learner compares 'If I had more time, I would study' with 'If I had had more time, I would have studied' and asks why the verb patterns differ.",
+    "expected": "Distinguish the second conditional's hypothetical present/future meaning from the third conditional's unreal past condition and result; explain the form–time relationship without treating the past-shaped second conditional as a past event. [Source: TR-885]",
+    "rubric": {
+      "distinguishes_second_and_third": 1,
+      "identifies_present_future_hypothesis": 1,
+      "identifies_past_counterfactual": 1,
+      "explains_form_meaning": 1
+    }
+  },
+  {
+    "id": "speaking-if-only-past-regret-standard-form",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-885"
+    ],
+    "input": "A learner writes, 'If only I would have prepared more carefully, I would have felt calmer' and asks for a standard formal version.",
+    "expected": "Offer the standard past-regret form 'If only I had prepared more carefully, I would have felt calmer'; explain that the if-only clause uses past perfect in this pattern. [Source: TR-885]",
+    "rubric": {
+      "corrects_if_only_clause": 1,
+      "uses_past_perfect": 1,
+      "retains_result_clause": 1,
+      "explains_regret_meaning": 1
+    }
+  },
+  {
+    "id": "speaking-wish-past-perfect-regret",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-885"
+    ],
+    "input": "A learner wants to express regret about not visiting a friend last year and writes, 'I wish I would have visited her'.",
+    "expected": "Recommend the standard formal past-regret pattern 'I wish I had visited her', distinguishing regret about a completed past situation from a present wish. [Source: TR-885]",
+    "rubric": {
+      "identifies_past_regret": 1,
+      "uses_wish_plus_past_perfect": 1,
+      "distinguishes_present_wish": 1,
+      "maintains_intended_meaning": 1
+    }
+  },
+  {
+    "id": "speaking-past-regret-not-filler-or-score-hack",
+    "category": "boundary",
+    "source_ids": [
+      "TR-885"
+    ],
+    "input": "A learner wants to add an imagined regret to every Part 2 story because they believe third conditionals guarantee a higher score.",
+    "expected": "Reject the guarantee and recommend a past counterfactual only when it genuinely clarifies a relevant consequence or regret; do not extend an answer with unrelated or fabricated events. [Source: TR-885]",
+    "rubric": {
+      "rejects_score_guarantee": 1,
+      "checks_relevance": 1,
+      "avoids_filler": 1,
+      "avoids_fabrication": 1
+    }
   }
 ]
