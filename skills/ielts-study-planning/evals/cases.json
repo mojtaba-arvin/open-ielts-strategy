@@ -124,5 +124,47 @@
       "states_uncertainty": 1,
       "remains_helpful": 1
     }
+  },
+  {
+    "id": "short-horizon-no-band-promise",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--zH5LznlJro"
+    ],
+    "input": "A learner has 30 days and asks whether following a study plan guarantees a one-band increase.",
+    "expected": "Explain that a short plan can prioritize practice but cannot guarantee a band increase; avoid repeating anecdotal outcomes as predictions.",
+    "rubric": {
+      "rejects_score_guarantee": 1,
+      "distinguishes_plan_from_outcome": 1,
+      "offers_prioritization": 1
+    }
+  },
+  {
+    "id": "short-horizon-strategy-plus-practice",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--zH5LznlJro"
+    ],
+    "input": "A learner spends all preparation time reading general English articles but has not practised any IELTS task or learned task-specific strategies.",
+    "expected": "Balance broader language exposure with task-specific strategy learning and actual IELTS practice; do not treat general exposure as a substitute.",
+    "rubric": {
+      "includes_task_strategy": 1,
+      "includes_task_practice": 1,
+      "keeps_general_exposure_proportionate": 1
+    }
+  },
+  {
+    "id": "short-horizon-feedback-loop",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--zH5LznlJro"
+    ],
+    "input": "A learner writes many practice essays but never reviews errors or receives feedback and asks how to fit more essays into a short schedule.",
+    "expected": "Prioritize a feedback and revision loop so practice reveals recurring gaps; do not equate raw volume with effective preparation.",
+    "rubric": {
+      "prioritizes_feedback": 1,
+      "uses_error_patterns": 1,
+      "avoids_volume_only_plan": 1
+    }
   }
 ]

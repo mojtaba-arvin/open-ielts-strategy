@@ -89,11 +89,12 @@
     },
     {
       "name": "ielts-study-planning",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "path": "skills/ielts-study-planning/SKILL.md",
       "evals": "skills/ielts-study-planning/evals/cases.json",
       "content_origin": "original",
       "source_ids": [
+        "YT--zH5LznlJro",
         "YT-00cqR5TSPqk"
       ],
       "dependencies": [],
