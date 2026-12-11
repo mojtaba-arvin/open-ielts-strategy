@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.5.0
+  version: 0.6.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1515, TR-1517, TR-1533]
+  source_ids: [TR-1515, TR-1517, TR-1533, YT-0R3jq-uSX1U]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
