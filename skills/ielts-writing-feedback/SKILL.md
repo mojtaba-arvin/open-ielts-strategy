@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.22.0
+  version: 0.23.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -309,3 +309,14 @@ Use verbs that describe the actual stage precisely. Vary generic verbs when a mo
 
 Paraphrase common labels naturally when the meaning is clear. Preserve technical or specific labels when no safe equivalent exists, and do not guess the meaning of an unfamiliar label. Accurate naming is more important than avoiding every repeated word. [Source: YT-3egZ9sBTMl4]
 
+## Countable and uncountable nouns: linked accuracy checks
+
+Determine countability from the noun's intended meaning in the sentence, not from a memorized list alone. In common academic meanings, nouns such as `information`, `advice`, `knowledge`, `research`, `evidence`, and `equipment` are uncountable. Some nouns can shift between mass and count uses when the meaning changes, so inspect the actual reference before editing. [Source: TR-1340] [Source: TR-1152]
+
+When a noun is uncountable in the intended sense, do not add a regular plural `-s` or place `a/an` directly before it. It normally takes singular verb agreement. Check these as a linked pattern: noun form, determiner or article, and the number of the verb. Correcting only one part can leave the sentence ungrammatical. [Source: TR-1340] [Source: TR-1152]
+
+Use quantifiers and measure phrases that fit uncountable nouns, such as `some`, `much`, `a lot of`, or a unit phrase like `a piece of` or `several pieces of`. When the learner needs to count individual units, name the unit rather than pluralizing the mass noun incorrectly. [Source: TR-1340] [Source: TR-1152]
+
+Distinguish a mass reference from individual countable items where English permits both. For example, `hair` can refer to hair collectively or to individual strands; the appropriate article, plural form, and verb agreement follow the chosen meaning. Do not mark a valid count use as wrong merely because the same noun is often uncountable. [Source: TR-1340] [Source: TR-1152]
+
+Treat accurate countability and agreement as part of grammatical control, not as a score shortcut. Do not promise a band outcome from correcting one noun class; assess the complete response and preserve the writer's intended meaning. [Source: TR-1340] [Source: TR-1152]
