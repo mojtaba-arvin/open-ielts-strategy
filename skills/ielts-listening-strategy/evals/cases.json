@@ -259,5 +259,61 @@
       "practises_concise_preview": 1,
       "qualifies_time_target": 1
     }
+  },
+  {
+    "id": "listening-select-high-information-cues",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1Q6NcJFTqtw"
+    ],
+    "input": "A learner underlines every word in the listening questions and cannot identify what to listen for.",
+    "expected": "Select a small number of high-information words such as key nouns, verbs, names, numbers, negatives, and qualifiers.",
+    "rubric": {
+      "selects_discriminative_cues": 1,
+      "avoids_marking_every_word": 1,
+      "explains_tracking_purpose": 1
+    }
+  },
+  {
+    "id": "listening-paraphrase-not-exact-match",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1Q6NcJFTqtw"
+    ],
+    "input": "A learner misses an answer because the recording uses a paraphrase instead of repeating the exact phrase from the question.",
+    "expected": "Explain that question keywords are navigation cues and the learner must listen for equivalent meaning or paraphrase.",
+    "rubric": {
+      "recognizes_paraphrase": 1,
+      "does_not_require_exact_wording": 1,
+      "uses_context": 1
+    }
+  },
+  {
+    "id": "listening-recover-after-missed-answer",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1Q6NcJFTqtw"
+    ],
+    "input": "A learner misses one answer and keeps thinking about it, then misses the next three questions.",
+    "expected": "Recommend marking the missed item uncertain, shifting attention to the next question's cues, and returning only if review time is available.",
+    "rubric": {
+      "moves_to_next_question": 1,
+      "avoids_mental_replay": 1,
+      "protects_later_answers": 1
+    }
+  },
+  {
+    "id": "listening-notes-proportionality",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1Q6NcJFTqtw"
+    ],
+    "input": "A learner tries to write down every sentence during a listening task and misses the answer fields.",
+    "expected": "Recommend concise notes only when they help capture an answer or relationship; do not impose a universal ban on notes.",
+    "rubric": {
+      "rejects_full_transcription": 1,
+      "allows_concise_notes": 1,
+      "adapts_to_task": 1
+    }
   }
 ]
