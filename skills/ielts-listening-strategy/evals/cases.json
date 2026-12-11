@@ -652,5 +652,94 @@
       "does_not_require_imitation": 1,
       "retains_test_format_practice": 1
     }
+  },
+  {
+    "id": "listening-spelling-uncertainty-keep-tracking",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1526"
+    ],
+    "input": "During a continuous listening exercise, a learner recognizes an answer but becomes stuck deciding its spelling and misses the next question.",
+    "expected": "Recommend recording a provisional best guess or brief phonetic cue, then returning attention to the next question; use a review period only if the task provides one. [Source: TR-1526]",
+    "rubric": {
+      "captures_provisional_answer": 1,
+      "returns_attention_to_audio": 1,
+      "avoids_dwelling": 1,
+      "conditions_review_on_instructions": 1
+    }
+  },
+  {
+    "id": "listening-review-answer-in-full-context",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1526"
+    ],
+    "input": "A learner has a permitted answer-check period and asks what to verify after entering hurried listening answers.",
+    "expected": "Recommend checking spelling, grammar, word form, word limit, and whether the answer fits the complete sentence and meaning; change answers only when evidence supports the correction. [Source: TR-1526]",
+    "rubric": {
+      "checks_spelling": 1,
+      "checks_grammar_and_word_form": 1,
+      "checks_word_limit": 1,
+      "checks_sentence_logic": 1,
+      "avoids_anxiety_edits": 1
+    }
+  },
+  {
+    "id": "listening-test-controls-require-current-policy",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1526"
+    ],
+    "input": "A learner asks whether they can pause or restart the listening audio on their computer-delivered IELTS test.",
+    "expected": "Do not present a podcast statement as current universal policy; explain that controls depend on the current test delivery and official instructions, and direct the learner to the relevant official provider or test-centre guidance. [Source: TR-1526]",
+    "rubric": {
+      "avoids_unverified_policy": 1,
+      "identifies_delivery_specificity": 1,
+      "requests_or_uses_authoritative_context": 1,
+      "does_not_invent_controls": 1
+    }
+  },
+  {
+    "id": "listening-capitalization-policy-not-generalized",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1526"
+    ],
+    "input": "A learner asks whether typing every listening answer in uppercase is always accepted and recommended.",
+    "expected": "Do not make a universal claim about keyboard settings or answer acceptance from an unverified source; distinguish spelling/capitalization practice from current test-interface rules and refer to official instructions. [Source: TR-1526]",
+    "rubric": {
+      "avoids_universal_claim": 1,
+      "distinguishes_language_from_interface_policy": 1,
+      "refers_to_official_instructions": 1
+    }
+  },
+  {
+    "id": "listening-date-format-punctuation-needs-verification",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1526"
+    ],
+    "input": "A learner asks whether two regional date formats and omitted punctuation are guaranteed to be accepted in the current listening test.",
+    "expected": "Do not guarantee acceptance based on a podcast; explain that answer-format requirements must be checked against the current official test instructions and task wording. [Source: TR-1526]",
+    "rubric": {
+      "no_acceptance_guarantee": 1,
+      "uses_current_official_instructions": 1,
+      "considers_task_wording": 1
+    }
+  },
+  {
+    "id": "listening-review-before-next-section-navigation",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1526"
+    ],
+    "input": "A learner wants to skip a stated answer-check period to preview the next section early.",
+    "expected": "Advise following the instructions and timing actually presented in the test; when a check period is provided, use it for targeted answer verification rather than assuming early navigation is permitted. [Source: TR-1526]",
+    "rubric": {
+      "follows_presented_instructions": 1,
+      "uses_available_check_period": 1,
+      "avoids_assumed_navigation": 1,
+      "checks_answer_quality": 1
+    }
   }
 ]

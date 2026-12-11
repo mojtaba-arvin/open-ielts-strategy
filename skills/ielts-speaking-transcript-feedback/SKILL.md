@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.16.0
+  version: 1.18.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -318,6 +318,16 @@ Help learners build a small, useful topic lexicon by grouping terms around a sub
 Do not turn topic vocabulary into a memorized list to be inserted wholesale. Prioritize a few accurate, relevant choices over obscure terms, and do not imply that a topic is guaranteed to appear or that specialized vocabulary alone raises a band score. [Source: YT--Gq-AZqVAms]
 
 
+## Explaining culturally specific items concisely
+
+When a learner mentions a locally familiar food, object, custom, or activity that an unfamiliar listener may not recognize, recommend naming its broad category first and then adding one or two distinguishing details, such as what it contains, how it is made or used, or when people commonly encounter it. Keep the explanation tied to the question rather than assuming the listener already knows the local name. [Source: TR-1285]
+
+For a short Part 1 response, prefer a direct answer supported by a small number of concrete details. Do not turn a simple preference question into a long list or an extended background story merely to display vocabulary. [Source: TR-1285]
+
+When a multiword expression has both literal and figurative uses, explain the intended sense from its context and usual collocation. Do not assume that related senses are interchangeable or that a colloquial expression is suitable in every register. [Source: TR-1285]
+
+Assess colloquial language for meaning, collocation, register, audience, and fit to the learner's intended point. Do not recommend slang, novelty, or less-common wording as an automatic score advantage, and do not force a phrase into an unrelated answer. [Source: TR-1285]
+
 ## Handling an unfamiliar Part 2 topic
 
 If a Part 2 topic is unfamiliar, do not pretend to have specialist knowledge. Identify a relevant point you genuinely can discuss—such as a personal memory, an observation, a related experience, or a limited fact you can state confidently—and use it to build a coherent response. Briefly acknowledge the knowledge gap when it helps, then develop the part you can explain. [Source: YT--VG0J-I8WXw]
@@ -410,3 +420,20 @@ For a yes/no or unusual question, answer it first. If more development is needed
 
 An examiner's interruption alone does not establish that an answer was too short or unsuccessful. A transcript cannot prove the duration or the examiner's reason for moving on; assess the supplied content and avoid inferring performance from the interruption. [Source: TR-1312]
 
+## Answer openings and sentence-frame variety
+
+When reviewing several answers together, notice whether the learner repeatedly relies on the same opening or sentence frame. Treat this as a pattern to review, not an automatic error in an isolated answer. [Source: TR-1636]
+
+Recommend a short review after practice: compare a few responses, identify one recurring pattern, and select a more suitable structure for a later attempt. Do not encourage the learner to monitor every sentence while speaking if that self-monitoring distracts them from communicating. [Source: TR-1636]
+
+Choose an opening by its communicative function rather than by memorizing a list of impressive phrases. Useful functions include stating a direct position, foregrounding the particular aspect that answers the question, making a supported evaluation, introducing a genuine personal observation, or adding a relevant contrast after an initial point. These are optional choices, not a required sequence or phrase quota. [Source: TR-1636]
+
+A focus-oriented construction can help make the relevant feature or reason explicit, but recommend it only when it clarifies the answer. Preserve simpler wording when it is already direct and accurate; do not treat structural complexity or novelty as evidence of stronger performance. [Source: TR-1636]
+
+Calibrate evaluative language to the scope of the question and the support the learner provides. Strong or absolute wording is not inherently better; suggest qualification when a broad claim exceeds the available reasoning or turns a personal preference into an unsupported universal rule. [Source: TR-1636]
+
+Use a personal-experience frame only when it introduces a genuine, relevant experience or observation. Do not advise learners to fabricate personal facts to accommodate a preferred expression; help them select a truthful example or clearly label a hypothetical illustration. [Source: TR-1636]
+
+Use a contrast transition only when the response contains a real contrast or qualification. When both sides matter to the question, develop each with relevant explanation rather than attaching a contrast marker to an unsupported second clause. A contrast marker may connect ideas within an answer; it need not be used as an opening formula. [Source: TR-1636]
+
+A transcript can reveal repeated wording, sentence frames, and the logical relationship expressed by a transition. It cannot establish whether the learner's intonation or vocal delivery successfully signalled that relationship; retain the text-only assessment boundary. [Source: TR-1636]
