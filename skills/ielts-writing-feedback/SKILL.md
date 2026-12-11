@@ -169,3 +169,16 @@ For a comparison with a noun phrase, prefer the widely accepted formal construct
 Distinguish the comparison word "than" from the time/order word "then". They are homophones in many varieties of English, so a spoken response cannot show which spelling the learner intends; in writing, check whether the sentence expresses comparison or sequence before correcting it. [Source: YT-0GmeoCNA--A]
 
 When correcting a comparison, preserve the intended relationship and compare like with like. Do not mechanically replace every "than" with "from", because "than" remains necessary in comparative structures such as comparisons of degree. [Source: YT-0GmeoCNA--A]
+
+
+### Task 2: prompt paraphrase and introduction alignment
+
+Read the full prompt carefully before paraphrasing it. Identify its central topic, proposition, scope, and requested task; then express that meaning in clear original language. A word-for-word synonym swap can distort the task or introduce an off-topic interpretation. [Source: YT-0UK-Op4pLrM]
+
+Keep the opening focused. A concise paraphrase of the prompt's central idea is often sufficient to introduce the topic; add background only when it contributes relevant context rather than as an automatic extra sentence. Do not prescribe one fixed sentence count for every Task 2 introduction. [Source: YT-0UK-Op4pLrM]
+
+For prompts that ask the learner to take or explain a position, make the position clear in the introduction. Where the task requires discussion of alternative views, signal which views will be considered; where it asks for the learner's own position, ensure the thesis states that position accurately. Adapt the introduction to the exact instruction rather than applying one formula to all prompt types. [Source: YT-0UK-Op4pLrM]
+
+Use the thesis as a concise guide to the essay's actual direction. It should preview the approach and main line of response without promising body paragraphs that the essay does not deliver. Check alignment again after reviewing the completed draft. [Source: YT-0UK-Op4pLrM]
+
+When paraphrasing, preserve qualifiers, comparisons, conditions, and the strength of the original claim. If the learner's paraphrase changes the proposition, explain the meaning shift and correct it before evaluating the essay's argument. [Source: YT-0UK-Op4pLrM]
