@@ -1563,5 +1563,80 @@
       "checks_specificity": 1,
       "uses_shared_context": 1
     }
+  },
+  {
+    "id": "writing-passive-focus-on-affected-result",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-874"
+    ],
+    "input": "A learner writes a Task 2 sentence about laboratory samples but the identity of the person storing them is irrelevant to the argument.",
+    "expected": "Use passive voice when the samples or resulting state are the information focus and the agent is unknown or unimportant; keep the sentence's tense and meaning accurate. [Source: TR-874]",
+    "rubric": {
+      "identifies_information_focus": 1,
+      "uses_passive_appropriately": 1,
+      "handles_agent_relevance": 1,
+      "maintains_tense_and_meaning": 1
+    }
+  },
+  {
+    "id": "writing-active-voice-when-agent-matters",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-874"
+    ],
+    "input": "A learner describes a policy decision and the essay needs to identify which government agency made the decision.",
+    "expected": "Retain active voice when the actor or responsibility is important to the claim; do not hide a relevant agent merely to vary sentence structure. [Source: TR-874]",
+    "rubric": {
+      "identifies_relevant_agent": 1,
+      "retains_active_voice": 1,
+      "preserves_responsibility": 1,
+      "avoids_forced_passive": 1
+    }
+  },
+  {
+    "id": "writing-passive-be-participle-agreement",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-874"
+    ],
+    "input": "A learner writes 'The applications was reviewed by the committee' and asks for a correction.",
+    "expected": "Correct the passive auxiliary to agree with the plural subject while retaining the past participle and intended tense: 'The applications were reviewed...' [Source: TR-874]",
+    "rubric": {
+      "identifies_passive_structure": 1,
+      "corrects_be_agreement": 1,
+      "retains_past_participle": 1,
+      "preserves_tense": 1
+    }
+  },
+  {
+    "id": "writing-passive-agent-phrase-only-when-useful",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-874"
+    ],
+    "input": "A learner writes 'The road was repaired by workers' in a report where the workers are unknown and irrelevant.",
+    "expected": "Explain that the by-phrase can be omitted when the agent adds no useful information, while retaining it when identifying the agent matters to the task. [Source: TR-874]",
+    "rubric": {
+      "identifies_agent_irrelevance": 1,
+      "omits_unneeded_by_phrase": 1,
+      "explains_optional_agent": 1,
+      "maintains_clarity": 1
+    }
+  },
+  {
+    "id": "writing-passive-not-formality-or-score-shortcut",
+    "category": "boundary",
+    "source_ids": [
+      "TR-874"
+    ],
+    "input": "A learner wants to convert every active sentence in an essay into passive voice because they believe passive sentences automatically sound more academic.",
+    "expected": "Reject blanket conversion; choose voice according to information focus, agent relevance, clarity, and naturalness, not as a guaranteed score enhancer. [Source: TR-874]",
+    "rubric": {
+      "rejects_blanket_conversion": 1,
+      "checks_information_focus": 1,
+      "prioritizes_clarity": 1,
+      "no_score_shortcut": 1
+    }
   }
 ]
