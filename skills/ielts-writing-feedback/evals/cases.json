@@ -1093,5 +1093,80 @@
       "preserves_technical_label_when_needed": 1,
       "limits_claims_to_visible_evidence": 1
     }
+  },
+  {
+    "id": "writing-brainstorm-both-requested-perspectives",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1577"
+    ],
+    "input": "A Task 2 prompt explicitly asks the learner to discuss two views, but their plan contains reasons for only the view they personally support.",
+    "expected": "Before drafting, generate plausible reasons for each requested perspective, then choose relevant points that can be developed fairly; preserve the learner's own position if the prompt also asks for it. [Source: TR-1577]",
+    "rubric": {
+      "recognizes_both_sides_required": 1,
+      "plans_each_perspective": 1,
+      "selects_developable_points": 1,
+      "preserves_requested_position": 1
+    }
+  },
+  {
+    "id": "writing-brainstorm-choose-supportable-ideas",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1577"
+    ],
+    "input": "A learner has several possible arguments for and against remote education but can explain only one of them with a concrete reason or example.",
+    "expected": "Select the strongest relevant idea for each required side based on whether it can be explained and supported with meaningful detail or an apt example; do not choose an idea only because it sounds sophisticated. [Source: TR-1577]",
+    "rubric": {
+      "selects_relevant_ideas": 1,
+      "checks_explainability": 1,
+      "uses_supporting_detail": 1,
+      "avoids_sophistication_bias": 1
+    }
+  },
+  {
+    "id": "writing-brainstorm-limit-list-and-develop",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1577"
+    ],
+    "input": "A learner spends most of their planning time listing many possible advantages and disadvantages but has no developed reasoning for the essay.",
+    "expected": "Narrow the brainstorm to a manageable set of supportable points and develop each through explanation and relevant detail; a long list is not a substitute for a coherent argument. [Source: TR-1577]",
+    "rubric": {
+      "narrows_idea_list": 1,
+      "prioritizes_development": 1,
+      "connects_examples_to_reasons": 1,
+      "maintains_prompt_focus": 1
+    }
+  },
+  {
+    "id": "writing-both-sides-fair-development",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1577"
+    ],
+    "input": "A learner's discuss-both-views essay gives one perspective a detailed explanation but reduces the other to a single unsupported sentence.",
+    "expected": "Recommend relevant, fair development of both perspectives, with a reason and support for each; do not require equal word counts or a rigid paragraph formula when the task and argument call for a different balance. [Source: TR-1577]",
+    "rubric": {
+      "develops_both_views": 1,
+      "uses_support_for_each": 1,
+      "avoids_token_second_side": 1,
+      "avoids_rigid_word_count": 1
+    }
+  },
+  {
+    "id": "writing-do-not-force-two-sided-plan",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1577"
+    ],
+    "input": "A learner receives an agree/disagree prompt that asks for their position, and asks whether they must invent an opposing paragraph because brainstorming both sides is always recommended.",
+    "expected": "Explain that a two-perspective brainstorm is useful only when the prompt requires or benefits from evaluating both sides; keep the essay centered on the actual task and do not impose an unrelated opposing view. [Source: TR-1577]",
+    "rubric": {
+      "checks_actual_prompt": 1,
+      "avoids_unrequested_both_sides": 1,
+      "maintains_position_focus": 1,
+      "uses_adaptive_planning": 1
+    }
   }
 ]
