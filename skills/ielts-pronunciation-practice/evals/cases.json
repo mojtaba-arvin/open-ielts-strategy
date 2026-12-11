@@ -138,5 +138,47 @@
       "includes_perception_practice": 1,
       "includes_production_practice": 1
     }
+  },
+  {
+    "id": "thought-group-pause-at-meaning-boundary",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-hV0mjc23PLY"
+    ],
+    "input": "A learner reads an original sentence with no pauses and rushes the entire message in one breath.",
+    "expected": "Mark meaningful thought-group boundaries and practise brief pauses between connected idea units to improve message segmentation.",
+    "rubric": {
+      "identifies_meaning_units": 1,
+      "marks_boundaries": 1,
+      "avoids_run_on_delivery": 1
+    }
+  },
+  {
+    "id": "thought-group-no-pause-inside-phrase",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-hV0mjc23PLY"
+    ],
+    "input": "A learner pauses between an adjective and its noun and between a verb and its required complement.",
+    "expected": "Explain that pauses should not split tightly connected phrase elements; regroup the words according to syntax and meaning.",
+    "rubric": {
+      "detects_internal_phrase_pauses": 1,
+      "uses_syntactic_grouping": 1,
+      "restores_phrase_coherence": 1
+    }
+  },
+  {
+    "id": "thought-group-avoid-mechanical-pauses",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-hV0mjc23PLY"
+    ],
+    "input": "A learner inserts a pause after every three words because they believe all sentences should have equal-length chunks.",
+    "expected": "Reject fixed word-count grouping and use meaningful syntax and information units to determine natural pause locations.",
+    "rubric": {
+      "rejects_fixed_word_count": 1,
+      "uses_meaning_based_groups": 1,
+      "avoids_overfragmentation": 1
+    }
   }
 ]
