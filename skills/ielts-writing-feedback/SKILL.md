@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.26.0
+  version: 0.27.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -352,3 +352,13 @@ Use `the` when the reader can identify the intended noun from prior mention, sha
 Use zero article when referring generally to plural count nouns or uncountable nouns. Use `the` with those same noun types when the sentence refers to a particular identifiable group, quantity, or body of material. Distinguish generic statements from references to a specific set before adding or removing the article. [Source: TR-871]
 
 Check article choice together with noun countability and number. A singular countable noun normally needs a determiner; an uncountable noun in its mass meaning does not take `a/an`; and a plural noun may take zero article for a general category or `the` for a specific group. Preserve the intended scope and meaning when correcting the sentence. [Source: TR-871]
+
+## Active and passive voice by information focus
+
+Choose voice according to what the sentence needs to foreground. Use passive voice when the affected entity, result, or process is the main information and the agent is unknown, unimportant, or already obvious. The passive is formed with an appropriate tense of `be` plus the past participle; make sure the auxiliary agrees with the grammatical subject and carries the intended tense. [Source: TR-874]
+
+Retain active voice when the actor, responsibility, or cause is important to the argument. Do not hide a relevant agent simply to vary sentence structure. A `by`-phrase is optional: include it when identifying the agent adds useful information, and omit it when the agent does not matter to the point. [Source: TR-874]
+
+The existing Academic Task 1 process-diagram guidance still applies: use passive when the diagram focuses on a stage or result and does not identify an important actor, and use active when a named agent performs a meaningful action. Extend the same information-focus principle to Task 2, but do not convert every sentence about people or institutions into passive voice. [Source: TR-874]
+
+Treat passive voice as a grammatical choice, not a formality badge or score shortcut. Prefer the voice that makes the claim clearest and most accurate; a well-formed active sentence is not inferior merely because it is active. [Source: TR-874]
