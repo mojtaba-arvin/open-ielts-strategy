@@ -494,5 +494,47 @@
       "avoids_invented_trend": 1,
       "uses_snapshot_language": 1
     }
+  },
+  {
+    "id": "writing-proofread-targeted-pass",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0R3jq-uSX1U"
+    ],
+    "input": "A learner submits a timed essay with several verb-tense, punctuation, and spelling errors and says they usually finish with no review time.",
+    "expected": "Recommend planning a deliberate review window and a targeted pass for tense, punctuation, spelling, and sentence boundaries; do not state a fixed duration as official policy.",
+    "rubric": {
+      "plans_review_time": 1,
+      "uses_targeted_checklist": 1,
+      "avoids_official_time_claim": 1
+    }
+  },
+  {
+    "id": "writing-error-log-prioritization",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0R3jq-uSX1U"
+    ],
+    "input": "Across several practice essays, a learner repeatedly confuses articles and verb agreement but keeps studying unrelated advanced tenses.",
+    "expected": "Use the recurring observed errors to prioritize practice and build a private error log rather than expanding into unrelated grammar topics.",
+    "rubric": {
+      "identifies_recurring_patterns": 1,
+      "prioritizes_observed_errors": 1,
+      "avoids_unfocused_grammar": 1
+    }
+  },
+  {
+    "id": "writing-grammar-range-without-tense-stuffing",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0R3jq-uSX1U"
+    ],
+    "input": "A learner inserts past perfect into a sentence describing a single completed event even though past simple expresses the intended meaning.",
+    "expected": "Correct the tense according to the time relationship and explain that grammatical range comes from accurate structural variety, not forcing complex tenses.",
+    "rubric": {
+      "selects_tense_by_meaning": 1,
+      "avoids_complexity_for_its_own_sake": 1,
+      "explains_structural_variety": 1
+    }
   }
 ]
