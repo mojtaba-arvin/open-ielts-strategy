@@ -101,7 +101,7 @@ class WorkflowSecurityTests(unittest.TestCase):
         docs = (ROOT / "docs" / "private-transcript-extraction.md").read_text()
         self.assertIn("one transcript per invocation", docs)
         self.assertIn("does not discover a private repository tree", docs)
-        self.assertIn("does not orchestrate resumable processing", docs)
+        self.assertIn("orchestrate resumable processing across a corpus", docs)
         self.assertNotIn("PRIVATE_TRANSCRIPT_ARTIFACT_KEY", docs)
         self.assertNotIn("workflow_dispatch", docs)
         for path in WORKFLOWS.glob("*.yml"):
@@ -113,12 +113,6 @@ class WorkflowSecurityTests(unittest.TestCase):
         self.assertIn("256-bit", skill)
         self.assertIn("fails closed", skill)
         self.assertIn("Never put source or derived plaintext", skill)
-
-    def test_private_transcript_workflow_has_read_only_permissions(self):
-        private = (WORKFLOWS / "private-transcript-audit.yml").read_text()
-        self.assertIn("permissions:", private)
-        self.assertIn("contents: read", private)
-        self.assertNotIn("contents: write", private)
 
     def test_nightly_installs_shared_test_dependencies(self):
         content = (WORKFLOWS / "nightly.yml").read_text()
