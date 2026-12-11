@@ -181,7 +181,7 @@
     },
     {
       "name": "ielts-writing-feedback",
-      "version": "0.25.0",
+      "version": "0.26.0",
       "path": "skills/ielts-writing-feedback/SKILL.md",
       "evals": "skills/ielts-writing-feedback/evals/cases.json",
       "content_origin": "original",
@@ -212,7 +212,8 @@
         "TR-1340",
         "TR-1152",
         "TR-1376",
-        "TR-1402"
+        "TR-1402",
+        "TR-871"
       ],
       "dependencies": [],
       "environment_contracts": [
