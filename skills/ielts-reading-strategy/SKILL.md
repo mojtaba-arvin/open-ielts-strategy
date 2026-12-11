@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 1.2.0
+  version: 1.3.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw]
+  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -183,3 +183,20 @@ For matching headings, use the paragraph's opening and closing sentences as effi
 
 When information-location questions are consuming disproportionate time, consider postponing that group until after other question types that may build familiarity with the passage and its likely evidence areas. Apply this only when the task structure and remaining time allow it; do not make "answer this type last" a universal rule. [Source: YT-n3KbAnl28bw]
 
+## Building a passage-level gist map
+
+Use headings and paragraph-opening or closing sentences as possible clues when orienting to a passage. Treat them as starting points, not fixed rules: a paragraph may develop its central purpose elsewhere, qualify its opening, or use an example before stating its broader point. Check the paragraph as a whole before assigning a heading or summarizing its role. [Source: TR-1535]
+
+Keep the skim selective. The purpose is to build a useful map of the topic and paragraph roles, not to read every line quickly or to force a predetermined time limit. If the learner's initial skim does not produce a reliable gist, adjust the approach and use the task's actual question goals to guide the next pass. Any timing target is a flexible practice measure, not an official requirement. [Source: TR-1535]
+
+## Sustaining general reading fluency
+
+Encourage regular reading of material the learner finds engaging and can understand without constant dictionary use. A manageable level and genuine interest make sustained exposure more realistic; varied subject matter can also broaden familiarity with different topics and vocabulary. This general reading habit complements, but does not replace, deliberate practice with IELTS Reading question formats and evidence checks. [Source: TR-1535]
+
+When a learner already watches or listens to English-language material, following captions or a transcript can combine reading exposure with listening practice. Keep this as an optional way to integrate receptive skills into an existing activity, not as a substitute for targeted reading-task practice or a claim that one activity automatically improves an exam score. [Source: TR-1535]
+
+## Adaptive practice when preparation time is limited
+
+When the learner has a short preparation window, use recent practice evidence to identify which question types and error patterns need the most attention. Prioritize focused work on those weaknesses while maintaining enough broader practice to apply strategies across a complete task. Adjust the balance as accuracy and timing change; do not prescribe a universal daily mock-test quota or imply that an intensive schedule guarantees a particular band score. [Source: TR-1535]
+
+For a tempting answer option, treat repeated wording from the question as a navigation clue only. Return to the passage, look for a paraphrased statement where relevant, and compare the complete proposition—including scope, polarity, and qualification—with the evidence. Reject options that repeat a keyword but change or overstate the passage's meaning. [Source: TR-1535]
