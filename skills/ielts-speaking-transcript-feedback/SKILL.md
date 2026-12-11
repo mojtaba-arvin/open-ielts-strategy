@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.13.0
+  version: 1.14.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -349,6 +349,14 @@ When describing preferences or experiences, connect the evaluation to a concrete
 
 Check that a descriptive word fits its noun and the intended degree. If a learner uses an impressive-looking adjective for a feature it does not naturally characterize, explain the semantic mismatch and suggest a precise alternative. Specific, relevant detail is more useful than a string of high-register labels. [Source: TR-1556]
 
+
+## Part 2: choose tense from the narrative frame
+
+When the cue card asks about a personal event or experience, use past tense for the sequence of actions, reactions, and outcome. Keep the timeline clear rather than switching to present tense just to demonstrate range. [Source: YT-3MLkIGzuz1E]
+
+When describing the plot of a book or film, present-tense narration is also a valid option for the main plot events. If the plot summary refers to earlier background or a character's prior experience, keep those events in the appropriate past form; do not flatten different time relationships into one tense. [Source: YT-3MLkIGzuz1E]
+
+A present-perfect opening can frame a recent experience when that time relationship is genuine, after which the learner should use the tense that fits the specific event or plot being described. Do not insert present perfect or any other tense solely to display grammatical range. [Source: YT-3MLkIGzuz1E]
 
 ## Part 3: develop a clear line of reasoning
 
