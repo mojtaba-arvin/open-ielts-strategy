@@ -9,11 +9,11 @@ compatibility: >-
   Text-first coaching with learner-side audio practice; no external tools,
   audio storage, or automatic pronunciation scoring required.
 metadata:
-  version: 0.1.0
+  version: 0.2.0
   output_type: pronunciation-practice
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT-1qqq9YrkSIw]
+  source_ids: [YT-1qqq9YrkSIw, YT-hV0mjc23PLY]
   source_url: ""
   source_timestamp: ""
   source_id: ""
