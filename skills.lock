@@ -96,7 +96,7 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "1.8.0",
+      "version": "1.9.0",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
@@ -117,6 +117,8 @@
         "YT--EicryCXJtY",
         "YT--Gq-AZqVAms",
         "YT--VG0J-I8WXw",
+        "YT--s4S92loZTo",
+        "YT--xLhGK-G4Tw",
         "YT-062VO4JZRUM",
         "YT-0GmeoCNA--A",
         "YT-0R3jq-uSX1U",

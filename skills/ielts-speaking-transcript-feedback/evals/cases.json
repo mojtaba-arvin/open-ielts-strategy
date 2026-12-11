@@ -977,5 +977,49 @@
       "prioritizes_accuracy": 1,
       "offers_clear_alternative": 1
     }
+  },
+  {
+    "id": "part2-preparation-keyword-notes-not-script",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--s4S92loZTo"
+    ],
+    "input": "A learner has one minute to prepare a Part 2 response and writes complete sentences for every possible detail, leaving no time to organize the answer.",
+    "expected": "Recommend brief keywords arranged into a simple sequence that covers the cue-card focus and a few relevant supporting details; discourage scripting a full response.",
+    "rubric": {
+      "uses_keywords": 1,
+      "prioritizes_prompt_coverage": 1,
+      "organizes_sequence": 1,
+      "avoids_full_script": 1
+    }
+  },
+  {
+    "id": "part2-central-experience-and-relevant-detail",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--xLhGK-G4Tw"
+    ],
+    "input": "A learner answers a synthetic cue card about a meaningful personal event but spends most of the response on unrelated background and several disconnected stories.",
+    "expected": "Help select one central experience and retain only details that explain the event, why it mattered, and its outcome; do not copy any sample answer.",
+    "rubric": {
+      "selects_central_episode": 1,
+      "removes_unrelated_background": 1,
+      "develops_relevant_details": 1,
+      "keeps_example_original": 1
+    }
+  },
+  {
+    "id": "part2-duration-not-inferred-from-transcript",
+    "category": "boundary",
+    "source_ids": [
+      "YT--s4S92loZTo"
+    ],
+    "input": "A learner supplies only a transcript and asks whether the spoken answer lasted exactly two minutes.",
+    "expected": "State that transcript text alone cannot establish duration; offer to assess relevance, sequence, and detail instead.",
+    "rubric": {
+      "states_timing_boundary": 1,
+      "does_not_estimate_duration": 1,
+      "offers_text_supported_feedback": 1
+    }
   }
 ]
