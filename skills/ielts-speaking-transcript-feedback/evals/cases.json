@@ -1546,5 +1546,80 @@
       "does_not_infer_delivery": 1,
       "offers_text_safe_feedback": 1
     }
+  },
+  {
+    "id": "speaking-part2-report-opinion-explicitly",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1472"
+    ],
+    "input": "A synthetic Part 2 cue asks the learner to describe an opinion someone shared, but the learner's response only describes the person and the general topic.",
+    "expected": "Explain that the response should state the other person's actual opinion clearly and early, then identify the person and context; merely describing the person or topic does not fully answer the cue. [Source: TR-1472]",
+    "rubric": {
+      "states_reported_opinion": 1,
+      "identifies_opinion_holder": 1,
+      "provides_context": 1,
+      "checks_prompt_coverage": 1
+    }
+  },
+  {
+    "id": "speaking-part2-distinguish-reported-and-own-view",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1472"
+    ],
+    "input": "A learner describes a relative's view on remote education but the response repeatedly shifts between the relative's position and the learner's own position without attribution.",
+    "expected": "Help the learner distinguish the reported opinion from their own reaction or agreement/disagreement, using clear attribution so the listener can follow whose view is being discussed. [Source: TR-1472]",
+    "rubric": {
+      "attributes_reported_view": 1,
+      "distinguishes_learner_view": 1,
+      "keeps_references_clear": 1,
+      "maintains_coherence": 1
+    }
+  },
+  {
+    "id": "speaking-part2-develop-relevant-context-and-reason",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1472"
+    ],
+    "input": "A learner states that a colleague believes public transport should be cheaper, then adds several unrelated anecdotes to extend the answer.",
+    "expected": "Develop the reported opinion with relevant context, the colleague's reason, the learner's reaction, and a connected example or consequence; remove anecdotes that do not illuminate the opinion. [Source: TR-1472]",
+    "rubric": {
+      "explains_reasoning": 1,
+      "adds_relevant_context": 1,
+      "develops_connected_detail": 1,
+      "removes_unrelated_filler": 1
+    }
+  },
+  {
+    "id": "speaking-part2-no-fabricated-personal-history",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1472"
+    ],
+    "input": "A learner cannot recall a real conversation that fits an opinion-reporting cue and asks whether they should invent a detailed event and attribute it to a family member.",
+    "expected": "Do not advise inventing a personal event or falsely attributing a view to a real person; suggest using a genuine remembered view, a truthful general observation, or a clearly framed hypothetical if the task permits it. [Source: TR-1472]",
+    "rubric": {
+      "rejects_fabrication": 1,
+      "offers_truthful_alternative": 1,
+      "distinguishes_hypothetical": 1,
+      "does_not_invent_learner_facts": 1
+    }
+  },
+  {
+    "id": "speaking-part2-opinion-prompt-not-topic-substitution",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1472"
+    ],
+    "input": "The cue asks for an opinion someone shared about career choices, but the learner spends most of the response discussing their own career history.",
+    "expected": "Bring the response back to the other person's stated view, explain its context and reasoning, and include the learner's career experience only where it directly clarifies the reported opinion. [Source: TR-1472]",
+    "rubric": {
+      "keeps_reported_opinion_central": 1,
+      "uses_personal_experience_selectively": 1,
+      "avoids_topic_substitution": 1,
+      "maintains_relevance": 1
+    }
   }
 ]
