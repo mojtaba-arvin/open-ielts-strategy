@@ -1215,5 +1215,65 @@
       "uses_content_to_select_tense": 1,
       "states_timeline_priority": 1
     }
+  },
+  {
+    "id": "speaking-part3-no-fixed-minute",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1312"
+    ],
+    "input": "The learner answers a narrow Part 3 question in three relevant sentences, with a direct position and a clear reason. They ask whether they must add more until the answer lasts one minute.",
+    "expected": "Explain that there is no universal one-minute minimum; assess whether the answer is relevant and sufficiently developed, and add detail only if it improves completeness. [Source: TR-1312]",
+    "rubric": {
+      "rejects_fixed_duration": 1,
+      "assesses_relevance": 1,
+      "assesses_development": 1,
+      "avoids_padding": 1
+    }
+  },
+  {
+    "id": "speaking-part3-direct-answer-reason-development",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1312"
+    ],
+    "input": "The learner answers a broad Part 3 question about whether cities should invest in public transport. Their first sentence states a position, but they stop before explaining why.",
+    "expected": "Help them add a relevant reason and a specific explanation or example; use the scaffold flexibly and stop when the point is complete. [Source: TR-1312]",
+    "rubric": {
+      "direct_answer_first": 1,
+      "adds_reason": 1,
+      "develops_with_detail": 1,
+      "stops_without_padding": 1
+    }
+  },
+  {
+    "id": "speaking-part3-relevant-extension",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1312"
+    ],
+    "input": "The learner answers a yes/no question about whether public parks are important. They give a brief answer and want to add a related point about how parks support community events.",
+    "expected": "Allow the related point if it supports the answer, while keeping the response focused and avoiding unrelated expansion or repetition. [Source: TR-1312]",
+    "rubric": {
+      "answers_question_first": 1,
+      "extension_is_related": 1,
+      "maintains_focus": 1,
+      "avoids_repetition": 1
+    }
+  },
+  {
+    "id": "speaking-part3-interruption-not-performance-proof",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1312"
+    ],
+    "input": "A written transcript ends abruptly after the learner's second sentence because the examiner asks the next question. The learner asks whether this proves the answer was too short.",
+    "expected": "Do not infer poor performance or a duration shortfall from the interruption; explain that the examiner may be managing the question sequence and assess only the available answer content. [Source: TR-1312]",
+    "rubric": {
+      "does_not_infer_examiner_intent": 1,
+      "does_not_infer_duration": 1,
+      "focuses_on_supplied_content": 1,
+      "states_evidence_limit": 1
+    }
   }
 ]

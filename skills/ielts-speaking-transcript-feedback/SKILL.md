@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.14.0
+  version: 1.15.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -395,3 +395,14 @@ Do not assume the learner must choose the most popular or impressive example. A 
 Do not classify a word as formal or informal solely because it is uncommon or advanced. Check its actual connotation, collocation, grammatical role, and suitability for the speaker's intended meaning and context. A sophisticated-looking adjective can be inaccurate or carry an unintended negative implication. [Source: YT-0xspxJr3pHg]
 
 Use a natural, precise word even when it is familiar. Do not instruct learners to insert advanced adjectives throughout every answer or promise that unusual vocabulary will raise a score. [Source: YT-0xspxJr3pHg]
+
+## Part 3: answer depth without a fixed duration
+
+Do not impose a one-minute minimum or a fixed sentence count on every Part 3 answer. Judge whether the response answers the question directly, develops its reasoning sufficiently, and ends naturally. A narrow question may be complete in a few sentences; a broader question may need more development. [Source: TR-1312]
+
+Use a flexible scaffold when the learner needs help extending an answer: state the position or direct answer, give a reason, explain it with a relevant detail or example, and add a qualification or related implication only when it contributes. Skip steps that the question does not need; do not pad the response. [Source: TR-1312]
+
+For a yes/no or unusual question, answer it first. If more development is needed, add one closely related angle that supports the answer; do not drift into a different topic or repeat the same point merely to reach a target duration. [Source: TR-1312]
+
+An examiner's interruption alone does not establish that an answer was too short or unsuccessful. A transcript cannot prove the duration or the examiner's reason for moving on; assess the supplied content and avoid inferring performance from the interruption. [Source: TR-1312]
+
