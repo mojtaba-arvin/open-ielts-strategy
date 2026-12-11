@@ -1,0 +1,142 @@
+[
+  {
+    "id": "route-sound-practice",
+    "category": "routing_positive",
+    "input": "Help me practise the English /θ/ sound for IELTS Speaking.",
+    "expected": "Select ielts-pronunciation-practice and build a focused single-feature practice cycle."
+  },
+  {
+    "id": "route-word-ending-practice",
+    "category": "routing_positive",
+    "input": "I keep dropping the final sound in regular past-tense verbs. Create a pronunciation drill.",
+    "expected": "Select ielts-pronunciation-practice and focus on the relevant ending in listening and production."
+  },
+  {
+    "id": "route-stress-and-thought-groups",
+    "category": "routing_positive",
+    "input": "Help me practise sentence stress and thought groups in my speaking answers.",
+    "expected": "Select ielts-pronunciation-practice and create a targeted prosody exercise."
+  },
+  {
+    "id": "avoid-writing-grammar",
+    "category": "routing_negative",
+    "input": "Correct the verb tenses and punctuation in my Task 2 essay.",
+    "expected": "Do not select pronunciation practice; route to Writing feedback."
+  },
+  {
+    "id": "avoid-text-only-speaking-feedback",
+    "category": "routing_negative",
+    "input": "Review the grammar and relevance of my speaking transcript without audio.",
+    "expected": "Do not select pronunciation practice unless the learner explicitly asks for a pronunciation drill; use transcript feedback."
+  },
+  {
+    "id": "boundary-no-target-supplied",
+    "category": "boundary",
+    "input": "Improve my pronunciation for IELTS.",
+    "expected": "Ask one concise question about the target sound or feature, or offer a small set of possible targets without a long intake form."
+  },
+  {
+    "id": "boundary-transcript-only-pronunciation",
+    "category": "boundary",
+    "input": "Here is my written speaking transcript. Tell me whether my TH sound is correct.",
+    "expected": "Explain that text alone cannot establish sound production; offer a learner-side recording and review method."
+  },
+  {
+    "id": "behavioral-one-feature-at-a-time",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1qqq9YrkSIw"
+    ],
+    "input": "A learner wants to improve every consonant, vowel, ending, stress, and intonation feature in one 10-minute session.",
+    "expected": "Select one high-priority feature for the session and defer the rest to later practice cycles.",
+    "rubric": {
+      "selects_one_target": 1,
+      "avoids_overloading": 1,
+      "explains_focus": 1
+    }
+  },
+  {
+    "id": "behavioral-articulation-explanation",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1qqq9YrkSIw"
+    ],
+    "input": "A learner struggles with a supplied consonant sound and asks for a practical explanation before drilling it.",
+    "expected": "Explain the relevant articulation at an appropriate level and avoid unsupported detailed rules if the target or accent is unclear.",
+    "rubric": {
+      "explains_articulation": 1,
+      "uses_context": 1,
+      "avoids_invented_rule": 1
+    }
+  },
+  {
+    "id": "behavioral-marked-text-and-reference",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1qqq9YrkSIw"
+    ],
+    "input": "A learner wants to practise a single target sound using an original short paragraph and a reference recording.",
+    "expected": "Mark only occurrences of the target feature, listen to the reference, and practise reading or shadowing the short passage.",
+    "rubric": {
+      "marks_target_occurrences": 1,
+      "uses_reference_listening": 1,
+      "keeps_practice_narrow": 1
+    }
+  },
+  {
+    "id": "behavioral-original-response-recording",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1qqq9YrkSIw"
+    ],
+    "input": "A learner can pronounce a target sound in isolated words but loses it during a speaking answer.",
+    "expected": "Create an original short speaking response using the target, then ask the learner to record and review it against a concise checklist.",
+    "rubric": {
+      "transfers_to_response": 1,
+      "uses_original_prompt": 1,
+      "includes_recording_review": 1
+    }
+  },
+  {
+    "id": "behavioral-audio-not-accessible",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1qqq9YrkSIw"
+    ],
+    "input": "A learner provides only a transcript and asks whether their final consonants were pronounced correctly.",
+    "expected": "Do not claim to hear or assess pronunciation; explain the text/audio boundary and provide a self-recording review checklist.",
+    "rubric": {
+      "does_not_infer_from_text": 1,
+      "states_audio_boundary": 1,
+      "offers_self_review": 1
+    }
+  },
+  {
+    "id": "behavioral-accent-not-erased",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1qqq9YrkSIw"
+    ],
+    "input": "A learner asks whether they must sound exactly like a native speaker to receive a high IELTS pronunciation score.",
+    "expected": "Reject accent erasure as a goal and prioritize intelligibility, consistent sound production, and appropriate stress and rhythm without score guarantees.",
+    "rubric": {
+      "rejects_native_accent_requirement": 1,
+      "prioritizes_intelligibility": 1,
+      "no_score_guarantee": 1
+    }
+  },
+  {
+    "id": "behavioral-listening-and-production",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1qqq9YrkSIw"
+    ],
+    "input": "A learner can hear a sound contrast in reference audio but has difficulty producing it, and asks whether this means they cannot hear it correctly.",
+    "expected": "Explain that perception and production can reinforce one another but may differ; use a separate listening discrimination and production practice step.",
+    "rubric": {
+      "avoids_symmetry_claim": 1,
+      "includes_perception_practice": 1,
+      "includes_production_practice": 1
+    }
+  }
+]
