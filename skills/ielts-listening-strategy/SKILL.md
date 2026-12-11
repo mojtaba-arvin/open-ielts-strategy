@@ -86,3 +86,18 @@ Use original explanations, synthetic examples, learner-authored notes, and learn
 
 ## Limitations
 No audio processing, speech recognition, transcription, official test content, answer-key verification, official score, examiner equivalence, guaranteed score improvement, or legal permission to reuse third-party material is provided or implied.
+
+
+## Keyword tracking and recovery when an answer is missed
+
+Before listening, inspect the task instructions and upcoming questions. Identify a small number of high-information cues—such as the subject, action, name, number, negative, or important qualifier—that distinguish what each question is asking. Do not underline every word; select the words that carry the most meaning. [Source: YT-1Q6NcJFTqtw]
+
+Use the selected cues as a navigation map while listening. Follow the question sequence with a pen or cursor when the interface allows it, and listen for paraphrases or equivalent expressions rather than waiting for the exact question wording to repeat. A cue helps locate the relevant idea; it is not proof that the answer has been heard. [Source: YT-1Q6NcJFTqtw]
+
+When a likely answer appears, check the complete phrase or sentence and the relationship expressed. Do not assume the answer is always immediately adjacent to a keyword. Preserve negatives, quantities, time references, and corrections, and wait for a later clarification when the speaker revises an earlier statement. [Source: YT-1Q6NcJFTqtw]
+
+If one answer is missed, do not keep mentally replaying it while the recording continues. Mark it as uncertain or leave it temporarily blank, move attention to the next question's cues, and resume tracking. Return to the missed item only if the task provides time to review. This recovery step protects later answers from being lost as well. [Source: YT-1Q6NcJFTqtw]
+
+Keep notes proportional to the task. Record a short answer, essential relationship, or correction when useful; avoid trying to transcribe the whole recording. Some tasks benefit from concise notes, while others are better handled by tracking the answer fields directly. Do not teach "never take notes" as a universal rule. [Source: YT-1Q6NcJFTqtw]
+
+Question order can help maintain position when the task type presents information sequentially, but verify the task format rather than assuming every listening item follows one universal order. If a cue does not appear where expected, continue listening for paraphrased evidence instead of forcing an answer. [Source: YT-1Q6NcJFTqtw]
