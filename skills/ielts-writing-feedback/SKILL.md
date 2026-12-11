@@ -197,3 +197,12 @@ If a general reason is difficult to generate, start with a plausible example or 
 Brainstorming should usually happen before the main draft, but allow a learner to refine an idea if the act of writing reveals a gap or contradiction. The goal is to avoid uncontrolled idea generation, not to prohibit thoughtful revision. [Source: YT-0_hs78yWck8]
 
 Check the prompt's number and scope carefully. If it asks for one consequence, one reason, or a specific set of views, make sure the plan answers that requirement rather than expanding into a generic list of loosely related points. [Source: YT-0_hs78yWck8]
+
+
+### Factual integrity in examples and supporting evidence
+
+A specific example can make an argument easier to understand, but plausibility is not proof. Never invent a percentage, measured outcome, study, date, named institution, or real person's experience and present it as factual evidence. [Source: YT-1zfgugSTJrM]
+
+If the learner wants an illustrative scenario and no verified real example is available, frame it openly as hypothetical. Keep it proportionate and use it to explain the mechanism behind the claim; do not attach fabricated names, locations, dates, or statistics that make it appear researched. [Source: YT-1zfgugSTJrM]
+
+When a claim would benefit from empirical support but the learner has no verifiable data, use a qualified general explanation or a clearly hypothetical illustration instead of manufacturing precision. If the task genuinely requires factual evidence, state that the evidence needs verification rather than filling the gap with an invented statistic. [Source: YT-1zfgugSTJrM]
