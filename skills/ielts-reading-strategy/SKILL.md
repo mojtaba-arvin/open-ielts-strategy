@@ -125,3 +125,16 @@ Use the words and relationships before and after the blank as search anchors. Pr
 Scan for paraphrased ideas and candidate evidence, then read the complete sentence and surrounding context. Confirm that the candidate fits grammar, meaning, scope, and the task's word limit. Keyword proximity and answer order can help navigation, but neither is guaranteed; if the expected candidate is not found nearby, widen the search instead of forcing a match. [Source: YT-m3cXVJRhM]
 
 Approach a multi-blank summary as a set of connected local completion decisions. Work calmly through one blank at a time, keeping track of the passage area already checked, but verify the overall summary meaning when all blanks are filled. Practise this sequence on original or learner-provided material before relying on it in timed work. [Source: YT-m3cXVJRhM]
+
+
+## Matching sentence halves
+
+Start by inspecting the available sentence endings and identifying their distinctive ideas or constraints. Then read the sentence beginning and select a small number of meaningful anchors to scan for in the passage. Treat this as a navigation aid; a repeated word alone does not establish a match. [Source: YT-QE6QqGkQl8Q]
+
+When a likely location is found, stop scanning and read the complete candidate sentence carefully, including its surrounding context. Compare the relationship expressed in the passage with the meaning required by the sentence beginning before choosing an ending. [Source: YT-QE6QqGkQl8Q]
+
+After matching the halves, read the completed sentence as a whole. Check that the grammar is valid, the meaning is logical, and the passage actually supports the relationship. Eliminate endings that are grammatically possible but contradict, overstate, or add information not present in the text. [Source: YT-QE6QqGkQl8Q]
+
+Do not assume matching sentence halves follow passage order. Use the evidence for each item independently, and do not assume the answer must appear immediately beside a keyword. If the candidate sentence does not support a complete, coherent match, widen the search or reconsider the option. [Source: YT-QE6QqGkQl8Q]
+
+Practise the sequence without a timer until the evidence checks are consistent. Add timing only after the learner can reliably identify and verify matches; any time target is a flexible practice measure, not an official rule. [Source: YT-QE6QqGkQl8Q]
