@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.15.0
+  version: 1.16.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -334,11 +334,15 @@ Recommend an idiom only when the learner can use it accurately and it contribute
 
 ## Part 2 planning notes and response focus
 
-During the preparation minute, write brief prompts or keywords rather than scripting full sentences. Arrange a small set of cues into a usable sequence: orient the listener, address the cue-card focus, add a few relevant details, explain why the experience mattered, and finish with an outcome or reflection where appropriate. [Source: YT--s4S92loZTo]
+During the preparation minute, write brief keywords rather than scripting full sentences. Plan around the main cue-card task and the supporting points that can help generate relevant details; use the available preparation time to choose a coherent example and arrange a natural sequence. [Source: YT--s4S92loZTo] [Source: TR-1603]
 
 Build around one central personal episode or example. Select details that develop the requested topic and help the listener follow the sequence; avoid unrelated background, disconnected anecdotes, or trying to include every note. Treat sample answers as demonstrations of organization only—do not memorize or reproduce their content. [Source: YT--xLhGK-G4Tw]
 
-A transcript can be checked for cue-card coverage, focus, sequencing, and unnecessary detail. It cannot establish how long the learner spoke or whether the response reached a particular duration; do not infer timing from text length alone. [Source: YT--s4S92loZTo]
+The main task line defines what the candidate is being asked to describe. Treat the supporting "you should say" points as planning prompts, not as a rigid sequence or an equal-time checklist. Include relevant points naturally when they help develop the topic; do not ignore all of them based on an assumption that they are unscored or unread. If one point does not fit the chosen example, preserve coherence and fully develop the main task rather than adding unrelated material. [Source: TR-1603]
+
+Use the stated speaking window as a boundary, not a reason to pad. Develop the response sufficiently and naturally within the allowed time; do not assume that exactly two minutes is a universal scoring threshold or extend an answer with repetition. [Source: TR-1603]
+
+A transcript can be checked for cue-card focus, relevant coverage, sequencing, and unnecessary detail. It cannot establish how long the learner spoke or whether the response reached a particular duration; do not infer timing from text length alone. [Source: YT--s4S92loZTo] [Source: TR-1603]
 
 
 ## Low-pressure speaking rehearsal and descriptive precision
