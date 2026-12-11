@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 0.9.0
+  version: 1.0.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT-3pQNWotMCg, YT-EicryCXJtY]
+  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT-3pQNWotMCg, YT-EicryCXJtY, YT-0R3jq-uSX1U]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -246,3 +246,14 @@ A brief framing expression can help a speaker present an idea from a particular 
 Use spoken-language practice to test whether a learner can select and adapt a discourse marker while expressing their own idea. Encourage practice with independently written prompts and the learner's own positions, not memorization of a fixed speech or a promise of a particular band outcome. [Source: YT-EicryCXJtY]
 
 When giving transcript-only feedback, assess the chosen words and the visible organization they signal. Do not infer stress, rhythm, intonation, pronunciation, or natural delivery from the written transcript. [Source: YT-EicryCXJtY]
+
+
+## Targeted grammar practice for Speaking
+
+Review recurring grammar patterns across the learner's own writing and speaking practice when both are available. A written speaking sample can help identify tense, agreement, article, or sentence-structure patterns that may also appear in speech, but it does not establish how the learner produced them orally. [Source: YT-0R3jq-uSX1U]
+
+Recommend targeted practice of the learner's actual recurring errors rather than an indiscriminate review of every advanced tense. Grammatical range can be developed through accurate simple, compound, and complex sentences; do not advise inserting a tense or clause that does not fit the intended time relationship or meaning. [Source: YT-0R3jq-uSX1U]
+
+Separate practice goals by activity. A speaking partner or timed speaking rehearsal can prioritize sustained, relevant communication and fluency; focused grammar review can happen before or after that practice using a small number of observed patterns. Avoid interrupting every speaking attempt for correction when the stated goal is fluency practice. [Source: YT-0R3jq-uSX1U]
+
+Where feedback identifies a recurring written grammar pattern, help the learner create a short, independently written practice set and then apply the same structure in a new spoken response. Do not copy a memorized model answer or claim that a text-only transcript demonstrates improved pronunciation, timing, or delivery. [Source: YT-0R3jq-uSX1U]

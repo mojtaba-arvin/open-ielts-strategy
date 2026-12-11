@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.5.0
+  version: 0.6.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1515, TR-1517, TR-1533]
+  source_ids: [TR-1515, TR-1517, TR-1533, YT-0R3jq-uSX1U]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -145,3 +145,18 @@ Choose time expressions according to the relationship shown. Use a single-period
 For a change-over-time visual, describe the direction and degree of change accurately. Strong verbs may add precision when the magnitude supports them, but avoid exaggerated language and do not treat impressive vocabulary as a substitute for accurate reporting. [Source: TR-1533]
 
 Practise by selecting an independently available chart or table, writing original sentences that describe its actual values and time relationships, then checking the prepositions, dates, units, and trend descriptions against the visual. Do not copy model sentences or invent data. [Source: TR-1533]
+
+
+### Targeted grammar review and editing routine
+
+Reserve a deliberate final review period when planning a timed essay. Proofreading is part of the writing process, not an optional extra to attempt only if time remains; practise the same time allocation in drafts so it becomes a repeatable routine. [Source: YT-0R3jq-uSX1U]
+
+During review, check a small set of error-prone features systematically, including verb tense consistency, punctuation, spelling, and sentence boundaries. A focused pass is more useful than rereading without a target. Do not prescribe a fixed number of minutes as an official IELTS requirement; adapt the review window to the task and available time. [Source: YT-0R3jq-uSX1U]
+
+Maintain a private error log of recurring grammar patterns across the learner's own drafts. Use the log to prioritize the next practice target and to make proofreading more specific; do not treat a single automated correction as proof that the learner has mastered or misunderstood a rule. [Source: YT-0R3jq-uSX1U]
+
+Use grammar tools, teacher feedback, or other reliable review as diagnostic input. Check proposed corrections against the intended meaning and context, then practise the recurring pattern in original sentences. Do not outsource judgment to a tool or imply that any named service is required. [Source: YT-0R3jq-uSX1U]
+
+Avoid translating a complete sentence mechanically from another language. Help the learner express the intended meaning using natural English grammar and collocations; explain the relevant structure rather than merely replacing the sentence with a polished version. [Source: YT-0R3jq-uSX1U]
+
+Demonstrate grammatical range through accurate control of simple, compound, and complex sentence structures where each fits the meaning. Do not encourage learners to insert a complicated tense or subordinate clause solely to appear advanced. Choose tense according to the time relationship and meaning, and prioritize accuracy over complexity. [Source: YT-0R3jq-uSX1U]

@@ -617,5 +617,47 @@
       "maintains_answer_proportionality": 1,
       "avoids_scripted_usage": 1
     }
+  },
+  {
+    "id": "speaking-grammar-errors-cross-practice",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0R3jq-uSX1U"
+    ],
+    "input": "A learner provides a written transcript of a practice answer and asks how to use it to improve grammar in future speaking.",
+    "expected": "Identify transcript-visible recurring grammar patterns and suggest targeted practice in a new response, while explicitly avoiding claims about oral delivery.",
+    "rubric": {
+      "uses_transcript_visible_grammar": 1,
+      "targets_recurring_patterns": 1,
+      "states_text_audio_boundary": 1
+    }
+  },
+  {
+    "id": "speaking-fluency-session-vs-grammar-session",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0R3jq-uSX1U"
+    ],
+    "input": "A learner's speaking partner stops every sentence to correct grammar, although the session goal is to practise answering questions continuously.",
+    "expected": "Recommend separating fluency-focused speaking practice from focused grammar review, using a short list of observed errors for later work.",
+    "rubric": {
+      "separates_practice_goals": 1,
+      "protects_fluency_practice": 1,
+      "uses_observed_errors_for_review": 1
+    }
+  },
+  {
+    "id": "speaking-no-advanced-tense-insertion",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0R3jq-uSX1U"
+    ],
+    "input": "A learner wants to insert past perfect into every answer because they believe advanced tenses automatically improve their score.",
+    "expected": "Explain that tense must match the intended time relationship and that accurate simple, compound, and complex structures are more useful than forced complexity.",
+    "rubric": {
+      "tense_matches_meaning": 1,
+      "avoids_forced_complexity": 1,
+      "explains_structure_variety": 1
+    }
   }
 ]
