@@ -103,7 +103,7 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "1.15.0",
+      "version": "1.16.0",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
@@ -123,6 +123,7 @@
         "TR-1522",
         "TR-1523",
         "TR-1556",
+        "TR-1603",
         "TR-1609",
         "YT---wivPCMhzE",
         "YT--3pQNWotMCg",

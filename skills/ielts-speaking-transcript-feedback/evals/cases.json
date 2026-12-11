@@ -1275,5 +1275,81 @@
       "focuses_on_supplied_content": 1,
       "states_evidence_limit": 1
     }
+  },
+  {
+    "id": "speaking-part2-bullets-as-planning-scaffold",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1603"
+    ],
+    "input": "A synthetic cue card asks the learner to describe a community event and provides supporting prompts about when it happened, who attended, and why it mattered. The learner asks whether they must answer the prompts in the printed order.",
+    "expected": "Use the supporting points to plan relevant details, but allow a natural sequence that serves the main task; do not impose the printed order or equal time for each point. [Source: TR-1603]",
+    "rubric": {
+      "identifies_main_task": 1,
+      "uses_prompts_for_planning": 1,
+      "allows_natural_order": 1,
+      "avoids_equal_time_formula": 1
+    }
+  },
+  {
+    "id": "speaking-part2-relevant-bullet-coverage",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1603"
+    ],
+    "input": "The learner has one coherent story for a cue card. Three supporting points fit naturally, while a fourth would require an unrelated detour.",
+    "expected": "Prioritize a coherent, fully developed response to the main task; include relevant supporting points naturally and do not insert an unrelated detour merely to tick a box. [Source: TR-1603]",
+    "rubric": {
+      "keeps_main_task_central": 1,
+      "covers_relevant_points": 1,
+      "avoids_unrelated_detour": 1,
+      "maintains_coherence": 1
+    }
+  },
+  {
+    "id": "speaking-part2-one-minute-preparation-notes",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1603"
+    ],
+    "input": "The learner has one minute to prepare a Part 2 response and plans to write a complete script for every bullet point.",
+    "expected": "Recommend brief keywords for the main topic and relevant supporting points, a simple sequence, and a few details; discourage writing full sentences to read aloud or repeatedly checking the clock. [Source: TR-1603]",
+    "rubric": {
+      "uses_keywords_not_script": 1,
+      "plans_main_topic": 1,
+      "uses_relevant_supporting_points": 1,
+      "organizes_sequence": 1,
+      "uses_prep_time_productively": 1
+    }
+  },
+  {
+    "id": "speaking-part2-do-not-ignore-cue-card-bullets",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1603"
+    ],
+    "input": "The learner says a tutor advised them to ignore every supporting point because the examiner supposedly never reads the cue card.",
+    "expected": "Reject that blanket advice. Explain that supporting points are useful planning prompts and should inform relevant detail, while the response should remain natural rather than mechanically following a checklist. [Source: TR-1603]",
+    "rubric": {
+      "rejects_blanket_ignore_advice": 1,
+      "uses_bullets_as_prompts": 1,
+      "avoids_rigid_checklist": 1,
+      "keeps_main_task_central": 1
+    }
+  },
+  {
+    "id": "speaking-part2-no-fixed-two-minute-minimum",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1603"
+    ],
+    "input": "A learner gives a complete, relevant response lasting about one minute and twenty seconds, then asks whether not reaching exactly two minutes automatically lowers the score.",
+    "expected": "Do not claim an automatic penalty for not reaching exactly two minutes; evaluate relevance, development, fluency, and whether the answer fits the stated response window, without recommending padding. [Source: TR-1603]",
+    "rubric": {
+      "rejects_fixed_two_minute_threshold": 1,
+      "assesses_response_quality": 1,
+      "avoids_padding": 1,
+      "states_timing_evidence_limit": 1
+    }
   }
 ]
