@@ -64,7 +64,7 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
@@ -74,6 +74,7 @@
         "TR-1521",
         "TR-1522",
         "TR-1523",
+        "YT-062VO4JZRUM",
         "YT-0GmeoCNA--A",
         "YT-0R3jq-uSX1U",
         "YT-3pQNWotMCg",

@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.1.0
+  version: 1.2.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT-3pQNWotMCg, YT-EicryCXJtY, YT-0R3jq-uSX1U, YT-0GmeoCNA--A]
+  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT-3pQNWotMCg, YT-EicryCXJtY, YT-0R3jq-uSX1U, YT-0GmeoCNA--A, YT-062VO4JZRUM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -264,3 +264,14 @@ Where feedback identifies a recurring written grammar pattern, help the learner 
 When a learner compares two people, places, or ideas, assess whether the comparison is clear and whether the chosen structure fits the intended meaning. "Different from" is a safe, widely accepted option; "different than" also occurs in spoken English and in some clause-based constructions. Avoid treating every spoken use as an automatic error or confusing conversational variation with a failure of intelligibility. [Source: YT-0GmeoCNA--A]
 
 Do not infer whether a learner intended "than" or "then" from a transcript when the context is ambiguous. In speech these forms are homophones for many speakers; ask for clarification or assess the intended meaning from context rather than inventing a pronunciation distinction. [Source: YT-0GmeoCNA--A]
+
+
+## Context-sensitive idiom: encouragement and pressure
+
+Assess the construction "push someone to do something" by its surrounding context. It can describe encouragement, motivation, or support toward an action; do not assume it is always positive, since the speaker's context may convey pressure. [Source: YT-062VO4JZRUM]
+
+Distinguish "push someone into doing something" when the intended meaning is pressure, coercion, or being led into an action the person did not want. The preposition and following grammatical form contribute to the meaning; do not treat "to" and "into" as interchangeable variants. [Source: YT-062VO4JZRUM]
+
+When a learner uses either construction, ask what relationship they intend to describe if the surrounding context does not make it clear. Evaluate meaning, agency, register, and grammatical pattern together rather than rewarding the idiom merely for sounding advanced. [Source: YT-062VO4JZRUM]
+
+Use independently written examples and encourage learners to apply the expression only when it accurately describes their experience. Do not reproduce source scenarios or encourage memorizing a phrase for unrelated prompts. [Source: YT-062VO4JZRUM]
