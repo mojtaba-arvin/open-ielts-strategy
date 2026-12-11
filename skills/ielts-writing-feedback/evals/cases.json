@@ -996,6 +996,7 @@
     "id": "task1-map-label-precision",
     "category": "behavioral",
     "source_ids": [
+      "YT-3egZ9sBTMl4",
       "YT-FDPXgD-sGZ0"
     ],
     "input": "A supplied map labels a building 'community centre'. The learner wants to replace every occurrence with 'civic hall' even though the map does not establish that the terms are equivalent.",

@@ -4,7 +4,7 @@
 
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
-| YT-3egZ9sBTMl4 | Writing Feedback | Process-stage sequence, label accuracy, safe paraphrase, limits of vocabulary substitution |
+| YT-3egZ9sBTMl4 | Writing Feedback | Process-stage sequence, safe map/process label paraphrase, technical-label preservation, limits of vocabulary substitution |
 | YT-BD4zJ2Jp48E | Writing Feedback | Active/passive voice selection, precise process verbs, semantic accuracy over decorative vocabulary |
 
 ## Quality constraints

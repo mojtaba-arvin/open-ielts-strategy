@@ -266,7 +266,7 @@ Distinguish opinion prompts from tasks that explicitly ask candidates to discuss
 
 ### Academic Task 1: map reports
 
-Classify a map task before planning. If the maps show the same place at different times, treat the task as a change-over-time comparison and choose tense and change language accordingly. If the visual compares alternative sites or one static layout, describe spatial relationships and contrasts rather than inventing a timeline. [Source: YT-FDPXgD-sGZ0]
+Classify a map task before planning. If the maps show the same place at different times, treat the task as a change-over-time comparison and choose tense and change language accordingly. If the visual compares alternative sites or one static layout, describe spatial relationships and contrasts rather than inventing a timeline. [Source: YT-FDPXgD-sGZ0] [Source: YT-3egZ9sBTMl4]
 
 For temporal maps, inventory major additions, removals, relocations, and transformations, then note any important features that remain unchanged. Select the most consequential changes for the report; include unchanged features only when they help explain the overall picture. The overview should summarize the dominant transformation, not repeat a list of details. [Source: YT-FDPXgD-sGZ0]
 
