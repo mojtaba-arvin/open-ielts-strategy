@@ -16,7 +16,7 @@ metadata:
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, TR-1097, YT-1Q6NcJFTqtw, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -133,9 +133,9 @@ Practise with short, independently authored audio-style scenarios or learner-aut
 
 ## Multi-speaker listening practice
 
-Use independently selected multi-speaker conversations as supplementary practice for tracking speaker identity and viewpoint. On a first listen, note who is speaking and the main position or preference each person expresses; on a second pass, add reasons, agreement or disagreement, and any change of mind. Check the notes against a transcript or comprehension questions when available. [Source: TR-1097]
+Use independently selected multi-speaker conversations as supplementary practice for tracking speaker identity and viewpoint. On a first listen, note who is speaking and the main position or preference each person expresses; on a second pass, add reasons, agreement or disagreement, and any change of mind. Check the notes against a transcript or comprehension questions when available. [Source: YT--iqWxnC7hcw]
 
-Treat conversational audio as a supplement, not a substitute for IELTS-format practice. Transfer the speaker-tracking habit to test-style tasks, while still practising the actual question types, instructions, timing, and answer requirements of the Listening test. [Source: TR-1097]
+Treat conversational audio as a supplement, not a substitute for IELTS-format practice. Transfer the speaker-tracking habit to test-style tasks, while still practising the actual question types, instructions, timing, and answer requirements of the Listening test. [Source: YT--iqWxnC7hcw]
 
 
 ## Recovering after a missed answer
