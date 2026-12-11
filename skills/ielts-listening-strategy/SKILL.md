@@ -114,3 +114,18 @@ Create a quick mental description of the layout before listening. For example, i
 If the speaker changes direction, corrects a location, or describes a route in stages, keep following the complete relationship and use the final confirmed location. Do not assume answers always follow one universal sequence; use numbered order as a tracking aid only when it matches the task format. [Source: YT-JJV5gNPFWpc]
 
 Practise with original or learner-created simple maps: preview the diagram, describe the route aloud or in notes, then compare the description with a synthetic route key. The assistant may teach vocabulary and review learner-authored notes, but this text-only skill does not process or verify audio. [Source: YT-JJV5gNPFWpc]
+
+
+## Multiple-choice and matching options while listening
+
+Before the recording, read the question stem and identify the proposition being tested. Then scan the answer options for a few discriminative concepts, contrasts, and qualifiers. Underline or mark only the useful cues; do not try to memorize every option word for word when preview time is limited. [Source: YT-DEA8LHnvZvc]
+
+Keep your place on the current question or matching item while listening. Let your eyes move across the relevant options to compare them with what the speaker says, and listen for paraphrases rather than exact repetition. This active tracking is a support for attention, not a reason to stop listening to the complete statement. [Source: YT-DEA8LHnvZvc]
+
+Do not select an option merely because it is mentioned. Speakers may mention several alternatives, reject one, contrast two, qualify an earlier statement, or revise a decision. Wait until the relevant idea is complete, then compare the full meaning with the option, including scope, degree, polarity, time, quantity, and the speaker's final position. [Source: YT-DEA8LHnvZvc]
+
+For matching tasks that connect people, speakers, or items with statements, track which person or item is currently being discussed and match only after the statement's meaning is clear. Avoid transferring a detail from one speaker to another. [Source: YT-DEA8LHnvZvc]
+
+Question order may help maintain position when the task format supports it, but do not assume every multiple-choice or matching task follows one universal order. If an option remains uncertain, continue tracking the next item and return only if the task allows review. [Source: YT-DEA8LHnvZvc]
+
+Practise with short, independently authored audio-style scenarios or learner-authorized material. Review why each distractor is wrong—contradiction, wrong scope, incomplete information, or an earlier statement later corrected—rather than memorizing option positions. [Source: YT-DEA8LHnvZvc]
