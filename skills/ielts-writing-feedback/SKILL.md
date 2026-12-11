@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.20.0
+  version: 0.22.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -147,6 +147,17 @@ For a change-over-time visual, describe the direction and degree of change accur
 Practise by selecting an independently available chart or table, writing original sentences that describe its actual values and time relationships, then checking the prepositions, dates, units, and trend descriptions against the visual. Do not copy model sentences or invent data. [Source: TR-1533]
 
 
+### Temporal expressions: syntax, register, and chronology
+
+Choose temporal expressions by their grammatical pattern and the relationship you need to express. A temporal preposition such as `prior to` takes a noun phrase or a gerund-participial complement; it does not introduce a finite independent clause. Check the complement before approving the sentence. [Source: TR-1445]
+
+A temporal adverb such as `previously` can refer to an earlier state or period. Make the time reference clear from the surrounding sentence or the visual, and ensure the adverb describes the correct earlier point rather than implying an unsupported duration or change. [Source: TR-1445]
+
+Keep register natural. An informal time expression may suit conversational speech but not a formal essay or Academic Task 1 report; a more formal alternative is useful only when its syntax and meaning fit. Do not recommend uncommon or formal wording as an automatic way to improve a score. [Source: TR-1445]
+
+When describing a chart or table, use temporal language to report the chronology and values that the visual actually shows. Do not infer a cause for a change unless the task material explicitly provides that causal relationship. [Source: TR-1445]
+
+
 ### Targeted grammar review and editing routine
 
 Reserve a deliberate final review period when planning a timed essay. Proofreading is part of the writing process, not an optional extra to attempt only if time remains; practise the same time allocation in drafts so it becomes a repeatable routine. [Source: TR-1507]
@@ -255,6 +266,17 @@ Do not treat every repeated word as an error. Repeating a key term can preserve 
 
 Use sample essays to study how a response addresses the task, organizes claims, supports ideas, and controls language. Convert those observations into a flexible outline or checklist, then develop original arguments and wording for the actual prompt. Do not memorize or reproduce a complete sample essay, and do not assume that a fixed framework or commercial course guarantees a band outcome. [Source: YT-0PSyGd8ahOU]
 
+
+
+### Task 2: brainstorming both perspectives when the prompt requires them
+
+For a task that explicitly asks the learner to discuss two views or sides, brainstorm plausible reasons for each perspective before drafting. Then choose a manageable set of points that directly address the prompt and can be explained with relevant reasoning and support. Do not start by developing only the learner's preferred side and leave the other perspective as an afterthought. [Source: TR-1577]
+
+Evaluate candidate ideas by whether the learner can explain why they matter and support them with a relevant example or specific detail. Prefer a small number of developed, defensible points over a long list of undeveloped possibilities or ideas chosen only because they sound sophisticated. An example should illustrate the reason rather than sit beside it as an unrelated anecdote. [Source: TR-1577]
+
+Represent both requested perspectives fairly, while keeping the overall argument coherent. Fair development does not require identical word counts or a fixed paragraph template; organize the response according to the actual task, the strength of the available reasoning, and any request for the learner's own position. [Source: TR-1577]
+
+Do not transfer this two-perspective plan to every Task 2 prompt. For an agree/disagree task, keep the essay focused on the position being evaluated unless the wording also asks for the opposing view. Always let the exact prompt determine which perspectives and sub-parts must be addressed. [Source: TR-1577]
 
 ### Task 2: using a concession when it strengthens the argument
 

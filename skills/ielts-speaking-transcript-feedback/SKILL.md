@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.18.0
+  version: 1.19.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -341,6 +341,17 @@ Evaluate idioms and fixed expressions for their established form, grammatical pa
 
 Recommend an idiom only when the learner can use it accurately and it contributes naturally to the message. If the learner is unsure of the exact form or meaning, prefer a clear ordinary expression over a guessed or partially remembered idiom. Do not reward idiom density, rarity, or memorization as a score shortcut. [Source: TR-1383]
 
+
+
+## Part 2: reporting another person's opinion
+
+When a cue asks the learner to describe an opinion someone else shared, make the reported opinion explicit near the start. Identify whose view it was and state the actual position in the learner's own words; describing only the person or the general topic does not fully answer the task. [Source: TR-1472]
+
+Develop the response with context that helps the listener understand when or how the opinion was shared and why the person holds it. The learner may then explain their own reaction or whether they agree, but keep the reported view and the learner's position clearly attributed so they are not confused. [Source: TR-1472]
+
+Add a relevant explanation, consequence, example, or connected personal reflection to develop the point. Keep any narrative detail tied to the opinion rather than adding unrelated stories simply to extend the answer. Use natural sequencing where it clarifies how the conversation or reaction unfolded. [Source: TR-1472]
+
+Do not advise learners to invent a conversation, personal event, or another person's beliefs and present them as fact. Prefer a genuine remembered view or truthful general observation; if the prompt allows an imagined scenario, label it clearly as hypothetical rather than attributing it falsely to a real person. [Source: TR-1472]
 
 ## Part 2 planning notes and response focus
 
