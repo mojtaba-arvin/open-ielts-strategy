@@ -315,5 +315,61 @@
       "adds_integrated_task_practice": 1,
       "explains_transfer": 1
     }
+  },
+  {
+    "id": "reading-review-after-independent-attempt",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--mz91PYbJ5s"
+    ],
+    "input": "A learner has completed a synthetic practice passage and now wants to use the answer explanation to understand a difficult matching-headings item.",
+    "expected": "Start from the learner's independent answer, then work backward from the legitimate explanation to locate and justify passage evidence.",
+    "rubric": {
+      "requires_independent_attempt": 1,
+      "uses_answer_explanation_for_review": 1,
+      "locates_passage_evidence": 1
+    }
+  },
+  {
+    "id": "reading-review-paraphrase-evidence",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--mz91PYbJ5s"
+    ],
+    "input": "The question uses a paraphrase of a passage idea and the learner matched only one repeated keyword.",
+    "expected": "Compare the full proposition, scope, polarity, and qualification between question and passage rather than treating keyword overlap as proof.",
+    "rubric": {
+      "checks_full_meaning": 1,
+      "checks_scope_and_polarity": 1,
+      "rejects_keyword_only_match": 1
+    }
+  },
+  {
+    "id": "reading-review-distractor-reasoning",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--mz91PYbJ5s"
+    ],
+    "input": "A learner asks why a tempting multiple-choice option is wrong even though it shares several words with the passage.",
+    "expected": "Explain whether the option contradicts the passage, adds unsupported information, changes scope, or misrepresents the relationship.",
+    "rubric": {
+      "identifies_distractor_failure": 1,
+      "uses_passage_evidence": 1,
+      "avoids_keyword_counting": 1
+    }
+  },
+  {
+    "id": "reading-review-no-fixed-answer-location",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--mz91PYbJ5s"
+    ],
+    "input": "A learner concludes from a few practice passages that the correct answer to every matching-headings question must appear in the first or last sentence.",
+    "expected": "Reject fixed-location generalization; treat paragraph position as variable and verify the whole relevant meaning and structure.",
+    "rubric": {
+      "rejects_fixed_location_rule": 1,
+      "checks_paragraph_meaning": 1,
+      "avoids_overgeneralization": 1
+    }
   }
 ]
