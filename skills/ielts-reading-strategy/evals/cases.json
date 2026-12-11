@@ -539,5 +539,75 @@
       "uses_task_context": 1,
       "uses_time_and_accuracy": 1
     }
+  },
+  {
+    "id": "tfng-read-required-labels",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-xrnuE09BYtE"
+    ],
+    "input": "A learner answers a Yes/No/Not Given task using T/F/NG because they assume all three-option reading tasks use the same labels.",
+    "expected": "Direct the learner to follow the exact instructions and distinguish factual True/False labels from Yes/No labels for views or claims.",
+    "rubric": {
+      "checks_instructions": 1,
+      "uses_correct_label_set": 1,
+      "distinguishes_fact_from_view": 1
+    }
+  },
+  {
+    "id": "tfng-true-complete-proposition",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-xrnuE09BYtE"
+    ],
+    "input": "A statement says a policy began in a particular year and the passage explicitly confirms the same year and policy.",
+    "expected": "Choose True/Yes only if the complete proposition and all essential details are supported with the same meaning.",
+    "rubric": {
+      "checks_all_essential_parts": 1,
+      "recognizes_explicit_support": 1,
+      "does_not_overlook_scope": 1
+    }
+  },
+  {
+    "id": "tfng-false-explicit-contradiction",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-xrnuE09BYtE"
+    ],
+    "input": "A statement says an event happened in one year, while the passage explicitly gives a different year for the same event.",
+    "expected": "Choose False/No because the passage addresses the same proposition but contradicts an essential time detail.",
+    "rubric": {
+      "detects_same_proposition": 1,
+      "detects_time_contradiction": 1,
+      "selects_false_or_no": 1
+    }
+  },
+  {
+    "id": "tfng-not-given-not-keyword-absence",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-xrnuE09BYtE"
+    ],
+    "input": "The exact word from a statement is absent, but the passage contains a clear synonym that supports the same claim.",
+    "expected": "Do not choose Not Given based on exact-word absence; evaluate the paraphrased evidence and select the supported label.",
+    "rubric": {
+      "searches_synonyms": 1,
+      "rejects_keyword_absence_rule": 1,
+      "uses_passage_evidence": 1
+    }
+  },
+  {
+    "id": "tfng-no-outside-knowledge",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-xrnuE09BYtE"
+    ],
+    "input": "A statement makes a claim about a parliament's reaction, and the learner knows from outside history that the claim is likely true, but the passage says nothing about that reaction.",
+    "expected": "Choose Not Given because outside knowledge cannot supply information absent from the passage.",
+    "rubric": {
+      "ignores_outside_knowledge": 1,
+      "identifies_missing_information": 1,
+      "selects_not_given": 1
+    }
   }
 ]
