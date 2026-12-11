@@ -1,56 +1,98 @@
-# Local private transcript extraction (single input)
+# Local private transcript extraction
 
-This utility performs an opt-in extraction from one transcript supplied locally
-through the `PRIVATE_TRANSCRIPT_1517` environment variable. It uses a local
-Ollama endpoint and writes the candidate JSON outside the repository. It does
-not upload the transcript, candidate text, or extraction artifact to GitHub.
+These utilities are opt-in, local-only tools. They use a local Ollama endpoint
+and write candidate material outside the public repository. They do not fetch
+private source files, upload transcripts, create GitHub artifacts, or publish
+extracted content.
 
-## Scope
+## Single-transcript utility
 
-- One transcript per invocation; this utility is not a batch source-catalog
-  processor.
-- The model selects deterministic source-chunk IDs. Python maps those IDs to
-  exact source spans and derives offsets.
-- If the model repeats a valid chunk ID, the first occurrence is retained and
-  later duplicates are ignored. Unknown IDs still fail closed.
-- Candidates remain private, unreviewed drafts. Exact-span validation does not
-  establish transcription accuracy, educational correctness, usefulness, or
-  publication rights.
-- The utility does not publish content or modify the public source registry.
+scripts/private_transcript_extract.py accepts one transcript per invocation
+through the local PRIVATE_TRANSCRIPT_1517 environment variable. It writes
+one private candidate JSON file outside the repository.
 
-## Run locally
-
-Start Ollama locally and ensure the requested model is available. Provide the
-transcript through the local process environment, then write the output to a
-private path outside the repository:
-
-```bash
+~~~bash
 PRIVATE_TRANSCRIPT_1517="$(cat /private/path/to/transcript.txt)" \
   python scripts/private_transcript_extract.py \
     --model qwen3:8b \
     --endpoint http://127.0.0.1:11434/api/generate \
     --output /private/path/to/candidates.json
-```
+~~~
 
-Avoid shell history or process inspection exposure when handling sensitive
-material; prefer a protected local environment file or a short-lived process
-environment populated by a secure local mechanism. Keep both input and output
-outside the repository and do not upload them to issues, pull requests, CI
-artifacts, or public storage.
+## Resumable batch utility
 
-## Batch processing boundary
+scripts/private_transcript_batch_extract.py processes pending records from
+a local private source directory and a local private manifest. It performs no
+GitHub or other remote source fetches.
 
-The local extraction command currently accepts one transcript per invocation.
-It does not discover a private repository tree, paginate source files, maintain
-a private manifest, or orchestrate resumable processing across a corpus. A
-future batch runner must implement those capabilities explicitly and keep its
-manifest and intermediate outputs outside the public repository. Do not treat
-the retired single-input GitHub Actions workflows as a batch-processing path.
+First run a read-only integrity check. The dry run verifies manifest paths and
+Git blob SHAs, reports aggregate counts only, and does not create the output
+directory or initialize the model:
 
-## Rights and publication
+~~~bash
+python scripts/private_transcript_batch_extract.py \
+  --source-dir /private/path/to/private-source-root \
+  --manifest /private/path/to/private-manifest.json \
+  --output-dir /private/path/to/private-extraction-output \
+  --model qwen3:8b \
+  --endpoint http://127.0.0.1:11434/api/generate \
+  --dry-run
+~~~
 
-Automatic transcript accuracy remains unverified. Extracted candidates are
-not verified IELTS guidance and are not eligible for automatic publication.
-Generalize useful principles, write independent examples, preserve permitted
-source attribution identifiers, and separately review educational validity
-and publication rights before any public integration.
+Then process the pending corpus sequentially:
+
+~~~bash
+python scripts/private_transcript_batch_extract.py \
+  --source-dir /private/path/to/private-source-root \
+  --manifest /private/path/to/private-manifest.json \
+  --output-dir /private/path/to/private-extraction-output \
+  --model qwen3:8b \
+  --endpoint http://127.0.0.1:11434/api/generate
+~~~
+
+Optional controls:
+
+- Repeat --source-id TR-1234 or --source-id YT-ABCDEFGHIJK to select
+  specific manifest records.
+- Use --limit N to process at most N pending records in one run.
+- Re-run the same command to resume. Completed outputs with the same source
+  blob SHA are skipped; changed source bytes fail the SHA check rather than
+  being silently treated as the same transcript.
+
+The batch utility requires exactly one source path and one Git blob SHA per
+manifest record. It preserves manifest-assigned IDs. Records with unresolved
+episode identity must retain their YT- plus 11-character video ID; the
+runner never guesses an episode number or upgrades an ambiguous record to a
+TR-#### identifier.
+
+## Private output and resumability
+
+- Candidate files are named with the stable source ID and a short blob-SHA
+  prefix. They contain extracted source spans and must remain private.
+- The output directory is restricted to owner access; candidate files and
+  progress.json are written with owner-only permissions.
+- The progress file stores source IDs, blob SHAs, status, candidate counts,
+  and safe error classes only. It never stores transcript text or filenames.
+- Console output contains aggregate counts and safe error classes only.
+- Existing candidate files are never overwritten.
+- A candidate is always claim_eligible: false and
+  publication_status: not_approved, including records whose identity still
+  needs review.
+
+Keep the source directory, manifest, output directory, and any local
+environment files outside this repository. Do not upload candidate JSON,
+progress files, raw transcripts, prompts, model output, or private metadata to
+issues, pull requests, CI artifacts, or public storage.
+
+## Review and publication boundary
+
+The extraction model produces candidates, not verified IELTS guidance.
+Automatic transcript accuracy remains unverified. Exact-span and blob-SHA
+validation do not establish educational correctness, usefulness, or
+publication rights. Generalize useful principles, write independent examples,
+preserve only permitted stable source IDs, and complete human content and
+publication review before any public integration.
+
+The retired GitHub Actions transcript workflows are not a processing path.
+The batch utility is local-only and does not modify the private manifest or the
+public source registry.
