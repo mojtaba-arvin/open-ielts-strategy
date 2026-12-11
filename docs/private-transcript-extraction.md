@@ -52,8 +52,8 @@ python scripts/private_transcript_batch_extract.py \
 
 Optional controls:
 
-- Repeat --source-id TR-1234 or --source-id YT-ABCDEFGHIJK to select
-  specific manifest records.
+- Repeat --source-id with an exact stable ID from the private manifest to select
+  specific records.
 - Use --limit N to process at most N pending records in one run.
 - Re-run the same command to resume. Completed outputs with the same source
   blob SHA are skipped; changed source bytes fail the SHA check rather than
