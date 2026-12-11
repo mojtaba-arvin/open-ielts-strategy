@@ -357,5 +357,61 @@
       "uses_complete_spatial_relationship": 1,
       "avoids_universal_order_claim": 1
     }
+  },
+  {
+    "id": "listening-mc-preview-discriminative-cues",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-DEA8LHnvZvc"
+    ],
+    "input": "A learner tries to memorize every answer option before the recording and runs out of preview time.",
+    "expected": "Recommend identifying the question proposition and a few discriminative concepts or qualifiers in the options, without memorizing every word.",
+    "rubric": {
+      "identifies_question_proposition": 1,
+      "selects_discriminative_cues": 1,
+      "adapts_to_preview_time": 1
+    }
+  },
+  {
+    "id": "listening-mc-mentioned-is-not-answer",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-DEA8LHnvZvc"
+    ],
+    "input": "A speaker mentions option A, then rejects it and supports option C; the learner chooses A because it was heard first.",
+    "expected": "Explain that mention alone is not confirmation; wait for the full statement, contrast, and final position before selecting.",
+    "rubric": {
+      "rejects_first_mention": 1,
+      "tracks_contrast_or_rejection": 1,
+      "uses_final_position": 1
+    }
+  },
+  {
+    "id": "listening-mc-qualifier-and-scope",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-DEA8LHnvZvc"
+    ],
+    "input": "The question asks which activity is always available, but the speaker says one activity is only sometimes available.",
+    "expected": "Preserve the qualifier and reject an option whose frequency or scope does not match the complete statement.",
+    "rubric": {
+      "checks_qualifier": 1,
+      "checks_scope": 1,
+      "avoids_keyword_match": 1
+    }
+  },
+  {
+    "id": "listening-matching-speaker-attribution",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-DEA8LHnvZvc"
+    ],
+    "input": "Two speakers discuss different preferences, and the learner assigns one speaker's preference to the other in a matching task.",
+    "expected": "Track the currently discussed speaker or item and match only after the statement's meaning and attribution are clear.",
+    "rubric": {
+      "tracks_speaker_identity": 1,
+      "avoids_cross_attribution": 1,
+      "verifies_full_statement": 1
+    }
   }
 ]
