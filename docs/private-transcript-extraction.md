@@ -1,4 +1,4 @@
-# Local private transcript extraction
+# Local private transcript extraction (single input)
 
 This utility performs an opt-in extraction from one transcript supplied locally
 through the `PRIVATE_TRANSCRIPT_1517` environment variable. It uses a local
