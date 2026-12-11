@@ -6,9 +6,9 @@ This batch adds generalized, independently worded guidance to existing skills. S
 
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
-| YT-3pQNWotMCg | Speaking feedback | Self-review cycle, relevance to prompt, answer specificity, connector function, lexical repetition, transcript/audio boundary |
-| YT-Ac_uWFRQgc | Reading strategy | Skimming vs scanning, careful evidence verification, optional visual tracking, sustained reading practice |
-| YT-C7yiY-dOAo | Writing feedback | Prompt proposition analysis, focused planning, relevant argument development, factual integrity of examples |
+| YT--3pQNWotMCg | Speaking feedback | Self-review cycle, relevance to prompt, answer specificity, connector function, lexical repetition, transcript/audio boundary |
+| YT--Ac_uWFRQgc | Reading strategy | Skimming vs scanning, careful evidence verification, optional visual tracking, sustained reading practice |
+| YT--C7yiY-dOAo | Writing feedback | Prompt proposition analysis, focused planning, relevant argument development, factual integrity of examples |
 | TR-1533 | Writing feedback | Static vs change-over-time visuals, time-range grammar, accurate trend language, data-grounded practice |
 
 ## Quality constraints

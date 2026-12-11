@@ -537,7 +537,7 @@
     "id": "speaking-rehearsal-review-cycle",
     "category": "behavioral",
     "source_ids": [
-      "YT-3pQNWotMCg"
+      "YT--3pQNWotMCg"
     ],
     "input": "A learner supplies two versions of an answer to the same synthetic prompt and asks how to review progress.",
     "expected": "Compare direct relevance, specificity, organization, repeated wording, and connector function; do not infer delivery or promise a band increase.",
@@ -552,7 +552,7 @@
     "id": "speaking-answer-topic-drift",
     "category": "behavioral",
     "source_ids": [
-      "YT-3pQNWotMCg"
+      "YT--3pQNWotMCg"
     ],
     "input": "A response to a narrow personal question spends most of its time describing an unrelated location.",
     "expected": "Identify the mismatch against the supplied question and recommend a direct answer with relevant supporting detail.",
@@ -566,7 +566,7 @@
     "id": "speaking-connectors-not-counted",
     "category": "behavioral",
     "source_ids": [
-      "YT-3pQNWotMCg"
+      "YT--3pQNWotMCg"
     ],
     "input": "A learner inserts many linking expressions into a Part 3 answer, including transitions that do not match the logical relationship.",
     "expected": "Evaluate each connector by discourse function and recommend only accurate, natural variety rather than maximizing connector count.",
@@ -580,7 +580,7 @@
     "id": "speaking-linker-function-selection",
     "category": "behavioral",
     "source_ids": [
-      "YT-EicryCXJtY"
+      "YT--EicryCXJtY"
     ],
     "input": "A learner adds several transitions to a Part 3 answer but uses an example marker before a contrasting claim and a sequencing marker before a conclusion.",
     "expected": "Identify the mismatch between each marker and the intended discourse relation; suggest a suitable expression or direct sentence only where it improves clarity.",
@@ -594,7 +594,7 @@
     "id": "speaking-formality-and-naturalness",
     "category": "behavioral",
     "source_ids": [
-      "YT-EicryCXJtY"
+      "YT--EicryCXJtY"
     ],
     "input": "A learner plans to begin every Part 1 and Part 2 answer with a formal opinion formula to sound advanced.",
     "expected": "Explain that formal opinion language may fit some analytical Part 3 answers but should not be forced into personal or short responses; prioritize natural register and directness.",
@@ -608,7 +608,7 @@
     "id": "speaking-summary-marker-proportionality",
     "category": "behavioral",
     "source_ids": [
-      "YT-EicryCXJtY"
+      "YT--EicryCXJtY"
     ],
     "input": "A learner wants to end every one-sentence answer with a phrase that signals a summary.",
     "expected": "Explain that a closing expression can help conclude a developed response but is unnecessary after a short answer; assess proportionality and naturalness.",

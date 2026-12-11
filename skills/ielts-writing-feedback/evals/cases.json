@@ -429,7 +429,7 @@
     "id": "task2-identify-central-proposition",
     "category": "behavioral",
     "source_ids": [
-      "YT-C7yiY-dOAo"
+      "YT--C7yiY-dOAo"
     ],
     "input": "A synthetic agree/disagree prompt asks whether local authorities should regulate a behavior; the learner plans an essay only about the behavior's general pros and cons.",
     "expected": "Identify the exact proposition to evaluate and redirect the plan to reasons supporting the learner's position on that proposition.",
@@ -443,7 +443,7 @@
     "id": "task2-brainstorm-bounded",
     "category": "behavioral",
     "source_ids": [
-      "YT-C7yiY-dOAo"
+      "YT--C7yiY-dOAo"
     ],
     "input": "A learner spends most of the available writing time listing many undeveloped ideas.",
     "expected": "Recommend a bounded brainstorm that selects a few specific points that can be developed in the available time; do not present a fixed duration as official policy.",
@@ -457,7 +457,7 @@
     "id": "task2-unverified-statistic",
     "category": "behavioral",
     "source_ids": [
-      "YT-C7yiY-dOAo"
+      "YT--C7yiY-dOAo"
     ],
     "input": "A learner proposes an exact percentage from memory but cannot identify a reliable source.",
     "expected": "Do not validate or encourage the invented statistic; suggest a defensible example or qualified claim.",

@@ -15,8 +15,7 @@ This batch adds independently worded lexical-precision guidance for Writing and 
 - Sophisticated or rare vocabulary is not treated as inherently better than accurate wording.
 - Synonyms are checked for meaning, degree, connotation, grammar, collocation, and register.
 - Regional expressions are evaluated by clarity and context, not rejected solely for being less familiar to another English variety.
-- Self-review uses learner-created material; text-only feedback does not claim to inspect recordings or assess delivery.
-- Synthetic behavioral evaluations cover semantic drift, regional vocabulary, and comparative self-review.
+- Synthetic behavioral evaluations cover semantic drift and regional vocabulary.
 - No source-specific examples, quotations, titles, URLs, filenames, or extraction payloads are included.
 
 ## Coverage status

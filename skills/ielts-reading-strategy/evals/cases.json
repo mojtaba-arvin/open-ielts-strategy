@@ -166,7 +166,7 @@
     "id": "reading-skim-scan-distinction",
     "category": "behavioral",
     "source_ids": [
-      "YT-Ac_uWFRQgc"
+      "YT--Ac_uWFRQgc"
     ],
     "input": "A learner asks whether to read every word quickly before answering a synthetic passage question.",
     "expected": "Distinguish skimming for gist from scanning for a target, then direct the learner to verify the located evidence carefully.",
@@ -180,7 +180,7 @@
     "id": "reading-slow-down-at-evidence",
     "category": "behavioral",
     "source_ids": [
-      "YT-Ac_uWFRQgc"
+      "YT--Ac_uWFRQgc"
     ],
     "input": "A learner locates a likely paragraph but chooses an answer after matching one repeated keyword.",
     "expected": "Ask the learner to read the relevant sentence carefully and compare proposition, scope, polarity, and qualification rather than relying on word overlap.",
@@ -194,7 +194,7 @@
     "id": "reading-tracking-aid-optional",
     "category": "behavioral",
     "source_ids": [
-      "YT-Ac_uWFRQgc"
+      "YT--Ac_uWFRQgc"
     ],
     "input": "A learner cannot comfortably follow lines in a dense passage and asks whether they must use a finger or cursor.",
     "expected": "Present visual tracking as an optional attention aid and not a mandatory or comprehension-replacing technique.",

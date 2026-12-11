@@ -128,13 +128,13 @@ No certification, guaranteed score, examiner equivalence, or legal permission to
  
 ### Task 2: prompt analysis and bounded planning
 
-Before brainstorming, identify the exact proposition or decision the prompt asks the learner to address. Separate the central instruction from the topic context; do not let a familiar example or background theme replace the actual question. [Source: YT-C7yiY-dOAo]
+Before brainstorming, identify the exact proposition or decision the prompt asks the learner to address. Separate the central instruction from the topic context; do not let a familiar example or background theme replace the actual question. [Source: YT--C7yiY-dOAo]
 
-For agree/disagree prompts, make the position being evaluated explicit in the plan. Supporting paragraphs should develop reasons relevant to that position; do not drift into a general discussion of the topic's advantages, disadvantages, or causes unless the prompt asks for them. [Source: YT-C7yiY-dOAo]
+For agree/disagree prompts, make the position being evaluated explicit in the plan. Supporting paragraphs should develop reasons relevant to that position; do not drift into a general discussion of the topic's advantages, disadvantages, or causes unless the prompt asks for them. [Source: YT--C7yiY-dOAo]
 
-Keep brainstorming bounded by the time available and by the content needed to develop the planned paragraphs. Prefer a few specific, usable points over a large list of undeveloped ideas. Any suggested planning duration is a flexible practice heuristic, not an official IELTS rule. [Source: YT-C7yiY-dOAo]
+Keep brainstorming bounded by the time available and by the content needed to develop the planned paragraphs. Prefer a few specific, usable points over a large list of undeveloped ideas. Any suggested planning duration is a flexible practice heuristic, not an official IELTS rule. [Source: YT--C7yiY-dOAo]
 
-When a brainstorm includes statistics, research findings, or factual claims, distinguish illustrative placeholders from verified evidence. Never encourage a learner to invent a percentage or present an unverified statistic as fact; use a defensible general example or qualify the claim instead. [Source: YT-C7yiY-dOAo]
+When a brainstorm includes statistics, research findings, or factual claims, distinguish illustrative placeholders from verified evidence. Never encourage a learner to invent a percentage or present an unverified statistic as fact; use a defensible general example or qualify the claim instead. [Source: YT--C7yiY-dOAo]
 
 ### Academic Task 1: describing time and change
 

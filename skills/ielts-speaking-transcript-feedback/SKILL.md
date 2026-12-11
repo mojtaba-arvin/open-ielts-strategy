@@ -15,7 +15,7 @@ metadata:
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT-3pQNWotMCg, YT-EicryCXJtY, YT-0R3jq-uSX1U, YT-0GmeoCNA--A, YT-062VO4JZRUM, YT-0SbcUddoyIM]
+  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT--3pQNWotMCg, YT--EicryCXJtY, YT-0R3jq-uSX1U, YT-0GmeoCNA--A, YT-062VO4JZRUM, YT-0SbcUddoyIM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -222,30 +222,30 @@ No audio analysis, pronunciation assessment, certification, official score, exam
  
 ## Self-review loop and answer relevance
 
-For self-directed speaking practice, use a repeatable recording-review-retry cycle: answer a learner-selected prompt, review the transcript or recording for observable issues, make a short prioritized note set, and answer the same prompt again to test whether the revision improved relevance, specificity, organization, and lexical control. Repeating a prompt is a practice technique, not proof of a higher IELTS band. [Source: YT-3pQNWotMCg]
+For self-directed speaking practice, use a repeatable recording-review-retry cycle: answer a learner-selected prompt, review the recording privately using their own tools, create or inspect their own transcript, make a short prioritized note set, and answer the same prompt again to test whether the revision improved relevance, specificity, organization, and lexical control. Repeating a prompt is a practice technique, not proof of a higher IELTS band. [Source: YT--3pQNWotMCg]
 
-When reviewing an answer against its supplied question, check first whether it answers the actual request. Flag topic drift, unnecessary background, repetition, and vague claims; encourage one or two relevant details that make the response specific. Do not invent the prompt when it is absent. [Source: YT-3pQNWotMCg]
+When reviewing an answer against its supplied question, check first whether it answers the actual request. Flag topic drift, unnecessary background, repetition, and vague claims; encourage one or two relevant details that make the response specific. Do not invent the prompt when it is absent. [Source: YT--3pQNWotMCg]
 
-For Part 3, assess linking expressions by their logical function and variety, not by raw count. Identify repetitive or overused transitions and recommend alternatives only where they accurately express the relationship between ideas. Do not turn the response into a list of memorized connectors. [Source: YT-3pQNWotMCg]
+For Part 3, assess linking expressions by their logical function and variety, not by raw count. Identify repetitive or overused transitions and recommend alternatives only where they accurately express the relationship between ideas. Do not turn the response into a list of memorized connectors. [Source: YT--3pQNWotMCg]
 
-Review lexical repetition by identifying words that recur without purpose, then suggest a small number of accurate alternatives or rephrasings that preserve meaning, collocation, and register. Do not replace every repeated word mechanically or recommend a thesaurus synonym without checking context. [Source: YT-3pQNWotMCg]
+Review lexical repetition by identifying words that recur without purpose, then suggest a small number of accurate alternatives or rephrasings that preserve meaning, collocation, and register. Do not replace every repeated word mechanically or recommend a thesaurus synonym without checking context. [Source: YT--3pQNWotMCg]
 
-A text transcript can support review of relevance, specificity, repeated wording, visible fillers, and discourse organization. It cannot establish actual speaking pace, pronunciation, intonation, or confidence; do not infer those properties from text. [Source: YT-3pQNWotMCg]
+A text transcript can support review of relevance, specificity, repeated wording, visible fillers, and discourse organization. It cannot establish actual speaking pace, pronunciation, intonation, or confidence; do not infer those properties from text. [Source: YT--3pQNWotMCg]
 
 
 ## Discourse markers and linking expressions in Speaking
 
-Evaluate linking expressions by the job they perform in the answer: introducing a position, sequencing a point, adding a reason, introducing an example, qualifying a claim, or closing a developed response. Recommend a phrase only when its function matches the intended relationship; a long list of connectors is not evidence of coherent speech. [Source: YT-EicryCXJtY]
+Evaluate linking expressions by the job they perform in the answer: introducing a position, sequencing a point, adding a reason, introducing an example, qualifying a claim, or closing a developed response. Recommend a phrase only when its function matches the intended relationship; a long list of connectors is not evidence of coherent speech. [Source: YT--EicryCXJtY]
 
-For Part 3, learners may use a measured range of expressions to introduce and qualify an opinion. Check that the wording fits the strength of the claim and sounds natural in spoken English. Do not require formal opinion formulas in every answer, and do not treat a phrase as inherently higher-scoring merely because it sounds formal. [Source: YT-EicryCXJtY]
+For Part 3, learners may use a measured range of expressions to introduce and qualify an opinion. Check that the wording fits the strength of the claim and sounds natural in spoken English. Do not require formal opinion formulas in every answer, and do not treat a phrase as inherently higher-scoring merely because it sounds formal. [Source: YT--EicryCXJtY]
 
-For examples and additional points, distinguish between adding a genuinely new reason, illustrating an existing point, and sequencing ideas. Suggest transitions that make that relationship clear; do not stack several near-synonymous connectors or insert them where a simple pause or direct sentence is clearer. [Source: YT-EicryCXJtY]
+For examples and additional points, distinguish between adding a genuinely new reason, illustrating an existing point, and sequencing ideas. Suggest transitions that make that relationship clear; do not stack several near-synonymous connectors or insert them where a simple pause or direct sentence is clearer. [Source: YT--EicryCXJtY]
 
-A brief framing expression can help a speaker present an idea from a particular angle, and a concise closing expression can signal that a longer response has reached its point. Assess both for register, naturalness, and fit to the answer; avoid teaching them as compulsory scripts or inserting a summary phrase after every short response. [Source: YT-EicryCXJtY]
+A brief framing expression can help a speaker present an idea from a particular angle, and a concise closing expression can signal that a longer response has reached its point. Assess both for register, naturalness, and fit to the answer; avoid teaching them as compulsory scripts or inserting a summary phrase after every short response. [Source: YT--EicryCXJtY]
 
-Use spoken-language practice to test whether a learner can select and adapt a discourse marker while expressing their own idea. Encourage practice with independently written prompts and the learner's own positions, not memorization of a fixed speech or a promise of a particular band outcome. [Source: YT-EicryCXJtY]
+Use spoken-language practice to test whether a learner can select and adapt a discourse marker while expressing their own idea. Encourage practice with independently written prompts and the learner's own positions, not memorization of a fixed speech or a promise of a particular band outcome. [Source: YT--EicryCXJtY]
 
-When giving transcript-only feedback, assess the chosen words and the visible organization they signal. Do not infer stress, rhythm, intonation, pronunciation, or natural delivery from the written transcript. [Source: YT-EicryCXJtY]
+When giving transcript-only feedback, assess the chosen words and the visible organization they signal. Do not infer stress, rhythm, intonation, pronunciation, or natural delivery from the written transcript. [Source: YT--EicryCXJtY]
 
 
 ## Targeted grammar practice for Speaking
