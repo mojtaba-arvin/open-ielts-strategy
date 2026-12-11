@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.21.0
+  version: 0.22.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -145,6 +145,17 @@ Choose time expressions according to the relationship shown. Use a single-period
 For a change-over-time visual, describe the direction and degree of change accurately. Strong verbs may add precision when the magnitude supports them, but avoid exaggerated language and do not treat impressive vocabulary as a substitute for accurate reporting. [Source: TR-1533]
 
 Practise by selecting an independently available chart or table, writing original sentences that describe its actual values and time relationships, then checking the prepositions, dates, units, and trend descriptions against the visual. Do not copy model sentences or invent data. [Source: TR-1533]
+
+
+### Temporal expressions: syntax, register, and chronology
+
+Choose temporal expressions by their grammatical pattern and the relationship you need to express. A temporal preposition such as `prior to` takes a noun phrase or a gerund-participial complement; it does not introduce a finite independent clause. Check the complement before approving the sentence. [Source: TR-1445]
+
+A temporal adverb such as `previously` can refer to an earlier state or period. Make the time reference clear from the surrounding sentence or the visual, and ensure the adverb describes the correct earlier point rather than implying an unsupported duration or change. [Source: TR-1445]
+
+Keep register natural. An informal time expression may suit conversational speech but not a formal essay or Academic Task 1 report; a more formal alternative is useful only when its syntax and meaning fit. Do not recommend uncommon or formal wording as an automatic way to improve a score. [Source: TR-1445]
+
+When describing a chart or table, use temporal language to report the chronology and values that the visual actually shows. Do not infer a cause for a change unless the task material explicitly provides that causal relationship. [Source: TR-1445]
 
 
 ### Targeted grammar review and editing routine
