@@ -1351,5 +1351,95 @@
       "avoids_padding": 1,
       "states_timing_evidence_limit": 1
     }
+  },
+  {
+    "id": "speaking-explain-unfamiliar-cultural-item",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1285"
+    ],
+    "input": "A learner describes a locally familiar dish by name only and asks how to make the answer understandable to an international listener.",
+    "expected": "Name the broad category first, then add one or two accurate identifying details such as ingredients, preparation, or typical context; keep the explanation concise and relevant. [Source: TR-1285]",
+    "rubric": {
+      "identifies_broad_category": 1,
+      "adds_distinguishing_details": 1,
+      "keeps_explanation_concise": 1,
+      "maintains_question_relevance": 1
+    }
+  },
+  {
+    "id": "speaking-part1-specific-detail-not-list",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1285"
+    ],
+    "input": "A learner answers a synthetic Part 1 question about a favourite snack with a long list of unrelated foods and background details.",
+    "expected": "Recommend a direct answer supported by one or two specific details; avoid turning a short response into an exhaustive list or extended anecdote. [Source: TR-1285]",
+    "rubric": {
+      "answers_directly": 1,
+      "selects_relevant_detail": 1,
+      "avoids_unfocused_list": 1,
+      "maintains_part1_proportionality": 1
+    }
+  },
+  {
+    "id": "speaking-idiom-literal-and-figurative-sense",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1285"
+    ],
+    "input": "A learner encounters an expression that can describe a physical action literally or convey a related figurative meaning, and asks whether the meanings are interchangeable.",
+    "expected": "Explain the literal and figurative senses separately, identify the context and common collocation that support each reading, and avoid treating the expression as universally interchangeable. [Source: TR-1285]",
+    "rubric": {
+      "distinguishes_literal_and_figurative": 1,
+      "uses_context": 1,
+      "checks_collocation": 1,
+      "avoids_false_interchangeability": 1
+    }
+  },
+  {
+    "id": "speaking-colloquial-register-context",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1285"
+    ],
+    "input": "A learner wants to insert a colloquial expression into every answer because they believe slang automatically demonstrates advanced vocabulary.",
+    "expected": "Assess the expression for meaning, collocation, register, audience, and fit; recommend it only when it naturally communicates the intended idea, not as a score shortcut. [Source: TR-1285]",
+    "rubric": {
+      "checks_meaning_and_collocation": 1,
+      "checks_register": 1,
+      "checks_contextual_fit": 1,
+      "no_score_shortcut": 1
+    }
+  },
+  {
+    "id": "speaking-cultural-item-not-assumed-known",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1285"
+    ],
+    "input": "A learner uses a regional food name in a response but gives no explanation because they assume every listener knows it.",
+    "expected": "Suggest a brief, neutral explanation of what kind of item it is and what distinguishes it, without replacing the learner's cultural example or adding unsupported facts. [Source: TR-1285]",
+    "rubric": {
+      "preserves_learner_example": 1,
+      "adds_minimal_explanation": 1,
+      "no_assumed_shared_knowledge": 1,
+      "adds_no_unsupported_facts": 1
+    }
+  },
+  {
+    "id": "speaking-text-only-expressive-delivery-boundary",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1285"
+    ],
+    "input": "A learner provides a written answer with expressive vocabulary and asks whether the examiner would hear their enthusiasm from the transcript.",
+    "expected": "Explain that text can show lexical choices but cannot establish vocal expressiveness, intonation, pronunciation, or delivery; keep the feedback text-based. [Source: TR-1285]",
+    "rubric": {
+      "identifies_text_visible_vocabulary": 1,
+      "states_audio_limit": 1,
+      "does_not_infer_delivery": 1,
+      "offers_text_safe_feedback": 1
+    }
   }
 ]
