@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.8.0
+  version: 0.9.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -143,3 +143,17 @@ Treat conversational audio as a supplement, not a substitute for IELTS-format pr
 If an answer is missed, release that item and rejoin the audio at the next question cue instead of replaying the missed section mentally while later information is arriving. Keep tracking the current item and preserve attention for the remaining questions. [Source: TR-1163]
 
 Return to an unresolved item only during a review or transfer period when the specific test format provides one and the instructions allow it. Do not assume every delivery mode offers the same review opportunity, and do not let one missed response derail the rest of the section. [Source: TR-1163]
+
+## Spelled names and letter-name recognition
+
+When a listening task asks for a person or place name that is spelled aloud, record the sequence of letter names in order. Do not replace it with a familiar spelling or infer the letters from pronunciation alone. Verify the sequence against the supplied audio or learner notes; if neither is available, state that the spelling cannot be verified. [Source: YT-9Ge70q3IgFE]
+
+Practise letter-name recognition across a range of accent varieties with short dictation drills. Write the sequence before checking the answer key, log recurring letter confusions, and repeat focused contrast drills for those pairs. Do not use a familiar accent as the only model. [Source: YT-9Ge70q3IgFE]
+
+## Singular/plural and answer-form accuracy
+
+Before listening, use the gap, nearby determiners, agreement, countability, and task instructions to predict the likely answer form. Keep this prediction provisional; it is a listening aid, not evidence that overrides what was said. [Source: YT-CLeIBLxJKS8]
+
+When the recording supplies the answer, preserve the spoken word and number form. Do not paraphrase, add or remove a plural ending, or apply a blanket plural-by-default rule. Check that the captured form also fits the sentence grammar and the stated word limit. [Source: YT-CLeIBLxJKS8]
+
+Revise an answer only when the recording, learner notes, or a clear task constraint provides evidence for the change. Do not change it solely from anxiety or repeated second-guessing. Follow an explicit task instruction if it genuinely requires a transformed form; do not assume such a transformation. [Source: YT-CLeIBLxJKS8]

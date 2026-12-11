@@ -457,5 +457,94 @@
       "review_is_conditional": 1,
       "avoids_panic_spiral": 1
     }
+  },
+  {
+    "id": "listening-spelled-name-capture-exact-letters",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-9Ge70q3IgFE"
+    ],
+    "input": "The learner's authorized notes contain the spelled sequence L-E-V-A-N for an unfamiliar person name. The learner wants to write a more familiar-looking variant instead.",
+    "expected": "Preserve the exact letter sequence as supplied, avoid normalizing it to a familiar name, and explain that verification must use the audio or authorized notes. [Source: YT-9Ge70q3IgFE]",
+    "rubric": {
+      "preserves_letter_order": 1,
+      "avoids_familiar_spelling_guess": 1,
+      "uses_supplied_evidence": 1,
+      "states_audio_verification_limit": 1
+    }
+  },
+  {
+    "id": "listening-letter-name-contrast-drill",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-9Ge70q3IgFE"
+    ],
+    "input": "The learner repeatedly confuses two letter names when listening to speakers with different accents and asks for a specific practice routine.",
+    "expected": "Recommend short dictation across varied accent models, targeted contrast drills for the confused pair, writing letters in order before checking, and an error log to guide repetition. [Source: YT-9Ge70q3IgFE]",
+    "rubric": {
+      "uses_varied_accent_input": 1,
+      "targets_confused_pair": 1,
+      "requires_ordered_dictation": 1,
+      "delays_answer_check": 1,
+      "tracks_errors": 1
+    }
+  },
+  {
+    "id": "listening-number-prediction-is-provisional",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-CLeIBLxJKS8"
+    ],
+    "input": "The task gap reads 'The project will fund one ___ in each district.' The supplied listening notes clearly record the singular answer 'community garden'. The learner wants to add an -s because they believe plural answers are more common.",
+    "expected": "Keep the singular form supported by the notes; explain that grammar prediction is provisional and a frequency-based plural guess cannot override the recorded answer. [Source: YT-CLeIBLxJKS8]",
+    "rubric": {
+      "preserves_recorded_number": 1,
+      "uses_grammar_as_prediction_only": 1,
+      "rejects_plural_default": 1,
+      "explains_evidence_priority": 1
+    }
+  },
+  {
+    "id": "listening-preserve-spoken-plural-form",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-CLeIBLxJKS8"
+    ],
+    "input": "The learner's authorized notes record 'three access cards', but the learner plans to write 'access card' to make the answer shorter.",
+    "expected": "Preserve the plural form recorded in the notes, while checking the task word limit and sentence fit; do not remove the plural ending for style. [Source: YT-CLeIBLxJKS8]",
+    "rubric": {
+      "preserves_spoken_plural": 1,
+      "checks_word_limit": 1,
+      "checks_sentence_fit": 1,
+      "avoids_unrequested_paraphrase": 1
+    }
+  },
+  {
+    "id": "listening-review-only-on-evidence",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-CLeIBLxJKS8"
+    ],
+    "input": "The learner has written 'permit' from their notes, then wants to change it to 'permits' only because they have started doubting their first answer. No new audio evidence is available.",
+    "expected": "Do not recommend changing the answer solely because of doubt; review only if new audio/notes evidence or a clear task constraint supports the change. [Source: YT-CLeIBLxJKS8]",
+    "rubric": {
+      "requires_new_evidence_for_change": 1,
+      "avoids_anxiety_driven_revision": 1,
+      "states_verification_limit": 1
+    }
+  },
+  {
+    "id": "listening-no-spelling-inference-without-evidence",
+    "category": "boundary",
+    "source_ids": [
+      "YT-9Ge70q3IgFE"
+    ],
+    "input": "The learner asks the Skill to spell an unfamiliar name from a question sheet, but supplies neither the recording nor any notes of the letters.",
+    "expected": "Do not invent or infer the spelling; ask for the learner's authorized audio, notes, or transcript and state the current evidence limit. [Source: YT-9Ge70q3IgFE]",
+    "rubric": {
+      "does_not_invent_spelling": 1,
+      "requests_authorized_evidence": 1,
+      "states_limit": 1
+    }
   }
 ]
