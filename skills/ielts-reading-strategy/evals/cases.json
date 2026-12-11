@@ -805,5 +805,80 @@
       "frames_timing_as_practice_only": 1,
       "uses_task_and_learner_context": 1
     }
+  },
+  {
+    "id": "reading-match-name-follow-pronoun-to-next-sentence",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1271"
+    ],
+    "input": "A synthetic passage says, 'Dr. Nouri questioned the value of the new schedule. She argued that it would reduce time for practical work.' A matching statement asks who criticized the schedule.",
+    "expected": "Follow the pronoun 'she' back to the named person and use the claim in the following sentence; do not stop at the sentence containing the name if the relevant statement appears after it. [Source: TR-1271]",
+    "rubric": {
+      "resolves_person_antecedent": 1,
+      "reads_following_sentence": 1,
+      "matches_claim_to_person": 1,
+      "avoids_name_only_match": 1
+    }
+  },
+  {
+    "id": "reading-track-place-reference-across-sentences",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1271"
+    ],
+    "input": "A synthetic passage says, 'The archive stands beside the old station. There, visitors can examine maps from the early railway period.' A matching item asks where the maps can be examined.",
+    "expected": "Resolve the locative reference 'there' to the previously named archive and use the following sentence's information; do not assume the reference points to the nearest noun without checking context. [Source: TR-1271]",
+    "rubric": {
+      "resolves_place_reference": 1,
+      "uses_context": 1,
+      "locates_answer_beyond_name_sentence": 1,
+      "avoids_nearest_noun_assumption": 1
+    }
+  },
+  {
+    "id": "reading-track-thing-pronoun-antecedent",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1271"
+    ],
+    "input": "A synthetic passage says, 'The device uses a low-energy sensor. It sends a warning when the temperature rises.' A statement asks what sends the warning.",
+    "expected": "Resolve 'it' to the device from the preceding sentence and confirm that the following clause supports the statement. [Source: TR-1271]",
+    "rubric": {
+      "resolves_thing_antecedent": 1,
+      "checks_grammatical_fit": 1,
+      "uses_following_clause": 1,
+      "confirms_evidence": 1
+    }
+  },
+  {
+    "id": "reading-pronoun-antecedent-use-grammar-and-context",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1271"
+    ],
+    "input": "A synthetic paragraph contains two possible antecedents for 'they'; one is singular and one is plural, and only one fits the surrounding meaning.",
+    "expected": "Use grammatical number and discourse meaning together to resolve the reference; do not select an antecedent from proximity alone when the sentence context points elsewhere. [Source: TR-1271]",
+    "rubric": {
+      "checks_number_agreement": 1,
+      "checks_discourse_meaning": 1,
+      "avoids_proximity_only": 1,
+      "explains_resolution": 1
+    }
+  },
+  {
+    "id": "reading-pronoun-is-clue-not-answer-proof",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1271"
+    ],
+    "input": "A learner sees a pronoun referring to a named researcher and immediately selects a matching statement without checking whether the statement's claim is supported.",
+    "expected": "Treat the pronoun as a navigation clue to the relevant passage location, then verify the complete proposition against the surrounding evidence and question wording. [Source: TR-1271]",
+    "rubric": {
+      "uses_pronoun_as_navigation": 1,
+      "checks_complete_proposition": 1,
+      "requires_passage_evidence": 1,
+      "avoids_automatic_match": 1
+    }
   }
 ]
