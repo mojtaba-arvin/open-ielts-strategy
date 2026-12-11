@@ -715,5 +715,47 @@
       "corrects_grammar_pattern": 1,
       "distinguishes_to_vs_into": 1
     }
+  },
+  {
+    "id": "speaking-paraphrase-not-prompt-echo",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0SbcUddoyIM"
+    ],
+    "input": "A learner begins each Part 3 answer by repeating the question almost word for word, then runs out of time to explain their view.",
+    "expected": "Recommend a brief meaning-preserving rephrase only when useful, then move to a direct position and relevant explanation instead of echoing the prompt.",
+    "rubric": {
+      "detects_prompt_echo": 1,
+      "paraphrases_meaning_not_words": 1,
+      "prioritizes_direct_response": 1
+    }
+  },
+  {
+    "id": "speaking-circumlocution-when-word-missing",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0SbcUddoyIM"
+    ],
+    "input": "A learner pauses because they cannot recall the word 'thermostat' while describing a device that controls room temperature.",
+    "expected": "Suggest describing its function or giving a clear example to convey the intended meaning without guessing an inaccurate word.",
+    "rubric": {
+      "uses_functional_description": 1,
+      "maintains_intended_meaning": 1,
+      "avoids_inaccurate_guess": 1
+    }
+  },
+  {
+    "id": "speaking-answer-development-proportionality",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0SbcUddoyIM"
+    ],
+    "input": "A learner answers an opinion question with a bare assertion and no reason, while another learner gives a long unrelated anecdote.",
+    "expected": "Recommend a relevant reason or specific supporting detail and keep development proportionate to the question; avoid both underdevelopment and unrelated elaboration.",
+    "rubric": {
+      "adds_relevant_support": 1,
+      "detects_irrelevant_detail": 1,
+      "maintains_proportionality": 1
+    }
   }
 ]
