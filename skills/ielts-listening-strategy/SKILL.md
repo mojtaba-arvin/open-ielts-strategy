@@ -16,7 +16,7 @@ metadata:
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-9ei5uyDjEKc, YT-3Dy0XOfh3VI]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -161,7 +161,6 @@ Revise an answer only when the recording, learner notes, or a clear task constra
 During practice, keep the answer key hidden until the listening attempt is complete. Record the learner's answers first, then compare them with the key and classify errors. Do not reveal answers before the attempt, because that removes the listening and retrieval practice. [Source: YT-9ei5uyDjEKc]
 
 When the test or practice platform provides a review or transfer period, use the time actually provided for a targeted check of word limits, spelling, grammar, articles, and singular/plural form. Do not skip the review period to start ahead, and revise only when the recording, notes, or a clear instruction supports the change. [Source: YT-9ei5uyDjEKc]
-
 
 
 ## Varied-accent exposure and active audio-only practice
