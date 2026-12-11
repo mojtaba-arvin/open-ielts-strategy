@@ -63,3 +63,14 @@ Use only learner-provided material and independently authored synthetic examples
 
 ## Limitations
 No official test content, official answer key, certification, official score, examiner equivalence, guaranteed score improvement, or legal permission to reuse third-party material is implied.
+
+ 
+## Strategic reading: locate, then slow down
+
+Use skimming to build a quick map of a passage's main idea and paragraph roles; use scanning to locate a name, date, term, or other target detail. These are different operations with different goals. Do not advise learners to race through every word as a universal reading method. [Source: YT-Ac_uWFRQgc]
+
+After locating a likely evidence area, deliberately slow down and read the relevant sentence or short passage carefully. Compare the proposition in the question with the text for meaning, scope, polarity, and qualification before selecting an answer. Speed is useful for navigation; accuracy depends on careful verification at the evidence point. [Source: YT-Ac_uWFRQgc]
+
+An active visual tracking aid, such as following the current line with a finger or cursor, may help some learners maintain place. Treat it as an optional attention aid, not a required technique or a substitute for comprehension. [Source: YT-Ac_uWFRQgc]
+
+Build reading comfort and comprehension through regular reading of material the learner finds engaging, alongside explicit practice with question-specific strategies. Enjoyable reading supports sustained exposure but does not replace targeted IELTS task practice. [Source: YT-Ac_uWFRQgc]
