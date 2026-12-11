@@ -427,5 +427,61 @@
       "avoids_fixed_location_claim": 1,
       "uses_local_context": 1
     }
+  },
+  {
+    "id": "matching-halves-inspect-options",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-QE6QqGkQl8Q"
+    ],
+    "input": "A learner starts scanning a synthetic passage before reading any of the available sentence endings.",
+    "expected": "Recommend first identifying distinctive ideas in the options, then using a small number of meaningful anchors to navigate the passage.",
+    "rubric": {
+      "inspects_options_first": 1,
+      "selects_meaningful_anchors": 1,
+      "avoids_keyword_only": 1
+    }
+  },
+  {
+    "id": "matching-halves-read-full-evidence",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-QE6QqGkQl8Q"
+    ],
+    "input": "A learner finds one matching keyword in the passage and selects the corresponding ending without reading the full sentence.",
+    "expected": "Require reading the complete candidate sentence and surrounding context to verify the relationship before matching.",
+    "rubric": {
+      "reads_complete_sentence": 1,
+      "checks_context": 1,
+      "verifies_relationship": 1
+    }
+  },
+  {
+    "id": "matching-halves-recombine-and-check",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-QE6QqGkQl8Q"
+    ],
+    "input": "A learner's chosen ending is grammatically possible but creates a claim that contradicts the passage.",
+    "expected": "Reject the ending after reading the completed sentence and comparing its meaning with the passage evidence.",
+    "rubric": {
+      "recombines_sentence": 1,
+      "checks_grammar_and_meaning": 1,
+      "detects_contradiction": 1
+    }
+  },
+  {
+    "id": "matching-halves-not-in-order",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-QE6QqGkQl8Q"
+    ],
+    "input": "A learner assumes the next matching sentence ending must be found after the previous answer in the passage.",
+    "expected": "Explain that matching sentence halves should be located independently and passage order must not be assumed.",
+    "rubric": {
+      "rejects_order_assumption": 1,
+      "searches_independently": 1,
+      "uses_evidence_per_item": 1
+    }
   }
 ]
