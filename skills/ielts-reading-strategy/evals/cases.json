@@ -203,5 +203,61 @@
       "avoids_rigid_requirement": 1,
       "keeps_comprehension_primary": 1
     }
+  },
+  {
+    "id": "reading-brief-skim-orientation",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0tVDoert3lk"
+    ],
+    "input": "A learner begins a passage by reading every sentence in detail and then has little time left for the questions.",
+    "expected": "Suggest a brief, selective orientation pass to identify topic and paragraph roles, without turning the skim into a full detailed read.",
+    "rubric": {
+      "uses_selective_orientation": 1,
+      "distinguishes_gist_from_detail": 1,
+      "avoids_full_passage_reread": 1
+    }
+  },
+  {
+    "id": "reading-question-first-not-universal",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0tVDoert3lk"
+    ],
+    "input": "A learner has a clear factual question and asks whether they must always skim the entire passage before looking at it.",
+    "expected": "Explain that question-first navigation can be appropriate for a clear target; compare accuracy and timing rather than imposing a universal sequence.",
+    "rubric": {
+      "allows_question_first": 1,
+      "avoids_universal_sequence": 1,
+      "uses_accuracy_and_timing_evidence": 1
+    }
+  },
+  {
+    "id": "reading-no-fixed-skim-timer",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0tVDoert3lk"
+    ],
+    "input": "A learner insists that exactly one minute of skimming is an official IELTS rule and asks the assistant to enforce it for every passage.",
+    "expected": "Clarify that no fixed skim duration is established as an official rule; use time limits only as adjustable practice constraints.",
+    "rubric": {
+      "rejects_official_rule_claim": 1,
+      "labels_time_as_heuristic": 1,
+      "adapts_to_performance": 1
+    }
+  },
+  {
+    "id": "reading-sequence-practice-comparison",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0tVDoert3lk"
+    ],
+    "input": "A learner is unsure whether skim-first or question-first works better and has practice results for both approaches.",
+    "expected": "Compare the learner's accuracy, time use, and error patterns across comparable practice rather than declaring one method universally best.",
+    "rubric": {
+      "compares_comparable_practice": 1,
+      "uses_accuracy_and_time": 1,
+      "avoids_universal_claim": 1
+    }
   }
 ]
