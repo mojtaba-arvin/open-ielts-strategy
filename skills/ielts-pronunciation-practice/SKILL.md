@@ -143,3 +143,14 @@ Cases live in `skills/ielts-pronunciation-practice/evals/cases.json`.
 Evaluate target selection, articulation awareness, listening/production
 practice, recording review, text/audio boundaries, accent sensitivity, and
 absence of score guarantees.
+
+
+## Thought groups and natural pause placement
+
+A thought group is a connected cluster of words that communicates one meaningful unit. Mark pauses at boundaries between these units, not mechanically after every few words and not inside a phrase whose words belong together. [Source: YT-hV0mjc23PLY]
+
+Use syntax and meaning to identify likely groups: a time or setting phrase, a person or subject identification, an action with its necessary description, and a related detail may each form a unit depending on the sentence. Do not apply a fixed grouping template to every sentence; preserve the relationships that make the message clear. [Source: YT-hV0mjc23PLY]
+
+Avoid both extremes: speaking continuously so quickly that the listener cannot segment the message, and inserting frequent pauses that break tightly connected words apart. Aim for a controlled pace with brief, meaningful pauses that support comprehension. [Source: YT-hV0mjc23PLY]
+
+Practise by marking thought-group boundaries with slashes in an original short answer, listening to a clear reference model, and shadowing its phrasing. Then record a new response and review whether pauses occur at meaningful boundaries and whether the message remains easy to follow. [Source: YT-hV0mjc23PLY]
