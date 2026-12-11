@@ -1398,5 +1398,80 @@
       "identifies_requested_elements": 1,
       "avoids_topic_drift": 1
     }
+  },
+  {
+    "id": "writing-bar-chart-select-salient-extremes",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1402"
+    ],
+    "input": "A synthetic bar chart contains six categories with different values; a learner plans to describe all six in sequence without identifying the most notable comparisons.",
+    "expected": "Select the most informative highs, lows, ties, or contrasts that support the overview, then explain the comparison; do not mechanically narrate every bar. [Source: TR-1402]",
+    "rubric": {
+      "identifies_salient_values": 1,
+      "compares_categories": 1,
+      "links_details_to_overview": 1,
+      "avoids_exhaustive_listing": 1
+    }
+  },
+  {
+    "id": "writing-bar-chart-handle-tied-extremes",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1402"
+    ],
+    "input": "Two categories share the highest value in a synthetic bar chart, and the learner wants to name a second-highest category even though the next value adds little to the comparison.",
+    "expected": "Report the tie accurately and select the next detail only if it adds a meaningful contrast; do not force a second-ranked figure into the description. [Source: TR-1402]",
+    "rubric": {
+      "reports_tie_accurately": 1,
+      "avoids_false_second_rank": 1,
+      "selects_useful_comparison": 1,
+      "maintains_data_accuracy": 1
+    }
+  },
+  {
+    "id": "writing-bar-chart-no-fixed-number-quota",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1402"
+    ],
+    "input": "A learner asks whether every bar-chart body paragraph must contain exactly three or four figures.",
+    "expected": "Reject a fixed figure quota; select enough values to establish the main comparisons clearly, based on the chart's complexity and the task's grouping. [Source: TR-1402]",
+    "rubric": {
+      "rejects_fixed_quota": 1,
+      "uses_chart_complexity": 1,
+      "prioritizes_comparison_clarity": 1,
+      "avoids_overloading": 1
+    }
+  },
+  {
+    "id": "writing-bar-chart-precise-comparative-vocabulary",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1402"
+    ],
+    "input": "A learner describes the largest percentage in a bar chart as 'the most massive figure' and the smallest as 'the least impressive value'.",
+    "expected": "Replace semantically unsuitable adjectives with precise terms such as 'the highest proportion', 'the largest value', or 'the lowest figure', matching the data type and scale without exaggeration. [Source: TR-1402]",
+    "rubric": {
+      "identifies_semantic_mismatch": 1,
+      "uses_data_appropriate_terms": 1,
+      "avoids_exaggeration": 1,
+      "maintains_comparative_accuracy": 1
+    }
+  },
+  {
+    "id": "writing-bar-chart-group-details-by-chart-logic",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1402"
+    ],
+    "input": "A synthetic bar chart compares several categories across two years, and the learner is unsure whether to organize the report by year or by category.",
+    "expected": "Choose the grouping that makes the main comparisons easiest to follow—by period, category, or another coherent pattern—and avoid a fixed paragraph formula. [Source: TR-1402]",
+    "rubric": {
+      "identifies_possible_groupings": 1,
+      "chooses_clear_comparison_logic": 1,
+      "avoids_rigid_template": 1,
+      "maintains_coherence": 1
+    }
   }
 ]
