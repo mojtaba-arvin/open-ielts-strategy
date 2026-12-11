@@ -687,5 +687,33 @@
       "avoids_invented_pronunciation": 1,
       "uses_context_or_clarification": 1
     }
+  },
+  {
+    "id": "speaking-push-to-vs-into",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-062VO4JZRUM"
+    ],
+    "input": "A learner says a friend 'pushed me to apply for a course' but explains that the friend encouraged them and they wanted to apply.",
+    "expected": "Confirm that 'push someone to do something' can express encouragement or motivation in this context, and explain the meaning using the learner's intended relationship.",
+    "rubric": {
+      "recognizes_encouragement_meaning": 1,
+      "uses_context": 1,
+      "does_not_overstate": 1
+    }
+  },
+  {
+    "id": "speaking-push-into-coercion",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-062VO4JZRUM"
+    ],
+    "input": "A learner wants to describe being pressured into accepting an unwanted responsibility but writes 'my manager pushed me to accepting it'.",
+    "expected": "Explain the pattern 'push someone into doing something' for pressure or unwanted action, correct the grammatical construction, and distinguish it from encouragement.",
+    "rubric": {
+      "identifies_pressure_meaning": 1,
+      "corrects_grammar_pattern": 1,
+      "distinguishes_to_vs_into": 1
+    }
   }
 ]
