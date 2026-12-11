@@ -6,7 +6,7 @@ This batch adds independently worded speaking guidance from one individually rev
 
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
-| YT-EicryCXJtY | Speaking feedback | Discourse-marker functions, opinion framing, adding reasons and examples, concise closure, natural register, text/audio boundary |
+| YT--EicryCXJtY | Speaking feedback | Discourse-marker functions, opinion framing, adding reasons and examples, concise closure, natural register, text/audio boundary |
 
 ## Quality constraints
 

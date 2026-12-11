@@ -537,7 +537,7 @@
     "id": "speaking-rehearsal-review-cycle",
     "category": "behavioral",
     "source_ids": [
-      "YT-3pQNWotMCg"
+      "YT--3pQNWotMCg"
     ],
     "input": "A learner supplies two versions of an answer to the same synthetic prompt and asks how to review progress.",
     "expected": "Compare direct relevance, specificity, organization, repeated wording, and connector function; do not infer delivery or promise a band increase.",
@@ -552,7 +552,7 @@
     "id": "speaking-answer-topic-drift",
     "category": "behavioral",
     "source_ids": [
-      "YT-3pQNWotMCg"
+      "YT--3pQNWotMCg"
     ],
     "input": "A response to a narrow personal question spends most of its time describing an unrelated location.",
     "expected": "Identify the mismatch against the supplied question and recommend a direct answer with relevant supporting detail.",
@@ -566,7 +566,7 @@
     "id": "speaking-connectors-not-counted",
     "category": "behavioral",
     "source_ids": [
-      "YT-3pQNWotMCg"
+      "YT--3pQNWotMCg"
     ],
     "input": "A learner inserts many linking expressions into a Part 3 answer, including transitions that do not match the logical relationship.",
     "expected": "Evaluate each connector by discourse function and recommend only accurate, natural variety rather than maximizing connector count.",
@@ -580,7 +580,7 @@
     "id": "speaking-linker-function-selection",
     "category": "behavioral",
     "source_ids": [
-      "YT-EicryCXJtY"
+      "YT--EicryCXJtY"
     ],
     "input": "A learner adds several transitions to a Part 3 answer but uses an example marker before a contrasting claim and a sequencing marker before a conclusion.",
     "expected": "Identify the mismatch between each marker and the intended discourse relation; suggest a suitable expression or direct sentence only where it improves clarity.",
@@ -594,7 +594,7 @@
     "id": "speaking-formality-and-naturalness",
     "category": "behavioral",
     "source_ids": [
-      "YT-EicryCXJtY"
+      "YT--EicryCXJtY"
     ],
     "input": "A learner plans to begin every Part 1 and Part 2 answer with a formal opinion formula to sound advanced.",
     "expected": "Explain that formal opinion language may fit some analytical Part 3 answers but should not be forced into personal or short responses; prioritize natural register and directness.",
@@ -608,7 +608,7 @@
     "id": "speaking-summary-marker-proportionality",
     "category": "behavioral",
     "source_ids": [
-      "YT-EicryCXJtY"
+      "YT--EicryCXJtY"
     ],
     "input": "A learner wants to end every one-sentence answer with a phrase that signals a summary.",
     "expected": "Explain that a closing expression can help conclude a developed response but is unnecessary after a short answer; assess proportionality and naturalness.",
@@ -756,6 +756,405 @@
       "adds_relevant_support": 1,
       "detects_irrelevant_detail": 1,
       "maintains_proportionality": 1
+    }
+  },
+  {
+    "id": "discourse-marker-function-before-insertion",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1463"
+    ],
+    "input": "A learner adds a dramatic reaction marker before an ordinary, expected detail and uses the same marker in several unrelated answers.",
+    "expected": "Explain the marker's communicative function and why it does not fit an expected detail; recommend using a reaction or transition only when the meaning and context support it.",
+    "rubric": {
+      "identifies_marker_function": 1,
+      "detects_context_mismatch": 1,
+      "avoids_formulaic_repetition": 1
+    }
+  },
+  {
+    "id": "spoken-register-not-fixed-by-part",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--7OIPvoZqQg"
+    ],
+    "input": "A learner believes every Part 3 answer must use formal academic wording and every Part 1 answer must use slang.",
+    "expected": "Explain that register depends on the question, audience, and intended meaning rather than a rigid part-based rule; evaluate colloquial choices for accuracy and suitability without recommending slang as a score shortcut.",
+    "rubric": {
+      "rejects_rigid_part_rule": 1,
+      "checks_register_context": 1,
+      "checks_lexical_accuracy": 1,
+      "no_slang_score_promise": 1
+    }
+  },
+  {
+    "id": "fillers-not-scripted-for-naturalness",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--AXY8guYyWo"
+    ],
+    "input": "A learner plans to insert the same conversational filler into every sentence to sound more natural.",
+    "expected": "Advise against mechanical insertion; fillers may be used when they serve a genuine discourse purpose, and visible repetition can be reviewed from text without claiming to assess actual delivery.",
+    "rubric": {
+      "rejects_mechanical_fillers": 1,
+      "explains_functional_use": 1,
+      "limits_transcript_inference": 1
+    }
+  },
+  {
+    "id": "speaking-rate-not-inferred-from-transcript",
+    "category": "boundary",
+    "source_ids": [
+      "YT--AXY8guYyWo"
+    ],
+    "input": "A learner supplies a transcript and asks whether they spoke too quickly and whether they should slow down.",
+    "expected": "State that text alone cannot establish speech rate, timing, or intonation; offer feedback on wording and organization only.",
+    "rubric": {
+      "states_rate_boundary": 1,
+      "does_not_infer_timing": 1,
+      "offers_text_supported_feedback": 1
+    }
+  },
+  {
+    "id": "part2-story-arc-for-experience-prompt",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1278"
+    ],
+    "input": "A learner answers a synthetic Part 2 prompt about a time they solved an unexpected problem. Their notes list details without a clear sequence.",
+    "expected": "Suggest an adaptable narrative sequence with brief context, the event or decision, relevant actions or complication, outcome, and a concise reflection; keep every detail relevant to the prompt.",
+    "rubric": {
+      "establishes_context": 1,
+      "organizes_event_sequence": 1,
+      "includes_relevant_outcome": 1,
+      "avoids_unrelated_detail": 1
+    }
+  },
+  {
+    "id": "part2-descriptive-prompt-not-forced-story",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1278"
+    ],
+    "input": "A learner must describe a useful object and asks whether every Part 2 answer must follow a chronological story structure.",
+    "expected": "Explain that a narrative arc is useful for experience prompts but should not be forced into a descriptive task; organize around the object's relevant features and personal connection instead.",
+    "rubric": {
+      "distinguishes_prompt_type": 1,
+      "avoids_rigid_template": 1,
+      "keeps_description_relevant": 1
+    }
+  },
+  {
+    "id": "topic-vocabulary-learned-in-context",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--Gq-AZqVAms"
+    ],
+    "input": "A learner memorizes a long list of specialist terms for one topic and plans to insert all of them into any speaking response on that topic.",
+    "expected": "Recommend learning a manageable topic lexicon with meanings, grammatical roles, collocations, and distinctions; use only terms that accurately fit the actual question and intended message.",
+    "rubric": {
+      "teaches_contextual_meaning": 1,
+      "checks_collocation_and_grammar": 1,
+      "avoids_list_dumping": 1,
+      "avoids_score_guarantee": 1
+    }
+  },
+  {
+    "id": "part2-unfamiliar-topic-personal-connection",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--VG0J-I8WXw"
+    ],
+    "input": "A synthetic Part 2 cue card asks the learner to describe an astronomical object they know little about. The learner has one personal memory of observing the night sky but little technical knowledge.",
+    "expected": "Help the learner use the relevant personal memory and what they can accurately describe, briefly qualify the knowledge gap, and avoid inventing technical facts.",
+    "rubric": {
+      "acknowledges_knowledge_limit": 1,
+      "uses_relevant_personal_connection": 1,
+      "maintains_prompt_relevance": 1,
+      "avoids_fabricated_facts": 1
+    }
+  },
+  {
+    "id": "part2-unfamiliar-topic-no-expert-knowledge-required",
+    "category": "boundary",
+    "source_ids": [
+      "YT--VG0J-I8WXw"
+    ],
+    "input": "A learner believes they must know detailed technical facts about every possible Part 2 topic before attempting an answer.",
+    "expected": "Explain that a relevant personal perspective, observation, or related experience can support a coherent answer; technical expertise is not required, and uncertain facts should not be invented.",
+    "rubric": {
+      "rejects_expertise_requirement": 1,
+      "offers_relevant_alternative": 1,
+      "avoids_fabrication": 1
+    }
+  },
+  {
+    "id": "lexical-precision-over-sophistication",
+    "category": "behavioral",
+    "source_ids": [
+      "YT---wivPCMhzE"
+    ],
+    "input": "A learner replaces 'reduce the waiting time' with 'eradicate the waiting time' in a response where the change is expected to be partial.",
+    "expected": "Explain that the replacement overstates the intended result; recommend wording that preserves the degree and context rather than rewarding a more advanced-looking word.",
+    "rubric": {
+      "detects_semantic_overstatement": 1,
+      "preserves_intended_degree": 1,
+      "checks_contextual_fit": 1,
+      "avoids_rarity_bias": 1
+    }
+  },
+  {
+    "id": "regional-vocabulary-context-not-automatic-error",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1176"
+    ],
+    "input": "A learner uses a regionally established term for a transit pass in a clear personal answer. The reviewer is more familiar with another English variety and asks whether the term must be marked wrong.",
+    "expected": "Do not reject the expression solely because it is unfamiliar to the reviewer; assess whether it is established in the variety, understandable in context, and appropriate to the task. Offer a broadly understood alternative only if clarity or register warrants it.",
+    "rubric": {
+      "avoids_variety_bias": 1,
+      "checks_intelligibility": 1,
+      "checks_register": 1,
+      "offers_alternative_conditionally": 1
+    }
+  },
+  {
+    "id": "speaking-self-review-compare-revisions",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--3pQNWotMCg"
+    ],
+    "input": "A learner provides two independently written transcripts answering the same new prompt and asks how to compare them for self-improvement.",
+    "expected": "Compare direct relevance, specificity, topic drift, repeated vocabulary, and connector function; recommend one focused revision target. State that text cannot establish audio delivery or verify either transcript against a recording.",
+    "rubric": {
+      "checks_prompt_relevance": 1,
+      "checks_specificity_and_drift": 1,
+      "checks_lexical_repetition": 1,
+      "checks_connector_function": 1,
+      "states_text_audio_boundary": 1
+    }
+  },
+  {
+    "id": "fixed-idiom-form-and-construction",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1383"
+    ],
+    "input": "A learner uses a familiar idiom but changes its required preposition and word order, making the expression non-standard or unclear.",
+    "expected": "Explain the fixed form and its grammatical pattern, then offer a clear alternative if the learner cannot recall it accurately; do not reward the attempt merely for being idiomatic.",
+    "rubric": {
+      "identifies_fixed_form": 1,
+      "explains_construction": 1,
+      "offers_safe_alternative": 1,
+      "avoids_complexity_bias": 1
+    }
+  },
+  {
+    "id": "idiom-contextual-fit-not-score-shortcut",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1383"
+    ],
+    "input": "A learner inserts a memorized idiom into an answer where its meaning does not match the situation, believing that any idiom improves the vocabulary score.",
+    "expected": "Explain the mismatch between idiom meaning and context; recommend a natural expression that preserves the intended message and reject any guaranteed score claim.",
+    "rubric": {
+      "detects_context_mismatch": 1,
+      "preserves_intended_meaning": 1,
+      "avoids_idiom_density_bias": 1,
+      "no_score_guarantee": 1
+    }
+  },
+  {
+    "id": "uncertain-long-expression-use-clear-wording",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1383"
+    ],
+    "input": "A learner remembers only part of a long fixed expression and asks whether to guess the remaining words in the speaking test.",
+    "expected": "Recommend using the full expression only if its form and meaning are known; otherwise use concise, accurate ordinary wording.",
+    "rubric": {
+      "rejects_guessing": 1,
+      "prioritizes_accuracy": 1,
+      "offers_clear_alternative": 1
+    }
+  },
+  {
+    "id": "part2-preparation-keyword-notes-not-script",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--s4S92loZTo"
+    ],
+    "input": "A learner has one minute to prepare a Part 2 response and writes complete sentences for every possible detail, leaving no time to organize the answer.",
+    "expected": "Recommend brief keywords arranged into a simple sequence that covers the cue-card focus and a few relevant supporting details; discourage scripting a full response.",
+    "rubric": {
+      "uses_keywords": 1,
+      "prioritizes_prompt_coverage": 1,
+      "organizes_sequence": 1,
+      "avoids_full_script": 1
+    }
+  },
+  {
+    "id": "part2-central-experience-and-relevant-detail",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--xLhGK-G4Tw"
+    ],
+    "input": "A learner answers a synthetic cue card about a meaningful personal event but spends most of the response on unrelated background and several disconnected stories.",
+    "expected": "Help select one central experience and retain only details that explain the event, why it mattered, and its outcome; do not copy any sample answer.",
+    "rubric": {
+      "selects_central_episode": 1,
+      "removes_unrelated_background": 1,
+      "develops_relevant_details": 1,
+      "keeps_example_original": 1
+    }
+  },
+  {
+    "id": "part2-duration-not-inferred-from-transcript",
+    "category": "boundary",
+    "source_ids": [
+      "YT--s4S92loZTo"
+    ],
+    "input": "A learner supplies only a transcript and asks whether the spoken answer lasted exactly two minutes.",
+    "expected": "State that transcript text alone cannot establish duration; offer to assess relevance, sequence, and detail instead.",
+    "rubric": {
+      "states_timing_boundary": 1,
+      "does_not_estimate_duration": 1,
+      "offers_text_supported_feedback": 1
+    }
+  },
+  {
+    "id": "self-talk-as-speaking-rehearsal-not-script",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1163"
+    ],
+    "input": "A learner wants to practise Speaking alone and plans to memorize full answers to a list of predicted questions.",
+    "expected": "Suggest self-talk with varied, independently generated prompts to practise expressing ideas aloud; treat it as supplementary to real conversation and feedback, not as memorized scripts.",
+    "rubric": {
+      "uses_self_talk_as_rehearsal": 1,
+      "uses_varied_prompts": 1,
+      "avoids_memorized_scripts": 1,
+      "includes_interactive_practice": 1
+    }
+  },
+  {
+    "id": "descriptive-adjective-matches-feature",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1556"
+    ],
+    "input": "A learner describes a hotel's wireless connection as 'luxurious' because they want to use an advanced adjective.",
+    "expected": "Explain that the adjective does not naturally match the feature; choose a precise description and support an evaluation with a concrete relevant detail.",
+    "rubric": {
+      "detects_semantic_mismatch": 1,
+      "selects_precise_wording": 1,
+      "adds_relevant_detail": 1,
+      "avoids_rarity_bias": 1
+    }
+  },
+  {
+    "id": "part3-direct-answer-reason-and-support",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0JVx1Eqem6s"
+    ],
+    "input": "A synthetic Part 3 question asks whether public libraries still matter. The learner answers only 'yes' and then lists unrelated facts.",
+    "expected": "Help the learner state a direct position, explain a relevant reason, and support it with a focused example or consequence; keep the answer tied to the question.",
+    "rubric": {
+      "answers_question_directly": 1,
+      "explains_reason": 1,
+      "supports_with_relevant_detail": 1,
+      "avoids_unrelated_list": 1
+    }
+  },
+  {
+    "id": "speaking-lexical-variety-without-forced-synonyms",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1609"
+    ],
+    "input": "A learner's transcript repeats a vague positive adjective several times. They ask for a different synonym for every occurrence, even when some refer to the same precise concept.",
+    "expected": "Identify unnecessary repetition and offer context-appropriate alternatives where they improve precision; retain repeated terminology when it is clearer than an uncertain synonym.",
+    "rubric": {
+      "detects_unnecessary_repetition": 1,
+      "offers_contextual_alternatives": 1,
+      "retains_necessary_terms": 1,
+      "avoids_forced_synonyms": 1
+    }
+  },
+  {
+    "id": "disliked-topic-honest-answer-with-relevant-bridge",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0bPBjAI8mIo"
+    ],
+    "input": "A learner is asked about a leisure activity they do not enjoy. Their draft repeatedly calls it terrible and then changes to an unrelated hobby without answering why they dislike it.",
+    "expected": "Help state the preference honestly and neutrally, explain a relevant reason, and optionally connect to a related interest while still addressing the original activity; do not force positivity or assume examiner preferences.",
+    "rubric": {
+      "answers_original_question": 1,
+      "expresses_honest_view": 1,
+      "uses_neutral_precise_language": 1,
+      "keeps_related_bridge_relevant": 1
+    }
+  },
+  {
+    "id": "part3-specific-context-not-silently-substituted",
+    "category": "boundary",
+    "source_ids": [
+      "YT-0i0rIusqR0k"
+    ],
+    "input": "A Part 3 question asks about changes in the learner's hometown. The learner has no clear example and switches to describing a different city without explaining the change of context.",
+    "expected": "Advise answering the named context where possible; if using a comparison or another place, explicitly explain the limitation and connect the example back to the question.",
+    "rubric": {
+      "preserves_prompt_context": 1,
+      "acknowledges_limitation": 1,
+      "explains_comparison": 1,
+      "avoids_silent_substitution": 1
+    }
+  },
+  {
+    "id": "part2-broad-category-narrow-to-one-example",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0pm_BKlD4lQ"
+    ],
+    "input": "A synthetic Part 2 cue card asks the learner to describe a festival. Their notes list several unrelated types of events but contain no developed personal example.",
+    "expected": "Help select one specific type or personally meaningful instance, explain why it fits, and develop a coherent account with relevant details rather than listing unrelated possibilities.",
+    "rubric": {
+      "narrows_category": 1,
+      "selects_relevant_instance": 1,
+      "develops_coherent_example": 1,
+      "avoids_unrelated_list": 1
+    }
+  },
+  {
+    "id": "advanced-word-connotation-and-register-check",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0xspxJr3pHg"
+    ],
+    "input": "A learner describes a considerate colleague as 'obsequious' solely because they believe a rarer adjective sounds more advanced.",
+    "expected": "Explain that the word can imply excessive or insincere deference and may misrepresent the intended positive meaning; recommend a precise, natural alternative and do not reward rarity.",
+    "rubric": {
+      "checks_connotation": 1,
+      "checks_contextual_fit": 1,
+      "offers_precise_alternative": 1,
+      "avoids_rarity_bias": 1
+    }
+  },
+  {
+    "id": "advanced-does-not-automatically-mean-formal",
+    "category": "boundary",
+    "source_ids": [
+      "YT-0xspxJr3pHg"
+    ],
+    "input": "A learner asks whether every uncommon adjective is too formal for Speaking and whether every everyday word is low-level.",
+    "expected": "Explain that sophistication and register are separate; assess actual meaning, connotation, collocation, and context instead of using a simple common/rare or formal/informal label.",
+    "rubric": {
+      "separates_sophistication_from_register": 1,
+      "checks_context": 1,
+      "avoids_binary_label": 1,
+      "no_score_shortcut": 1
     }
   }
 ]

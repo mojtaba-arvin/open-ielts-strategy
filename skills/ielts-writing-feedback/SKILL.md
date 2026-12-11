@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.10.0
+  version: 0.17.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1515, TR-1517, TR-1533, YT-0R3jq-uSX1U, YT-0GmeoCNA--A, YT-0UK-Op4pLrM, YT-0_hs78yWck8, YT-1zfgugSTJrM]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, YT-0GmeoCNA--A, YT-0PSyGd8ahOU, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0_hs78yWck8, YT-1zfgugSTJrM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -128,13 +128,13 @@ No certification, guaranteed score, examiner equivalence, or legal permission to
  
 ### Task 2: prompt analysis and bounded planning
 
-Before brainstorming, identify the exact proposition or decision the prompt asks the learner to address. Separate the central instruction from the topic context; do not let a familiar example or background theme replace the actual question. [Source: YT-C7yiY-dOAo]
+Before brainstorming, identify the exact proposition or decision the prompt asks the learner to address. Separate the central instruction from the topic context; do not let a familiar example or background theme replace the actual question. [Source: YT--C7yiY-dOAo]
 
-For agree/disagree prompts, make the position being evaluated explicit in the plan. Supporting paragraphs should develop reasons relevant to that position; do not drift into a general discussion of the topic's advantages, disadvantages, or causes unless the prompt asks for them. [Source: YT-C7yiY-dOAo]
+For agree/disagree prompts, make the position being evaluated explicit in the plan. Supporting paragraphs should develop reasons relevant to that position; do not drift into a general discussion of the topic's advantages, disadvantages, or causes unless the prompt asks for them. [Source: YT--C7yiY-dOAo]
 
-Keep brainstorming bounded by the time available and by the content needed to develop the planned paragraphs. Prefer a few specific, usable points over a large list of undeveloped ideas. Any suggested planning duration is a flexible practice heuristic, not an official IELTS rule. [Source: YT-C7yiY-dOAo]
+Keep brainstorming bounded by the time available and by the content needed to develop the planned paragraphs. Prefer a few specific, usable points over a large list of undeveloped ideas. Any suggested planning duration is a flexible practice heuristic, not an official IELTS rule. [Source: YT--C7yiY-dOAo]
 
-When a brainstorm includes statistics, research findings, or factual claims, distinguish illustrative placeholders from verified evidence. Never encourage a learner to invent a percentage or present an unverified statistic as fact; use a defensible general example or qualify the claim instead. [Source: YT-C7yiY-dOAo]
+When a brainstorm includes statistics, research findings, or factual claims, distinguish illustrative placeholders from verified evidence. Never encourage a learner to invent a percentage or present an unverified statistic as fact; use a defensible general example or qualify the claim instead. [Source: YT--C7yiY-dOAo]
 
 ### Academic Task 1: describing time and change
 
@@ -206,3 +206,60 @@ A specific example can make an argument easier to understand, but plausibility i
 If the learner wants an illustrative scenario and no verified real example is available, frame it openly as hypothetical. Keep it proportionate and use it to explain the mechanism behind the claim; do not attach fabricated names, locations, dates, or statistics that make it appear researched. [Source: YT-1zfgugSTJrM]
 
 When a claim would benefit from empirical support but the learner has no verifiable data, use a qualified general explanation or a clearly hypothetical illustration instead of manufacturing precision. If the task genuinely requires factual evidence, state that the evidence needs verification rather than filling the gap with an invented statistic. [Source: YT-1zfgugSTJrM]
+
+
+### Task 2: lexical precision and regional usage
+
+Prefer precise, natural vocabulary over substitutions chosen only because they appear more advanced or less common. Before accepting a synonym, check whether it preserves the original claim's meaning, degree, connotation, grammatical pattern, collocation, and register. If a replacement changes the strength or implication of the argument, retain or restore the clearer term. [Source: YT---wivPCMhzE]
+
+Evaluate established regional English expressions in context rather than treating unfamiliarity as proof of error. In formal writing, prioritize clarity, conventional usage, and an appropriate register; where a regional term could be misunderstood by a broad readership, explain the ambiguity and offer a clear alternative without claiming that all regional variation is invalid. [Source: TR-1176]
+
+
+### General Training Task 1: scenario construction and bullet coverage
+
+Treat a General Training letter prompt as a communication scenario. The learner does not need to have personally experienced the situation; they may create plausible, internally consistent details that help fulfil the requested purpose and bullet points. Keep invented details within the fictional task context and do not present invented statistics or external facts as verified evidence. [Source: TR-1438]
+
+Identify the recipient, relationship, and purpose before choosing the register. A semi-formal letter may combine respectful, direct language with a familiar tone when the recipient is known but the matter is still a serious request or complaint. Keep the register consistent with the relationship and purpose rather than copying one sample opening. [Source: TR-1438]
+
+Plan against every requested bullet point and develop each sufficiently with relevant details. A separate paragraph for each major point can make coverage easy to follow, but exactly two details per bullet and a fixed paragraph pattern are not universal requirements. [Source: TR-1438]
+
+Use concrete details to explain the situation, its effect, and the requested action. Choose linking expressions for the logical relationship they express; do not increase linker density simply to meet a count target. This preserves the existing function-based cohesion guidance even where advice elsewhere recommends frequent linking phrases. [Source: TR-1438]
+
+
+### Academic Task 1: aggregate and average series
+
+When a visual includes an aggregate measure—such as an average or total alongside its component categories—identify what the aggregate represents before grouping the data. Do not treat it as an independent peer category if it summarizes the other series; explain its overall pattern in the overview or in a distinct sentence/paragraph where that produces a clearer report. [Source: TR-1207]
+
+Do not omit a salient aggregate series merely because it does not fit the grouping used for the component categories. Keep component comparisons logically grouped, then include the aggregate in the report without forcing it into an unrelated body paragraph. Adapt the placement to the visual and the report's organization; do not prescribe one universal paragraph layout. [Source: TR-1207]
+
+Keep the overview focused on the main pattern. Exact values are usually more useful in the detailed comparison, while the aggregate can be described qualitatively in the overview when it helps summarize the whole visual. If the visual is unavailable, do not infer what the aggregate measures or claim that the report selected it correctly. [Source: TR-1207]
+
+
+### Academic Task 1: salient features, logical grouping, and lexical restraint
+
+Select the figures and comparisons that communicate the visual's main features. Do not list every value simply because it appears in the chart; choose data that supports the overview and meaningful comparisons, adapting the selection to whether the visual is a line chart, static chart, table, map, or process. [Source: YT-07n3jvxpAQo]
+
+Do not turn a useful planning aid—such as checking starting and ending values or notable highs and lows—into a universal rule that every series must report exactly the same set of numbers. Likewise, group information by a defensible pattern or category; two body groups may work for some visuals, but an exact two-group structure is not mandatory for every task. [Source: YT-07n3jvxpAQo]
+
+Use accurate, natural, appropriately formal vocabulary to describe the data. Do not choose an unusual or dramatic word merely to sound distinctive, and do not exaggerate a small change. The word must match the direction, size, and nature of the feature being described; no vocabulary choice guarantees a particular band. [Source: YT-07n3jvxpAQo]
+
+
+### Task 2: lexical variety without forced synonym replacement
+
+Review repeated generic adjectives and vague evaluative wording, especially when they recur without adding a new point. Replace them only when a more precise expression fits the intended meaning, grammatical pattern, collocation, and academic register. [Source: TR-1609]
+
+Do not treat every repeated word as an error. Repeating a key term can preserve clarity and cohesion; do not replace it with a near-synonym that changes the claim or sounds unnatural. Improve lexical variety through precise nouns, verbs, and supporting details rather than synonym substitution for its own sake. [Source: TR-1609]
+
+
+### Using model essays without memorizing them
+
+Use sample essays to study how a response addresses the task, organizes claims, supports ideas, and controls language. Convert those observations into a flexible outline or checklist, then develop original arguments and wording for the actual prompt. Do not memorize or reproduce a complete sample essay, and do not assume that a fixed framework or commercial course guarantees a band outcome. [Source: YT-0PSyGd8ahOU]
+
+
+### Task 2: using a concession when it strengthens the argument
+
+A concession can acknowledge a specific, reasonable point from an opposing perspective before the writer explains why their overall position still stands. State the opposing point fairly, give a concise reason why it may appeal to others, and then return to the writer's own claim with relevant support. The concession may be a sentence or a developed paragraph depending on the prompt and the essay's structure. [Source: TR-1023]
+
+Use a concession when the question invites competing perspectives or when acknowledging a relevant counterpoint makes the argument more balanced and precise. It is not a mandatory feature of every Task 2 essay and is not a score-raising device by itself. Do not insert an irrelevant opposing view merely to follow a template. [Source: TR-1023]
+
+Distinguish opinion prompts from tasks that explicitly ask candidates to discuss both views. In a discuss-both-views task, develop both requested perspectives clearly; a brief concession cannot replace the required treatment of one side. In an opinion task, maintain a clear position even while acknowledging a relevant limitation or counterargument. [Source: TR-1023]
