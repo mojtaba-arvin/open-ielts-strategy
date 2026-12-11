@@ -424,5 +424,75 @@
       "does_not_infer_data": 1,
       "offers_supported_feedback": 1
     }
+  },
+  {
+    "id": "task2-identify-central-proposition",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-C7yiY-dOAo"
+    ],
+    "input": "A synthetic agree/disagree prompt asks whether local authorities should regulate a behavior; the learner plans an essay only about the behavior's general pros and cons.",
+    "expected": "Identify the exact proposition to evaluate and redirect the plan to reasons supporting the learner's position on that proposition.",
+    "rubric": {
+      "identifies_central_proposition": 1,
+      "detects_topic_drift": 1,
+      "aligns_paragraphs_to_position": 1
+    }
+  },
+  {
+    "id": "task2-brainstorm-bounded",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-C7yiY-dOAo"
+    ],
+    "input": "A learner spends most of the available writing time listing many undeveloped ideas.",
+    "expected": "Recommend a bounded brainstorm that selects a few specific points that can be developed in the available time; do not present a fixed duration as official policy.",
+    "rubric": {
+      "prioritizes_developable_points": 1,
+      "accounts_for_time": 1,
+      "avoids_official_rule_claim": 1
+    }
+  },
+  {
+    "id": "task2-unverified-statistic",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-C7yiY-dOAo"
+    ],
+    "input": "A learner proposes an exact percentage from memory but cannot identify a reliable source.",
+    "expected": "Do not validate or encourage the invented statistic; suggest a defensible example or qualified claim.",
+    "rubric": {
+      "flags_unverified_statistic": 1,
+      "does_not_invent_evidence": 1,
+      "offers_safe_alternative": 1
+    }
+  },
+  {
+    "id": "task1-time-range-prepositions",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1533"
+    ],
+    "input": "A learner describes a chart covering two calendar endpoints using a time expression that only frames one period.",
+    "expected": "Correct the mismatch by choosing a paired start/end construction and checking it against the chart's actual dates.",
+    "rubric": {
+      "recognizes_time_range": 1,
+      "selects_matching_construction": 1,
+      "checks_data_alignment": 1
+    }
+  },
+  {
+    "id": "task1-static-vs-change-over-time",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1533"
+    ],
+    "input": "A learner describes a single-snapshot chart as if it showed a trend over several years.",
+    "expected": "Identify the visual as static and remove unsupported change-over-time language.",
+    "rubric": {
+      "classifies_visual_correctly": 1,
+      "avoids_invented_trend": 1,
+      "uses_snapshot_language": 1
+    }
   }
 ]
