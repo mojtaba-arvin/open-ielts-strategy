@@ -704,5 +704,35 @@
       "removes_or_qualifies_number": 1,
       "maintains_argument": 1
     }
+  },
+  {
+    "id": "task2-synonym-preserves-claim-strength",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--wivPCMhzE"
+    ],
+    "input": "A synthetic Task 2 essay says a policy may reduce traffic delays. The learner replaces 'reduce' with 'eliminate' solely to sound more advanced, although the argument supports only a partial improvement.",
+    "expected": "Flag the change in claim strength and recommend a precise expression that matches the evidence; do not reward sophistication that distorts meaning.",
+    "rubric": {
+      "detects_strength_change": 1,
+      "preserves_claim_meaning": 1,
+      "checks_contextual_collocation": 1,
+      "avoids_complexity_bias": 1
+    }
+  },
+  {
+    "id": "regional-word-assessed-by-clarity-and-register",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1176"
+    ],
+    "input": "A learner uses a regionally established term in a formal essay. It is understandable from context but may be unfamiliar to some international readers.",
+    "expected": "Assess clarity, conventionality, and formal register rather than automatically labelling regional usage incorrect; suggest a more widely understood alternative only when it improves precision or readability.",
+    "rubric": {
+      "avoids_automatic_rejection": 1,
+      "checks_clarity": 1,
+      "checks_formal_register": 1,
+      "alternative_is_conditional": 1
+    }
   }
 ]

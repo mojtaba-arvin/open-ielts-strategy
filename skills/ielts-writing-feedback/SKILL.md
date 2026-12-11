@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.10.0
+  version: 0.11.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1515, TR-1517, TR-1533, YT-0R3jq-uSX1U, YT-0GmeoCNA--A, YT-0UK-Op4pLrM, YT-0_hs78yWck8, YT-1zfgugSTJrM]
+  source_ids: [TR-1515, TR-1517, TR-1533, TR-1176, YT-0R3jq-uSX1U, YT-0GmeoCNA--A, YT-0UK-Op4pLrM, YT-0_hs78yWck8, YT-1zfgugSTJrM, YT--wivPCMhzE]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -206,3 +206,10 @@ A specific example can make an argument easier to understand, but plausibility i
 If the learner wants an illustrative scenario and no verified real example is available, frame it openly as hypothetical. Keep it proportionate and use it to explain the mechanism behind the claim; do not attach fabricated names, locations, dates, or statistics that make it appear researched. [Source: YT-1zfgugSTJrM]
 
 When a claim would benefit from empirical support but the learner has no verifiable data, use a qualified general explanation or a clearly hypothetical illustration instead of manufacturing precision. If the task genuinely requires factual evidence, state that the evidence needs verification rather than filling the gap with an invented statistic. [Source: YT-1zfgugSTJrM]
+
+
+### Task 2: lexical precision and regional usage
+
+Prefer precise, natural vocabulary over substitutions chosen only because they appear more advanced or less common. Before accepting a synonym, check whether it preserves the original claim's meaning, degree, connotation, grammatical pattern, collocation, and register. If a replacement changes the strength or implication of the argument, retain or restore the clearer term. [Source: YT--wivPCMhzE]
+
+Evaluate established regional English expressions in context rather than treating unfamiliarity as proof of error. In formal writing, prioritize clarity, conventional usage, and an appropriate register; where a regional term could be misunderstood by a broad readership, explain the ambiguity and offer a clear alternative without claiming that all regional variation is invalid. [Source: TR-1176]

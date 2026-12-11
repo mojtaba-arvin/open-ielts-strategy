@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.3.0
+  version: 1.4.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, YT-3pQNWotMCg, YT-EicryCXJtY, YT-0R3jq-uSX1U, YT-0GmeoCNA--A, YT-062VO4JZRUM, YT-0SbcUddoyIM]
+  source_ids: [TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1176, YT-3pQNWotMCg, YT-EicryCXJtY, YT-0R3jq-uSX1U, YT-0GmeoCNA--A, YT-062VO4JZRUM, YT-0SbcUddoyIM, YT--wivPCMhzE, YT--3pQNWotMCg]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -286,3 +286,16 @@ When the exact word is unavailable, maintain the intended meaning by describing 
 Develop an answer with a relevant reason, explanation, or specific detail rather than merely repeating the prompt or giving an unsupported assertion. Keep the amount of development proportionate to the question and the available time; do not impose a fixed number of sentences or require an elaborate anecdote for every response. [Source: YT-0SbcUddoyIM]
 
 When reviewing a transcript, identify visible repetition of prompt wording, repeated ideas, or repeated connectors. Do not infer the length of pauses, smoothness, intonation, or vocal confidence from text alone. [Source: YT-0SbcUddoyIM]
+
+
+## Lexical precision across English varieties
+
+Choose vocabulary for semantic accuracy, collocation, register, and fit to the learner's intended message. A less familiar or more sophisticated-looking near-synonym can change the meaning, degree, or connotation; recommend it only when its sense and grammatical use fit the context. Retain clear wording when a proposed substitution is uncertain. [Source: YT--wivPCMhzE]
+
+Assess regional and dialectal vocabulary in context. Do not label an established expression incorrect solely because it is less familiar in another English variety. Check whether the intended meaning is recoverable, the expression fits the task and register, and the wording is clear to a broad audience. When ambiguity is material, offer a widely intelligible alternative without requiring the learner to imitate one national variety. [Source: TR-1176]
+
+## Independent speaking self-review cycle
+
+For independent practice, the learner can answer a self-selected or independently authored prompt, create a personal recording and transcript using their own tools, and review the transcript for direct relevance, specificity, topic drift, repeated vocabulary, and the function of linking expressions. They can then revise the same response and compare whether the revision is clearer and more focused. [Source: YT--3pQNWotMCg]
+
+Keep the assistant's role within the text-only contract: it may compare learner-supplied transcripts and visible language choices, but it cannot listen to the recording, verify the transcript against audio, or assess pace, pronunciation, intonation, or vocal fluency. Do not prescribe a fixed number of repetitions or maximize connector variety without regard to meaning. [Source: YT--3pQNWotMCg]
