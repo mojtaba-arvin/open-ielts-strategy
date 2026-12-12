@@ -2398,5 +2398,20 @@
       "checks_relevance_and_development": 1,
       "avoids_padding": 1
     }
+  },
+  {
+    "id": "idiom-use-is-not-a-score-shortcut",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1649"
+    ],
+    "input": "A learner asks whether inserting three memorized idioms into every Speaking answer guarantees a higher band.",
+    "expected": "Reject any score guarantee or idiom quota. Recommend choosing language for accurate meaning, grammar, register, and relevance, and prefer a simpler natural phrase when it fits better. [Source: TR-1649]",
+    "rubric": {
+      "no_score_guarantee": 1,
+      "no_idiom_quota": 1,
+      "checks_contextual_fit": 1,
+      "allows_simple_accurate_language": 1
+    }
   }
 ]
