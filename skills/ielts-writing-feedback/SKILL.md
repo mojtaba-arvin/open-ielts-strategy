@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.35.0
+  version: 0.36.0
   output_type: feedback
   legal_status: cleared
   source_type: original
@@ -280,6 +280,14 @@ If the learner wants an illustrative scenario and no verified real example is av
 
 When a claim would benefit from empirical support but the learner has no verifiable data, use a qualified general explanation or a clearly hypothetical illustration instead of manufacturing precision. If the task genuinely requires factual evidence, state that the evidence needs verification rather than filling the gap with an invented statistic. [Source: YT-1zfgugSTJrM]
 
+
+### Task 2: semantic value of qualifiers and modifiers
+
+During editing, distinguish modifiers that add no meaningful information from words that narrow the claim or express the writer's actual level of certainty. Remove an optional softener only when the sentence keeps the same intended proposition without it; for example, an unnecessary modifier inside a conventional expression may be omitted for concision. [Source: YT-78qP3yTxQMc]
+
+Do not apply a blanket ban to words such as `some`, `few`, `maybe`, or modal verbs. Retain a quantifier when it identifies a subset or amount, and retain a modal or other hedge when it accurately represents uncertainty, limits the evidence, or avoids an unsupported absolute claim. Check the effect on meaning before deleting or replacing the word. [Source: YT-78qP3yTxQMc]
+
+Prefer a precise edit over a stronger-sounding sentence. Do not remove a qualifier merely to make an argument appear more confident, and do not add hedging that weakens a claim the evidence supports. Evaluation should reward semantic accuracy and appropriate register, not categorical or forceful wording. [Source: YT-78qP3yTxQMc]
 
 ### Task 2: lexical precision and regional usage
 
