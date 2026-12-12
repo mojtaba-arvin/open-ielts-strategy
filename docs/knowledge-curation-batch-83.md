@@ -4,7 +4,7 @@
 
 | Source ID | Disposition | Skill destination |
 |---|---|---|
-| YT-CK7T0WUgZMc | Curated | Speaking transcript feedback — article choice and countability can alter the intended meaning of informal noun uses |
+| TR-1092 | Curated | Speaking transcript feedback — article choice and countability can alter the intended meaning of informal noun uses |
 
 ## Evaluation coverage
 
