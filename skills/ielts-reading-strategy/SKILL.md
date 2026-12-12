@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 1.5.0
+  version: 1.6.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271]
+  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -222,3 +222,15 @@ Use the same follow-through for Yes/No/Not Given questions when the linked sente
 Do not stop at every unfamiliar word. First identify its grammatical role and the nearby semantic category, examples, explanation, or contrast. Use those clues to decide whether the question's meaning can be established without a dictionary-level definition. [Source: TR-1271]
 
 Treat a category clue as supporting evidence, not permission to guess. If the context establishes the relevant category or relationship, use that limited meaning and verify the full statement. If the unknown term is decisive and the passage gives no usable clue, preserve uncertainty rather than inventing a definition or forcing a match. [Source: TR-1271]
+
+## Morphological and cross-language clues for unfamiliar vocabulary
+
+When a word is unfamiliar and relevant to the question, inspect its recognizable root, prefix, or suffix to form a tentative hypothesis about meaning or grammatical role. Treat word parts as clues rather than definitions: affixes can have multiple functions, roots may be opaque, and a plausible decomposition can still be wrong. Check the hypothesis against the sentence and surrounding paragraph before using it. [Source: TR-1169]
+
+A familiar-looking word from another language may be a cognate, but resemblance alone does not establish shared meaning. Watch for false friends and differences in spelling, pronunciation, grammatical role, or sense. Use cross-language similarity as a prompt to verify meaning in context, not as proof. Do not infer a learner's likely vocabulary gaps from first-language identity. [Source: TR-1169]
+
+Combine local linguistic evidence—syntax, nearby definitions, examples, contrasts, and cause/effect relations—with the broader topic context. General knowledge can help generate a plausible interpretation, but the passage remains the authority for IELTS Reading answers. Never select an answer solely because it matches an outside fact or what the learner already believes about the topic. [Source: TR-1169]
+
+Do not let vocabulary analysis displace the reading task. If an unfamiliar word is not necessary to locate or verify an answer, mark it mentally as unresolved and continue. If it is decisive and the passage provides insufficient clues, preserve uncertainty rather than inventing a definition. [Source: TR-1169] [Source: TR-1271]
+
+For longer-term vocabulary growth, encourage regular reading and listening across varied subjects, noting useful words in meaningful contexts. This broad exposure complements IELTS question-type practice; it does not mean the learner must understand every unfamiliar word in a test passage or memorize isolated lists. [Source: TR-1169]
