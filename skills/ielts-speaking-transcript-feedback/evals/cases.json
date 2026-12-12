@@ -2816,5 +2816,35 @@
       "distinguishes_from_antiquated": 1,
       "avoids_mechanical_synonym_swap": 1
     }
+  },
+  {
+    "id": "speaking-building-description-outside-to-inside-route",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-AAMg9qcOVbI"
+    ],
+    "input": "A synthetic Part 2 cue card asks the learner to describe an interesting building. Their notes contain disconnected details about nearby streets, the facade, several rooms, and the roof.",
+    "expected": "Recommend a coherent outside-to-inside route: establish the surroundings, select distinctive exterior features, then describe the relevant interior using a simple spatial sequence. Prioritize a few details that identify the building instead of listing every feature. [Source: YT-AAMg9qcOVbI]",
+    "rubric": {
+      "starts_with_relevant_surroundings": 1,
+      "selects_exterior_details": 1,
+      "uses_coherent_interior_route": 1,
+      "avoids_unfocused_inventory": 1
+    }
+  },
+  {
+    "id": "speaking-building-description-does-not-force-full-tour",
+    "category": "boundary",
+    "source_ids": [
+      "YT-AAMg9qcOVbI"
+    ],
+    "input": "A cue card asks the learner to describe one room in a building that they use for a particular activity. The learner asks whether they must describe the entire neighbourhood, facade, and every floor first.",
+    "expected": "Do not force the full outside-to-inside structure. Keep the answer focused on the requested room and activity; add only enough context to identify its location and explain why the room matters. [Source: YT-AAMg9qcOVbI]",
+    "rubric": {
+      "prioritizes_exact_prompt": 1,
+      "avoids_mandatory_full_tour": 1,
+      "adds_only_useful_context": 1,
+      "keeps_details_relevant": 1
+    }
   }
 ]

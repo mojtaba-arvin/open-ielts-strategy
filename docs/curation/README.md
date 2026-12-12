@@ -97,6 +97,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Recent incremental batch records
 
+- [Batch 75 — Building descriptions](../knowledge-curation-batch-75.md)
 - [Batch 74 — Peer practice and age descriptors](../knowledge-curation-batch-74.md)
 - [Batch 73 — Narrowing transitions](../knowledge-curation-batch-73.md)
 - [Batch 72 — Pauses, fillers, and idiom register](../knowledge-curation-batch-72.md)
