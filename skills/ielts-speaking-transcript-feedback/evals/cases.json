@@ -2413,5 +2413,124 @@
       "checks_contextual_fit": 1,
       "allows_simple_accurate_language": 1
     }
+  },
+  {
+    "id": "speaking-relative-clause-select-pronoun-by-reference",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1299"
+    ],
+    "input": "A learner gives a short answer about a mentor and a public programme and wants to add one precise detail about each.",
+    "expected": "Use a relative clause that refers clearly to the intended antecedent: who for the person, and which or that where appropriate for the programme depending on whether the clause identifies it or adds an aside. [Source: TR-1299]",
+    "rubric": {
+      "selects_person_pronoun": 1,
+      "selects_thing_pronoun": 1,
+      "distinguishes_clause_type": 1,
+      "keeps_reference_clear": 1
+    }
+  },
+  {
+    "id": "speaking-relative-clause-natural-nondefining-pause",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1299"
+    ],
+    "input": "A learner adds a non-defining relative clause to an oral answer and asks how to make the extra information clear to a listener.",
+    "expected": "Explain that a non-defining clause is often separated by a natural pause or intonation contour in speech; do not prescribe mechanical pauses or treat commas as audible marks. [Source: TR-1299]",
+    "rubric": {
+      "identifies_nondefining_clause": 1,
+      "mentions_natural_pause_or_intonation": 1,
+      "avoids_mechanical_pause_rule": 1,
+      "distinguishes_speech_from_punctuation": 1
+    }
+  },
+  {
+    "id": "speaking-relative-clause-that-not-nondefining",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1299"
+    ],
+    "input": "A learner asks whether that can introduce a non-defining aside about a person in a spoken answer.",
+    "expected": "Explain that that is used for defining relative clauses, not non-defining asides; use who for a non-defining clause about a person. [Source: TR-1299]",
+    "rubric": {
+      "restricts_that_to_defining": 1,
+      "selects_who_for_person": 1,
+      "explains_nondefining_role": 1
+    }
+  },
+  {
+    "id": "speaking-transcript-cannot-assess-intonation",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1299"
+    ],
+    "input": "A learner provides only a written transcript with a relative clause and asks whether their spoken pause and intonation were natural.",
+    "expected": "Assess the clause's grammar and written punctuation if present, but state that a transcript alone cannot establish actual pause or intonation; request audio or offer a self-review prompt without claiming to have heard it. [Source: TR-1299]",
+    "rubric": {
+      "limits_text_only_assessment": 1,
+      "does_not_claim_audio_access": 1,
+      "offers_audio_or_self_review": 1,
+      "assesses_grammar_only": 1
+    }
+  },
+  {
+    "id": "speaking-comparison-question-balanced-position",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1632"
+    ],
+    "input": "Synthetic Part 3 question: 'Which matters more in a team, creativity or reliability?' The learner explains that creativity generates options while reliability makes delivery dependable, and argues that neither is more important overall.",
+    "expected": "Accept the balanced position because it directly addresses the comparison and explains the distinct contribution of each option. Do not force a single choice. [Source: TR-1632]",
+    "rubric": {
+      "addresses_comparison": 1,
+      "explains_both_roles": 1,
+      "accepts_reasoned_balance": 1,
+      "does_not_force_binary_choice": 1
+    }
+  },
+  {
+    "id": "speaking-comparison-question-both-needs-reasoning",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1632"
+    ],
+    "input": "Synthetic Part 3 question asks which of two skills is more important. Learner replies only, 'Both are important,' then stops.",
+    "expected": "Explain that a balanced position can be valid, but the learner must develop it by comparing the roles, conditions, or reasons; the bare statement does not yet resolve the question. [Source: TR-1632]",
+    "rubric": {
+      "does_not_accept_bare_both": 1,
+      "asks_for_comparison": 1,
+      "requires_reasoning": 1,
+      "avoids_forcing_one_option": 1
+    }
+  },
+  {
+    "id": "speaking-personal-topic-prepare-contrasting-examples",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1630"
+    ],
+    "input": "A learner has prepared only an example of a habit they want to stop, but asks how to prepare for questions that may ask about a helpful habit or a harmful habit.",
+    "expected": "Recommend preparing truthful examples for both positive and negative framings, then selecting the example that matches the exact prompt; do not memorize one answer or predict the question. [Source: TR-1630]",
+    "rubric": {
+      "recognizes_contrasting_framings": 1,
+      "requests_truthful_examples": 1,
+      "selects_by_prompt_fit": 1,
+      "avoids_memorized_answer": 1
+    }
+  },
+  {
+    "id": "speaking-personal-topic-does-not-force-mismatched-example",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1630"
+    ],
+    "input": "Synthetic Part 1 prompt asks about a habit that has helped the learner. The learner's prepared story is about a habit they dislike and are trying to change.",
+    "expected": "Flag the mismatch and suggest a genuine positive habit or another directly relevant example; do not force the negative story into the positive prompt. [Source: TR-1630]",
+    "rubric": {
+      "detects_prompt_valence": 1,
+      "does_not_force_mismatched_story": 1,
+      "offers_relevant_alternative": 1,
+      "does_not_invent_personal_facts": 1
+    }
   }
 ]

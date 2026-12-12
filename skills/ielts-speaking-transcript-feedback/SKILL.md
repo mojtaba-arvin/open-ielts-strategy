@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.29.0
+  version: 1.32.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -261,6 +261,8 @@ Separate practice goals by activity. A speaking partner or timed speaking rehear
 Where feedback identifies a recurring written grammar pattern, help the learner create a short, independently written practice set and then apply the same structure in a new spoken response. Do not copy a memorized model answer or claim that a text-only transcript demonstrates improved pronunciation, timing, or delivery. [Source: TR-1507]
 
 
+For a Part 3 question that asks which of two options is more important, a learner may choose one or argue that both are equally important. A balanced answer is responsive when it clearly resolves the comparison and explains the basis for the position, such as the different roles the two options play. Do not mark a reasoned balanced position as evasive merely because it does not select one option; do not treat an unsupported statement that both matter as sufficient. [Source: TR-1632]
+
 ## Comparison grammar in spoken responses
 
 When a learner compares two people, places, or ideas, assess whether the comparison is clear and whether the chosen structure fits the intended meaning. "Different from" is a safe, widely accepted option; "different than" also occurs in spoken English and in some clause-based constructions. Avoid treating every spoken use as an automatic error or confusing conversational variation with a failure of intelligibility. [Source: TR-1349]
@@ -338,6 +340,9 @@ When the prompt asks for a time, event, or experience, help the learner organize
 Use this as an adaptable planning aid, not a mandatory template. If the prompt asks the learner to describe a person, place, object, or routine, use the structure only where a relevant episode or personal connection improves the response; do not force an unrelated story into a descriptive task. Do not require a fixed number of events or claim that a narrative structure guarantees a score. [Source: TR-1278]
 
 ## Building topic-specific vocabulary
+For recurring personal themes that can be framed positively or negatively, prepare truthful examples from both angles rather than relying on one memorized story. When reviewing an answer, check that the chosen example matches the prompt's framing—for example, a prompt about a beneficial habit needs a genuinely positive example, not an unrelated negative habit. Use this as flexible preparation, not as a prediction that a particular topic will appear. [Source: TR-1630]
+
+
 
 Help learners build a small, useful topic lexicon by grouping terms around a subject and learning each term's meaning, grammatical role, common collocations, and distinctions from nearby terms. Encourage active use in an independently written or learner-authored response, then check whether each choice fits the exact question and intended meaning. [Source: YT--Gq-AZqVAms]
 
@@ -553,3 +558,11 @@ Use `whether or not` when explicitly covering both alternatives and stating that
 Use `only if` to introduce a necessary condition: the result is available or valid only when that condition is met. Distinguish this from `if only`, which expresses a wish or regret. Check the word order and intended logic rather than treating the two sequences as variants of the same conditional. [Source: TR-875]
 
 A transcript can show which expression was chosen and the logical relation expressed by the words. It cannot establish whether the speaker used appropriate stress, intonation, or vocal emphasis; do not infer delivery from text alone. [Source: TR-875]
+
+## Relative clauses for precise spoken detail
+
+Use relative clauses to identify a person or thing or to add one useful supplementary detail in a speaking answer. Choose **who** for people, **which** for things and animals, and **that** for defining clauses where it fits the register. **Who** and **which** can introduce either defining or non-defining clauses; **that** is not used for a non-defining clause. [Source: TR-1299] [Reference: Cambridge Grammar](https://dictionary.cambridge.org/grammar/british-grammar/pronouns-relative)
+
+A defining clause narrows the reference; a non-defining clause adds an aside about an already identifiable person or thing. In speech, a non-defining clause is often set off by natural pausing or intonation, while a defining clause is integrated into the phrase. Do not treat commas as audible marks or prescribe a pause at every relative clause. [Source: TR-1299] [Reference: Cambridge Grammar](https://dictionary.cambridge.org/grammar/british-grammar/defining-and-non-defining)
+
+When reviewing a transcript without audio, assess only the grammatical construction, pronoun choice, and punctuation where written punctuation is supplied. Do not claim to have evaluated the learner's actual pause, stress, or intonation. Encourage one accurate, useful relative clause at a time rather than adding complex clauses only to appear advanced. [Source: TR-1299]
