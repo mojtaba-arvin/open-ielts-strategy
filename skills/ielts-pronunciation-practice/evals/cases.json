@@ -330,5 +330,49 @@
       "does_not_infer_delivery": 1,
       "offers_recording_review": 1
     }
+  },
+  {
+    "id": "pronunciation-two-syllable-noun-verb-stress-tendency",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1184"
+    ],
+    "input": "Audio practice: the learner pronounces the noun 'record' and the verb 'record' with identical stress, making the intended meaning unclear in a sentence.",
+    "expected": "Use the audio to teach the common tendency for the noun to carry first-syllable stress and the verb to carry second-syllable stress. Explain that this is a pattern with exceptions, and practise each form in a meaningful sentence using a reliable audio reference. [Source: TR-1184]",
+    "rubric": {
+      "uses_audio_evidence": 1,
+      "identifies_noun_verb_stress_shift": 1,
+      "qualifies_pattern_as_tendency": 1,
+      "practises_in_context": 1
+    }
+  },
+  {
+    "id": "pronunciation-long-word-stress-learn-from-audio",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1184"
+    ],
+    "input": "A learner asks for one suffix rule that will predict the primary stress of every three- or four-syllable English word and tries to apply it while speaking.",
+    "expected": "Explain that longer-word stress has many patterns and exceptions. Recommend checking the actual word in a reliable pronunciation dictionary or audio model, listening, repeating it in a sentence, and recording a comparison rather than trying to calculate stress during spontaneous speech. [Source: TR-1184]",
+    "rubric": {
+      "rejects_universal_suffix_rule": 1,
+      "uses_reliable_audio_reference": 1,
+      "includes_sentence_level_rehearsal": 1,
+      "includes_recording_or_comparison": 1
+    }
+  },
+  {
+    "id": "pronunciation-word-stress-not-inferred-from-spelling-only",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1184"
+    ],
+    "input": "A learner provides only a written transcript containing several long words and asks the assistant to identify which syllables they stressed during the Speaking test.",
+    "expected": "State that spelling and transcript text cannot establish the learner's spoken stress. Ask for usable audio or offer a self-review method using a reliable pronunciation model; do not infer stress from the written form. [Source: TR-1184]",
+    "rubric": {
+      "states_audio_requirement": 1,
+      "does_not_infer_stress_from_text": 1,
+      "offers_audio_or_self_review_path": 1
+    }
   }
 ]
