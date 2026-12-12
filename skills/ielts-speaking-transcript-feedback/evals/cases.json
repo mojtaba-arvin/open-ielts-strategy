@@ -2338,5 +2338,140 @@
       "uses_fixed_expression": 1,
       "avoids_unfounded_social_claims": 1
     }
+  },
+  {
+    "id": "speaking-near-degree-virtually-practically",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1j9LOX3JZCQ"
+    ],
+    "input": "A candidate wants to express that a task is almost impossible without a required skill and asks whether virtually and practically can both modify the adjective.",
+    "expected": "Explain that virtually impossible and practically impossible can both express near-total degree in suitable contexts, while checking the intended strength and natural collocation; do not claim they are interchangeable in every phrase. [Source: YT-1j9LOX3JZCQ]",
+    "rubric": {
+      "identifies_degree_adverbs": 1,
+      "checks_collocation": 1,
+      "explains_contextual_strength": 1,
+      "avoids_universal_synonym_claim": 1
+    }
+  },
+  {
+    "id": "speaking-verge-on-border-on-complements",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1j9LOX3JZCQ"
+    ],
+    "input": "A learner says 'the situation verges on to chaos' and 'the plan borders on impossible' and asks for corrections.",
+    "expected": "Correct the first to 'verges on chaos' or 'verges on being chaotic'; explain that verge on commonly takes a noun phrase or -ing/adjectival construction without 'to'. 'Borders on impossible' is a natural adjective complement. [Source: YT-1j9LOX3JZCQ]",
+    "rubric": {
+      "removes_unneeded_to": 1,
+      "offers_noun_complement": 1,
+      "offers_gerund_or_adjective_pattern": 1,
+      "recognizes_adjective_complement": 1
+    }
+  },
+  {
+    "id": "speaking-come-within-an-inch-of-gerund",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1j9LOX3JZCQ"
+    ],
+    "input": "A learner writes 'I came within an inch of to miss the deadline' and asks how the expression works.",
+    "expected": "Use 'came within an inch of missing the deadline'; explain that of is a preposition followed by a noun phrase or gerund, and the expression signals a very narrow margin from an outcome. [Source: YT-1j9LOX3JZCQ]",
+    "rubric": {
+      "uses_gerund_after_of": 1,
+      "explains_preposition_pattern": 1,
+      "explains_near_outcome_meaning": 1,
+      "corrects_without_overgeneralizing": 1
+    }
+  },
+  {
+    "id": "speaking-within-striking-distance-context",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1j9LOX3JZCQ"
+    ],
+    "input": "A candidate uses 'within striking distance' to describe being close to achieving a target, but another sentence uses it for a friend sitting nearby.",
+    "expected": "Explain that within striking distance usually frames a goal, threshold, or target as close enough to reach, often figuratively; for ordinary physical proximity, choose a neutral phrase such as nearby or within reach when appropriate. [Source: YT-1j9LOX3JZCQ]",
+    "rubric": {
+      "identifies_goal_or_threshold_semantics": 1,
+      "explains_common_figurativeness": 1,
+      "distinguishes_plain_proximity": 1,
+      "offers_contextual_alternative": 1
+    }
+  },
+  {
+    "id": "speaking-idiom-density-naturalness",
+    "category": "boundary",
+    "source_ids": [
+      "YT-1j9LOX3JZCQ"
+    ],
+    "input": "A learner wants to insert virtually, practically, come within an inch of, verge on, border on, and within striking distance into one short Part 3 answer to sound more advanced.",
+    "expected": "Advise selecting at most the expression that precisely fits the intended meaning and sounds natural in the sentence; prioritize clear reasoning, accurate grammar, and fluent delivery over idiom density. Rare expressions do not guarantee a higher score. [Source: YT-1j9LOX3JZCQ]",
+    "rubric": {
+      "prioritizes_meaning_fit": 1,
+      "limits_unnatural_idiom_density": 1,
+      "prioritizes_accuracy_and_fluency": 1,
+      "avoids_score_guarantee": 1
+    }
+  },
+  {
+    "id": "speaking-name-origin-vs-family-choice",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1rxzXsdFVEY"
+    ],
+    "input": "A learner is asked why they have their name and answers only with a dictionary definition of the name's meaning, although they know it was chosen to honor a relative.",
+    "expected": "Help distinguish the name's possible linguistic meaning from the family's reason for choosing it; the learner can explain the family connection directly and mention the meaning only if known and relevant. [Source: YT-1rxzXsdFVEY]",
+    "rubric": {
+      "distinguishes_etymology_from_choice": 1,
+      "includes_known_family_reason": 1,
+      "does_not_invent_meaning": 1,
+      "stays_relevant": 1
+    }
+  },
+  {
+    "id": "speaking-naming-tradition-narrow-scope",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1rxzXsdFVEY"
+    ],
+    "input": "A learner describes a naming custom followed by some relatives and says 'Everyone in my culture must name children this way.'",
+    "expected": "Narrow the claim to the speaker's own family, community, or tradition when that is what they can support; avoid presenting a local or personal practice as a universal rule for a whole culture. [Source: YT-1rxzXsdFVEY]",
+    "rubric": {
+      "uses_narrow_scope": 1,
+      "avoids_universal_cultural_claim": 1,
+      "retains_personal_context": 1,
+      "does_not_stereotype": 1
+    }
+  },
+  {
+    "id": "speaking-name-etymology-uncertainty",
+    "category": "boundary",
+    "source_ids": [
+      "YT-1rxzXsdFVEY"
+    ],
+    "input": "A learner thinks a name may have a particular historical or religious meaning but is not sure and asks whether they should state it confidently in the test.",
+    "expected": "Recommend a brief uncertainty marker such as 'I think it may mean...' or omitting the uncertain etymology; the learner can instead explain the reliable family story or why the name was chosen. [Source: YT-1rxzXsdFVEY]",
+    "rubric": {
+      "marks_uncertainty": 1,
+      "avoids_fabricated_fact": 1,
+      "offers_reliable_alternative": 1,
+      "keeps_answer_natural": 1
+    }
+  },
+  {
+    "id": "speaking-name-part1-concise-personal-detail",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1rxzXsdFVEY"
+    ],
+    "input": "A learner gives a two-minute family history in response to a simple Part 1 question about their first name.",
+    "expected": "Recommend a direct answer followed by one or two relevant details, such as who chose the name, a family connection, or a known naming tradition; save extended background for a follow-up question. [Source: YT-1rxzXsdFVEY]",
+    "rubric": {
+      "direct_answer": 1,
+      "one_or_two_details": 1,
+      "avoids_unneeded_biography": 1,
+      "allows_follow_up": 1
+    }
   }
 ]
