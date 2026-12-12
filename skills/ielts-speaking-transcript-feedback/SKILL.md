@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.32.0
+  version: 1.33.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY, YT-2_KXCPOWR7E, YT-2R9cXNltf1c]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY, YT-2_KXCPOWR7E, YT-2R9cXNltf1c, YT-2sWSjbmErow]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -489,6 +489,17 @@ Prepare for discussion questions by building broad, flexible knowledge of common
 
 A useful adaptable Part 3 shape is a direct answer or position, a reason, a specific example or consequence, and a brief concluding link where it adds value. Keep the response proportional to the question. If the prompt names a particular place or context and the learner lacks a direct example, acknowledge that and make the closest relevant comparison explicit rather than quietly substituting a different context. [Source: YT-0i0rIusqR0k]
 
+
+
+## Supporting Part 3 answers with real-world examples
+
+For an abstract Part 3 question, a relevant public example or current-affairs story can make a reason more concrete. Use a short sequence: state the point, introduce one relevant example, summarize only the verified detail needed, explain how it illustrates the point, and connect back to the question. Do not let the example replace the answer itself. [Source: YT-2sWSjbmErow]
+
+A headline is a lead to a story, not sufficient evidence for a factual claim. When using news, distinguish the headline from the reported detail; check the underlying report and its date where possible. Avoid unsupported statistics, unverified anecdotes, and claims that one local case proves a broad trend. If the example cannot be represented confidently, use a familiar personal observation or a more general explanation instead. [Source: YT-2sWSjbmErow]
+
+Keep examples proportionate and relevant. A brief, neutral example is usually more useful than a long political or historical detour. Explain the connection between the example and the argument rather than assuming the examiner will infer it. Do not invent a personal experience or present an illustrative hypothetical as a real news event. [Source: YT-2sWSjbmErow]
+
+Opinion markers are flexible. "I think" is acceptable when it sounds natural; alternatives such as "I feel", "I would argue", or "I'm of the view" may be used when they fit the strength and register of the claim. Do not mechanically avoid one phrase or replace it with a more formal expression that sounds unnatural. [Source: YT-2sWSjbmErow]
 
 ## Narrowing broad Part 2 categories
 
