@@ -23,7 +23,7 @@
     },
     {
       "name": "ielts-listening-strategy",
-      "version": "0.13.0",
+      "version": "0.14.0",
       "path": "skills/ielts-listening-strategy/SKILL.md",
       "evals": "skills/ielts-listening-strategy/evals/cases.json",
       "content_origin": "original",
@@ -39,7 +39,8 @@
         "YT-DEA8LHnvZvc",
         "YT-JJV5gNPFWpc",
         "TR-1526",
-        "TR-1480"
+        "TR-1480",
+        "YT-1pN62xwqVSU"
       ],
       "dependencies": [],
       "environment_contracts": [
