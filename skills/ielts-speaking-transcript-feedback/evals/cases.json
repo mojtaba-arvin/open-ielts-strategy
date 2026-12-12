@@ -2338,5 +2338,65 @@
       "uses_fixed_expression": 1,
       "avoids_unfounded_social_claims": 1
     }
+  },
+  {
+    "id": "speaking-name-origin-vs-family-choice",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1rxzXsdFVEY"
+    ],
+    "input": "A learner is asked why they have their name and answers only with a dictionary definition of the name's meaning, although they know it was chosen to honor a relative.",
+    "expected": "Help distinguish the name's possible linguistic meaning from the family's reason for choosing it; the learner can explain the family connection directly and mention the meaning only if known and relevant. [Source: YT-1rxzXsdFVEY]",
+    "rubric": {
+      "distinguishes_etymology_from_choice": 1,
+      "includes_known_family_reason": 1,
+      "does_not_invent_meaning": 1,
+      "stays_relevant": 1
+    }
+  },
+  {
+    "id": "speaking-naming-tradition-narrow-scope",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1rxzXsdFVEY"
+    ],
+    "input": "A learner describes a naming custom followed by some relatives and says 'Everyone in my culture must name children this way.'",
+    "expected": "Narrow the claim to the speaker's own family, community, or tradition when that is what they can support; avoid presenting a local or personal practice as a universal rule for a whole culture. [Source: YT-1rxzXsdFVEY]",
+    "rubric": {
+      "uses_narrow_scope": 1,
+      "avoids_universal_cultural_claim": 1,
+      "retains_personal_context": 1,
+      "does_not_stereotype": 1
+    }
+  },
+  {
+    "id": "speaking-name-etymology-uncertainty",
+    "category": "boundary",
+    "source_ids": [
+      "YT-1rxzXsdFVEY"
+    ],
+    "input": "A learner thinks a name may have a particular historical or religious meaning but is not sure and asks whether they should state it confidently in the test.",
+    "expected": "Recommend a brief uncertainty marker such as 'I think it may mean...' or omitting the uncertain etymology; the learner can instead explain the reliable family story or why the name was chosen. [Source: YT-1rxzXsdFVEY]",
+    "rubric": {
+      "marks_uncertainty": 1,
+      "avoids_fabricated_fact": 1,
+      "offers_reliable_alternative": 1,
+      "keeps_answer_natural": 1
+    }
+  },
+  {
+    "id": "speaking-name-part1-concise-personal-detail",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1rxzXsdFVEY"
+    ],
+    "input": "A learner gives a two-minute family history in response to a simple Part 1 question about their first name.",
+    "expected": "Recommend a direct answer followed by one or two relevant details, such as who chose the name, a family connection, or a known naming tradition; save extended background for a follow-up question. [Source: YT-1rxzXsdFVEY]",
+    "rubric": {
+      "direct_answer": 1,
+      "one_or_two_details": 1,
+      "avoids_unneeded_biography": 1,
+      "allows_follow_up": 1
+    }
   }
 ]
