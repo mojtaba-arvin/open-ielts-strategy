@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.28.0
+  version: 1.29.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -108,6 +108,8 @@ the same expression mechanically or add idioms solely to demonstrate range.
 Practice should test whether the learner can recognize a suitable opportunity
 in varied, independently worded prompts—not whether they can insert a memorized
 phrase into every answer. [Source: TR-1522]
+
+Do not treat an idiom as a score shortcut or a required feature of every response. A memorized expression is useful only when its meaning, grammatical form, register, and context fit the learner's intended point; a familiar accurate phrase may be better than an impressive-sounding but unsuitable one. Do not promise a band increase from inserting idioms or recommend a phrase quota. [Source: TR-1649]
 
 ## Accent, intelligibility, and dialectal language
 
@@ -389,6 +391,8 @@ Use the stated speaking window as a boundary, not a reason to pad. Develop the r
 
 A transcript can be checked for cue-card focus, relevant coverage, sequencing, and unnecessary detail. It cannot establish how long the learner spoke or whether the response reached a particular duration; do not infer timing from text length alone. [Source: YT--s4S92loZTo] [Source: TR-1603]
 
+For a Part 2 rehearsal, use a timer in a separate practice attempt to become familiar with the response window; after planning, practise delivering the answer without repeatedly checking the clock. When the prompt asks for an event or experience, a coherent story can organize context, key actions, a complication or turning point, and the outcome. Do not force a story onto a descriptive prompt, add filler to reach a target, or treat a timed rehearsal as evidence of actual performance in a different attempt. Transcript length alone never establishes duration. [Source: TR-1649]
+
 
 
 ## Integrating focused vocabulary with spoken fluency
@@ -438,6 +442,8 @@ Do not ban common words or force a synonym every time a word recurs. Repetition 
 Answer the question honestly, even when the topic is not a personal interest. State the preference or limitation neutrally, give a relevant reason, and—if it helps—connect to a related experience or aspect you can discuss. Keep the connection close enough to the original question that the answer still addresses it; do not silently replace the requested topic with an unrelated favourite subject. [Source: YT-0bPBjAI8mIo]
 
 Do not manufacture enthusiasm, pretend to hold a view, or assume what the examiner personally likes. A balanced or negative opinion can be expressed naturally and developed with specific detail. Avoid repeating blunt negative labels when a more precise explanation communicates the same view. [Source: YT-0bPBjAI8mIo]
+
+Match the answer to the kind of information the question requests. For a preference, opinion, or future possibility, a truthful statement about what the learner would like, might choose, or is unsure about can answer the prompt even when they have not personally done the activity. Do not turn that flexibility into permission to invent a past event: when the prompt explicitly asks what happened, use a genuine relevant experience or state the limitation and make the closest honest connection. [Source: TR-1647]
 
 ## Part 3: topic knowledge and answer completion
 

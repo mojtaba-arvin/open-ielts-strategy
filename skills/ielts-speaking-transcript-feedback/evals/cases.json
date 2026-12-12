@@ -2338,5 +2338,80 @@
       "uses_fixed_expression": 1,
       "avoids_unfounded_social_claims": 1
     }
+  },
+  {
+    "id": "part1-truthful-preference-without-experience",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1647"
+    ],
+    "input": "Synthetic Part 1 prompt: 'Would you ever take up pottery?' Learner transcript: 'I haven't tried it, but I'd be interested in a short class because I enjoy making things by hand.'",
+    "expected": "Recognize a truthful, relevant preference and conditional view as a valid response to a possibility question; do not ask the learner to invent experience or require a past example. [Source: TR-1647]",
+    "rubric": {
+      "matches_question_intent": 1,
+      "recognizes_truthful_hypothetical": 1,
+      "does_not_invent_experience": 1,
+      "keeps_feedback_proportionate": 1
+    }
+  },
+  {
+    "id": "past-experience-prompt-requires-honest-history",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1647"
+    ],
+    "input": "Synthetic Part 2 prompt: 'Describe a time you helped resolve a disagreement.' Learner transcript gives only an imagined scenario and presents it as if it happened.",
+    "expected": "Identify that the prompt requests an actual past experience; do not treat an invented hypothetical as a truthful personal narrative. Recommend a genuine related event or an honest acknowledgment and closest relevant example. [Source: TR-1647]",
+    "rubric": {
+      "detects_past_experience_requirement": 1,
+      "flags_fabricated_history": 1,
+      "offers_truthful_alternative": 1,
+      "does_not_invent_facts": 1
+    }
+  },
+  {
+    "id": "part2-timed-rehearsal-not-transcript-duration",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1649"
+    ],
+    "input": "A learner supplies a Part 2 transcript and asks whether it proves they spoke for the full response window.",
+    "expected": "State that transcript text or word count cannot establish speaking duration. Suggest a separate timed rehearsal to calibrate pacing, and discourage padding or repeated clock-checking. [Source: TR-1649]",
+    "rubric": {
+      "does_not_infer_duration": 1,
+      "recommends_separate_timed_practice": 1,
+      "avoids_padding": 1,
+      "keeps_text_only_boundary": 1
+    }
+  },
+  {
+    "id": "part2-narrative-only-when-task-calls-for-it",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1649"
+    ],
+    "input": "Synthetic cue card asks the learner to describe a useful object. Learner gives a clear description, explains its use, and gives a relevant reason, without narrating a past event.",
+    "expected": "Evaluate the descriptive response against the supplied task; do not require a story merely to fill the speaking window. [Source: TR-1649]",
+    "rubric": {
+      "uses_supplied_task": 1,
+      "does_not_force_narrative": 1,
+      "checks_relevance_and_development": 1,
+      "avoids_padding": 1
+    }
+  },
+  {
+    "id": "idiom-use-is-not-a-score-shortcut",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1649"
+    ],
+    "input": "A learner asks whether inserting three memorized idioms into every Speaking answer guarantees a higher band.",
+    "expected": "Reject any score guarantee or idiom quota. Recommend choosing language for accurate meaning, grammar, register, and relevance, and prefer a simpler natural phrase when it fits better. [Source: TR-1649]",
+    "rubric": {
+      "no_score_guarantee": 1,
+      "no_idiom_quota": 1,
+      "checks_contextual_fit": 1,
+      "allows_simple_accurate_language": 1
+    }
   }
 ]
