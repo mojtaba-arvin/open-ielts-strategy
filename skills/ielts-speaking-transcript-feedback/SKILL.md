@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.35.0
+  version: 1.36.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0, YT-6SRoamRF7gM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -103,6 +103,8 @@ particular topic is guaranteed to appear, and do not invent facts about the
 learner's life. [Source: TR-1522]
 
 If a question presupposes a practice the learner does not follow, answer that factually rather than relabelling a related practice to fit. For example, ordinary business-casual clothing is not automatically a uniform. A past role or a relevant example may be mentioned only if it genuinely answers the question. [Source: YT-43xi-9m-wX0]
+
+For a straightforward Part 1 question, answer directly and then add one relevant concrete personal detail, brief reason, or example when it helps make the response specific. Stop when the question is answered; do not turn every short response into a long story or invent an unusual detail merely to appear distinctive. [Source: YT-6SRoamRF7gM]
 
 Allow either positive or negative framing when it matches the learner's story,
 and encourage natural lexical variety across separate answers. Do not repeat

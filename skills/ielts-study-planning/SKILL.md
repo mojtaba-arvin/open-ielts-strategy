@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.9.0
+  version: 0.10.0
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464, TR-1339, YT-3RJmdolWhjs, TR-946, TR-1018, TR-1413, TR-1026, YT-54nua7l-Vuc]
+  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464, TR-1339, YT-3RJmdolWhjs, TR-946, TR-1018, TR-1413, TR-1026, YT-54nua7l-Vuc, TR-1004]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -185,6 +185,10 @@ Keep verified facts separate from interpretation and prediction. Check dates and
 
 Turn research into brief original practice: explain the cause-and-effect chain aloud, create a short writing outline, or answer a related prompt in the learner's own words. Use feedback to identify gaps and refine the explanation; do not memorize complete sample answers or allow topic research to displace deliberate task practice. [Source: TR-1464]
 
+
+## Multi-speed shadowing and action vocabulary
+
+For optional pronunciation and listening practice, choose a short, authorized audio segment. First listen at its natural speed for meaning; then repeat a manageable section aloud at a slower speed if the player supports it, and return to natural speed to practise timing and intelligibility. A learner may record their own repetition and review clarity, stress, and word boundaries. For action-related language, connect a verb or phrase to a visible action and then describe the action independently. Do not equate faster repetition with better pronunciation, and do not imitate or reproduce source-specific phrases. [Source: TR-1004]
 
 ## Final preparation and test-day logistics
 

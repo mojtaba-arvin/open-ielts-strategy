@@ -1030,5 +1030,35 @@
       "retains_exam_specific_practice": 1,
       "no_score_guarantee": 1
     }
+  },
+  {
+    "id": "reading-computer-delivery-practise-screen-navigation",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1444"
+    ],
+    "input": "A learner is booked for computer-delivered IELTS Reading but has practised only with printed passages. They have not used on-screen scrolling, highlighting, or answer fields.",
+    "expected": "Recommend timed rehearsal with a current authorized computer-based practice interface. Practise scrolling, locating evidence, selective highlighting, and entering answers in the actual response fields; verify current provider instructions rather than assuming interface details. [Source: TR-1444]",
+    "rubric": {
+      "matches_booked_mode": 1,
+      "practises_screen_navigation": 1,
+      "uses_highlighting_selectively": 1,
+      "verifies_provider_controls": 1
+    }
+  },
+  {
+    "id": "reading-computer-practice-does-not-assume-copy-paste",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1444"
+    ],
+    "input": "A learner assumes copy/paste is always available in computer-delivered Reading and plans to use it to avoid checking spelling and word limits.",
+    "expected": "Reject the assumption. Interface controls vary; the learner should verify current provider instructions and still check spelling, grammar, and word limits independently. Do not promise copy/paste or review functionality. [Source: TR-1444]",
+    "rubric": {
+      "rejects_unverified_copy_paste": 1,
+      "checks_provider_instructions": 1,
+      "retains_answer_form_checks": 1,
+      "avoids_universal_interface_claim": 1
+    }
   }
 ]

@@ -486,5 +486,21 @@
       "avoids_score_guarantee": 1,
       "avoids_forced_distractions": 1
     }
+  },
+  {
+    "id": "study-plan-multi-speed-shadowing-and-action-language",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1004"
+    ],
+    "input": "A learner wants to improve listening and pronunciation but repeats long clips at full speed without understanding or checking their output.",
+    "expected": "Suggest choosing a short authorized segment, listening once at natural speed for meaning, repeating a manageable portion more slowly if possible, then returning to natural speed. The learner may record and review clarity and timing. For action vocabulary, connect a word to a visible action and describe it independently. Do not equate speed with quality. [Source: TR-1004]",
+    "rubric": {
+      "starts_with_meaning": 1,
+      "uses_gradual_repetition": 1,
+      "returns_to_natural_speed": 1,
+      "connects_action_to_language": 1,
+      "avoids_speed_score_claim": 1
+    }
   }
 ]

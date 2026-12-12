@@ -859,5 +859,20 @@
       "adapts_practice_to_paper": 1,
       "does_not_invent_controls": 1
     }
+  },
+  {
+    "id": "listening-activate-topic-vocabulary-provisionally",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-967"
+    ],
+    "input": "Before a listening recording, the task introduction says the conversation concerns student accommodation. The learner asks how to use that information without guessing the answers.",
+    "expected": "Suggest briefly activating relevant categories such as rooms, facilities, rent, location, and services, then return attention to the actual questions. Keep this as provisional topic preparation, not a prediction of exact answers. [Source: TR-967]",
+    "rubric": {
+      "activates_relevant_topic_vocabulary": 1,
+      "keeps_brainstorm_brief": 1,
+      "returns_to_question_prompts": 1,
+      "does_not_guess_exact_answers": 1
+    }
   }
 ]

@@ -23,7 +23,7 @@
     },
     {
       "name": "ielts-listening-strategy",
-      "version": "0.14.0",
+      "version": "0.15.0",
       "path": "skills/ielts-listening-strategy/SKILL.md",
       "evals": "skills/ielts-listening-strategy/evals/cases.json",
       "content_origin": "original",
@@ -33,6 +33,7 @@
         "TR-1480",
         "TR-1519",
         "TR-1526",
+        "TR-967",
         "YT--iqWxnC7hcw",
         "YT-1Q6NcJFTqtw",
         "YT-3Dy0XOfh3VI",
@@ -70,12 +71,16 @@
     },
     {
       "name": "ielts-reading-strategy",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "path": "skills/ielts-reading-strategy/SKILL.md",
       "evals": "skills/ielts-reading-strategy/evals/cases.json",
       "content_origin": "original",
       "source_ids": [
         "TR-114",
+        "TR-1169",
+        "TR-1271",
+        "TR-1444",
+        "TR-1535",
         "TR-312",
         "TR-644",
         "TR-70",
@@ -84,10 +89,7 @@
         "YT-QE6QqGkQl8Q",
         "YT-m3cXVJRhMOM",
         "YT-n3KbAnl28bw",
-        "YT-xrnuE09BYtE",
-        "TR-1535",
-        "TR-1271",
-        "TR-1169"
+        "YT-xrnuE09BYtE"
       ],
       "dependencies": [],
       "environment_contracts": [
@@ -112,7 +114,7 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "1.35.0",
+      "version": "1.36.0",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
@@ -175,7 +177,8 @@
         "YT-3LmnJ8JnG5k",
         "YT-3MLkIGzuz1E",
         "YT-43xi-9m-wX0",
-        "YT-4xdktuh6B3U"
+        "YT-4xdktuh6B3U",
+        "YT-6SRoamRF7gM"
       ],
       "dependencies": [],
       "environment_contracts": [
@@ -186,11 +189,12 @@
     },
     {
       "name": "ielts-study-planning",
-      "version": "0.9.0",
+      "version": "0.10.0",
       "path": "skills/ielts-study-planning/SKILL.md",
       "evals": "skills/ielts-study-planning/evals/cases.json",
       "content_origin": "original",
       "source_ids": [
+        "TR-1004",
         "TR-1018",
         "TR-1026",
         "TR-1163",

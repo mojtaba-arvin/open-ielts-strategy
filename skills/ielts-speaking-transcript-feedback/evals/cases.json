@@ -2666,5 +2666,20 @@
       "does_not_relabel": 1,
       "adds_only_relevant_detail": 1
     }
+  },
+  {
+    "id": "speaking-part1-direct-answer-plus-one-personal-detail",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-6SRoamRF7gM"
+    ],
+    "input": "Part 1 asks, 'Did you enjoy cooking when you were younger?' The learner answers only, 'Yes, I liked it,' and asks whether they should tell a long story to sound more interesting.",
+    "expected": "Recommend a direct answer followed by one relevant personal detail or brief reason, such as what they enjoyed preparing or who they cooked with, if true. Stop once the answer is sufficiently specific; do not require a long anecdote or unusual detail. [Source: YT-6SRoamRF7gM]",
+    "rubric": {
+      "answers_directly": 1,
+      "adds_one_relevant_detail": 1,
+      "keeps_response_proportionate": 1,
+      "does_not_invent_or_force_anecdote": 1
+    }
   }
 ]

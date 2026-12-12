@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 1.6.0
+  version: 1.7.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169]
+  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169, TR-1444]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -51,6 +51,10 @@ Do not fetch, reproduce, reconstruct, or provide official or third-party passage
 - Sentence completion: verify meaning, grammar fit, spelling, and explicit word limits as separate checks.
 - Multiple choice: compare every supplied option with the same evidence standard; do not infer the intended answer from test-taking conventions alone.
 - Paraphrase: compare proposition, scope, polarity, quantity, and causal/temporal relationships rather than surface synonym overlap.
+
+## Computer-delivered Reading practice
+
+When the learner is booked for computer-delivered Reading, recommend timed rehearsal with a current authorized computer-based practice interface. Practise reading and scrolling on screen, locating evidence, using any available highlighting or navigation features, and entering answers in the actual response fields. Use highlighting sparingly to mark evidence; it does not replace understanding the passage. For a paper-based test, practise with paper materials. Do not assume copy/paste, review controls, scroll behavior, question order, or timer features; verify the current provider instructions rather than generalizing from one interface. [Source: TR-1444]
 
 ## Output
 - Brief diagnosis of the learner's current approach.
