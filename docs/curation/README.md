@@ -34,6 +34,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Speaking
 
+- [Near-equivalence and proximity expressions](speaking-near-equivalence-and-proximity.md)
+
 - [Personal names and naming traditions](speaking-personal-names-and-naming-traditions.md)
 
 - [Discourse markers and register](speaking-discourse-markers-and-register.md)
