@@ -38,6 +38,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Speaking
 
+- [Books, stories, and character descriptions](speaking-books-stories-and-character-descriptions.md)
+
 - [Near-equivalence and proximity expressions](speaking-near-equivalence-and-proximity.md)
 - [Personal names and naming traditions](speaking-personal-names-and-naming-traditions.md)
 
