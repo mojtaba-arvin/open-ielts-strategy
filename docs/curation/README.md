@@ -34,6 +34,9 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Speaking
 
+- [Near-equivalence and proximity expressions](speaking-near-equivalence-and-proximity.md)
+- [Personal names and naming traditions](speaking-personal-names-and-naming-traditions.md)
+
 - [Discourse markers and register](speaking-discourse-markers-and-register.md)
 - [Idioms and context](speaking-idioms-and-context.md)
 - [Rephrasing and answer relevance](speaking-rephrasing-and-answer-relevance.md)
@@ -69,6 +72,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Listening
 
+- [Multi-speaker contribution tracking](listening-multi-speaker-contribution-tracking.md)
+
 - [Paraphrase and attention recovery](listening-paraphrase-and-attention-recovery.md)
 - [Map labelling and spatial navigation](listening-map-labelling-and-spatial-navigation.md)
 - [Multiple choice and speaker attribution](listening-multiple-choice-and-speaker-attribution.md)
@@ -83,6 +88,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Thought groups and pacing](pronunciation-thought-groups-and-pacing.md)
 
 ## Study planning
+
+- [Resource selection and practice logs](study-planning-resource-selection-and-practice-logs.md)
 
 - [Study-planning foundations](study-planning-foundations.md)
 - [Short-horizon study planning](short-horizon-study-planning.md)
