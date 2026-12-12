@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.35.0
+  version: 0.36.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -280,6 +280,14 @@ If the learner wants an illustrative scenario and no verified real example is av
 
 When a claim would benefit from empirical support but the learner has no verifiable data, use a qualified general explanation or a clearly hypothetical illustration instead of manufacturing precision. If the task genuinely requires factual evidence, state that the evidence needs verification rather than filling the gap with an invented statistic. [Source: YT-1zfgugSTJrM]
 
+
+### Task 2: semantic value of qualifiers and modifiers
+
+During editing, distinguish modifiers that add no meaningful information from words that narrow the claim or express the writer's actual level of certainty. Remove an optional softener only when the sentence keeps the same intended proposition without it; for example, an unnecessary modifier inside a conventional expression may be omitted for concision. [Source: YT-78qP3yTxQMc]
+
+Do not apply a blanket ban to words such as `some`, `few`, `maybe`, or modal verbs. Retain a quantifier when it identifies a subset or amount, and retain a modal or other hedge when it accurately represents uncertainty, limits the evidence, or avoids an unsupported absolute claim. Check the effect on meaning before deleting or replacing the word. [Source: YT-78qP3yTxQMc]
+
+Prefer a precise edit over a stronger-sounding sentence. Do not remove a qualifier merely to make an argument appear more confident, and do not add hedging that weakens a claim the evidence supports. Evaluation should reward semantic accuracy and appropriate register, not categorical or forceful wording. [Source: YT-78qP3yTxQMc]
 
 ### Task 2: lexical precision and regional usage
 
