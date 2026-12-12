@@ -38,6 +38,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Speaking
 
+- [Music preferences and changing tastes](speaking-music-preferences-and-changing-tastes.md)
+
 - [Evidence-led Part 3 examples](speaking-part3-evidence-led-examples.md)
 
 - [Books, stories, and character descriptions](speaking-books-stories-and-character-descriptions.md)
