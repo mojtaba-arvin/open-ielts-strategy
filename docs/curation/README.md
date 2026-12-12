@@ -42,6 +42,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Rephrasing and answer relevance](speaking-rephrasing-and-answer-relevance.md)
 - [Discourse markers and colloquial register](speaking-discourse-markers-and-colloquial-register.md)
 - [Cue-card planning and personal narratives](speaking-cue-card-planning-and-personal-narratives.md)
+- [Cue-card scope and scale constraints](speaking-cue-card-scope-and-scale.md)
 - [Part 2 context balance and direct task response](speaking-part2-context-balance.md)
 - [Answer development and model analysis](speaking-answer-development-and-model-analysis.md)
 - [Opinions and topic knowledge](speaking-opinions-and-topic-knowledge.md)
@@ -99,6 +100,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Recent incremental batch records
 
+- [Batch 78 — Cue-card scope and scale constraints](../knowledge-curation-batch-78.md)
 - [Batch 77 — Future intentions, task-specific rehearsal, and expressive intonation](../knowledge-curation-batch-77.md)
 - [Batch 76 — Speaking test opening etiquette](../knowledge-curation-batch-76.md)
 - [Batch 75 — Building descriptions](../knowledge-curation-batch-75.md)
