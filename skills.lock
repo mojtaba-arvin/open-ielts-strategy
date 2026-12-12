@@ -50,13 +50,14 @@
     },
     {
       "name": "ielts-pronunciation-practice",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "path": "skills/ielts-pronunciation-practice/SKILL.md",
       "evals": "skills/ielts-pronunciation-practice/evals/cases.json",
       "content_origin": "original",
       "source_ids": [
         "TR-1158",
-        "YT-hV0mjc23PLY"
+        "YT-hV0mjc23PLY",
+        "TR-1415"
       ],
       "dependencies": [],
       "environment_contracts": [
