@@ -741,5 +741,94 @@
       "avoids_assumed_navigation": 1,
       "checks_answer_quality": 1
     }
+  },
+  {
+    "id": "listening-preview-follow-directed-range",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1480"
+    ],
+    "input": "The test instructions give the learner a short preview period and explicitly direct them to inspect questions 1–5, while the page also shows questions 6–10.",
+    "expected": "Follow the spoken instructions and use the preview period for the specified question range only; do not assume permission to preview every visible question. [Source: TR-1480]",
+    "rubric": {
+      "follows_exact_instructions": 1,
+      "limits_preview_to_directed_range": 1,
+      "avoids_assumed_navigation": 1
+    }
+  },
+  {
+    "id": "listening-multiple-choice-scan-discriminating-differences",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1480"
+    ],
+    "input": "A learner has limited preview time for a multiple-choice item whose options share several words but differ in one key condition.",
+    "expected": "Scan the stem and options for the discriminating differences, identify the key information to listen for, and avoid spending the entire preview reading every word slowly; confirm the choice from the recording, including paraphrase. [Source: TR-1480]",
+    "rubric": {
+      "identifies_discriminating_differences": 1,
+      "uses_preview_efficiently": 1,
+      "anticipates_listening_focus": 1,
+      "confirms_with_recording_and_paraphrase": 1
+    }
+  },
+  {
+    "id": "listening-gap-completion-predict-answer-category",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1480"
+    ],
+    "input": "A note-completion question contains a blank after an article and before a verb, and the learner asks how to prepare before the audio.",
+    "expected": "Use the sentence frame and task wording to predict a plausible answer category or grammatical form, while remaining open to the specific information and wording in the recording. [Source: TR-1480]",
+    "rubric": {
+      "uses_sentence_frame": 1,
+      "predicts_answer_category": 1,
+      "remains_open_to_audio_evidence": 1,
+      "does_not_guess_specific_content": 1
+    }
+  },
+  {
+    "id": "listening-practice-key-brackets-optional-modifier",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1480"
+    ],
+    "input": "A practice answer key shows an essential noun followed by an adjective in square brackets, and the learner asks whether both words are required.",
+    "expected": "Explain that some publishers use brackets to indicate optional wording; consult that answer key's legend, identify the required core answer, and treat the bracketed modifier as optional only when the publisher's notation confirms this. [Source: TR-1480]",
+    "rubric": {
+      "recognizes_publisher_specific_notation": 1,
+      "checks_answer_key_legend": 1,
+      "identifies_core_answer": 1,
+      "conditions_optional_modifier_on_key": 1
+    }
+  },
+  {
+    "id": "listening-answer-do-not-copy-bracket-punctuation",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1480"
+    ],
+    "input": "A learner asks whether they should type square brackets around optional words in an IELTS listening answer because a practice book prints them that way in its answer key.",
+    "expected": "Do not copy answer-key punctuation into the response; brackets are explanatory notation in some keys, not text to reproduce. Follow the actual task instructions and official response requirements. [Source: TR-1480]",
+    "rubric": {
+      "distinguishes_key_notation_from_response": 1,
+      "does_not_copy_brackets": 1,
+      "uses_task_instructions": 1,
+      "avoids_unverified_policy": 1
+    }
+  },
+  {
+    "id": "listening-dated-format-and-country-claims-verify",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1480"
+    ],
+    "input": "A learner cites an old forum discussion to ask whether all IELTS Listening papers in every country always use an identical mix of question types.",
+    "expected": "Do not generalize a dated anecdote or podcast claim into current universal policy; explain that learners should prepare for the question types represented in current official practice materials and verify delivery-specific details with the official test provider. [Source: TR-1480]",
+    "rubric": {
+      "rejects_dated_universal_claim": 1,
+      "uses_current_official_materials": 1,
+      "verifies_delivery_specifics": 1,
+      "avoids_inventing_format": 1
+    }
   }
 ]
