@@ -391,5 +391,21 @@
       "uses_feedback": 1,
       "avoids_memorization": 1
     }
+  },
+  {
+    "id": "study-plan-final-simulations-are-limited-and-reviewed",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1339"
+    ],
+    "input": "A learner has two weeks before IELTS. A diagnostic shows Listening and Reading are at target while Writing and Speaking need work. They propose taking a full mock test every day.",
+    "expected": "Prioritize demonstrated Writing and Speaking gaps, maintain the stronger sections, and schedule a limited number of full timed simulations near the end only if useful. Review errors and practise in the booked test format; do not prescribe daily mocks or ignore recovery. [Source: TR-1339]",
+    "rubric": {
+      "prioritizes_demonstrated_gaps": 1,
+      "maintains_stronger_skills": 1,
+      "limits_full_simulations": 1,
+      "requires_error_review": 1,
+      "includes_recovery": 1
+    }
   }
 ]
