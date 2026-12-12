@@ -2198,7 +2198,7 @@
     "source_ids": [
       "YT-2VQY5eP41UE"
     ],
-    "input": "A learner predicts that every school will replace printed textbooks with wearable displays within five years, despite having no evidence for that timeline.",
+    "input": "A learner predicts that all city commuters will switch to autonomous transport within three years, despite having no evidence for that timeline.",
     "expected": "Calibrate the prediction to the evidence: use language such as 'might', 'could', or 'is likely to' according to confidence, and avoid presenting a speculative timeline as certain fact. [Source: YT-2VQY5eP41UE]",
     "rubric": {
       "calibrates_modal_certainty": 1,
@@ -2257,7 +2257,7 @@
     "source_ids": [
       "YT-2VQY5eP41UE"
     ],
-    "input": "A learner asks whether every answer about the future must mention robots, computers, or space travel to sound creative.",
+    "input": "A learner asks whether every answer about the future must mention advanced machines or space exploration to sound creative.",
     "expected": "Explain that technology is only one possible topic; use the learner's own interests, broad knowledge, and the question's subject to generate relevant ideas, including ordinary social or practical changes. [Source: YT-2VQY5eP41UE]",
     "rubric": {
       "rejects_forced_technology": 1,
