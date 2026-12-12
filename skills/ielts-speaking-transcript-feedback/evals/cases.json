@@ -2473,5 +2473,65 @@
       "avoids_unneeded_biography": 1,
       "allows_follow_up": 1
     }
+  },
+  {
+    "id": "speaking-transcript-suggest-gerund-correction",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "A learner's supplied Speaking transcript contains 'I suggest to study with a partner' and asks for grammar feedback.",
+    "expected": "Explain that 'I suggest studying with a partner' or 'I suggest that you study/should study with a partner' is the standard pattern; keep the feedback limited to the visible grammatical structure in the transcript. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "corrects_complement": 1,
+      "offers_alternatives": 1,
+      "explains_pattern": 1,
+      "limits_claim_to_text": 1
+    }
+  },
+  {
+    "id": "speaking-recommend-recipient-vs-advice-object",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "A learner says 'I recommend you to try this hobby' and 'I recommend it to you' are both incorrect.",
+    "expected": "Distinguish the patterns: 'I recommend trying this hobby' or 'I recommend that you try it' gives advice, while 'I recommend it to you' correctly uses the item as object and you as recipient. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "corrects_recommend_person_infinitive": 1,
+      "recognizes_recommend_item_to_recipient": 1,
+      "offers_that_clause": 1,
+      "explains_semantic_roles": 1
+    }
+  },
+  {
+    "id": "speaking-advise-person-to-infinitive",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "A learner says 'I advise that you to take a break' in a text-only Speaking transcript.",
+    "expected": "Correct to 'I advise you to take a break' or 'I advise that you take/should take a break'; explain the difference between the person + infinitive pattern and the that-clause pattern. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "corrects_that_plus_infinitive": 1,
+      "uses_person_to_infinitive": 1,
+      "offers_that_clause": 1,
+      "explains_difference": 1
+    }
+  },
+  {
+    "id": "speaking-grammar-feedback-not-pronunciation",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "A learner provides only a written transcript containing correct advice-verb structures and asks whether this proves their spoken pronunciation was accurate.",
+    "expected": "State that the transcript can support feedback on visible grammar and wording only; it cannot establish pronunciation, stress, intonation, or spoken delivery. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "limits_text_only_evidence": 1,
+      "does_not_infer_pronunciation": 1,
+      "identifies_assessable_grammar": 1,
+      "states_modality_boundary": 1
+    }
   }
 ]
