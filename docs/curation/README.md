@@ -69,6 +69,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Listening
 
+- [Multi-speaker contribution tracking](listening-multi-speaker-contribution-tracking.md)
+
 - [Paraphrase and attention recovery](listening-paraphrase-and-attention-recovery.md)
 - [Map labelling and spatial navigation](listening-map-labelling-and-spatial-navigation.md)
 - [Multiple choice and speaker attribution](listening-multiple-choice-and-speaker-attribution.md)
