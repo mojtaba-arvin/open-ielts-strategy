@@ -2683,5 +2683,65 @@
       "explains_relevance": 1,
       "avoids_detour": 1
     }
+  },
+  {
+    "id": "speaking-music-genre-sound-and-mood",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2cSkrbEshHI"
+    ],
+    "input": "A learner describes a song's strong rhythmic transition as its genre and asks for a more precise description.",
+    "expected": "Distinguish genre from sound or production detail; identify the broad genre separately and use an accurate description of the beat or musical transition only if that is the intended point. [Source: YT-2cSkrbEshHI]",
+    "rubric": {
+      "distinguishes_genre_from_sound": 1,
+      "uses_precise_term": 1,
+      "checks_intended_meaning": 1,
+      "avoids_false_genre_label": 1
+    }
+  },
+  {
+    "id": "speaking-music-informal-register-control",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2cSkrbEshHI"
+    ],
+    "input": "A learner wants to use 'rock out', 'tune', and 'oldie but a goodie' in a formal written essay about music education.",
+    "expected": "Explain that these expressions are conversational and may suit a natural Speaking response when relevant, but are generally too informal for a formal essay; offer neutral alternatives if the task is Writing. [Source: YT-2cSkrbEshHI]",
+    "rubric": {
+      "identifies_informal_register": 1,
+      "distinguishes_speaking_from_writing": 1,
+      "offers_contextual_alternative": 1,
+      "avoids_forced_slang": 1
+    }
+  },
+  {
+    "id": "speaking-music-taste-change-time-contrast",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2cSkrbEshHI"
+    ],
+    "input": "A learner is asked whether their music preferences have changed but lists six unrelated genres without explaining any change.",
+    "expected": "Suggest a concise before-and-now contrast with one reason or experience explaining the shift; keep the answer based on the learner's own preferences. [Source: YT-2cSkrbEshHI]",
+    "rubric": {
+      "establishes_past_preference": 1,
+      "establishes_current_preference": 1,
+      "explains_change": 1,
+      "uses_truthful_personal_detail": 1
+    }
+  },
+  {
+    "id": "speaking-music-optional-slang-not-score-shortcut",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2cSkrbEshHI"
+    ],
+    "input": "A learner asks whether adding several slang expressions to a music answer guarantees a Band 9 result.",
+    "expected": "Reject any score guarantee; explain that informal vocabulary is optional and should be selected for accurate meaning, natural collocation, and appropriate register. [Source: YT-2cSkrbEshHI]",
+    "rubric": {
+      "rejects_score_guarantee": 1,
+      "explains_optional_vocabulary": 1,
+      "checks_collocation": 1,
+      "checks_register": 1
+    }
   }
 ]
