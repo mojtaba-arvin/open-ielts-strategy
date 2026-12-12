@@ -9,11 +9,11 @@ compatibility: >-
   Text-first coaching with learner-side audio practice; no external tools,
   audio storage, or automatic pronunciation scoring required.
 metadata:
-  version: 0.3.0
+  version: 0.4.0
   output_type: pronunciation-practice
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [TR-1158, YT-hV0mjc23PLY, TR-1415]
+  source_ids: [TR-1158, YT-hV0mjc23PLY, TR-1415, TR-1428, YT-BFmcx1wya5c]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -158,6 +158,14 @@ Evaluate target selection, articulation awareness, listening/production
 practice, recording review, text/audio boundaries, accent sensitivity, and
 absence of score guarantees.
 
+
+## Meaning-matched intonation
+
+Practise varying pitch movement, emphasis, and vocal energy so that the delivery supports the speaker's intended meaning and emotional stance. A personal account of an enjoyable experience may sound warmly engaged; a serious or analytical response may use a more measured tone. Avoid a flat, unvarying delivery, but do not exaggerate emotion, perform artificial enthusiasm, or assume every topic needs high energy. [Source: TR-1428] [Source: YT-BFmcx1wya5c]
+
+Use a short original response for rehearsal: identify the key words that carry the message, mark one or two meaningful emphasis points, listen to a clear reference or record the learner's own attempt, then repeat while checking whether the expression matches the intended message and remains intelligible. Shadowing is a practice aid, not a requirement to copy the reference speaker's accent, identity, or personality. [Source: YT-BFmcx1wya5c]
+
+The assistant must assess intonation only when usable audio is actually available in a supported workflow. A written transcript can reveal lexical content but cannot show pitch, vocal energy, or emotional delivery; never infer these features from punctuation, adjectives, or the learner's stated intention alone.
 
 ## Thought groups and natural pause placement
 
