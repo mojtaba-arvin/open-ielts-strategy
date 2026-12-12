@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.34.0
+  version: 0.35.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -218,6 +218,8 @@ During review, check a small set of error-prone features systematically, includi
 
 Add a targeted grammar pass for **tense consistency, noun number, and subject–verb agreement**. Locate the subject, decide whether it is singular or plural, and check that the verb matches; then verify that the tense fits the intended time frame. Treat noun form and agreement as linked checks rather than isolated corrections. Do not prescribe a fixed proofreading duration. [Source: YT-2vd0I_7kR_4]
 
+For collective nouns, identify whether the sentence presents the group as one unit or emphasizes its individual members, and account for the English variety and register. If agreement becomes awkward or disputed, make the intended subject explicit—for example, refer to “members of the committee” when emphasizing individuals—rather than applying one universal singular/plural rule to every collective expression. [Source: YT-5b10hLXBf7Y]
+
 Maintain a private error log of recurring grammar patterns across the learner's own drafts. Use the log to prioritize the next practice target and to make proofreading more specific; do not treat a single automated correction as proof that the learner has mastered or misunderstood a rule. [Source: TR-1507]
 
 Use grammar tools, teacher feedback, or other reliable review as diagnostic input. Check proposed corrections against the intended meaning and context, then practise the recurring pattern in original sentences. Do not outsource judgment to a tool or imply that any named service is required. [Source: TR-1507]
@@ -305,6 +307,10 @@ Do not omit a salient aggregate series merely because it does not fit the groupi
 
 Keep the overview focused on the main pattern. Exact values are usually more useful in the detailed comparison, while the aggregate can be described qualitatively in the overview when it helps summarize the whole visual. If the visual is unavailable, do not infer what the aggregate measures or claim that the report selected it correctly. [Source: TR-1207]
 
+
+### Academic Task 1: precise demographic labels
+
+Preserve the exact numerical boundaries of demographic groups, especially age ranges. Use a familiar label such as “teenagers” or a school-stage term only when it accurately matches the interval and the relevant country's context; otherwise retain the supplied age range or use a neutral description. Do not silently convert a chart's numbers into culturally variable school categories. [Source: YT-3xoBxfQzFKY]
 
 ### Academic Task 1: salient features, logical grouping, and lexical restraint
 
