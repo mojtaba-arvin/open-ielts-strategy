@@ -86,6 +86,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Multiple choice and speaker attribution](listening-multiple-choice-and-speaker-attribution.md)
 - [Spelling and grammatical prediction](listening-spelling-and-grammatical-prediction.md)
 - [Multi-speaker listening and vocabulary learning](vocabulary-learning-and-multi-speaker-listening.md)
+- [Group conversations with three or more speakers](listening-group-conversation-practice.md)
 - [Spelling and attention recovery](listening-spelling-and-attention-recovery.md)
 - [Sustained attention and recovery under listening load](listening-sustained-attention-and-recovery.md)
 - [Topical and register diversity in listening practice](listening-topical-and-register-diversity.md)
