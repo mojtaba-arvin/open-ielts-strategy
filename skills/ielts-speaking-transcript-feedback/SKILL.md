@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.26.0
+  version: 1.27.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -455,6 +455,15 @@ Do not describe slang, rarity, or novelty as a score shortcut. Lexical quality d
 Do not classify a word as formal or informal solely because it is uncommon or advanced. Check its actual connotation, collocation, grammatical role, and suitability for the speaker's intended meaning and context. A sophisticated-looking adjective can be inaccurate or carry an unintended negative implication. [Source: YT-0xspxJr3pHg]
 
 Use a natural, precise word even when it is familiar. Do not instruct learners to insert advanced adjectives throughout every answer or promise that unusual vocabulary will raise a score. [Source: YT-0xspxJr3pHg]
+
+
+## Part 3: future-oriented predictions
+
+For a question about the future, begin with a direct forecast or position, then explain the trend, cause, or condition that makes it plausible. Add a concrete scenario to show what the change might look like and how it could affect people. Keep the example connected to the question rather than listing unrelated inventions or possibilities. [Source: YT-2VQY5eP41UE]
+
+Calibrate certainty to the strength of the reasoning. Use forms such as "might", "could", "may", or "is likely to" when the outcome is uncertain; reserve more definite wording for claims that are genuinely well supported. A prediction is not a fact simply because it is expressed confidently. When relevant, qualify it with a trade-off, limitation, or alternative outcome, but do not add a counterpoint just to lengthen the response. [Source: YT-2VQY5eP41UE]
+
+Encourage learners to draw on interests, everyday observations, and broad knowledge to generate ideas. Technology and science fiction are possible sources of examples, not mandatory themes; a future question about work, education, food, relationships, or cities can be answered through ordinary social and practical changes. Do not memorize one futuristic scenario for unrelated prompts. Adapt the prediction, explanation, and example to the exact question and express them in original language. [Source: YT-2VQY5eP41UE]
 
 ## Part 3: answer depth without a fixed duration
 
