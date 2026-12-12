@@ -12,6 +12,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Integrated study habits and descriptive vocabulary](integrated-study-habits-and-descriptive-vocabulary.md)
 
 ## Writing
+- [Qualifiers and semantic precision](writing-qualifiers-and-semantic-precision.md)
 
 - [Grammar practice and error review](grammar-practice-and-error-review.md)
 - [Comparison language and usage](comparison-language-and-usage.md)
@@ -33,6 +34,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Active and passive voice](writing-active-passive-voice.md)
 
 ## Speaking
+- [Qualifying anecdotal examples](speaking-anecdotal-evidence.md)
 
 - [Discourse markers and register](speaking-discourse-markers-and-register.md)
 - [Idioms and context](speaking-idioms-and-context.md)
@@ -71,6 +73,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Contextual inference and evidence](reading-contextual-inference-and-evidence.md)
 
 ## Listening
+- [Connected speech and standard spelling](listening-connected-speech-and-spelling.md)
 
 - [Paraphrase and attention recovery](listening-paraphrase-and-attention-recovery.md)
 - [Map labelling and spatial navigation](listening-map-labelling-and-spatial-navigation.md)
@@ -93,6 +96,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Recent incremental batch records
 
+- [Batch 71 — Connected speech and anecdotal evidence](../knowledge-curation-batch-71.md)
+- [Batch 70 — Qualifiers and semantic precision](../knowledge-curation-batch-70.md)
 - [Batch 69 — Computer Reading and active practice](../knowledge-curation-batch-69.md)
 - [Batch 68 — Task 1 precision and study-practice routines](../knowledge-curation-batch-68.md)
 - [Batch 67 — Cross-skill strategies and delivery-mode practice](../knowledge-curation-batch-67.md)

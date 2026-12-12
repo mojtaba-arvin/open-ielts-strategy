@@ -874,5 +874,35 @@
       "returns_to_question_prompts": 1,
       "does_not_guess_exact_answers": 1
     }
+  },
+  {
+    "id": "listening-assimilation-does-not-change-standard-spelling",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-7J4vhY0U49M"
+    ],
+    "input": "In a synthetic listening exercise, a speaker says 'green park' quickly. The learner hears the nasal sound as closer to /m/ before the following consonant and writes 'greem park'.",
+    "expected": "Explain that neighbouring sounds can influence articulation through assimilation, but the intended words retain their conventional spelling: 'green park'. Use the word boundary and context to recover the lexical items rather than transcribing a phonetic approximation. [Source: YT-7J4vhY0U49M]",
+    "rubric": {
+      "recognizes_assimilation": 1,
+      "recovers_lexical_items": 1,
+      "uses_standard_spelling": 1,
+      "avoids_universal_pronunciation_claim": 1
+    }
+  },
+  {
+    "id": "listening-elision-does-not-delete-orthographic-letter",
+    "category": "boundary",
+    "source_ids": [
+      "YT-7J4vhY0U49M"
+    ],
+    "input": "In a synthetic listening exercise, the final consonant in 'next month' is not clearly audible in fast speech. The learner writes 'nex month' and asks whether the spelling should follow the sound.",
+    "expected": "Explain that elision or weakening can make a sound difficult to hear, but it does not change the standard spelling of the word. Retain 'next month' when that is the lexical phrase supported by context; do not infer missing letters from reduced pronunciation alone. [Source: YT-7J4vhY0U49M]",
+    "rubric": {
+      "recognizes_possible_elision": 1,
+      "retains_standard_orthography": 1,
+      "uses_context_carefully": 1,
+      "does_not_overstate_process": 1
+    }
   }
 ]

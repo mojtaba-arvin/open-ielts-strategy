@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.15.0
+  version: 0.16.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967, YT-7J4vhY0U49M]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -200,6 +200,13 @@ Make supplementary listening deliberate rather than relying only on background a
 Use captions or subtitles as a temporary scaffold when the learner cannot yet follow the material. Check them after an initial attempt to locate missed words or phrases, then replay a suitable portion without captions. Reduce caption dependence as comprehension improves; do not make captions mandatory or treat them as evidence of listening ability. [Source: YT-3Dy0XOfh3VI]
 
 Record a small number of specific comprehension gaps after each attempt (such as an unfamiliar word, connected speech, reduced form, speaker change, or missed contrast). Choose the next replay or practice target from that error record rather than replaying the entire item without a purpose. Do not prescribe a universal daily-minute quota or promise a score increase. [Source: YT-3Dy0XOfh3VI]
+## Connected speech and standard spelling
+
+Recognize that connected speech can change how neighbouring sounds are realized or make a sound less audible. Assimilation occurs when a sound is influenced by a nearby sound; elision occurs when a sound is omitted in fluent speech. These processes vary with speaker, accent, rate, and context, so do not treat one surface pronunciation as a universal rule. [Source: YT-7J4vhY0U49M]
+
+When completing a written answer, recover the intended lexical item and use its conventional spelling rather than writing a phonetic approximation of the reduced or assimilated sound. Use the surrounding words, grammar, task context, and likely word boundaries to test the interpretation; do not let an expected spelling override clear audio evidence. [Source: YT-7J4vhY0U49M]
+
+For targeted practice, replay only the short segment containing the difficulty. Identify the likely word boundary and sound process, compare the heard form with the standard lexical form, then practise recognizing the same process in a different phrase. Do not infer a spelling from a single accent model or assume every speaker reduces the same sequence. [Source: YT-7J4vhY0U49M]
 
 Entertainment, interviews, and other authentic audio can build familiarity with varied voices, but they do not replace practice with IELTS-style instructions, question formats, answer limits, and timed sections. Keep those two practice purposes distinct and transfer one listening habit at a time into task-format exercises. [Source: YT-3Dy0XOfh3VI]
 
