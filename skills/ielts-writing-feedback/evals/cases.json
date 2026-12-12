@@ -1982,5 +1982,122 @@
       "maintains_consistency": 1,
       "checks_transition_fit": 1
     }
+  },
+  {
+    "id": "writing-relative-who-defining-person-no-commas",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1299"
+    ],
+    "input": "A learner writes a sentence identifying which applicants should be interviewed, using a clause that refers to people but surrounds it with commas.",
+    "expected": "Use who (or that where appropriate) in the defining clause and remove the commas because the clause identifies which applicants are meant. [Source: TR-1299]",
+    "rubric": {
+      "identifies_people_antecedent": 1,
+      "chooses_who_or_that": 1,
+      "recognizes_defining_clause": 1,
+      "removes_commas": 1
+    }
+  },
+  {
+    "id": "writing-relative-which-defining-thing",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1299"
+    ],
+    "input": "A learner describes a specific policy by adding a clause that identifies which policy is under discussion, and assumes which must always be surrounded by commas.",
+    "expected": "Explain that which can introduce a defining clause for a thing; if the clause identifies which policy is meant, do not set it off with commas. [Source: TR-1299]",
+    "rubric": {
+      "identifies_thing_antecedent": 1,
+      "allows_which_in_defining_clause": 1,
+      "recognizes_identifying_function": 1,
+      "uses_no_commas": 1
+    }
+  },
+  {
+    "id": "writing-relative-which-nondefining-with-commas",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1299"
+    ],
+    "input": "A learner adds an optional factual aside about an already identified institution using which, but omits the surrounding commas.",
+    "expected": "Treat the clause as non-defining supplementary information and separate it with commas; retain which rather than replacing it with that. [Source: TR-1299]",
+    "rubric": {
+      "recognizes_supplementary_clause": 1,
+      "uses_which": 1,
+      "adds_commas": 1,
+      "rejects_that_in_nondefining": 1
+    }
+  },
+  {
+    "id": "writing-relative-that-defining-only",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1299"
+    ],
+    "input": "A learner writes a supplementary clause about a named person using that and commas.",
+    "expected": "Replace that with who (or another suitable relative pronoun) because that does not introduce a non-defining clause; preserve the commas around the supplementary clause. [Source: TR-1299]",
+    "rubric": {
+      "identifies_nondefining_clause": 1,
+      "rejects_that": 1,
+      "chooses_who": 1,
+      "preserves_commas": 1
+    }
+  },
+  {
+    "id": "writing-relative-pronoun-omission-object-only",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1299"
+    ],
+    "input": "A learner asks whether the relative pronoun can be omitted from a defining clause in which it is the object of the verb.",
+    "expected": "Explain that omission is possible in some defining clauses when the pronoun is the object, but not when it is the subject and not in non-defining clauses. [Source: TR-1299]",
+    "rubric": {
+      "identifies_object_role": 1,
+      "allows_object_omission": 1,
+      "disallows_subject_omission": 1,
+      "disallows_nondefining_omission": 1
+    }
+  },
+  {
+    "id": "writing-relative-clause-subject-pronoun-retained",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1299"
+    ],
+    "input": "A learner removes who from a defining relative clause where who is the subject of the relative verb.",
+    "expected": "Retain the relative pronoun because it functions as the subject of the clause; deleting it would leave the clause without its subject. [Source: TR-1299]",
+    "rubric": {
+      "identifies_subject_role": 1,
+      "retains_pronoun": 1,
+      "explains_grammatical_reason": 1
+    }
+  },
+  {
+    "id": "writing-relative-which-not-only-nondefining",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1299"
+    ],
+    "input": "A learner has been taught that which can only introduce non-defining clauses and changes an accurate defining clause to a comma clause.",
+    "expected": "Correct the overgeneralization: which can introduce both defining and non-defining clauses for things and animals; choose punctuation from the clause's function, not the pronoun alone. [Source: TR-1299]",
+    "rubric": {
+      "rejects_which_only_nondefining": 1,
+      "recognizes_both_clause_types": 1,
+      "uses_clause_function_for_punctuation": 1
+    }
+  },
+  {
+    "id": "writing-relative-avoid-complexity-for-its-own-sake",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1299"
+    ],
+    "input": "A learner inserts several relative clauses into one sentence only to demonstrate complex grammar, making the reference unclear.",
+    "expected": "Prioritize a clear, accurate relative clause that contributes useful detail; remove unnecessary clauses that obscure the sentence's meaning. [Source: TR-1299]",
+    "rubric": {
+      "prioritizes_clarity": 1,
+      "retains_useful_detail": 1,
+      "removes_unnecessary_complexity": 1
+    }
   }
 ]
