@@ -880,5 +880,50 @@
       "requires_passage_evidence": 1,
       "avoids_automatic_match": 1
     }
+  },
+  {
+    "id": "reading-tfng-follow-demonstrative-to-qualifying-evidence",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1271"
+    ],
+    "input": "Synthetic passage: 'Dr. Lina contributed several early design proposals. This work was later completed by a committee whose members combined contributions from several departments.' Statement: 'Dr. Lina completed the project alone.'",
+    "expected": "Follow 'this work' to the preceding idea, read the qualifying sentence, and classify the complete statement as False because the passage attributes completion to a committee rather than one person. Do not decide from the name and partial keyword overlap. [Source: TR-1271]",
+    "rubric": {
+      "follows_demonstrative_reference": 1,
+      "reads_qualifying_sentence": 1,
+      "checks_complete_claim": 1,
+      "avoids_keyword_only_match": 1
+    }
+  },
+  {
+    "id": "reading-infer-category-from-local-context-without-full-definition",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1271"
+    ],
+    "input": "Synthetic passage: 'The research garden cultivates several edible tubers, including yams and cassava.' Question: 'What broad type of crops does the garden grow?' The learner does not know the word 'tubers'.",
+    "expected": "Use the examples and nearby category cues to infer the limited relevant category, then answer that the garden grows edible underground crops. Explain that the surrounding examples support the category without claiming a complete dictionary definition. [Source: TR-1271]",
+    "rubric": {
+      "uses_nearby_examples": 1,
+      "infers_limited_category": 1,
+      "avoids_dictionary_dependency": 1,
+      "does_not_overstate_definition": 1
+    }
+  },
+  {
+    "id": "reading-do-not-guess-when-context-cannot-resolve-unknown-term",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1271"
+    ],
+    "input": "Synthetic passage: 'The team selected a lumeral approach for the second phase.' No explanation or examples are provided. Statement: 'The approach relies on remote sensors.'",
+    "expected": "Do not infer the meaning of 'lumeral' or accept the statement from guesswork. The passage does not establish whether remote sensors are used, so classify it as Not Given and explain that context is insufficient. [Source: TR-1271]",
+    "rubric": {
+      "does_not_invent_word_meaning": 1,
+      "recognizes_insufficient_context": 1,
+      "uses_not_given_correctly": 1,
+      "explains_uncertainty": 1
+    }
   }
 ]
