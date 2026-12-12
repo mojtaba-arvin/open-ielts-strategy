@@ -2102,5 +2102,94 @@
       "delays_nonurgent_correction": 1,
       "includes_post_attempt_review": 1
     }
+  },
+  {
+    "id": "speaking-blame-idioms-accept-responsibility",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1261"
+    ],
+    "input": "A learner wants to explain that they caused a small mistake and asks how to express responsibility without blaming anyone else.",
+    "expected": "Use a direct expression such as 'it was my fault' to accept responsibility; distinguish this from idioms used to accuse or assign blame to another person. [Source: TR-1261]",
+    "rubric": {
+      "accepts_own_responsibility": 1,
+      "distinguishes_from_accusation": 1,
+      "uses_natural_expression": 1
+    }
+  },
+  {
+    "id": "speaking-point-finger-accusation",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1261"
+    ],
+    "input": "A learner says they do not want to point the finger at a colleague while explaining who may have caused a workplace problem.",
+    "expected": "Explain that 'point the finger at someone' means to accuse or assign blame, often with a negative or defensive tone; preserve the fixed wording and use it only if the speaker genuinely intends that implication. [Source: TR-1261]",
+    "rubric": {
+      "explains_accusatory_force": 1,
+      "notes_negative_tone": 1,
+      "preserves_fixed_form": 1,
+      "checks_intended_meaning": 1
+    }
+  },
+  {
+    "id": "speaking-pin-something-on-someone-meaning",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1261"
+    ],
+    "input": "A learner asks whether 'pin the mistake on someone' means that the person definitely caused the mistake.",
+    "expected": "Explain that 'pin something on someone' means attributing responsibility or blame to that person and can suggest unfair or false attribution in context; it does not prove that the person actually caused the event. [Source: TR-1261]",
+    "rubric": {
+      "explains_attribution": 1,
+      "recognizes_possible_false_blame": 1,
+      "distinguishes_claim_from_fact": 1,
+      "uses_correct_argument_structure": 1
+    }
+  },
+  {
+    "id": "speaking-throw-under-bus-not-neutral-blame",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1261"
+    ],
+    "input": "A learner uses 'throw my teammate under the bus' to mean simply that the teammate made a mistake.",
+    "expected": "Clarify that 'throw someone under the bus' usually implies betraying, sacrificing, or exposing someone to blame to protect oneself or gain an advantage; suggest a neutral alternative such as 'blame my teammate' if that stronger implication is not intended. [Source: TR-1261]",
+    "rubric": {
+      "explains_betrayal_or_sacrifice": 1,
+      "distinguishes_from_neutral_blame": 1,
+      "offers_neutral_alternative": 1,
+      "avoids_overgeneralization": 1
+    }
+  },
+  {
+    "id": "speaking-tattle-register-and-audience",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1261"
+    ],
+    "input": "A learner wants to use 'tattle on' in a formal answer about an employee reporting serious misconduct to a regulator.",
+    "expected": "Explain that 'tattle on' is informal and often associated with children or minor wrongdoing; recommend a neutral or formal verb such as 'report' or 'inform the relevant authority' when discussing serious misconduct. [Source: TR-1261]",
+    "rubric": {
+      "identifies_informal_register": 1,
+      "recognizes_childlike_association": 1,
+      "offers_formal_alternative": 1,
+      "keeps_meaning_accurate": 1
+    }
+  },
+  {
+    "id": "speaking-idiom-density-not-score-shortcut-or-fabrication",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1261"
+    ],
+    "input": "A learner asks whether they should invent a story about someone betraying them so they can insert several blame idioms and improve their IELTS score.",
+    "expected": "Reject fabrication and idiom-density as a score strategy; advise answering truthfully, using an idiom only when its meaning and pragmatic force accurately fit the story, and choosing clear neutral wording when it does not. [Source: TR-1261]",
+    "rubric": {
+      "rejects_fabrication": 1,
+      "rejects_idiom_density_shortcut": 1,
+      "prioritizes_truthfulness": 1,
+      "requires_semantic_and_pragmatic_fit": 1
+    }
   }
 ]
