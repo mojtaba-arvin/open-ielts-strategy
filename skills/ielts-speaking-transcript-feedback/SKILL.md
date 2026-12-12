@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.37.0
+  version: 1.38.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0, YT-6SRoamRF7gM, TR-1250]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -458,6 +458,14 @@ A current public example can support a Part 3 argument when the learner understa
 When a Part 3 answer uses a personal story or observation, present it as an illustration or anecdote rather than as representative evidence about a whole population. Make the source and limits clear (for example, distinguish what the speaker has personally observed from what broader research would establish). Connect the example to the argument, but do not generalize beyond what it can support. [Source: TR-1250]
 
 Do not relabel an anecdote as research, a survey, or proof. If a broader factual claim is needed, qualify it appropriately or use evidence the learner can describe accurately; a personal example can make reasoning concrete without proving prevalence or causation. [Source: TR-1250]
+
+## Pauses, fillers, and idiom register in Part 3
+
+When a Part 3 answer requires the learner to select a precise term or organize a complex point, a brief, natural pause is acceptable and can be clearer than filling every gap with repeated verbal placeholders. Encourage the learner to complete the thought, pause at a meaningful boundary, and continue; do not treat speed or uninterrupted speech as the goal. [Source: YT-82684V9YvG0]
+
+Do not impose a blanket ban on fillers or prescribe a memorized list of "formal fillers." A discourse marker can be useful when it performs a clear function—such as qualifying a claim, framing an opinion, or signalling a contrast—and sounds natural in context. Flag mechanical repetition, not every instance of a filler. [Source: YT-82684V9YvG0]
+
+Evaluate idioms by meaning, connotation, target, tone, and register. Do not recommend insulting or demeaning expressions as generic "advanced vocabulary" or as a way to impress an examiner. In neutral or unfamiliar contexts, prefer precise, respectful wording; a mildly playful expression is suitable only when the context and intended humour genuinely support it. Idiom use itself is not a score guarantee. [Source: TR-1063]
 
 ## Reviewing unnecessary lexical repetition
 

@@ -2711,5 +2711,65 @@
       "offers_qualified_reframe": 1,
       "avoids_false_evidence_claim": 1
     }
+  },
+  {
+    "id": "speaking-part3-pause-over-repeated-verbal-fillers",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-82684V9YvG0"
+    ],
+    "input": "In a synthetic Part 3 response, the learner repeatedly inserts 'um', 'uh', and 'you know' while trying to choose a precise explanation. They ask how to sound more natural without rushing.",
+    "expected": "Recommend a brief, natural pause at a meaningful boundary, followed by the next clear idea. Explain that a functional discourse marker can remain when it helps the listener, but repeated fillers should not be used to occupy every gap. [Source: YT-82684V9YvG0]",
+    "rubric": {
+      "recommends_meaningful_pause": 1,
+      "targets_repeated_fillers": 1,
+      "allows_functional_marker": 1,
+      "avoids_speed_pressure": 1
+    }
+  },
+  {
+    "id": "speaking-do-not-ban-all-fillers",
+    "category": "boundary",
+    "source_ids": [
+      "YT-82684V9YvG0"
+    ],
+    "input": "A learner asks whether every 'well', 'actually', or 'you know' must be removed from a Part 3 answer because formal speech cannot contain fillers.",
+    "expected": "Reject a blanket ban. Assess whether each marker has a useful discourse function and fits the context; remove mechanical repetition, but retain natural, purposeful language where appropriate. [Source: YT-82684V9YvG0]",
+    "rubric": {
+      "rejects_blanket_ban": 1,
+      "checks_discourse_function": 1,
+      "checks_contextual_naturalness": 1,
+      "targets_mechanical_repetition": 1
+    }
+  },
+  {
+    "id": "speaking-avoid-derogatory-idiom-as-vocabulary-upgrade",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1063"
+    ],
+    "input": "A learner is describing a colleague in a neutral Part 2 response and wants to insert a demeaning idiom about the colleague's appearance because they believe insulting idioms sound advanced.",
+    "expected": "Advise against the demeaning idiom. Explain its negative connotation and recommend precise, respectful language that describes the colleague's relevant behaviour or qualities. Do not claim that an insulting expression raises a score. [Source: TR-1063]",
+    "rubric": {
+      "identifies_derogatory_connotation": 1,
+      "considers_target_and_register": 1,
+      "offers_respectful_alternative": 1,
+      "rejects_score_guarantee": 1
+    }
+  },
+  {
+    "id": "speaking-idiom-register-is-contextual-not-prohibited",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1063"
+    ],
+    "input": "A learner asks whether all informal or mildly humorous idioms are prohibited in IELTS Speaking after receiving advice to avoid insulting expressions.",
+    "expected": "Explain that register is contextual rather than governed by a blanket ban. A mildly humorous expression may fit when the task, target, and intended tone support it; avoid demeaning language in neutral contexts and prefer a clear alternative when uncertain. [Source: TR-1063]",
+    "rubric": {
+      "avoids_blanket_prohibition": 1,
+      "checks_context_and_tone": 1,
+      "distinguishes_humour_from_insult": 1,
+      "prefers_precision_when_uncertain": 1
+    }
   }
 ]
