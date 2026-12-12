@@ -94,6 +94,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 ## Pronunciation
 
 - [Meaning-matched intonation and expressive delivery](pronunciation-meaning-matched-intonation.md)
+- [Lexical stress in multisyllabic words](pronunciation-lexical-stress.md)
 - [Articulation and recording review](pronunciation-articulation-and-recording-review.md)
 - [Thought groups and pacing](pronunciation-thought-groups-and-pacing.md)
 
@@ -107,6 +108,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Recent incremental batch records
 
+- [Batch 86 — Lexical stress and audio-led practice](../knowledge-curation-batch-86.md)
 - [Batch 83 — Article choice and countability in informal speech](../knowledge-curation-batch-83.md)
 - [Batch 81 — Problem-solution alignment and culture-based practice](../knowledge-curation-batch-81.md)
 - [Batch 82 — Respectful descriptions of older people](../knowledge-curation-batch-82.md)
