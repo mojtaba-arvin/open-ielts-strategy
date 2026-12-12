@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.17.0
+  version: 0.18.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967, YT-7J4vhY0U49M, TR-1587]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967, YT-7J4vhY0U49M, TR-1587, TR-1509]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -204,6 +204,11 @@ Use captions or subtitles as a temporary scaffold when the learner cannot yet fo
 
 Record a small number of specific comprehension gaps after each attempt (such as an unfamiliar word, connected speech, reduced form, speaker change, or missed contrast). Choose the next replay or practice target from that error record rather than replaying the entire item without a purpose. Do not prescribe a universal daily-minute quota or promise a score increase. [Source: YT-3Dy0XOfh3VI]
 ## Sustained attention under test-like listening demands
+Vary the subject matter and genre of supplementary audio, not only the speaker's accent. Combine conversational material with clear informational or explanatory speech on a range of topics so the learner encounters different registers and useful vocabulary beyond familiar everyday conversation. Select content that is understandable but occasionally challenging; the goal is to broaden comprehension, not memorize specialist terminology or replace IELTS-format practice. [Source: TR-1509]
+
+When a useful unfamiliar expression appears, capture only a small, manageable selection with its context and meaning. Prefer items the learner can understand and later use accurately over collecting every new word. Activate selected language in an original summary or response, then return to listening practice. [Source: TR-1509]
+
+
 
 Supplement varied-accent exposure with practice that builds sustained attention to clear, neutral, or less engaging informational speech, not only highly entertaining content. Gradually work toward a complete IELTS-style Listening section so the learner can maintain focus across longer passages. Choose material and duration to fit the learner's current level; do not prescribe a universal daily quota or require deliberately boring content. [Source: TR-1587]
 
