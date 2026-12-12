@@ -34,6 +34,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Active and passive voice](writing-active-passive-voice.md)
 
 ## Speaking
+- [Future intentions and IELTS-specific rehearsal](speaking-future-intentions-and-task-practice.md)
 - [Qualifying anecdotal examples](speaking-anecdotal-evidence.md)
 
 - [Discourse markers and register](speaking-discourse-markers-and-register.md)
@@ -85,6 +86,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Pronunciation
 
+- [Meaning-matched intonation and expressive delivery](pronunciation-meaning-matched-intonation.md)
 - [Articulation and recording review](pronunciation-articulation-and-recording-review.md)
 - [Thought groups and pacing](pronunciation-thought-groups-and-pacing.md)
 
@@ -97,6 +99,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Recent incremental batch records
 
+- [Batch 77 — Future intentions, task-specific rehearsal, and expressive intonation](../knowledge-curation-batch-77.md)
 - [Batch 76 — Speaking test opening etiquette](../knowledge-curation-batch-76.md)
 - [Batch 75 — Building descriptions](../knowledge-curation-batch-75.md)
 - [Batch 74 — Peer practice and age descriptors](../knowledge-curation-batch-74.md)
