@@ -1758,5 +1758,95 @@
       "prioritizes_development": 1,
       "avoids_score_guarantee": 1
     }
+  },
+  {
+    "id": "writing-task1-time-series-overview-summarizes-change",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1298"
+    ],
+    "input": "A line chart shows a sustained rise in one category and little change in another over several years.",
+    "expected": "Write an overview that identifies the main direction of change and the contrasting stability without listing every year or exact figure; support the details with selected values in the body. [Source: TR-1298]",
+    "rubric": {
+      "identifies_main_direction": 1,
+      "notes_contrast_or_stability": 1,
+      "avoids_data_dump": 1,
+      "uses_body_for_supporting_figures": 1
+    }
+  },
+  {
+    "id": "writing-task1-static-comparison-overview-not-time-trend",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1298"
+    ],
+    "input": "Two pie charts compare category shares at two separate points in time, and the learner describes them as a continuous rising trend.",
+    "expected": "Treat the visual as a comparison between snapshots, not a continuous time series; summarize the dominant categories or the main shift between the snapshots without inventing an ongoing trend. [Source: TR-1298]",
+    "rubric": {
+      "identifies_static_comparison": 1,
+      "avoids_false_continuous_trend": 1,
+      "summarizes_dominant_categories_or_shift": 1,
+      "stays_with_visual_evidence": 1
+    }
+  },
+  {
+    "id": "writing-task1-overview-specific-not-vague",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1298"
+    ],
+    "input": "A learner writes, 'Overall, the chart shows that things changed considerably,' without naming any category, direction, or defining feature.",
+    "expected": "Explain that the overview is too vague; identify what changed, which category became dominant, or which feature remained stable, while leaving detailed figures for the supporting description. [Source: TR-1298]",
+    "rubric": {
+      "rejects_vague_summary": 1,
+      "identifies_specific_feature": 1,
+      "uses_qualitative_summary": 1,
+      "avoids_overloading_with_figures": 1
+    }
+  },
+  {
+    "id": "writing-task1-overview-covers-multiple-visuals",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1298"
+    ],
+    "input": "A Task 1 prompt contains a table and a chart, but the overview summarizes only the chart and ignores the table's main pattern.",
+    "expected": "Revise the overview to synthesize the principal pattern across all supplied visuals; do not present a partial summary as the overall picture. [Source: TR-1298]",
+    "rubric": {
+      "covers_all_visuals": 1,
+      "synthesizes_main_patterns": 1,
+      "avoids_partial_overview": 1,
+      "does_not_list_every_detail": 1
+    }
+  },
+  {
+    "id": "writing-task1-overview-placement-flexible-but-prominent",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1298"
+    ],
+    "input": "A learner includes an accurate overview but buries it in a late body paragraph, making the report's main picture difficult to locate.",
+    "expected": "Recommend placing the overview prominently near the beginning of the report so the reader can identify the main picture early; do not require exactly two introduction sentences or one fixed paragraph template. [Source: TR-1298]",
+    "rubric": {
+      "makes_overview_prominent": 1,
+      "places_near_beginning": 1,
+      "avoids_fixed_sentence_count": 1,
+      "allows_structural_flexibility": 1
+    }
+  },
+  {
+    "id": "writing-task1-overview-no-mechanical-band-ceiling",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1298"
+    ],
+    "input": "A learner asks whether omitting an overview always caps every IELTS Academic Task 1 response at exactly band 5.",
+    "expected": "Do not repeat a fixed score-ceiling claim from an unverified podcast; explain that an overview is an important part of a complete Academic Task 1 response and assess performance using current official criteria without inventing a mechanical band cap. [Source: TR-1298]",
+    "rubric": {
+      "rejects_unverified_band_cap": 1,
+      "states_overview_importance": 1,
+      "uses_current_official_criteria": 1,
+      "avoids_false_precision": 1
+    }
   }
 ]
