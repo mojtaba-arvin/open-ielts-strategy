@@ -1638,5 +1638,35 @@
       "prioritizes_clarity": 1,
       "no_score_shortcut": 1
     }
+  },
+  {
+    "id": "writing-face-no-repercussions-formal-register",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1186"
+    ],
+    "input": "A learner writes a formal Task 2 sentence about organizations that violate environmental regulations but experience no adverse consequences.",
+    "expected": "Suggest a precise formal construction such as 'face no repercussions' where it accurately expresses the intended meaning; check subject-verb agreement and ensure the sentence does not imply a stronger claim than the evidence supports. [Source: TR-1186]",
+    "rubric": {
+      "uses_formal_neutral_expression": 1,
+      "checks_grammatical_fit": 1,
+      "avoids_overstatement": 1,
+      "maintains_task_relevance": 1
+    }
+  },
+  {
+    "id": "writing-avoid-colloquial-punishment-idioms",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1186"
+    ],
+    "input": "A learner uses 'get away with it' and 'get off scot-free' repeatedly in a formal academic essay about legal penalties.",
+    "expected": "Explain that these expressions are colloquial and may be unsuitable for the essay's formal register; recommend precise alternatives such as 'avoid punishment', 'escape sanction', or 'face no repercussions' according to the intended meaning. [Source: TR-1186]",
+    "rubric": {
+      "identifies_colloquial_register": 1,
+      "offers_formal_alternatives": 1,
+      "distinguishes_meaning": 1,
+      "avoids_blanket_word_bans": 1
+    }
   }
 ]
