@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.12.0
+  version: 0.13.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -130,6 +130,17 @@ Question order may help maintain position when the task format supports it, but 
 
 Practise with short, independently authored audio-style scenarios or learner-authorized material. Review why each distractor is wrong—contradiction, wrong scope, incomplete information, or an earlier statement later corrected—rather than memorizing option positions. [Source: YT-DEA8LHnvZvc]
 
+
+
+## Preview strategy and practice answer-key notation
+
+During any preview period, follow the instructions actually given and focus on the question range identified. Do not assume that all visible questions may be previewed at once or that the timing and navigation are identical across test deliveries. [Source: TR-1480]
+
+For multiple-choice items, scan the stem and options for the differences that distinguish the choices. Identify the key condition, relationship, or detail that the recording must establish rather than trying to read every word slowly. Use the preview to set a listening purpose, then verify the answer from the recording; expect paraphrase rather than an exact repetition of the option wording. [Source: TR-1480]
+
+For note or gap completion, use the surrounding sentence, heading, and task wording to predict a likely answer category or grammatical form. Treat this as preparation, not a guess about the exact answer: remain ready to adjust when the recording supplies the evidence. Repeated practice can make this preview process faster and more automatic, but do not promise a particular score outcome. [Source: TR-1480]
+
+Some practice publishers use brackets in answer keys to mark optional wording. When this notation appears, consult the specific key's legend and distinguish the required core answer from an optional modifier. Do not copy explanatory brackets into the response. Do not generalize one publisher's notation to every resource or treat a dated discussion as current official marking policy; follow the actual task instructions and verify test-delivery questions with current authoritative guidance. [Source: TR-1480]
 
 ## Multi-speaker listening practice
 
