@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.28.0
+  version: 1.29.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, YT-1j9LOX3JZCQ]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -358,6 +358,18 @@ If a Part 2 topic is unfamiliar, do not pretend to have specialist knowledge. Id
 
 Keep factual claims within what the learner knows. A response can remain relevant through personal significance, description, or reflection; it does not need an encyclopedic explanation of the topic. Use cautious wording for uncertain details and avoid inventing technical facts merely to fill the speaking time. [Source: YT--VG0J-I8WXw]
 
+
+
+## Expressing near-equivalence and proximity precisely
+
+Choose the expression according to the relationship being described, not simply because it sounds sophisticated.
+
+- **Virtually / practically + adjective or verb phrase** can express that something is almost entirely or nearly the case (for example, *virtually impossible*). Check the intended degree and the natural collocation; these adverbs are not interchangeable in every context. [Source: YT-1j9LOX3JZCQ]
+- **Verge on / border on + noun phrase or adjective** describes approaching a boundary or quality (for example, *verges on chaos* or *borders on absurd*). Do not insert *to* after *on*. A gerund phrase can also follow where it fits naturally (for example, *verges on becoming unmanageable*). [Source: YT-1j9LOX3JZCQ]
+- **Come within an inch of + noun phrase or gerund** describes coming extremely close to an outcome, whether narrowly avoiding it or nearly achieving it (for example, *came within an inch of missing the connection*). Because *of* is a preposition here, use a noun phrase or gerund, not an infinitive. [Source: YT-1j9LOX3JZCQ]
+- **Within striking distance of + target** commonly frames a goal, threshold, or measurable outcome as close to being reached. It is often figurative; for ordinary physical proximity, choose a more direct expression when that is what you mean. [Source: YT-1j9LOX3JZCQ]
+
+In Speaking, one well-chosen expression is more effective than stacking several near-synonyms into a short answer. Evaluate meaning, grammatical pattern, collocation, and register together. If the phrase makes the answer less clear or sounds rehearsed, use simpler language. Lexical rarity or idiom density does not guarantee a higher band score. [Source: YT-1j9LOX3JZCQ]
 
 ## Fixed expressions and idiom accuracy
 
