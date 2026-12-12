@@ -85,6 +85,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Multi-speaker listening and vocabulary learning](vocabulary-learning-and-multi-speaker-listening.md)
 - [Spelling and attention recovery](listening-spelling-and-attention-recovery.md)
 - [Sustained attention and recovery under listening load](listening-sustained-attention-and-recovery.md)
+- [Topical and register diversity in listening practice](listening-topical-and-register-diversity.md)
 - [Practice review and answer-key discipline](listening-practice-review-and-answer-key-discipline.md)
 
 ## Pronunciation
@@ -102,6 +103,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Recent incremental batch records
 
+- [Batch 80 — Topical and register diversity in listening](../knowledge-curation-batch-80.md)
 - [Batch 79 — Listening recovery and partial recollection](../knowledge-curation-batch-79.md)
 - [Batch 78 — Cue-card scope and scale constraints](../knowledge-curation-batch-78.md)
 - [Batch 77 — Future intentions, task-specific rehearsal, and expressive intonation](../knowledge-curation-batch-77.md)
