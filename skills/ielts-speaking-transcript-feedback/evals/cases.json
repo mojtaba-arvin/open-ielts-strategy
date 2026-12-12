@@ -2996,5 +2996,35 @@
       "avoids_fabrication": 1,
       "keeps_opening_proportionate": 1
     }
+  },
+  {
+    "id": "speaking-respectful-neutral-age-description",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Bv5Ml5581YM"
+    ],
+    "input": "A learner describes a neighbour as 'an ancient lady' and wants a more respectful, natural expression for an IELTS answer.",
+    "expected": "Explain that 'ancient' is not a neutral everyday label for a person. Suggest context-appropriate wording such as 'an older neighbour' or 'an elderly neighbour' and encourage the learner to describe the person's qualities or relevant actions as well. [Source: YT-Bv5Ml5581YM]",
+    "rubric": {
+      "rejects_ancient_as_neutral_person_label": 1,
+      "offers_context_appropriate_wording": 1,
+      "adds_person_focused_detail": 1,
+      "avoids_claiming_one_universal_term": 1
+    }
+  },
+  {
+    "id": "speaking-age-wording-not-a-banned-word-list",
+    "category": "boundary",
+    "source_ids": [
+      "YT-Bv5Ml5581YM"
+    ],
+    "input": "A learner asks whether the word 'old' is always forbidden in IELTS Speaking and whether 'elderly' always sounds more polite.",
+    "expected": "Avoid a blanket ban or universal ranking. Explain that 'old', 'older', and 'elderly' differ in tone and context; recommend neutral, respectful wording suited to the person and situation, and prioritize accurate description over rarity. [Source: YT-Bv5Ml5581YM]",
+    "rubric": {
+      "avoids_blanket_word_ban": 1,
+      "explains_context_and_register": 1,
+      "prioritizes_respect_and_accuracy": 1,
+      "avoids_rarity_score_claim": 1
+    }
   }
 ]
