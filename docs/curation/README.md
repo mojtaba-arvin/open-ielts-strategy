@@ -88,6 +88,12 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Short-horizon study planning](short-horizon-study-planning.md)
 - [Study prioritization](reading-evidence-elimination-and-study-prioritization.md)
 
+## Recent incremental batch records
+
+- [Batch 61 — Relative-clause accuracy in Writing and Speaking](../knowledge-curation-batch-61.md)
+- [Batch 62 — Speaking response planning and timed rehearsal](../knowledge-curation-batch-62.md)
+- [Batch 63 — Writing paragraph self-diagnosis](../knowledge-curation-batch-63.md)
+
 ## Recordkeeping
 
 The sequence labels retained inside individual records are historical identifiers only. A missing sequence number is not evidence of a missing document or an unprocessed source. Coverage must be established from the private processing manifest and must never be inferred from this public index.
