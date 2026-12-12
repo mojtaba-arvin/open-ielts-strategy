@@ -2846,5 +2846,35 @@
       "adds_only_useful_context": 1,
       "keeps_details_relevant": 1
     }
+  },
+  {
+    "id": "speaking-test-opening-use-natural-conventional-greeting",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1201"
+    ],
+    "input": "A learner says they plan to translate a culturally specific greeting word-for-word into English at the start of the Speaking test, although the literal wording would not normally be used as an English greeting.",
+    "expected": "Recommend a brief, conventional, polite greeting that functions naturally in English, then follow the examiner's lead. Explain that literal translation can sound confusing when the expression is culture-specific. [Source: TR-1201]",
+    "rubric": {
+      "identifies_literal_translation_risk": 1,
+      "recommends_natural_greeting": 1,
+      "keeps_exchange_brief": 1,
+      "avoids_score_claim": 1
+    }
+  },
+  {
+    "id": "speaking-test-opening-do-not-force-small-talk",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1201"
+    ],
+    "input": "A learner wants to ask the examiner several personal questions and use elaborate idioms during the opening to appear fluent and friendly.",
+    "expected": "Recommend a simple polite greeting and a natural transition into the examiner's instructions. Do not encourage extended small talk or decorative idioms as a performance strategy. [Source: TR-1201]",
+    "rubric": {
+      "recommends_brief_greeting": 1,
+      "avoids_extended_small_talk": 1,
+      "avoids_decorative_idioms": 1,
+      "focuses_on_test_tasks": 1
+    }
   }
 ]
