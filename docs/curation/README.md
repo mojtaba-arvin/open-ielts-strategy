@@ -84,6 +84,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Study planning
 
+- [Resource selection and practice logs](study-planning-resource-selection-and-practice-logs.md)
+
 - [Study-planning foundations](study-planning-foundations.md)
 - [Short-horizon study planning](short-horizon-study-planning.md)
 - [Study prioritization](reading-evidence-elimination-and-study-prioritization.md)
