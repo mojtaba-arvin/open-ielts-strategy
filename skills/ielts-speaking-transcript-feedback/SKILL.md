@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.23.0
+  version: 1.24.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -414,6 +414,15 @@ A useful adaptable Part 3 shape is a direct answer or position, a reason, a spec
 When a cue card names a broad category, help the learner select a precise subtype or one personally meaningful instance rather than listing many unrelated possibilities. Explain briefly why that instance fits the prompt, then develop one coherent experience with relevant details and an outcome. [Source: YT-0pm_BKlD4lQ]
 
 Do not assume the learner must choose the most popular or impressive example. A modest, specific experience is useful when it clearly answers the cue card and gives the learner enough accurate detail to develop. [Source: YT-0pm_BKlD4lQ]
+
+
+## Informal intensifiers, slang, and register control
+
+Teach informal intensifiers and evaluative slang as context-bound language, not as inherently advanced or higher-scoring vocabulary. An informal intensifier can mean roughly "really" or "very" before an adjective; a standalone informal evaluation can express that something is excellent or authentic in a particular context. These uses are not interchangeable with the more formal adjective *legitimate*, which generally means lawful, valid, or genuine. Explain grammatical role and intended meaning before recommending any form. [Source: TR-1384]
+
+Before a learner uses slang in an IELTS response, check whether it sounds natural for that speaker, suits the topic and conversational context, and collocates appropriately. A relaxed personal anecdote may allow more informal language; an analytical discussion may call for neutral or precise vocabulary. Do not impose a rigid rule that a particular test part always requires one register. When uncertain, prefer a natural neutral expression over forced slang. [Source: TR-1384]
+
+Do not describe slang, rarity, or novelty as a score shortcut. Lexical quality depends on accurate meaning, range, control, natural collocation, and appropriacy. Likewise, encourage expressive emphasis only when it remains truthful and proportionate; do not ask learners to invent personal circumstances or materially exaggerate facts to sound more interesting. A clearly light-hearted overstatement may be discussed as a pragmatic choice, but it must not replace an honest answer. [Source: TR-1384]
 
 ## Lexical sophistication and register are separate
 
