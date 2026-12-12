@@ -193,7 +193,7 @@
     },
     {
       "name": "ielts-study-planning",
-      "version": "0.10.0",
+      "version": "0.11.0",
       "path": "skills/ielts-study-planning/SKILL.md",
       "evals": "skills/ielts-study-planning/evals/cases.json",
       "content_origin": "original",
@@ -212,7 +212,8 @@
         "YT--zH5LznlJro",
         "YT-0i0rIusqR0k",
         "YT-3RJmdolWhjs",
-        "YT-54nua7l-Vuc"
+        "YT-54nua7l-Vuc",
+        "TR-1048"
       ],
       "dependencies": [],
       "environment_contracts": [
