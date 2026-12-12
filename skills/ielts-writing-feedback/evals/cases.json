@@ -2293,5 +2293,35 @@
       "avoids_blanket_rule": 1,
       "does_not_overstate_claim": 1
     }
+  },
+  {
+    "id": "writing-more-specifically-introduces-narrower-detail",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-741"
+    ],
+    "input": "Synthetic Task 2 paragraph: 'Cities use several approaches to reduce traffic. More specifically, the council has introduced bus-only lanes on two central routes.' The learner asks whether the transition is logical.",
+    "expected": "Accept the transition because the second sentence narrows the general category to a concrete measure. Explain that the follow-up contributes a more precise instance rather than repeating the first claim. [Source: TR-741]",
+    "rubric": {
+      "identifies_general_claim": 1,
+      "identifies_narrower_detail": 1,
+      "accepts_logical_transition": 1,
+      "explains_relation": 1
+    }
+  },
+  {
+    "id": "writing-more-specifically-not-a-restatement",
+    "category": "boundary",
+    "source_ids": [
+      "TR-741"
+    ],
+    "input": "Synthetic Task 2 paragraph: 'The policy improves public safety. More specifically, it makes public spaces safer.' The learner asks whether 'more specifically' is the best connector.",
+    "expected": "Flag that the second sentence merely restates the first and does not add a narrower detail. Recommend either removing the transition and repetition or adding a concrete mechanism or example that genuinely specifies how safety improves. [Source: TR-741]",
+    "rubric": {
+      "detects_restatement": 1,
+      "recognizes_missing_specificity": 1,
+      "does_not_reward_connector_presence": 1,
+      "offers_relevant_revision": 1
+    }
   }
 ]
