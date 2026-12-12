@@ -2280,5 +2280,63 @@
       "uses_original_language": 1,
       "requires_coherent_explanation": 1
     }
+  },
+  {
+    "id": "speaking-get-away-with-punishment-sense",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1186"
+    ],
+    "input": "A learner describes a person who broke a rule but was not caught or punished and asks whether 'get away with it' fits.",
+    "expected": "Explain that 'get away with something' can mean avoiding detection or punishment for a wrongful act; check that the context really concerns escaping consequences. [Source: TR-1186]",
+    "rubric": {
+      "explains_avoid_detection_or_punishment": 1,
+      "checks_wrongdoing_context": 1,
+      "uses_fixed_form": 1
+    }
+  },
+  {
+    "id": "speaking-get-away-with-colloquial-pull-off-sense",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1186"
+    ],
+    "input": "A learner says a friend can 'get away with' an unusual style choice and asks whether the phrase means the friend will avoid punishment.",
+    "expected": "Explain the colloquial sense of managing to wear or do something successfully when it suits the person, similar to 'pull it off'; distinguish this from avoiding punishment. [Source: TR-1186]",
+    "rubric": {
+      "identifies_pull_off_sense": 1,
+      "distinguishes_from_punishment_sense": 1,
+      "checks_context": 1
+    }
+  },
+  {
+    "id": "speaking-get-off-scot-free-no-negative-consequences",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1186"
+    ],
+    "input": "A learner says someone was caught breaking a rule and received a warning, but 'got off scot-free'.",
+    "expected": "Explain that 'get off scot-free' emphasizes escaping without any negative consequences; if the person received a warning or other consequence, choose a more accurate expression such as 'got away with it' only if they avoided the main penalty. Preserve the fixed spelling 'scot-free'. [Source: TR-1186]",
+    "rubric": {
+      "explains_no_negative_consequences": 1,
+      "distinguishes_from_partial_escape": 1,
+      "uses_correct_spelling": 1,
+      "avoids_overstatement": 1
+    }
+  },
+  {
+    "id": "speaking-silver-spoon-not-punishment-synonym",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1186"
+    ],
+    "input": "A learner uses 'born with a silver spoon' to mean that a wealthy person escaped punishment after breaking a rule.",
+    "expected": "Clarify that 'born with a silver spoon (in one's mouth)' refers to being born into wealth or privilege; it is not a synonym for avoiding punishment. Explain the distinction without making unsupported claims about an individual. [Source: TR-1186]",
+    "rubric": {
+      "explains_privilege_meaning": 1,
+      "distinguishes_from_punishment": 1,
+      "uses_fixed_expression": 1,
+      "avoids_unfounded_social_claims": 1
+    }
   }
 ]
