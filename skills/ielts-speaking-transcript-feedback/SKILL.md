@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.25.0
+  version: 1.26.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -265,6 +265,19 @@ When a learner compares two people, places, or ideas, assess whether the compari
 
 Do not infer whether a learner intended "than" or "then" from a transcript when the context is ambiguous. In speech these forms are homophones for many speakers; ask for clarification or assess the intended meaning from context rather than inventing a pronunciation distinction. [Source: TR-1349]
 
+
+
+## Blame, accusation, and responsibility idioms
+
+Distinguish accepting responsibility from assigning it to someone else. A direct expression such as "it was my fault" acknowledges the speaker's own role. "Point the finger at someone" means to accuse or direct blame toward that person and often carries a defensive or disapproving tone. Preserve the established wording and preposition; do not treat nearby constructions as interchangeable. [Source: TR-1261]
+
+"Pin something on someone" means to attribute responsibility for an act or problem to that person. Depending on context, it can suggest that the blame is unfair or false; it does not establish that the person actually caused the event. Help learners distinguish a speaker's accusation from verified facts and choose a neutral verb such as "attribute" or "blame" when the idiom would overstate the situation. [Source: TR-1261]
+
+"Throw someone under the bus" is stronger than simply blaming someone. It usually suggests betraying, sacrificing, or exposing another person to criticism or consequences to protect oneself or gain an advantage. Do not recommend it as a neutral synonym for "blame"; check whether the intended story really includes that pragmatic force. [Source: TR-1261]
+
+Treat "tattle on" as informal and often associated with children reporting another person's minor wrongdoing. For serious misconduct or formal contexts, prefer a precise neutral expression such as "report" or "inform the relevant authority". Regional and child-directed variants may differ; do not present one variant as universally standard. [Source: TR-1261]
+
+Do not encourage learners to invent a negative story, falsely accuse someone, or insert several idioms to appear advanced. Use blame expressions only when they truthfully describe the event and fit the speaker's intended stance. A clear ordinary phrase is preferable to an idiom whose meaning, form, or social implication is uncertain. [Source: TR-1261]
 
 ## Context-sensitive idiom: encouragement and pressure
 
