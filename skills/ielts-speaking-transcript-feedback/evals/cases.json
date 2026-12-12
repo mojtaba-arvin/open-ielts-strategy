@@ -2011,5 +2011,96 @@
       "avoids_rigid_part_rule": 1,
       "uses_contextual_collocation": 1
     }
+  },
+  {
+    "id": "speaking-select-small-vocabulary-set",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1314"
+    ],
+    "input": "A learner reads a short article and wants to add every unfamiliar word to a vocabulary notebook, stopping constantly to consult a dictionary.",
+    "expected": "Recommend selecting a small number of useful, reusable words or chunks, checking their meaning and collocations, and leaving low-value unfamiliar items for later so reading and speaking practice remain manageable. [Source: TR-1314]",
+    "rubric": {
+      "limits_word_selection": 1,
+      "prioritizes_reusable_language": 1,
+      "checks_meaning_and_collocation": 1,
+      "avoids_constant_dictionary_interruptions": 1
+    }
+  },
+  {
+    "id": "speaking-read-aloud-for-articulation-not-accent-imitation",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1314"
+    ],
+    "input": "A learner asks how to use a short reading passage to practise speaking fluency and pronunciation.",
+    "expected": "Suggest first understanding the passage, then optionally reading selected parts aloud and repeating a difficult sentence for smoother phrasing and clearer articulation; focus on intelligibility rather than imitating a native accent. [Source: TR-1314]",
+    "rubric": {
+      "understands_text_first": 1,
+      "uses_read_aloud_as_optional_practice": 1,
+      "repeats_difficult_phrasing": 1,
+      "prioritizes_intelligibility": 1,
+      "avoids_native_accent_requirement": 1
+    }
+  },
+  {
+    "id": "speaking-active-retrieval-from-new-vocabulary",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1314"
+    ],
+    "input": "A learner recognizes several new words while reading but cannot retrieve them when answering an unfamiliar speaking prompt.",
+    "expected": "Move a small selected set into original spoken responses to varied prompts; prompt retrieval without reading a model answer, then review whether each word was accurate and natural in context. [Source: TR-1314]",
+    "rubric": {
+      "requires_spoken_retrieval": 1,
+      "uses_varied_original_prompts": 1,
+      "avoids_model_answer_memorization": 1,
+      "checks_contextual_accuracy": 1
+    }
+  },
+  {
+    "id": "speaking-spaced-micro-prompts-without_overload",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1314"
+    ],
+    "input": "A learner wants to remember new speaking vocabulary but has little uninterrupted study time.",
+    "expected": "Suggest optional brief prompts or reminders placed in a few familiar locations or scheduled across the week, using each cue to retrieve and say a short original answer; keep the routine manageable and avoid turning every daily activity into compulsory study. [Source: TR-1314]",
+    "rubric": {
+      "uses_retrieval_cues": 1,
+      "encourages_distributed_practice": 1,
+      "requires_original_spoken_use": 1,
+      "avoids_compulsory_overload": 1
+    }
+  },
+  {
+    "id": "speaking-supported-practice-community-verify-advice",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1314"
+    ],
+    "input": "A learner receives conflicting IELTS advice in an unmoderated online forum and asks whether all peer suggestions should be trusted.",
+    "expected": "Recommend supportive speaking partners and communities where knowledgeable moderators or qualified teachers can clarify advice; treat unverified peer claims cautiously and check test-policy claims against official sources. [Source: TR-1314]",
+    "rubric": {
+      "supports_interaction": 1,
+      "distinguishes_moderated_from_unverified": 1,
+      "avoids_commercial_promotion": 1,
+      "verifies_test_policy": 1
+    }
+  },
+  {
+    "id": "speaking-combine-vocabulary-and-fluency-without-interruptions",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1314"
+    ],
+    "input": "A learner wants to improve fluency and vocabulary in one speaking practice session but stops after every sentence to look up words and correct grammar.",
+    "expected": "Use a short preparation phase to select a few useful expressions, then complete a sustained spoken response focused on relevant communication; review lexical accuracy after the attempt instead of interrupting every sentence. [Source: TR-1314]",
+    "rubric": {
+      "selects_few_target_items": 1,
+      "protects_sustained_speaking": 1,
+      "delays_nonurgent_correction": 1,
+      "includes_post_attempt_review": 1
+    }
   }
 ]
