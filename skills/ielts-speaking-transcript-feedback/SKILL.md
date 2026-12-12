@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.33.0
+  version: 1.34.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -256,6 +256,8 @@ Review recurring grammar patterns across the learner's own writing and speaking 
 
 Recommend targeted practice of the learner's actual recurring errors rather than an indiscriminate review of every advanced tense. Grammatical range can be developed through accurate simple, compound, and complex sentences; do not advise inserting a tense or clause that does not fit the intended time relationship or meaning. [Source: TR-1507]
 
+For **suggest**, **recommend**, and **advise**, check the complement pattern rather than replacing the verb mechanically. Use the shared [verb-pattern reference](../../docs/curation/suggest-recommend-advise-patterns.md) when correcting these forms; do not treat “pronoun” as a blanket prohibition. [Source: YT-2_KXCPOWR7E]
+
 Separate practice goals by activity. A speaking partner or timed speaking rehearsal can prioritize sustained, relevant communication and fluency; focused grammar review can happen before or after that practice using a small number of observed patterns. Avoid interrupting every speaking attempt for correction when the stated goal is fluency practice. [Source: TR-1507]
 
 Where feedback identifies a recurring written grammar pattern, help the learner create a short, independently written practice set and then apply the same structure in a new spoken response. Do not copy a memorized model answer or claim that a text-only transcript demonstrates improved pronunciation, timing, or delivery. [Source: TR-1507]
@@ -367,6 +369,8 @@ If a Part 2 topic is unfamiliar, do not pretend to have specialist knowledge. Id
 
 Keep factual claims within what the learner knows. A response can remain relevant through personal significance, description, or reflection; it does not need an encyclopedic explanation of the topic. Use cautious wording for uncertain details and avoid inventing technical facts merely to fill the speaking time. [Source: YT--VG0J-I8WXw]
 
+When a related example is used to bridge an unfamiliar topic, preserve the prompt's defining feature and make the connection explicit. A nearby theme is not automatically relevant: briefly explain how the chosen example answers the requested category or quality, and reject a pivot that merely shares a broad association. [Source: YT-2vKbwAuVzw4]
+
 
 ## Fixed expressions and idiom accuracy
 
@@ -389,6 +393,10 @@ Do not advise learners to invent a conversation, personal event, or another pers
 ## Part 2 planning notes and response focus
 
 During the preparation minute, write brief keywords rather than scripting full sentences. Plan around the main cue-card task and the supporting points that can help generate relevant details; use the available preparation time to choose a coherent example and arrange a natural sequence. [Source: YT--s4S92loZTo] [Source: TR-1603]
+
+Interpret the cue wording precisely before planning. For example, a “childhood memory” means a memory from the candidate's childhood; it does not imply that the event must involve a child. Do not add a participant, setting, or condition that the prompt does not state. [Source: TR-1318]
+
+After the Part 2 long turn, answer any examiner follow-up directly and proportionately. Treat it as a separate short question, not an invitation to restart the extended narrative; add only the detail needed to answer. [Source: TR-1318]
 
 Build around one central personal episode or example. Select details that develop the requested topic and help the listener follow the sequence; avoid unrelated background, disconnected anecdotes, or trying to include every note. Treat sample answers as demonstrations of organization only—do not memorize or reproduce their content. [Source: YT--xLhGK-G4Tw]
 
@@ -437,6 +445,8 @@ For an abstract or discussion-style question, start with a direct position or an
 
 Keep the response anchored to the exact question. Use an example to clarify the reason rather than letting a long anecdote replace the answer; connect back to the question when the example is complete. Adapt the amount of development to the question and the learner's available time. [Source: YT-0JVx1Eqem6s]
 
+A current public example can support a Part 3 argument when the learner understands it, can state it accurately, and explains how it supports the point. Use the example as evidence or illustration, not as a substitute for answering the question or reciting a headline. If the details are uncertain, use a well-understood general or personal example instead. News knowledge is optional, not a scoring requirement. [Source: YT-2sWSjbmErow]
+
 ## Reviewing unnecessary lexical repetition
 
 When reviewing a learner's transcript, notice repeated generic adjectives, verbs, and vague evaluative phrases that add little information. Suggest a more precise alternative only when it accurately expresses the intended meaning and fits the noun, collocation, and register. [Source: TR-1609]
@@ -464,6 +474,8 @@ A useful adaptable Part 3 shape is a direct answer or position, a reason, a spec
 When a cue card names a broad category, help the learner select a precise subtype or one personally meaningful instance rather than listing many unrelated possibilities. Explain briefly why that instance fits the prompt, then develop one coherent experience with relevant details and an outcome. [Source: YT-0pm_BKlD4lQ]
 
 Do not assume the learner must choose the most popular or impressive example. A modest, specific experience is useful when it clearly answers the cue card and gives the learner enough accurate detail to develop. [Source: YT-0pm_BKlD4lQ]
+
+For a cue card about a home, building, or other place, a simple spatial route can organize description: begin at the entrance, move through the main area, then describe one or two distinctive features. Keep the route coherent and relevant; do not force this structure onto an event or opinion prompt. [Source: YT-3LmnJ8JnG5k]
 
 
 ## Informal intensifiers, slang, and register control
