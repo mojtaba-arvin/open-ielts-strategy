@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.13.0
+  version: 0.14.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, YT-1pN62xwqVSU]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -148,6 +148,20 @@ Use independently selected multi-speaker conversations as supplementary practice
 
 Treat conversational audio as a supplement, not a substitute for IELTS-format practice. Transfer the speaker-tracking habit to test-style tasks, while still practising the actual question types, instructions, timing, and answer requirements of the Listening test. [Source: YT--iqWxnC7hcw]
 
+
+
+### Tracking contributions across rapid group conversation
+
+For supplementary natural-conversation practice, build a small contribution map rather than trying to transcribe every turn. Record each speaker's identity, main point or preference, and one reason or example. Update the map when a speaker clarifies, qualifies, agrees, disagrees, or changes a view. [Source: YT-1pN62xwqVSU]
+
+Listen for the function of each turn:
+
+- A follow-up question usually asks a speaker to expand, explain, or give an example; connect the response to that prompt.
+- A clarification repairs or narrows an earlier point; do not automatically count it as a new opinion.
+- Brief backchannels such as acknowledgement tokens may show attention or agreement without introducing a substantive new position. Use the surrounding turn and context before attributing a viewpoint.
+- When a speaker's position develops, keep the initial view and later qualification distinct so the change is not lost. [Source: YT-1pN62xwqVSU]
+
+On review, compare the speaker map with a second listen or transcript when available. Then transfer the habit of tracking speaker identity, viewpoint, and supporting detail to IELTS matching and multiple-choice tasks. Fast turn-taking or occasional overlap in natural conversations is supplementary exposure, not evidence that every IELTS recording uses overlapping speech or informal group discussion. Continue to practise the actual test task types and instructions separately. [Source: YT-1pN62xwqVSU]
 
 ## Recovering after a missed answer
 
