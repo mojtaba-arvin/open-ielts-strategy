@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.41.0
+  version: 1.42.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -378,6 +378,9 @@ When a multiword expression has both literal and figurative uses, explain the in
 Assess colloquial language for meaning, collocation, register, audience, and fit to the learner's intended point. Do not recommend slang, novelty, or less-common wording as an automatic score advantage, and do not force a phrase into an unrelated answer. [Source: TR-1285]
 
 ## Handling an unfamiliar Part 2 topic
+If the learner has little direct experience of a cue-card subject, help them anchor the answer in a genuine nearby event or experience they can describe accurately, then make the connection to the exact prompt explicit. Adapt only the necessary link between the real event and the requested detail; inventing an entire unfamiliar story increases the planning burden and can make the answer harder to sustain. The adapted example must still satisfy the cue card rather than merely share a broad theme. [Source: TR-1241]
+
+
 
 If a Part 2 topic is unfamiliar, do not pretend to have specialist knowledge. Identify a relevant point you genuinely can discuss—such as a personal memory, an observation, a related experience, or a limited fact you can state confidently—and use it to build a coherent response. Briefly acknowledge the knowledge gap when it helps, then develop the part you can explain. [Source: YT--VG0J-I8WXw]
 
@@ -444,6 +447,8 @@ When describing preferences or experiences, connect the evaluation to a concrete
 
 Check that a descriptive word fits its noun and the intended degree. If a learner uses an impressive-looking adjective for a feature it does not naturally characterize, explain the semantic mismatch and suggest a precise alternative. Specific, relevant detail is more useful than a string of high-register labels. [Source: TR-1556]
 
+
+When a cue card asks what the learner **would like to do, create, organize, or give**, treat it as a future intention or hypothetical plan, not as a past event that has already happened. Use a clear future-oriented frame (for example, *I would like to organize...*, followed by *I would invite...* or *we could...*) and develop practical details that support the proposed plan. Do not answer with a past anecdote unless the prompt separately asks for a past experience. [Source: TR-1428]
 
 ## Part 2: choose tense from the narrative frame
 
