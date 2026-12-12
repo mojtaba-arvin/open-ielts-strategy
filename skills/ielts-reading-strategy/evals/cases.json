@@ -925,5 +925,110 @@
       "uses_not_given_correctly": 1,
       "explains_uncertainty": 1
     }
+  },
+  {
+    "id": "reading-unknown-word-not-needed-keep-moving",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1169"
+    ],
+    "input": "A learner encounters an unfamiliar technical term in a passage, but the question can be answered from the surrounding comparison and the term is not needed.",
+    "expected": "Do not spend excessive time decoding the term; use the evidence relevant to the question and continue reading, returning only if the term becomes decisive. [Source: TR-1169]",
+    "rubric": {
+      "triages_word_relevance": 1,
+      "prioritizes_question_evidence": 1,
+      "avoids_overfocus": 1,
+      "returns_only_if_needed": 1
+    }
+  },
+  {
+    "id": "reading-prefix-suffix-as-tentative-hypothesis",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1169"
+    ],
+    "input": "A learner sees an unfamiliar word with a recognizable prefix and suffix and immediately commits to a guessed definition.",
+    "expected": "Use the word parts to form a tentative meaning or word-class hypothesis, then verify it against the sentence and paragraph; do not treat morphology as a guaranteed definition. [Source: TR-1169]",
+    "rubric": {
+      "identifies_word_parts": 1,
+      "forms_tentative_hypothesis": 1,
+      "checks_context": 1,
+      "avoids_certain_guess": 1
+    }
+  },
+  {
+    "id": "reading-cognate-check-for-false-friends",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1169"
+    ],
+    "input": "A learner assumes an English word has the same meaning as a similar-looking word in their first language without checking the passage.",
+    "expected": "Treat similarity as a possible cognate clue, check for false-friend meaning differences, and verify the word's sense and grammatical role in context; do not stereotype based on first language. [Source: TR-1169]",
+    "rubric": {
+      "recognizes_cognate_as_clue": 1,
+      "checks_false_friend_risk": 1,
+      "verifies_contextual_sense": 1,
+      "avoids_first_language_stereotype": 1
+    }
+  },
+  {
+    "id": "reading-use-topic-knowledge-but-text-controls-answer",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1169"
+    ],
+    "input": "A learner knows a fact about the passage topic and selects an answer that is plausible in real life but is not supported by the passage.",
+    "expected": "Use topic knowledge only to generate a tentative interpretation; select an IELTS Reading answer only when the passage supports it. Outside facts cannot replace textual evidence. [Source: TR-1169]",
+    "rubric": {
+      "uses_background_knowledge_cautiously": 1,
+      "requires_passage_evidence": 1,
+      "rejects_outside_fact_only": 1
+    }
+  },
+  {
+    "id": "reading-context-clues-across-paragraph",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1169"
+    ],
+    "input": "An unfamiliar adjective is followed by an example and a consequence that clarify its likely meaning, although the exact dictionary definition is unknown.",
+    "expected": "Combine the sentence structure with nearby examples and consequences to infer only the meaning needed for comprehension, then verify that interpretation against the paragraph. [Source: TR-1169]",
+    "rubric": {
+      "uses_surrounding_clues": 1,
+      "combines_syntax_and_semantics": 1,
+      "infers_limited_meaning": 1,
+      "checks_paragraph_fit": 1
+    }
+  },
+  {
+    "id": "reading-unknown-word-decisive-preserve-uncertainty",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1169",
+      "TR-1271"
+    ],
+    "input": "A True/False/Not Given statement turns on an unfamiliar technical term, and the passage offers no definition or usable contextual clue.",
+    "expected": "Do not invent a definition or force a True/False decision from outside knowledge; preserve uncertainty and apply the task's evidence rules to the information actually available. [Source: TR-1169] [Source: TR-1271]",
+    "rubric": {
+      "recognizes_decisive_term": 1,
+      "does_not_invent_definition": 1,
+      "avoids_outside_knowledge": 1,
+      "preserves_evidence_boundary": 1
+    }
+  },
+  {
+    "id": "reading-broad-exposure-complements-exam-practice",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1169"
+    ],
+    "input": "A learner only completes IELTS mock tests and wants to build vocabulary and topic familiarity over several months.",
+    "expected": "Suggest regular reading and listening across varied subjects to build vocabulary and background familiarity, while retaining targeted IELTS question-type practice; do not promise that broad exposure alone guarantees a score. [Source: TR-1169]",
+    "rubric": {
+      "encourages_varied_reading_listening": 1,
+      "connects_contextual_vocabulary": 1,
+      "retains_exam_specific_practice": 1,
+      "no_score_guarantee": 1
+    }
   }
 ]
