@@ -3056,5 +3056,35 @@
       "explains_serving_use": 1,
       "uses_context_for_choice": 1
     }
+  },
+  {
+    "id": "speaking-neither-nor-parallel-negative-alternatives",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1259"
+    ],
+    "input": "A learner wants to express that neither a proposed venue nor a proposed schedule was acceptable. They write: 'The venue or the timetable were not suitable.'",
+    "expected": "Offer a clear parallel construction such as 'Neither the venue nor the timetable was suitable.' Explain that the pair links two alternatives under one negative; do not present it as a guaranteed band-raising device. [Source: TR-1259]",
+    "rubric": {
+      "uses_neither_nor_correctly": 1,
+      "keeps_parallel_items": 1,
+      "clarifies_negative_scope": 1,
+      "no_score_guarantee": 1
+    }
+  },
+  {
+    "id": "speaking-neither-nor-not-a-mandatory-grammar-hack",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1259"
+    ],
+    "input": "A learner plans to insert 'neither...nor' into every IELTS Speaking answer because they believe examiners require this structure for a high grammar score.",
+    "expected": "Explain that the construction is optional and should be used only when two parallel alternatives genuinely need to be negated. Prioritize accurate, relevant, natural responses; no single structure is mandatory or guarantees a band. [Source: TR-1259]",
+    "rubric": {
+      "rejects_mandatory_structure_claim": 1,
+      "explains_semantic_condition": 1,
+      "prioritizes_natural_accuracy": 1,
+      "avoids_score_guarantee": 1
+    }
   }
 ]
