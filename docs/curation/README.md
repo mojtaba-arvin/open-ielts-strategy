@@ -13,6 +13,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Writing
 
+- [Focused grammar control](writing-focused-grammar-control.md)
+
 - [Advice verb complement patterns](advice-verbs-suggest-recommend-advise.md)
 
 - [Grammar practice and error review](grammar-practice-and-error-review.md)
