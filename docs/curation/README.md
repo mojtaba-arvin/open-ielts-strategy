@@ -39,6 +39,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Rephrasing and answer relevance](speaking-rephrasing-and-answer-relevance.md)
 - [Discourse markers and colloquial register](speaking-discourse-markers-and-colloquial-register.md)
 - [Cue-card planning and personal narratives](speaking-cue-card-planning-and-personal-narratives.md)
+- [Part 2 context balance and direct task response](speaking-part2-context-balance.md)
 - [Answer development and model analysis](speaking-answer-development-and-model-analysis.md)
 - [Opinions and topic knowledge](speaking-opinions-and-topic-knowledge.md)
 - [Cue-card response planning](speaking-cue-card-response-planning.md)
@@ -97,6 +98,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Batch 63 — Writing paragraph self-diagnosis](../knowledge-curation-batch-63.md)
 - [Batch 64 — Speaking comparative answers](../knowledge-curation-batch-64.md)
 - [Batch 65 — Personal-topic preparation](../knowledge-curation-batch-65.md)
+- [Batch 66 — Part 2 context balance](../knowledge-curation-batch-66.md)
 
 ## Recordkeeping
 

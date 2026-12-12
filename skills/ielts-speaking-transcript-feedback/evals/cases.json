@@ -2532,5 +2532,21 @@
       "offers_relevant_alternative": 1,
       "does_not_invent_personal_facts": 1
     }
+  },
+  {
+    "id": "speaking-part2-context-does-not-delay-task-answer",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1514"
+    ],
+    "input": "Synthetic Part 2 cue card: 'Describe a time you changed your mind after receiving advice.' The learner's practice response spends most of its time describing their school, family background, and general circumstances, then mentions the actual change of mind only near the end.",
+    "expected": "Explain that brief context can orient the listener, but it should not delay the requested event. Recommend compressing background, stating the advice and resulting change clearly, then developing relevant reasons, actions, and outcome. Do not prescribe a fixed introduction length or reward unrelated detail. [Source: TR-1514]",
+    "rubric": {
+      "identifies_delayed_task_response": 1,
+      "keeps_only_necessary_context": 1,
+      "brings_requested_event_forward": 1,
+      "develops_relevant_reason_and_outcome": 1,
+      "avoids_fixed_time_rule": 1
+    }
   }
 ]

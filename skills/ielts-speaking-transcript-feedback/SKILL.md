@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.32.0
+  version: 1.33.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -63,7 +63,7 @@ near-synonyms as interchangeable in every context. [Source: TR-1523]
 Encourage lexical variety across answers when it is natural and relevant, but
 do not force idioms, novelty, or multiple alternatives into a short response.
 Prefer the learner's authentic experience and intended meaning over memorized
-or decorative language. [Source: TR-1523]
+or decorative language. [Source: TR-1523] [Source: TR-1514]
 
 Recognize that a familiar conversational chunk may be useful when narrating a
 past reaction or recurring personal experience, provided the grammar and
@@ -224,7 +224,7 @@ No audio analysis, pronunciation assessment, certification, official score, exam
  
 ## Self-review loop and answer relevance
 
-For self-directed speaking practice, use a repeatable recording-review-retry cycle: answer a learner-selected prompt, review the recording privately using their own tools, create or inspect their own transcript, make a short prioritized note set, and answer the same prompt again to test whether the revision improved relevance, specificity, organization, and lexical control. Repeating a prompt is a practice technique, not proof of a higher IELTS band. [Source: YT--3pQNWotMCg]
+For self-directed speaking practice, use a repeatable recording-review-retry cycle: answer a learner-selected prompt, review the recording privately using their own tools, create or inspect their own transcript, make a short prioritized note set, and answer the same prompt again to test whether the revision improved relevance, specificity, organization, and lexical control. Repeating a prompt is a practice technique, not proof of a higher IELTS band. [Source: YT--3pQNWotMCg] [Source: TR-1514]
 
 When reviewing an answer against its supplied question, check first whether it answers the actual request. Flag topic drift, unnecessary background, repetition, and vague claims; encourage one or two relevant details that make the response specific. Do not invent the prompt when it is absent. [Source: YT--3pQNWotMCg]
 
@@ -335,7 +335,9 @@ Assess regional and dialectal vocabulary in context. Do not label an established
 
 ## Part 2: developing a coherent personal narrative
 
-When the prompt asks for a time, event, or experience, help the learner organize a story with enough context to orient the listener, a clear event or decision, relevant actions or complications, an outcome, and a brief reflection where useful. Keep the sequence easy to follow and select details that advance the story rather than adding unrelated background. [Source: TR-1278]
+When the prompt asks for a time, event, or experience, help the learner organize a story with enough context to orient the listener, a clear event or decision, relevant actions or complications, an outcome, and a brief reflection where useful. Keep the sequence easy to follow and select details that advance the story rather than adding unrelated background. [Source: TR-1278] [Source: TR-1514]
+
+Keep scene-setting proportionate: provide only enough background to make the event understandable, then address the specific requested moment or decision clearly. If context delays the answer to the cue-card task, compress it and develop the central event, response, and outcome instead. Do not impose a fixed number of seconds or sentences for the introduction. [Source: TR-1514]
 
 Use this as an adaptable planning aid, not a mandatory template. If the prompt asks the learner to describe a person, place, object, or routine, use the structure only where a relevant episode or personal connection improves the response; do not force an unrelated story into a descriptive task. Do not require a fixed number of events or claim that a narrative structure guarantees a score. [Source: TR-1278]
 
