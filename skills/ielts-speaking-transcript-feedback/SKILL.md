@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.24.0
+  version: 1.25.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -365,6 +365,19 @@ Use the stated speaking window as a boundary, not a reason to pad. Develop the r
 
 A transcript can be checked for cue-card focus, relevant coverage, sequencing, and unnecessary detail. It cannot establish how long the learner spoke or whether the response reached a particular duration; do not infer timing from text length alone. [Source: YT--s4S92loZTo] [Source: TR-1603]
 
+
+
+## Integrating focused vocabulary with spoken fluency
+
+Use a short, manageable reading passage as a source of useful language. Ask the learner to select only a few reusable words or chunks, then check their meaning, grammatical role, and natural collocations. Avoid collecting every unfamiliar item or interrupting reading repeatedly for dictionary lookups; the goal is to retain and use a small set accurately. [Source: TR-1314]
+
+After understanding the passage, the learner may read selected sentences aloud and repeat a difficult phrase to practise smoother articulation and phrasing. Treat read-aloud work as one pronunciation and fluency exercise, not a requirement to imitate a native accent or a substitute for spontaneous interaction. Prioritize intelligibility and comfortable, clear delivery. [Source: TR-1314]
+
+Move selected vocabulary from recognition into active retrieval: answer original conversation prompts aloud and deliberately try a relevant target word or phrase. Review whether it expresses the intended meaning and fits the context; do not force a word into an answer merely to demonstrate that it was memorized. [Source: TR-1314]
+
+Brief, optional reminders or visible prompts can distribute retrieval practice across the week. Each prompt should invite a short original spoken response, while leaving room for rest and normal daily activity. Keep the routine sustainable rather than turning every available moment into compulsory study. [Source: TR-1314]
+
+When available, combine independent rehearsal with real speaking partners or supportive communities where advice can be checked by knowledgeable moderators or qualified teachers. Treat unsupported peer claims cautiously, and verify test-policy statements with official sources. During a fluency attempt, avoid stopping after every sentence for correction; note a small number of useful improvements and review them after the response. [Source: TR-1314]
 
 ## Low-pressure speaking rehearsal and descriptive precision
 
