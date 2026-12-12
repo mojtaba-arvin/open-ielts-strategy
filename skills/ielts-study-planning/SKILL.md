@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.7.0
+  version: 0.8.0
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464]
+  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464, TR-1339]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -139,6 +139,8 @@ Balance task-specific practice with broader English exposure where it supports t
 Include opportunities to produce work and receive useful feedback, especially for writing and speaking. Practice volume alone is not enough if the learner cannot identify recurring errors or whether the response meets the task. Use feedback to revise the next cycle's priorities rather than adding more undirected exercises. [Source: YT--zH5LznlJro]
 
 Adapt the balance across sections to the learner's current evidence. A short plan should not automatically allocate equal time to every section if the learner's results show different needs; retain enough maintenance practice to avoid neglecting other sections. [Source: YT--zH5LznlJro]
+
+Near the end of preparation, consider a limited number of full timed simulations under the learner's booked test format. Use each simulation to rehearse pacing and identify errors, then spend time reviewing those errors; repeated full tests without analysis are not a substitute for targeted practice. Choose the number according to the remaining time, readiness, and recovery needs rather than prescribing a universal quota. [Source: TR-1339]
 
 
 ## Topic-based vocabulary development

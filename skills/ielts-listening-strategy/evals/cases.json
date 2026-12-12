@@ -830,5 +830,34 @@
       "verifies_delivery_specifics": 1,
       "avoids_inventing_format": 1
     }
+  },
+  {
+    "id": "listening-computer-delivery-practise-answer-entry",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1203"
+    ],
+    "input": "The learner is booked for computer-delivered IELTS Listening but has practised only by writing answers on paper. They ask how to prepare for answer entry.",
+    "expected": "Recommend timed practice with an authorized computer-based practice interface, entering answers by keyboard and learning only the navigation actions the interface actually provides. Ask them to verify current provider instructions; do not invent controls or timings. [Source: TR-1203]",
+    "rubric": {
+      "matches_booked_delivery_mode": 1,
+      "practises_keyboard_entry": 1,
+      "uses_authorized_interface": 1,
+      "verifies_provider_specific_controls": 1
+    }
+  },
+  {
+    "id": "listening-delivery-mode-does-not-overgeneralize",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1203"
+    ],
+    "input": "A learner is taking a paper-based test but is told every candidate must practise typing answers and use a particular on-screen review feature.",
+    "expected": "Reject the blanket advice. Match rehearsal to the learner's booked paper-based format and verify any test-specific instructions rather than assuming computer controls apply. [Source: TR-1203]",
+    "rubric": {
+      "rejects_wrong_delivery_mode": 1,
+      "adapts_practice_to_paper": 1,
+      "does_not_invent_controls": 1
+    }
   }
 ]
