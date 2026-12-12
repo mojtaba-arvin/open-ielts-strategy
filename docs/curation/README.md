@@ -93,6 +93,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Recent incremental batch records
 
+- [Batch 69 — Computer Reading and active practice](../knowledge-curation-batch-69.md)
 - [Batch 68 — Task 1 precision and study-practice routines](../knowledge-curation-batch-68.md)
 - [Batch 67 — Cross-skill strategies and delivery-mode practice](../knowledge-curation-batch-67.md)
 - [Batch 61 — Relative-clause accuracy in Writing and Speaking](../knowledge-curation-batch-61.md)
@@ -110,3 +111,5 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Speaking and study-practice routines](speaking-and-study-practice-routines.md)
 - [Task 1 label precision and collective-noun agreement](task1-precision-and-collective-agreement.md)
+
+- [Computer-delivery Reading and active practice](computer-reading-and-active-practice.md)
