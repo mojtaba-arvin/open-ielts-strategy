@@ -34,8 +34,6 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Speaking
 
-- [Near-equivalence and proximity expressions](speaking-near-equivalence-and-proximity.md)
-
 - [Discourse markers and register](speaking-discourse-markers-and-register.md)
 - [Idioms and context](speaking-idioms-and-context.md)
 - [Rephrasing and answer relevance](speaking-rephrasing-and-answer-relevance.md)
@@ -70,6 +68,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Contextual inference and evidence](reading-contextual-inference-and-evidence.md)
 
 ## Listening
+
+- [Multi-speaker contribution tracking](listening-multi-speaker-contribution-tracking.md)
 
 - [Paraphrase and attention recovery](listening-paraphrase-and-attention-recovery.md)
 - [Map labelling and spatial navigation](listening-map-labelling-and-spatial-navigation.md)
