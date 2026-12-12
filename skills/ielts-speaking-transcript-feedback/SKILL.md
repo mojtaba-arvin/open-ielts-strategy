@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.29.0
+  version: 1.30.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, YT-1j9LOX3JZCQ]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -351,6 +351,15 @@ For a short Part 1 response, prefer a direct answer supported by a small number 
 When a multiword expression has both literal and figurative uses, explain the intended sense from its context and usual collocation. Do not assume that related senses are interchangeable or that a colloquial expression is suitable in every register. [Source: TR-1285]
 
 Assess colloquial language for meaning, collocation, register, audience, and fit to the learner's intended point. Do not recommend slang, novelty, or less-common wording as an automatic score advantage, and do not force a phrase into an unrelated answer. [Source: TR-1285]
+
+
+## Explaining personal names and naming traditions
+
+For a question about a name, distinguish three things: the name's linguistic or historical meaning, the reason a family chose it, and any person or tradition it commemorates. These may be related, but they are not the same claim. A concise answer can explain the family connection even when the exact etymology is unknown. [Source: YT-1rxzXsdFVEY]
+
+When describing a naming practice, scope the statement to what the speaker knows: "in my family", "among some relatives", or "in the community I grew up in". Do not turn one family's practice into a rule for an entire culture or assume that everyone who shares a cultural identity follows the same custom. [Source: YT-1rxzXsdFVEY]
+
+If the origin or meaning is uncertain, use a brief hedge ("I think it may mean..." / "I'm not completely sure about the origin") or leave that detail out. Do not invent a confident etymology. For Part 1, answer directly and add one or two relevant details—such as who chose the name or why it matters to the speaker—rather than delivering an extended family history. [Source: YT-1rxzXsdFVEY]
 
 ## Handling an unfamiliar Part 2 topic
 
