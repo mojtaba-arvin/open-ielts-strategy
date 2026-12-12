@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.11.0
+  version: 0.12.0
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464, TR-1339, YT-3RJmdolWhjs, TR-946, TR-1018, TR-1413, TR-1026, YT-54nua7l-Vuc, TR-1004, TR-1048]
+  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464, TR-1339, YT-3RJmdolWhjs, TR-946, TR-1018, TR-1413, TR-1026, YT-54nua7l-Vuc, TR-1004, TR-1048, TR-1241]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -159,6 +159,11 @@ Activate new items soon after recording them: summarize a short reading or liste
 
 
 ## Combining focused preparation with everyday English
+When a learner already uses English in daily life, retain that exposure but do not assume it prepares them for IELTS task demands. Schedule targeted Speaking practice early enough to rehearse the actual response types, question styles, and timing; do not postpone all exam-specific speaking work until the final days. [Source: TR-1241]
+
+Where it fits the learner's interests or existing studies, use relevant academic reading and authentic listening as sustainable supplementary input. Convert selected input into active practice: note a small number of useful ideas or expressions, then explain or apply them in an original spoken or written response. Check meaning and contextual fit rather than collecting vocabulary passively. This supplements, but never replaces, timed IELTS-format tasks and feedback. [Source: TR-1241]
+
+
 
 Pair focused IELTS tasks with sustainable English exposure through reading, listening, media, and real conversations where available. Choose subjects the learner genuinely enjoys so that broader input is easier to maintain, but keep it supplementary to timed task practice, feedback, and deliberate work on demonstrated gaps. [Source: TR-1163]
 
