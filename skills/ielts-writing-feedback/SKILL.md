@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.33.0
+  version: 0.34.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -96,6 +96,8 @@ During planning, generate possible reasons, then select the strongest line of re
 
 Build each body paragraph around a clear main point and develop its reasoning: explain why the point matters, show how it relates to the question, and add specific supporting detail or an example that makes the claim credible. An example should illustrate the reasoning rather than sit beside it as an unrelated anecdote. [Source: TR-1517]
 
+When an example is too general to support the point, use only the relevant prompts from **who, what, when, where, why, and how** to uncover concrete details and explain the connection to the argument. These are optional thinking prompts, not a checklist that every paragraph must answer in full. [Source: TR-1551]
+
 Keep the number and distribution of main ideas responsive to the task type. A focused opinion response may develop one principal reason in each supporting paragraph; a task asking for both views, multiple problems, or several solutions requires coverage of those requested elements. Do not impose a universal one-idea essay formula. [Source: TR-1517]
 
 When diagnosing Task Response, distinguish among an absent idea, an idea that is merely asserted, an idea with explanation but weak support, and a fully relevant, developed line of reasoning. Give feedback on the depth and relevance of support, not just the number of ideas listed. [Source: TR-1517]
@@ -108,6 +110,8 @@ During brainstorming, select a relevant idea that you can explain and support wi
 Keep the distinction between a main idea and its supporting material clear. Several connected explanations, consequences, or examples can develop one central claim; they do not automatically count as unrelated new arguments. Conversely, a list of loosely connected claims without enough explanation can make the paragraph difficult to follow and leave points unsupported. [Source: TR-1644]
 
 After choosing and outlining a workable line of reasoning, use it as the plan while drafting. Do not repeatedly abandon a developed paragraph to add new ideas that occur during writing. Reconsider the plan only if the original point turns out to be irrelevant to the prompt, inaccurate, or genuinely impossible to support. [Source: TR-1644]
+
+Immediately before drafting, re-read the complete prompt and compare it with the thesis and planned points. Correct any mismatch while the response is still an outline; do not spend drafting time developing an answer to a neighboring question. If the argument changes substantially during writing, check it against the prompt again. [Source: TR-1015]
 
 This is a useful paragraph-level default, not a universal one-idea-per-paragraph rule. If the task explicitly asks for multiple distinct elements—such as several solutions or both sides of an issue—cover all of them and organize the response coherently. Do not omit a required part merely to preserve a simplified paragraph formula. [Source: TR-1644]
 
@@ -153,6 +157,8 @@ No certification, guaranteed score, examiner equivalence, or legal permission to
 ### Task 2: prompt analysis and bounded planning
 
 Before brainstorming, identify the exact proposition or decision the prompt asks the learner to address. Separate the central instruction from the topic context; do not let a familiar example or background theme replace the actual question. [Source: YT--C7yiY-dOAo]
+
+A conversation may naturally move among related subjects, but a Task 2 essay must remain focused on the exact subject and relationship named in the prompt. A neighboring category is not an adequate substitute merely because it shares the same broad theme; check whether each planned point answers the stated task. [Source: TR-1112]
 
 For agree/disagree prompts, make the position being evaluated explicit in the plan. Supporting paragraphs should develop reasons relevant to that position; do not drift into a general discussion of the topic's advantages, disadvantages, or causes unless the prompt asks for them. [Source: YT--C7yiY-dOAo]
 
@@ -210,6 +216,8 @@ Reserve a deliberate final review period when planning a timed essay. Proofreadi
 
 During review, check a small set of error-prone features systematically, including verb tense consistency, punctuation, spelling, and sentence boundaries. A focused pass is more useful than rereading without a target. Do not prescribe a fixed number of minutes as an official IELTS requirement; adapt the review window to the task and available time. [Source: TR-1507]
 
+Add a targeted grammar pass for **tense consistency, noun number, and subject–verb agreement**. Locate the subject, decide whether it is singular or plural, and check that the verb matches; then verify that the tense fits the intended time frame. Treat noun form and agreement as linked checks rather than isolated corrections. Do not prescribe a fixed proofreading duration. [Source: YT-2vd0I_7kR_4]
+
 Maintain a private error log of recurring grammar patterns across the learner's own drafts. Use the log to prioritize the next practice target and to make proofreading more specific; do not treat a single automated correction as proof that the learner has mastered or misunderstood a rule. [Source: TR-1507]
 
 Use grammar tools, teacher feedback, or other reliable review as diagnostic input. Check proposed corrections against the intended meaning and context, then practise the recurring pattern in original sentences. Do not outsource judgment to a tool or imply that any named service is required. [Source: TR-1507]
@@ -217,6 +225,8 @@ Use grammar tools, teacher feedback, or other reliable review as diagnostic inpu
 Avoid translating a complete sentence mechanically from another language. Help the learner express the intended meaning using natural English grammar and collocations; explain the relevant structure rather than merely replacing the sentence with a polished version. [Source: TR-1507]
 
 Demonstrate grammatical range through accurate control of simple, compound, and complex sentence structures where each fits the meaning. Do not encourage learners to insert a complicated tense or subordinate clause solely to appear advanced. Choose tense according to the time relationship and meaning, and prioritize accuracy over complexity. [Source: TR-1507]
+
+For **suggest**, **recommend**, and **advise**, check the complement pattern rather than replacing the verb mechanically. Use the shared [verb-pattern reference](../../docs/curation/suggest-recommend-advise-patterns.md) when correcting these forms; do not treat “pronoun” as a blanket prohibition. [Source: YT-2_KXCPOWR7E]
 
 
 ### Comparison structures and easily confused forms
