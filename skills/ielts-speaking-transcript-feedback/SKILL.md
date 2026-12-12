@@ -109,6 +109,8 @@ Practice should test whether the learner can recognize a suitable opportunity
 in varied, independently worded prompts—not whether they can insert a memorized
 phrase into every answer. [Source: TR-1522]
 
+Do not treat an idiom as a score shortcut or a required feature of every response. A memorized expression is useful only when its meaning, grammatical form, register, and context fit the learner's intended point; a familiar accurate phrase may be better than an impressive-sounding but unsuitable one. Do not promise a band increase from inserting idioms or recommend a phrase quota. [Source: TR-1649]
+
 ## Accent, intelligibility, and dialectal language
 
 Do not treat a learner's regional, national, or mixed English accent as an error
