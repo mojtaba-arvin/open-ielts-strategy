@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.31.0
+  version: 0.32.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, YT-2_KXCPOWR7E]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -203,6 +203,18 @@ Choose the grouping that best explains the visual—by category, time period, or
 
 Use comparative vocabulary that matches the measure. Prefer precise descriptions such as `highest proportion`, `largest value`, or `lowest figure` when appropriate; avoid exaggerated or semantically unsuitable adjectives that do not describe the data accurately. [Source: TR-1402]
 
+
+
+### Advice verbs: suggest, recommend, and advise
+
+Teach the complement pattern that matches the verb and the intended roles:
+
+- **Suggest + gerund-participial clause**: *suggest changing the timetable*. **Suggest + that-clause**: *suggest that the council change/should change the timetable*. Do not use *suggest someone to do something* for this meaning.
+- **Recommend + gerund-participial clause**: *recommend using public transport*. **Recommend + that-clause**: *recommend that residents use/should use public transport*. Do not use *recommend someone to do something* as the standard advice pattern.
+- **Advise + person + to-infinitive**: *advise residents to check the notice*. Also possible are **advise + gerund-participial clause** (*advise checking the notice*) and **advise + that-clause** (*advise that residents check/should check the notice*).
+- Distinguish the recommended action from its recipient: *recommend the service to residents* and *recommend it to them* are grammatical. The problem is not every pronoun after *recommend*; it is the non-standard *recommend them to use it* pattern when giving advice.
+
+When correcting, identify the intended meaning first, offer one or two natural alternatives, and explain the complement. Do not teach a blanket ban on pronoun objects or present the listed patterns as an exhaustive account of every use. [Source: YT-2_KXCPOWR7E]
 
 ### Targeted grammar review and editing routine
 
