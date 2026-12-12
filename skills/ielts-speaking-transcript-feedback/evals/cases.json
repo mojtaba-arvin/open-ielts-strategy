@@ -2743,5 +2743,50 @@
       "checks_collocation": 1,
       "checks_register": 1
     }
+  },
+  {
+    "id": "speaking-part3-cultural-example-scope",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2rPO1Sjou1w"
+    ],
+    "input": "A candidate is asked about traditional art in a large, culturally diverse country and names one local dance as the tradition of the entire nation.",
+    "expected": "Qualify the example by its community, region, or historical context and acknowledge that national traditions may be diverse; do not claim one practice represents everyone. [Source: YT-2rPO1Sjou1w]",
+    "rubric": {
+      "uses_specific_example": 1,
+      "qualifies_scope": 1,
+      "acknowledges_diversity": 1,
+      "avoids_national_generalization": 1
+    }
+  },
+  {
+    "id": "speaking-part3-complex-history-evidence-limits",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2rPO1Sjou1w"
+    ],
+    "input": "A learner gives a simple origin story for a cultural practice even though the history is contested and has several influences.",
+    "expected": "Distinguish supported historical details from interpretation, acknowledge multiple influences or uncertainty where relevant, and avoid presenting an oversimplified origin as settled fact. [Source: YT-2rPO1Sjou1w]",
+    "rubric": {
+      "distinguishes_fact_from_interpretation": 1,
+      "acknowledges_multiple_influences": 1,
+      "marks_uncertainty": 1,
+      "avoids_false_certainty": 1
+    }
+  },
+  {
+    "id": "speaking-part3-cultural-example-stays-proportionate",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2rPO1Sjou1w"
+    ],
+    "input": "A candidate spends nearly the entire Part 3 answer recounting the history of one cultural tradition and does not answer why traditions matter.",
+    "expected": "Reduce the background to one concise example, explain how it supports the point about traditions, and return to the question. [Source: YT-2rPO1Sjou1w]",
+    "rubric": {
+      "keeps_background_brief": 1,
+      "answers_question_directly": 1,
+      "explains_example_relevance": 1,
+      "returns_to_prompt": 1
+    }
   }
 ]
