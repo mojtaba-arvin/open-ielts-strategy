@@ -2548,5 +2548,78 @@
       "develops_relevant_reason_and_outcome": 1,
       "avoids_fixed_time_rule": 1
     }
+  },
+  {
+    "id": "speaking-part2-childhood-memory-cue-scope",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1318"
+    ],
+    "input": "The cue card asks the learner to describe a childhood memory. The learner asks whether the memory must involve a child.",
+    "expected": "Clarify that the phrase refers to a memory from the learner's childhood; it does not require a child to be a participant. Interpret the actual grammatical scope without adding unstated conditions. [Source: TR-1318]",
+    "rubric": {
+      "parses_modifier_scope": 1,
+      "does_not_add_unstated_participant": 1,
+      "keeps_answer_within_cue": 1
+    }
+  },
+  {
+    "id": "speaking-part2-follow-up-is-proportionate",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1318"
+    ],
+    "input": "After a learner finishes the Part 2 long turn, the examiner asks a short follow-up about one detail. The learner restarts the full story and gives another extended monologue.",
+    "expected": "Recommend answering the follow-up directly and proportionately, adding only the detail needed rather than repeating the long turn. [Source: TR-1318]",
+    "rubric": {
+      "recognizes_separate_follow_up": 1,
+      "answers_directly": 1,
+      "avoids_restarting_long_turn": 1
+    }
+  },
+  {
+    "id": "speaking-part2-related-pivot-preserves-core-topic",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2vKbwAuVzw4"
+    ],
+    "input": "The cue asks the learner to describe a museum. The learner has never visited one but proposes describing a nearby historic building with preserved exhibits and explains how it functions as a place for viewing local history.",
+    "expected": "Accept the bridge only if the learner explicitly connects the building's relevant exhibit/display function to the museum prompt; do not accept a merely associated topic such as an unrelated favourite film or book. Acknowledge limited experience briefly and keep the link clear. [Source: YT-2vKbwAuVzw4]",
+    "rubric": {
+      "acknowledges_experience_limit": 1,
+      "checks_shared_defining_feature": 1,
+      "explains_connection": 1,
+      "rejects_loose_association": 1
+    }
+  },
+  {
+    "id": "speaking-part3-current-example-supports-reasoning",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2sWSjbmErow"
+    ],
+    "input": "A Part 3 question asks how schools can teach problem-solving. The learner mentions a recent, accurately understood local example of a student chess programme and explains how planning moves illustrates problem-solving.",
+    "expected": "Accept the current example as useful support because it is accurate, relevant, and explicitly connected to the broader argument. Do not require a news example or reward headline recitation without explanation. [Source: YT-2sWSjbmErow]",
+    "rubric": {
+      "answers_question": 1,
+      "example_is_relevant": 1,
+      "explains_connection": 1,
+      "does_not_require_news_knowledge": 1
+    }
+  },
+  {
+    "id": "speaking-part2-place-description-spatial-sequence",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-3LmnJ8JnG5k"
+    ],
+    "input": "The cue asks the learner to describe an interesting building. The response jumps randomly among the roof, reception, a side room, and the entrance.",
+    "expected": "Suggest a coherent route through the place, such as entering, describing the main area, and then one or two distinctive features. Keep the route optional and appropriate to a place-description prompt. [Source: YT-3LmnJ8JnG5k]",
+    "rubric": {
+      "recognizes_place_description": 1,
+      "orders_details_spatially": 1,
+      "selects_relevant_features": 1,
+      "does_not_force_route_elsewhere": 1
+    }
   }
 ]
