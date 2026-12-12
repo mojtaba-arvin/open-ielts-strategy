@@ -1921,5 +1921,95 @@
       "does_not_infer_intonation": 1,
       "offers_text_safe_feedback": 1
     }
+  },
+  {
+    "id": "speaking-slang-intensifier-register-fit",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1384"
+    ],
+    "input": "A learner wants to insert a highly informal intensifier into every IELTS Speaking answer because a podcast called it impressive vocabulary.",
+    "expected": "Explain that an informal intensifier may fit a relaxed personal response when it is natural for the speaker, but it is not inherently higher-scoring; prioritize accurate, context-appropriate language and avoid repeated forced use. [Source: TR-1384]",
+    "rubric": {
+      "identifies_informal_register": 1,
+      "conditions_use_on_context": 1,
+      "avoids_score_promise": 1,
+      "discourages_forced_repetition": 1
+    }
+  },
+  {
+    "id": "speaking-legit-grammatical-role-and-meaning",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1384"
+    ],
+    "input": "A learner confuses an informal intensifier, an informal standalone evaluation, and the formal adjective legitimate.",
+    "expected": "Distinguish the informal intensifier meaning 'really', the colloquial standalone evaluation meaning 'excellent/genuine' in context, and legitimate meaning lawful, valid, or genuine; explain their different grammatical roles and avoid treating them as interchangeable. [Source: TR-1384]",
+    "rubric": {
+      "distinguishes_intensifier": 1,
+      "distinguishes_standalone_adjective": 1,
+      "explains_legitimate_semantics": 1,
+      "uses_grammatical_context": 1
+    }
+  },
+  {
+    "id": "speaking-formal-part-three-avoid-slang-substitution",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1384"
+    ],
+    "input": "A learner asks whether a casual slang intensifier is the best substitute for 'very' in a formal discussion about public policy.",
+    "expected": "Recommend a neutral or appropriately formal intensifier or a more precise adjective; explain that register and natural collocation matter more than novelty, and that legitimate should be used only when its meaning fits. [Source: TR-1384]",
+    "rubric": {
+      "recognizes_formal_context": 1,
+      "offers_natural_alternative": 1,
+      "avoids_novelty_bias": 1,
+      "uses_legitimate_accurately": 1
+    }
+  },
+  {
+    "id": "speaking-expressive-emphasis-truthful-proportionate",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1384"
+    ],
+    "input": "A learner asks whether they should claim to have absolutely no free time even though they have some free time, just to sound more expressive.",
+    "expected": "Do not coach the learner to fabricate or materially exaggerate personal facts; suggest truthful emphasis, a precise degree expression, or a clearly signaled light-hearted overstatement only when it remains honest and appropriate. [Source: TR-1384]",
+    "rubric": {
+      "preserves_truthfulness": 1,
+      "avoids_fabrication": 1,
+      "offers_proportionate_emphasis": 1,
+      "considers_context": 1
+    }
+  },
+  {
+    "id": "speaking-rare-vocabulary-not-automatic-band-boost",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1384"
+    ],
+    "input": "A learner asks whether using a rare slang word guarantees a higher lexical-resource score.",
+    "expected": "Reject any guarantee; explain that lexical performance depends on accurate meaning, range, natural collocation, register, and appropriate use rather than rarity or slang alone. [Source: TR-1384]",
+    "rubric": {
+      "rejects_score_guarantee": 1,
+      "prioritizes_accuracy": 1,
+      "mentions_range_and_collocation": 1,
+      "mentions_register_and_appropriacy": 1
+    }
+  },
+  {
+    "id": "speaking-register-minimal-pair-transfer",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1384"
+    ],
+    "input": "A learner practises describing an enjoyable film to a friend and then discussing the social value of public arts funding.",
+    "expected": "Show how the same evaluation can be expressed casually in the personal exchange and more neutrally or precisely in the analytical discussion; explain that the communicative context, not a rigid part-number rule, determines register. [Source: TR-1384]",
+    "rubric": {
+      "contrasts_casual_and_analytical_register": 1,
+      "keeps_meaning_consistent": 1,
+      "avoids_rigid_part_rule": 1,
+      "uses_contextual_collocation": 1
+    }
   }
 ]
