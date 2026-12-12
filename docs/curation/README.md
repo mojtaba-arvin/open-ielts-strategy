@@ -44,6 +44,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Cue-card response planning](speaking-cue-card-response-planning.md)
 - [Narrative tense selection](speaking-narrative-tense-selection.md)
 - [Part 3 answer development](speaking-part3-answer-development.md)
+- [Speaking responses to comparative either/or questions](speaking-comparative-answers.md)
 - [Transcript feedback and self-review](speaking-transcript-feedback-and-self-review.md)
 - [Part 1 specificity and lexical precision](speaking-part1-specificity-and-lexical-precision.md)
 - [Opinion attribution and reasoning](speaking-opinion-attribution-and-reasoning.md)
@@ -93,6 +94,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Batch 61 — Relative-clause accuracy in Writing and Speaking](../knowledge-curation-batch-61.md)
 - [Batch 62 — Speaking response planning and timed rehearsal](../knowledge-curation-batch-62.md)
 - [Batch 63 — Writing paragraph self-diagnosis](../knowledge-curation-batch-63.md)
+- [Batch 64 — Speaking comparative answers](../knowledge-curation-batch-64.md)
 
 ## Recordkeeping
 
