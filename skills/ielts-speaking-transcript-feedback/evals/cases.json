@@ -2876,5 +2876,50 @@
       "avoids_decorative_idioms": 1,
       "focuses_on_test_tasks": 1
     }
+  },
+  {
+    "id": "speaking-cue-card-future-intention-not-past-event",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1428"
+    ],
+    "input": "Synthetic Part 2 cue card: 'Describe a community event you would like to organize.' The learner begins narrating a birthday party they attended last year.",
+    "expected": "Point out that the cue card asks for a future intention or hypothetical plan. Reframe the response around the event the learner would like to organize, who might attend, what would happen, and why; do not treat a past event as a direct answer. [Source: TR-1428]",
+    "rubric": {
+      "detects_future_intention": 1,
+      "corrects_time_frame": 1,
+      "keeps_details_prompt_relevant": 1,
+      "avoids_past_event_substitution": 1
+    }
+  },
+  {
+    "id": "speaking-unfamiliar-prompt-anchor-in-real-adjacent-event",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1241"
+    ],
+    "input": "A learner is asked to describe a photograph they remember, but rarely takes photographs. They can recall a real family outing in detail.",
+    "expected": "Suggest using the genuine outing as the narrative foundation, then accurately explain the limited connection to the photograph prompt. Avoid inventing an entire event or unrelated details, and ensure the final answer still addresses the cue card. [Source: TR-1241]",
+    "rubric": {
+      "uses_real_experience": 1,
+      "limits_invention": 1,
+      "makes_prompt_connection_explicit": 1,
+      "maintains_task_relevance": 1
+    }
+  },
+  {
+    "id": "speaking-everyday-fluency-does-not-replace-ielts-rehearsal",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1241"
+    ],
+    "input": "A learner uses English at work every day and assumes that this means they do not need to rehearse IELTS Speaking Part 2 timing or Part 3 question styles.",
+    "expected": "Explain that everyday conversation builds general fluency but does not replace practice with IELTS-specific prompts, response formats, and timing. Recommend starting targeted rehearsal early rather than cramming immediately before the test. [Source: TR-1241]",
+    "rubric": {
+      "distinguishes_general_fluency_from_task_readiness": 1,
+      "includes_task_specific_practice": 1,
+      "mentions_timing_or_format": 1,
+      "discourages_last_minute_cramming": 1
+    }
   }
 ]
