@@ -2533,5 +2533,80 @@
       "identifies_assessable_grammar": 1,
       "states_modality_boundary": 1
     }
+  },
+  {
+    "id": "speaking-book-genre-vs-theme",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2R9cXNltf1c"
+    ],
+    "input": "A learner describes a novel's topic as its genre and calls any story involving conflict an action genre.",
+    "expected": "Help distinguish genre from subject, theme, and plot; choose a genre label that accurately classifies the type of work rather than naming a topic or one story element. [Source: YT-2R9cXNltf1c]",
+    "rubric": {
+      "distinguishes_genre": 1,
+      "distinguishes_theme_and_subject": 1,
+      "avoids_topic_as_genre": 1,
+      "uses_precise_label": 1
+    }
+  },
+  {
+    "id": "speaking-page-turner-vs-great-read",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2R9cXNltf1c"
+    ],
+    "input": "A learner asks whether 'page-turner' and 'great read' mean exactly the same thing and wants to use both in a short Part 1 answer.",
+    "expected": "Explain that 'page-turner' emphasizes suspense or engagement that makes the reader want to continue, while 'great read' is a broader positive evaluation; recommend only the phrase that fits the intended point. [Source: YT-2R9cXNltf1c]",
+    "rubric": {
+      "explains_page_turner": 1,
+      "explains_great_read": 1,
+      "distinguishes_semantic_focus": 1,
+      "selects_by_context": 1
+    }
+  },
+  {
+    "id": "speaking-story-opening-engagement",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2R9cXNltf1c"
+    ],
+    "input": "A learner wants to explain that a novel became interesting immediately, but uses an idiom about the ending.",
+    "expected": "Offer a natural opening-focused expression such as 'it drew me in from the opening' and explain that it describes early engagement; do not recommend it if the learner means the story became interesting only later. [Source: YT-2R9cXNltf1c]",
+    "rubric": {
+      "matches_early_engagement": 1,
+      "explains_time_focus": 1,
+      "checks_intended_meaning": 1,
+      "avoids_forced_idiom": 1
+    }
+  },
+  {
+    "id": "speaking-character-depth-with-evidence",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2R9cXNltf1c"
+    ],
+    "input": "A learner says only 'the characters have depth' and asks how to make the description more specific.",
+    "expected": "Ask for one concrete reason, such as believable motivation, internal conflict, development, or a revealing choice, and help express that detail rather than leaving 'depth' as an unsupported label. [Source: YT-2R9cXNltf1c]",
+    "rubric": {
+      "asks_for_concrete_evidence": 1,
+      "offers_relevant_character_dimensions": 1,
+      "avoids_empty_label": 1,
+      "keeps_detail_relevant": 1
+    }
+  },
+  {
+    "id": "speaking-book-review-honest-reaction",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2R9cXNltf1c"
+    ],
+    "input": "A learner says they disliked the last book they read but wants to claim it was excellent because positive opinions sound more impressive in IELTS.",
+    "expected": "Encourage an honest reaction supported by a brief reason; do not invent preferences or experiences, and do not imply that praise or a particular idiom improves the score. [Source: YT-2R9cXNltf1c]",
+    "rubric": {
+      "encourages_truthful_reaction": 1,
+      "asks_for_brief_reason": 1,
+      "avoids_fabrication": 1,
+      "avoids_score_shortcut": 1
+    }
   }
 ]
