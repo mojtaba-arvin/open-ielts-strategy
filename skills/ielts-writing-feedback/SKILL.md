@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.29.0
+  version: 0.30.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -74,6 +74,17 @@ Check that selected figures, dates, units, categories, and comparisons are repor
 Use precise vocabulary for describing quantities, degree, change, and comparison, but prioritize correct meaning and natural collocation over rare or inflated wording. Vary wording where useful without forcing synonyms that alter the data's meaning. [Source: TR-1515]
 
 Use paragraph-opening expressions and transitions only when they help the reader follow the grouping or comparison. A clear topic sentence and logical sequence matter more than inserting a formulaic linker at the start of every paragraph. [Source: TR-1515]
+
+
+### Academic Task 1: selecting and positioning the overview
+
+First identify what kind of visual is supplied. For a time-series chart, summarize the main direction or meaningful changes over time. For a static comparison, summarize the dominant categories, highest or lowest features, or principal contrast between the displayed groups; do not describe separate snapshots as if they showed a continuous trend. [Source: TR-1298]
+
+Make the overview specific enough to identify what changed or which features dominate. A statement that merely says "there was a significant change" does not communicate the chart's main picture. At the same time, do not turn the overview into a list of exact figures: use it to summarize the pattern, then select relevant numbers and detailed comparisons for the body paragraphs. [Source: TR-1298]
+
+If the task includes more than one visual, synthesize the principal pattern across all of them. A summary of only one chart or table is not an overall overview. Place the overview prominently near the beginning of the report so the reader can find the main picture early; this is a functional recommendation, not a requirement for exactly two introduction sentences or one fixed paragraph template. [Source: TR-1298]
+
+Treat the overview as an important part of a complete Academic Task 1 response, but do not claim that its absence mechanically caps every response at a specific band. Evaluate the response against current official assessment criteria and the actual evidence in the submitted task. [Source: TR-1298]
 
 - Task 2: identify the learner's position and whether each part of the prompt is addressed; distinguish a developed reason from an unsupported example.
 
