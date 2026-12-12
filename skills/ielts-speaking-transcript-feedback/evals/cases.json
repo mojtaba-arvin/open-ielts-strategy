@@ -3026,5 +3026,35 @@
       "prioritizes_respect_and_accuracy": 1,
       "avoids_rarity_score_claim": 1
     }
+  },
+  {
+    "id": "speaking-article-countability-food-sense",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-CK7T0WUgZMc"
+    ],
+    "input": "A learner says, 'I ate a chicken for dinner,' intending to say they ate chicken meat as a meal. They did not mean they ate an entire bird.",
+    "expected": "Explain that the uncountable food sense normally takes no article here: 'I ate chicken for dinner.' Contrast it with 'I saw a chicken in the garden,' where the countable noun refers to the animal. Check intended meaning before correcting. [Source: YT-CK7T0WUgZMc]",
+    "rubric": {
+      "identifies_intended_food_sense": 1,
+      "corrects_article_choice": 1,
+      "contrasts_countable_animal_sense": 1,
+      "explains_meaning_change": 1
+    }
+  },
+  {
+    "id": "speaking-article-countability-not-a-blanket-ban",
+    "category": "boundary",
+    "source_ids": [
+      "YT-CK7T0WUgZMc"
+    ],
+    "input": "A learner asks whether nouns such as 'coffee' can ever take an article because they were told uncountable nouns must never be countable.",
+    "expected": "Reject the absolute rule. Explain that 'coffee' is generally uncountable when referring to the drink, but 'a coffee' can naturally mean one serving in a café context. Choose the form according to the intended sense and context. [Source: YT-CK7T0WUgZMc]",
+    "rubric": {
+      "rejects_absolute_countability_rule": 1,
+      "explains_mass_use": 1,
+      "explains_serving_use": 1,
+      "uses_context_for_choice": 1
+    }
   }
 ]
