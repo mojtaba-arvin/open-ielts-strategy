@@ -44,6 +44,26 @@ The repository is the durable source of truth for Skill files, behavioral cases,
 - Use synthetic cases only for regression and routing checks.
 - Do not claim score gains, band prediction accuracy, examiner equivalence, or educational effectiveness without independent, appropriately designed evidence.
 
+## Delivery status (2026-12-12)
+
+This status separates repository foundations from validation that requires real learner participation. A Skill file, passing CI, or synthetic evaluation suite is not evidence that a learner has used or benefited from it.
+
+| Priority | Repository evidence | Remaining acceptance gate |
+|---|---|---|
+| P0 — Writing | The Writing Feedback Skill, synthetic case suite, paired evaluator, blank result template, and validation protocol are present. | Run a paired baseline/with-Skill comparison using the exact current version recorded in `skills.lock`. Complete private practice across the relevant Writing task subtypes, review the feedback with the learner, and retain only a non-identifying private summary. No completed comparison or learner outcome is claimed by this roadmap. |
+| P1 — Author/review/revision | The [Chat-first Skill workflow](chat-first-skill-workflow.md) and [Skill-authoring Skill](../skills/ielts-skill-authoring/SKILL.md) define proposal, user review, practice, revision, versioning, and reuse. | Exercise the complete loop with a real user iteration: review a proposed change, practice it, incorporate feedback, save an approved version, and confirm it can be reused in a later conversation. |
+| P2 — Speaking, Reading, Listening | All three Skills have checked-in synthetic evaluation cases, and a shared validation protocol defines their distinct modality and privacy boundaries. | Run paired comparisons against each Skill's exact current locked version and complete private practice for each module. Keep Speaking transcript-only claims separate from audio evidence; keep Listening within its text-only contract. |
+| P3 — Outcomes | The repository distinguishes structural, synthetic, private-practice, and educational-outcome evidence; a human-review protocol defines an annotation rubric. | No outcome study is recorded as complete. Any study requires a separately reviewed design, informed consent, qualified independent raters, adequate sampling, and an analysis limited to what the design supports. |
+
+### Execution order and dependencies
+
+1. Resolve the P0 protocol/version alignment, then run the synthetic comparison against the exact locked Writing Skill revision.
+2. Complete P0 private practice and the P1 author/review/revision loop using learner-provided material; keep learner records outside this public repository.
+3. Run P2 paired comparisons and private practice one Skill at a time, preserving each Skill's input and modality boundaries.
+4. Consider P3 only after the earlier evidence is available and an appropriately reviewed study can be conducted.
+
+The private-practice gates depend on voluntary learner participation and material the learner is authorized to use. Do not fabricate learner sessions, use private source repositories as substitutes for learner evidence, or mark these gates complete from repository tests.
+
 ## Explicitly out of scope for the default workflow
 
 - Mandatory local installation, Python, CLI, SQLite, or a private knowledge database.
