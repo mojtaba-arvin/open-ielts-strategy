@@ -15,7 +15,8 @@ This batch adds narrowly scoped Speaking guidance after checking the existing Sk
 - A request for an actual past event is not satisfied by an invented scenario presented as personal history.
 - Timed rehearsal can help learners calibrate a response window, but transcript length cannot establish duration.
 - Narrative organization is useful when the task asks for an event or experience; descriptive tasks do not require an artificial story.
-- Do not encourage filler, repeated clock-checking, memorized scripts, or guaranteed score claims.
+- Do not encourage filler, repeated clock-checking, memorized scripts, idiom quotas, or guaranteed score claims.
+- Idioms are not score shortcuts; use them only when their meaning and register fit the answer. [Source: TR-1649]
 - Evaluation cases are synthetic and independently authored.
 - No source-specific examples, quotations, titles, URLs, filenames, learner identities, or extraction payloads are included.
 
