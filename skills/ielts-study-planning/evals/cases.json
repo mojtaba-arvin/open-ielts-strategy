@@ -391,5 +391,80 @@
       "uses_feedback": 1,
       "avoids_memorization": 1
     }
+  },
+  {
+    "id": "study-plan-resource-overload-next-action",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1015"
+    ],
+    "input": "A learner has bookmarked dozens of IELTS resources and keeps switching between them without completing a practice cycle.",
+    "expected": "Recommend choosing a coherent, manageable sequence and defining one next practice action; pause new resource collection until the current task is completed and reviewed. [Source: TR-1015]",
+    "rubric": {
+      "reduces_resource_switching": 1,
+      "defines_next_action": 1,
+      "prioritizes_completion_and_review": 1,
+      "avoids_promoting_paid_course": 1
+    }
+  },
+  {
+    "id": "study-plan-practice-log-diagnostic-not-guarantee",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1015"
+    ],
+    "input": "A learner wants to track whether their listening practice is improving and asks what to record.",
+    "expected": "Suggest a lightweight log with date or session, task type, result, recurring error, and next review action; interpret scores as diagnostic evidence over time, not a prediction or guarantee of the official result. [Source: TR-1015]",
+    "rubric": {
+      "records_task_and_result": 1,
+      "records_error_pattern": 1,
+      "sets_next_action": 1,
+      "avoids_score_prediction": 1
+    }
+  },
+  {
+    "id": "study-plan-adapt-to-real-life-constraints",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1015"
+    ],
+    "input": "A learner with work and family commitments asks whether they should copy another candidate's intensive 60-day schedule.",
+    "expected": "Build a plan around the learner's actual available time, responsibilities, stamina, and test date; adjust workload and pace rather than copying another person's schedule or prescribing a universal daily quota. [Source: TR-1015]",
+    "rubric": {
+      "elicits_real_constraints": 1,
+      "adapts_workload": 1,
+      "avoids_universal_quota": 1,
+      "keeps_plan_feasible": 1
+    }
+  },
+  {
+    "id": "study-plan-mock-practice-feedback-loop",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1015"
+    ],
+    "input": "A learner practises speaking with a partner but repeats the same pronunciation error in each mock answer.",
+    "expected": "Use timed partner practice when appropriate, identify one recurring and observable correction target from feedback, rehearse it in a new answer, and check whether the error decreases; avoid treating a single mock as proof of exam performance. [Source: TR-1015]",
+    "rubric": {
+      "uses_realistic_practice": 1,
+      "selects_specific_correction_target": 1,
+      "retests_in_new_attempt": 1,
+      "avoids_exam_score_claim": 1
+    }
+  },
+  {
+    "id": "study-plan-read-task-before-drafting",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1015"
+    ],
+    "input": "A learner begins writing immediately after seeing a familiar topic and later discovers they answered the wrong part of the prompt.",
+    "expected": "Make prompt interpretation an explicit pre-drafting checkpoint: identify the task type, all required parts, scope, and position before outlining; recheck alignment before submitting. [Source: TR-1015]",
+    "rubric": {
+      "identifies_task_type": 1,
+      "identifies_all_prompt_parts": 1,
+      "checks_scope_and_position": 1,
+      "rechecks_alignment": 1
+    }
   }
 ]
