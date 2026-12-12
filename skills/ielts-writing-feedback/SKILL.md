@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.32.0
+  version: 0.33.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, YT-2_KXCPOWR7E]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, YT-2_KXCPOWR7E, YT-2vd0I_7kR_4]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -230,6 +230,19 @@ Avoid translating a complete sentence mechanically from another language. Help t
 
 Demonstrate grammatical range through accurate control of simple, compound, and complex sentence structures where each fits the meaning. Do not encourage learners to insert a complicated tense or subordinate clause solely to appear advanced. Choose tense according to the time relationship and meaning, and prioritize accuracy over complexity. [Source: TR-1507]
 
+
+
+### A focused grammar-control review pass
+
+For timed Writing practice, review grammar in a deliberate, targeted pass rather than rereading the essay without a goal. In addition to the existing checks for punctuation, spelling, and sentence boundaries, inspect three recurring agreement and reference risks separately:
+
+1. **Verb tense:** check that the tense matches the time relationship and remains consistent where the meaning has not changed.
+2. **Noun number:** check whether a noun refers to one item, a countable plural, or a general category, and make its determiner and verb agree.
+3. **Subject–verb agreement:** identify the true subject, especially when a long phrase or relative clause appears between the subject and verb.
+
+Use the learner's own recurring errors to decide which checks deserve the most attention. A short checklist should make review more specific, not force every writer through an identical sequence or a fixed number of minutes. [Source: YT-2vd0I_7kR_4]
+
+Relative clauses and conditionals are useful ways to express relationships such as identification, qualification, cause, or hypothetical consequence. They can contribute to grammatical range when the sentence genuinely needs that relationship and the learner controls the form. Do not insert them merely to make a sentence look complex, require them in every essay, or claim that either structure guarantees a particular band. [Source: YT-2vd0I_7kR_4]
 
 ### Comparison structures and easily confused forms
 
