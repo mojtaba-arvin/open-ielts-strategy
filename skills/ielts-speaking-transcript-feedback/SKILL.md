@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.29.0
+  version: 1.30.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -108,8 +108,6 @@ the same expression mechanically or add idioms solely to demonstrate range.
 Practice should test whether the learner can recognize a suitable opportunity
 in varied, independently worded prompts—not whether they can insert a memorized
 phrase into every answer. [Source: TR-1522]
-
-Do not treat an idiom as a score shortcut or a required feature of every response. A memorized expression is useful only when its meaning, grammatical form, register, and context fit the learner's intended point; a familiar accurate phrase may be better than an impressive-sounding but unsuitable one. Do not promise a band increase from inserting idioms or recommend a phrase quota. [Source: TR-1649]
 
 ## Accent, intelligibility, and dialectal language
 
@@ -354,12 +352,33 @@ When a multiword expression has both literal and figurative uses, explain the in
 
 Assess colloquial language for meaning, collocation, register, audience, and fit to the learner's intended point. Do not recommend slang, novelty, or less-common wording as an automatic score advantage, and do not force a phrase into an unrelated answer. [Source: TR-1285]
 
+
+## Explaining personal names and naming traditions
+
+For a question about a name, distinguish three things: the name's linguistic or historical meaning, the reason a family chose it, and any person or tradition it commemorates. These may be related, but they are not the same claim. A concise answer can explain the family connection even when the exact etymology is unknown. [Source: YT-1rxzXsdFVEY]
+
+When describing a naming practice, scope the statement to what the speaker knows: "in my family", "among some relatives", or "in the community I grew up in". Do not turn one family's practice into a rule for an entire culture or assume that everyone who shares a cultural identity follows the same custom. [Source: YT-1rxzXsdFVEY]
+
+If the origin or meaning is uncertain, use a brief hedge ("I think it may mean..." / "I'm not completely sure about the origin") or leave that detail out. Do not invent a confident etymology. For Part 1, answer directly and add one or two relevant details—such as who chose the name or why it matters to the speaker—rather than delivering an extended family history. [Source: YT-1rxzXsdFVEY]
+
 ## Handling an unfamiliar Part 2 topic
 
 If a Part 2 topic is unfamiliar, do not pretend to have specialist knowledge. Identify a relevant point you genuinely can discuss—such as a personal memory, an observation, a related experience, or a limited fact you can state confidently—and use it to build a coherent response. Briefly acknowledge the knowledge gap when it helps, then develop the part you can explain. [Source: YT--VG0J-I8WXw]
 
 Keep factual claims within what the learner knows. A response can remain relevant through personal significance, description, or reflection; it does not need an encyclopedic explanation of the topic. Use cautious wording for uncertain details and avoid inventing technical facts merely to fill the speaking time. [Source: YT--VG0J-I8WXw]
 
+
+
+## Expressing near-equivalence and proximity precisely
+
+Choose the expression according to the relationship being described, not simply because it sounds sophisticated.
+
+- **Virtually / practically + adjective or verb phrase** can express that something is almost entirely or nearly the case (for example, *virtually impossible*). Check the intended degree and the natural collocation; these adverbs are not interchangeable in every context. [Source: YT-1j9LOX3JZCQ]
+- **Verge on / border on + noun phrase or adjective** describes approaching a boundary or quality (for example, *verges on chaos* or *borders on absurd*). Do not insert *to* after *on*. A gerund phrase can also follow where it fits naturally (for example, *verges on becoming unmanageable*). [Source: YT-1j9LOX3JZCQ]
+- **Come within an inch of + noun phrase or gerund** describes coming extremely close to an outcome, whether narrowly avoiding it or nearly achieving it (for example, *came within an inch of missing the connection*). Because *of* is a preposition here, use a noun phrase or gerund, not an infinitive. [Source: YT-1j9LOX3JZCQ]
+- **Within striking distance of + target** commonly frames a goal, threshold, or measurable outcome as close to being reached. It is often figurative; for ordinary physical proximity, choose a more direct expression when that is what you mean. [Source: YT-1j9LOX3JZCQ]
+
+In Speaking, one well-chosen expression is more effective than stacking several near-synonyms into a short answer. Evaluate meaning, grammatical pattern, collocation, and register together. If the phrase makes the answer less clear or sounds rehearsed, use simpler language. Lexical rarity or idiom density does not guarantee a higher band score. [Source: YT-1j9LOX3JZCQ]
 
 ## Fixed expressions and idiom accuracy
 
@@ -390,8 +409,6 @@ The main task line defines what the candidate is being asked to describe. Treat 
 Use the stated speaking window as a boundary, not a reason to pad. Develop the response sufficiently and naturally within the allowed time; do not assume that exactly two minutes is a universal scoring threshold or extend an answer with repetition. [Source: TR-1603]
 
 A transcript can be checked for cue-card focus, relevant coverage, sequencing, and unnecessary detail. It cannot establish how long the learner spoke or whether the response reached a particular duration; do not infer timing from text length alone. [Source: YT--s4S92loZTo] [Source: TR-1603]
-
-For a Part 2 rehearsal, use a timer in a separate practice attempt to become familiar with the response window; after planning, practise delivering the answer without repeatedly checking the clock. When the prompt asks for an event or experience, a coherent story can organize context, key actions, a complication or turning point, and the outcome. Do not force a story onto a descriptive prompt, add filler to reach a target, or treat a timed rehearsal as evidence of actual performance in a different attempt. Transcript length alone never establishes duration. [Source: TR-1649]
 
 
 
@@ -442,8 +459,6 @@ Do not ban common words or force a synonym every time a word recurs. Repetition 
 Answer the question honestly, even when the topic is not a personal interest. State the preference or limitation neutrally, give a relevant reason, and—if it helps—connect to a related experience or aspect you can discuss. Keep the connection close enough to the original question that the answer still addresses it; do not silently replace the requested topic with an unrelated favourite subject. [Source: YT-0bPBjAI8mIo]
 
 Do not manufacture enthusiasm, pretend to hold a view, or assume what the examiner personally likes. A balanced or negative opinion can be expressed naturally and developed with specific detail. Avoid repeating blunt negative labels when a more precise explanation communicates the same view. [Source: YT-0bPBjAI8mIo]
-
-Match the answer to the kind of information the question requests. For a preference, opinion, or future possibility, a truthful statement about what the learner would like, might choose, or is unsure about can answer the prompt even when they have not personally done the activity. Do not turn that flexibility into permission to invent a past event: when the prompt explicitly asks what happened, use a genuine relevant experience or state the limitation and make the closest honest connection. [Source: TR-1647]
 
 ## Part 3: topic knowledge and answer completion
 
