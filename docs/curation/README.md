@@ -90,12 +90,14 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Study planning
 
+- [Structured peer-assisted practice](peer-assisted-practice.md)
 - [Study-planning foundations](study-planning-foundations.md)
 - [Short-horizon study planning](short-horizon-study-planning.md)
 - [Study prioritization](reading-evidence-elimination-and-study-prioritization.md)
 
 ## Recent incremental batch records
 
+- [Batch 74 — Peer practice and age descriptors](../knowledge-curation-batch-74.md)
 - [Batch 73 — Narrowing transitions](../knowledge-curation-batch-73.md)
 - [Batch 72 — Pauses, fillers, and idiom register](../knowledge-curation-batch-72.md)
 - [Batch 71 — Connected speech and anecdotal evidence](../knowledge-curation-batch-71.md)
