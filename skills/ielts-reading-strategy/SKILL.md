@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 1.4.0
+  version: 1.5.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
@@ -209,3 +209,16 @@ When a learner already watches or listens to English-language material, followin
 When the learner has a short preparation window, use recent practice evidence to identify which question types and error patterns need the most attention. Prioritize focused work on those weaknesses while maintaining enough broader practice to apply strategies across a complete task. Adjust the balance as accuracy and timing change; do not prescribe a universal daily mock-test quota or imply that an intensive schedule guarantees a particular band score. [Source: TR-1535]
 
 For a tempting answer option, treat repeated wording from the question as a navigation clue only. Return to the passage, look for a paraphrased statement where relevant, and compare the complete proposition—including scope, polarity, and qualification—with the evidence. Reject options that repeat a keyword but change or overstate the passage's meaning. [Source: TR-1535]
+
+
+## Verify linked evidence in True/False/Not Given tasks
+
+When a named person or topic appears in a sentence that seems to support a True/False/Not Given statement, inspect the following sentence if a pronoun or demonstrative expression links the ideas. The later sentence may qualify, reject, or reframe the apparent claim. Classify the complete proposition from the connected evidence, not from a partial keyword overlap. [Source: TR-1271]
+
+Use the same follow-through for Yes/No/Not Given questions when the linked sentence clarifies the writer's position. A reference word is a signal to inspect the relation; it does not determine whether the statement is True, False, or Not Given by itself. [Source: TR-1271]
+
+## Infer unfamiliar vocabulary cautiously from context
+
+Do not stop at every unfamiliar word. First identify its grammatical role and the nearby semantic category, examples, explanation, or contrast. Use those clues to decide whether the question's meaning can be established without a dictionary-level definition. [Source: TR-1271]
+
+Treat a category clue as supporting evidence, not permission to guess. If the context establishes the relevant category or relationship, use that limited meaning and verify the full statement. If the unknown term is decisive and the passage gives no usable clue, preserve uncertainty rather than inventing a definition or forcing a match. [Source: TR-1271]
