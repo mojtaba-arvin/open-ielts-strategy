@@ -2621,5 +2621,50 @@
       "selects_relevant_features": 1,
       "does_not_force_route_elsewhere": 1
     }
+  },
+  {
+    "id": "speaking-pause-respond-before-model",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1315"
+    ],
+    "input": "A learner watches an authorized IELTS practice clip. They usually listen to the sample response first and then repeat it word for word.",
+    "expected": "Recommend pausing after the question, answering independently in the appropriate speaking style, then comparing the attempt with the model for relevance and organization. The learner may repeat with less preparation, but should not memorize or reproduce the model. [Source: TR-1315]",
+    "rubric": {
+      "answers_before_model": 1,
+      "compares_relevance_and_structure": 1,
+      "reduces_pause_gradually": 1,
+      "avoids_memorization": 1
+    }
+  },
+  {
+    "id": "speaking-holiday-prompt-regional-sense",
+    "category": "boundary",
+    "source_ids": [
+      "YT-4xdktuh6B3U"
+    ],
+    "input": "The learner sees two prompts: 'How do you usually spend your holidays?' and 'Are public holidays important in your country?' They answer both by describing national festivals.",
+    "expected": "Explain that context signals different senses: the first normally asks about vacation time, while the second asks about official days off. Interpret the wording in context and ask briefly for clarification only if it remains genuinely unclear. [Source: YT-4xdktuh6B3U]",
+    "rubric": {
+      "uses_context_to_disambiguate": 1,
+      "distinguishes_vacation_from_public_day": 1,
+      "does_not_assume_one_global_sense": 1,
+      "clarifies_only_if_needed": 1
+    }
+  },
+  {
+    "id": "speaking-uniform-question-does-not-invite-relabeling",
+    "category": "boundary",
+    "source_ids": [
+      "YT-43xi-9m-wX0"
+    ],
+    "input": "The examiner asks, 'Do you wear a uniform at work?' The learner wears ordinary business-casual clothing under a flexible dress code, not a standardized uniform.",
+    "expected": "Recommend a truthful direct answer that distinguishes a dress code from a uniform. The learner may briefly explain the workplace clothing policy or mention a past relevant role if it answers the question; do not relabel ordinary attire as a uniform. [Source: YT-43xi-9m-wX0]",
+    "rubric": {
+      "answers_truthfully": 1,
+      "distinguishes_uniform_from_dress_code": 1,
+      "does_not_relabel": 1,
+      "adds_only_relevant_detail": 1
+    }
   }
 ]
