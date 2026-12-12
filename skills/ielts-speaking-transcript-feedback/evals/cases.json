@@ -2921,5 +2921,35 @@
       "mentions_timing_or_format": 1,
       "discourages_last_minute_cramming": 1
     }
+  },
+  {
+    "id": "speaking-small-business-cue-card-scale-constraint",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-B_In8OXPe7c"
+    ],
+    "input": "Synthetic Part 2 cue card: 'Describe a successful small business you know.' The learner plans to describe a multinational retailer with tens of thousands of employees.",
+    "expected": "Explain that the example conflicts with the scale constraint. Suggest a genuinely small independent business or start-up and identify a couple of concrete scale indicators before developing its success. [Source: YT-B_In8OXPe7c]",
+    "rubric": {
+      "detects_scale_constraint": 1,
+      "rejects_large_corporation": 1,
+      "suggests_plausible_small_business": 1,
+      "keeps_response_prompt_relevant": 1
+    }
+  },
+  {
+    "id": "speaking-small-business-no-size-assumption-from-fame",
+    "category": "boundary",
+    "source_ids": [
+      "YT-B_In8OXPe7c"
+    ],
+    "input": "A learner says the best example for a small-business cue card must be a famous global brand because the examiner will recognize it.",
+    "expected": "Reject familiarity or fame as a substitute for prompt fit. Ask the learner to choose a business whose actual scale can be described accurately; a modest local firm can satisfy the task. [Source: YT-B_In8OXPe7c]",
+    "rubric": {
+      "prioritizes_prompt_fit": 1,
+      "does_not_equate_fame_with_small_scale": 1,
+      "accepts_modest_example": 1,
+      "avoids_invented_facts": 1
+    }
   }
 ]
