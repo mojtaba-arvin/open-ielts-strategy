@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.27.0
+  version: 0.28.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -362,3 +362,11 @@ Retain active voice when the actor, responsibility, or cause is important to the
 The existing Academic Task 1 process-diagram guidance still applies: use passive when the diagram focuses on a stage or result and does not identify an important actor, and use active when a named agent performs a meaningful action. Extend the same information-focus principle to Task 2, but do not convert every sentence about people or institutions into passive voice. [Source: TR-874]
 
 Treat passive voice as a grammatical choice, not a formality badge or score shortcut. Prefer the voice that makes the claim clearest and most accurate; a well-formed active sentence is not inferior merely because it is active. [Source: TR-874]
+
+## Formal wording for punishment and consequences
+
+In analytical or academic writing, prefer precise neutral wording for punishment and its absence. "Face no repercussions" can describe experiencing no adverse consequences; alternatives such as "avoid punishment" or "escape sanctions" may be more precise when the sentence refers specifically to a penalty. Check that the chosen phrase matches the evidence and does not imply that a person escaped every consequence when only one penalty was avoided. [Source: TR-1186]
+
+Treat expressions such as "get away with it" and "get off scot-free" as conversational idioms. They may be suitable in a quoted example or an intentionally informal context, but they are usually less appropriate than a precise neutral expression in a formal Task 2 argument. Do not ban a phrase mechanically; assess register, meaning, and the task's communicative purpose. [Source: TR-1186]
+
+Do not confuse "born with a silver spoon"—an expression about being born into wealth or privilege—with language describing whether someone was punished. Use each expression only for the meaning it actually carries. [Source: TR-1186]
