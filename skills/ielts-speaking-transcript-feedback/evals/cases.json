@@ -2771,5 +2771,50 @@
       "distinguishes_humour_from_insult": 1,
       "prefers_precision_when_uncertain": 1
     }
+  },
+  {
+    "id": "speaking-ancient-not-generic-synonym-for-old",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-9PbzCpvKxBA"
+    ],
+    "input": "A learner describes a laptop purchased several years ago as 'ancient' only because it is older than their current device.",
+    "expected": "Explain that 'ancient' usually suggests a very remote historical age and is exaggerated for an ordinary device. Recommend 'old', 'older', or a precise description such as 'outdated' if the technology is no longer current. [Source: YT-9PbzCpvKxBA]",
+    "rubric": {
+      "identifies_time_depth_mismatch": 1,
+      "distinguishes_age_from_obsolescence": 1,
+      "offers_precise_alternative": 1,
+      "avoids_fixed_year_threshold": 1
+    }
+  },
+  {
+    "id": "speaking-antiquated-describes-outdated-practice",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-9PbzCpvKxBA"
+    ],
+    "input": "A learner writes: 'The company still uses an antiquated paper-based approval process.' They ask whether 'antiquated' simply means very old.",
+    "expected": "Explain that 'antiquated' emphasizes that a method or system is outdated or no longer suitable, not just its age. Accept the word if the intended criticism is that the process is obsolete or out of date. [Source: YT-9PbzCpvKxBA]",
+    "rubric": {
+      "distinguishes_outdated_from_old": 1,
+      "checks_referent_type": 1,
+      "accepts_contextual_use": 1,
+      "explains_connotation": 1
+    }
+  },
+  {
+    "id": "speaking-old-school-is-informal-and-not-identical-to-antiquated",
+    "category": "boundary",
+    "source_ids": [
+      "YT-9PbzCpvKxBA"
+    ],
+    "input": "A learner says their grandfather has an 'old-school' approach to repairing bicycles and means this positively, because he prefers traditional techniques.",
+    "expected": "Accept 'old-school' as an informal, potentially approving or nostalgic description of a traditional approach. Do not replace it automatically with 'antiquated', which would imply that the method is outdated or unsuitable. [Source: YT-9PbzCpvKxBA]",
+    "rubric": {
+      "recognizes_informal_register": 1,
+      "recognizes_positive_or_nostalgic_connotation": 1,
+      "distinguishes_from_antiquated": 1,
+      "avoids_mechanical_synonym_swap": 1
+    }
   }
 ]
