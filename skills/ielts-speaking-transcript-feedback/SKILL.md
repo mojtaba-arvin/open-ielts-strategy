@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.27.0
+  version: 1.28.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -278,6 +278,17 @@ Distinguish accepting responsibility from assigning it to someone else. A direct
 Treat "tattle on" as informal and often associated with children reporting another person's minor wrongdoing. For serious misconduct or formal contexts, prefer a precise neutral expression such as "report" or "inform the relevant authority". Regional and child-directed variants may differ; do not present one variant as universally standard. [Source: TR-1261]
 
 Do not encourage learners to invent a negative story, falsely accuse someone, or insert several idioms to appear advanced. Use blame expressions only when they truthfully describe the event and fit the speaker's intended stance. A clear ordinary phrase is preferable to an idiom whose meaning, form, or social implication is uncertain. [Source: TR-1261]
+
+
+## Expressions for escaping punishment and facing consequences
+
+"Get away with something" has more than one context-dependent use. In a wrongdoing context, it can mean avoiding detection or punishment. In a colloquial, non-criminal context, it can mean managing to wear or do something successfully when it suits the person, close to "pull it off". Use the surrounding sentence to identify the intended sense; do not assume it always describes crime or rule-breaking. [Source: TR-1186]
+
+"Get off scot-free" is narrower and stronger: it emphasizes escaping without any negative consequences. Do not use it when the person still faced a meaningful penalty, warning, or other adverse result. Preserve the fixed spelling "scot-free". [Source: TR-1186]
+
+"Face no repercussions" is a more formal, neutral way to describe experiencing no adverse consequences. It can suit an analytical discussion when the meaning is precise. By contrast, "get away with it" and "get off scot-free" are more conversational and may sound out of place in formal writing. Choose wording by register and intended meaning, not by perceived sophistication. [Source: TR-1186]
+
+Keep "born with a silver spoon (in one's mouth)" separate from punishment expressions: it refers to being born into wealth or privilege, not to escaping consequences for a particular action. Do not use it as a synonym for "get away with" or infer an individual's conduct from their background. [Source: TR-1186]
 
 ## Context-sensitive idiom: encouragement and pressure
 
