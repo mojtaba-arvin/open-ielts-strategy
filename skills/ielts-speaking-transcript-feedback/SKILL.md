@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.34.0
+  version: 1.35.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -101,6 +101,8 @@ another supplied topic may be enough. For narrative tasks, a specific personal
 experience can support richer development when relevant. Do not claim that a
 particular topic is guaranteed to appear, and do not invent facts about the
 learner's life. [Source: TR-1522]
+
+If a question presupposes a practice the learner does not follow, answer that factually rather than relabelling a related practice to fit. For example, ordinary business-casual clothing is not automatically a uniform. A past role or a relevant example may be mentioned only if it genuinely answers the question. [Source: YT-43xi-9m-wX0]
 
 Allow either positive or negative framing when it matches the learner's story,
 and encourage natural lexical variety across separate answers. Do not repeat
@@ -226,6 +228,8 @@ No audio analysis, pronunciation assessment, certification, official score, exam
 
 For self-directed speaking practice, use a repeatable recording-review-retry cycle: answer a learner-selected prompt, review the recording privately using their own tools, create or inspect their own transcript, make a short prioritized note set, and answer the same prompt again to test whether the revision improved relevance, specificity, organization, and lexical control. Repeating a prompt is a practice technique, not proof of a higher IELTS band. [Source: YT--3pQNWotMCg] [Source: TR-1514]
 
+Use a pause-and-respond exercise with an authorized sample question: pause before the model response, answer independently within the appropriate part's response style, then compare the attempt with the model for relevance, organization, and useful language choices. Repeat with a shorter pause or without pausing as the learner becomes more fluent. Do not copy the model answer or treat its vocabulary as a script. [Source: TR-1315]
+
 When reviewing an answer against its supplied question, check first whether it answers the actual request. Flag topic drift, unnecessary background, repetition, and vague claims; encourage one or two relevant details that make the response specific. Do not invent the prompt when it is absent. [Source: YT--3pQNWotMCg]
 
 For Part 3, assess linking expressions by their logical function and variety, not by raw count. Identify repetitive or overused transitions and recommend alternatives only where they accurately express the relationship between ideas. Do not turn the response into a list of memorized connectors. [Source: YT--3pQNWotMCg]
@@ -334,6 +338,8 @@ If a learner asks whether they should slow down, speed up, or change intonation,
 Choose vocabulary for semantic accuracy, collocation, register, and fit to the learner's intended message. A less familiar or more sophisticated-looking near-synonym can change meaning, degree, or connotation; recommend it only when its sense and grammatical use fit the context. Retain clear wording when a proposed substitution is uncertain. [Source: YT---wivPCMhzE]
 
 Assess regional and dialectal vocabulary in context. Do not label an established expression incorrect solely because it is less familiar in another English variety. Check whether the intended meaning is recoverable, the expression fits the task and register, and the wording is clear to a broad audience. When ambiguity is material, offer a widely intelligible alternative without requiring the learner to imitate one national variety. [Source: TR-1176]
+
+For regionally variable words in a prompt, use the surrounding context to identify the intended sense before answering. For example, “holiday” may refer to a vacation or to a public day off in different varieties and contexts. If the intended meaning remains genuinely unclear, a brief clarification is better than confidently answering a different sense. [Source: YT-4xdktuh6B3U]
 
 ## Part 2: developing a coherent personal narrative
 

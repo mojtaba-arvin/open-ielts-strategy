@@ -2233,5 +2233,35 @@
       "accepts_object_pronoun_to_recipient": 1,
       "explains_complement_patterns": 1
     }
+  },
+  {
+    "id": "writing-task1-preserve-age-intervals",
+    "category": "boundary",
+    "source_ids": [
+      "YT-3xoBxfQzFKY"
+    ],
+    "input": "A synthetic Academic Task 1 chart groups respondents into ages 12–14 and 15–17. The learner rewrites these as 'middle-school students' and 'high-school students' even though the chart gives no country or school-system context.",
+    "expected": "Recommend preserving the exact numerical ranges or using neutral age-group descriptions. Do not map the intervals to school stages whose meaning varies by country unless the visual or context supports that mapping. [Source: YT-3xoBxfQzFKY]",
+    "rubric": {
+      "preserves_numeric_boundaries": 1,
+      "avoids_unsupported_school_labels": 1,
+      "maintains_task1_register": 1,
+      "does_not_invent_context": 1
+    }
+  },
+  {
+    "id": "writing-collective-noun-agreement-by-intended-meaning",
+    "category": "boundary",
+    "source_ids": [
+      "YT-5b10hLXBf7Y"
+    ],
+    "input": "A learner writes 'The committee are divided on the proposal' in a formal report and asks whether every collective noun must take a plural verb.",
+    "expected": "Explain that collective-noun agreement can depend on intended meaning and English variety. A group treated as one unit commonly takes singular agreement; a plural reading may occur in varieties that emphasize members. If clarity is important, rewrite as 'The members of the committee are divided.' Do not impose one universal rule for all collectives. [Source: YT-5b10hLXBf7Y]",
+    "rubric": {
+      "explains_unit_vs_members": 1,
+      "acknowledges_variety": 1,
+      "offers_explicit_plural_rewrite": 1,
+      "rejects_universal_rule": 1
+    }
   }
 ]

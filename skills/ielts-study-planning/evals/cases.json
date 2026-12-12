@@ -407,5 +407,84 @@
       "requires_error_review": 1,
       "includes_recovery": 1
     }
+  },
+  {
+    "id": "study-plan-remote-speaking-partner",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-3RJmdolWhjs"
+    ],
+    "input": "A learner wants interactive Speaking practice but has no IELTS partner in their city. They propose abandoning partner practice until they can meet someone locally.",
+    "expected": "Suggest a remote voice or video partner as a practical alternative. Structure the session around original IELTS-style questions, turn-taking, and focused feedback; retain solo practice as a supplement rather than a replacement for interaction. [Source: YT-3RJmdolWhjs]",
+    "rubric": {
+      "offers_remote_option": 1,
+      "keeps_interaction": 1,
+      "uses_task_shaped_practice": 1,
+      "does_not_replace_all_interaction": 1
+    }
+  },
+  {
+    "id": "study-plan-gist-first-media-learning",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-946"
+    ],
+    "input": "A learner watches English videos but pauses at every unfamiliar word and tries to transcribe every sentence. They become frustrated and rarely finish an episode.",
+    "expected": "Recommend a first pass for gist, followed by selective review of a small number of useful expressions or structures. Verify meaning, grammar, collocation, and register, then use selected items in original sentences or a summary. Do not require full transcription or reproduce copyrighted lyrics. [Source: TR-946]",
+    "rubric": {
+      "starts_with_gist": 1,
+      "selects_limited_language": 1,
+      "checks_meaning_and_use": 1,
+      "creates_original_output": 1,
+      "avoids_full_transcription": 1
+    }
+  },
+  {
+    "id": "study-plan-generate-valid-speaking-prompts",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1026"
+    ],
+    "input": "A learner enjoys discussing urban gardening with friends and wants to turn that interest into IELTS Speaking practice. They currently have only a casual conversation topic, not a question.",
+    "expected": "Help formulate an original IELTS-style prompt and classify it by the response function and speaking part—for example, a personal routine/preference, a describable event or place, or a broader Part 3 question about causes or benefits. Require a task-shaped answer rather than casual chat alone. [Source: TR-1026]",
+    "rubric": {
+      "uses_learner_interest": 1,
+      "formats_ielts_question": 1,
+      "classifies_response_function": 1,
+      "practises_in_expected_style": 1
+    }
+  },
+  {
+    "id": "study-plan-verify-test-day-logistics-and-recovery",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1018",
+      "TR-1413"
+    ],
+    "input": "A learner assumes the Speaking test will occur after the written modules at the same venue and plans to do a full mock exam late the night before.",
+    "expected": "Advise checking the official confirmation for appointment time, module schedule/order, venue, reporting time, ID, and centre-specific instructions; plan the route and arrival buffer. Recommend avoiding intensive new practice the night before, preparing essentials and alarms, and choosing a familiar relaxing activity. Do not prescribe supplements or a universal relaxation routine. [Source: TR-1018] [Source: TR-1413]",
+    "rubric": {
+      "checks_official_schedule": 1,
+      "plans_venue_and_arrival": 1,
+      "prepares_essentials": 1,
+      "avoids_last_minute_cramming": 1,
+      "keeps_relaxation_individualized": 1
+    }
+  },
+  {
+    "id": "study-plan-low-stakes-reading-confidence-bridge",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-54nua7l-Vuc"
+    ],
+    "input": "A learner repeatedly becomes overwhelmed by timed IELTS Reading passages and has begun avoiding all reading practice.",
+    "expected": "Offer a temporary bridge using short, accessible reading-comprehension tasks with clear questions, then gradually reintroduce IELTS-specific passages and timing. Explain that this supports engagement but does not replace IELTS practice or guarantee a score increase. Do not recommend deliberately distracting practice conditions. [Source: YT-54nua7l-Vuc]",
+    "rubric": {
+      "uses_accessible_comprehension_tasks": 1,
+      "frames_as_temporary_bridge": 1,
+      "returns_to_ielts_practice": 1,
+      "avoids_score_guarantee": 1,
+      "avoids_forced_distractions": 1
+    }
   }
 ]
