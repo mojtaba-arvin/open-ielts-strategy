@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.6.0
+  version: 0.7.0
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524]
+  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -162,3 +162,13 @@ Use low-pressure self-talk as an optional way to generate ideas, rehearse possib
 Use varied, reliable reading and listening to build a flexible store of background ideas for broad public themes. For each theme, note a few causes, effects, contrasting viewpoints, or examples that the learner can explain in their own words. Rotate topics and revisit them in short speaking or writing tasks rather than memorizing complete responses. [Source: YT-0i0rIusqR0k]
 
 Do not treat topic lists as predictions of the exam, and do not spend so much time collecting background facts that deliberate practice and feedback are displaced. The goal is to make it easier to reason about unfamiliar questions, not to become an expert on every possible subject. [Source: YT-0i0rIusqR0k]
+
+## Researching current, locally relevant topic examples
+
+For a broad public theme, choose a small number of current issues that the learner can explain accurately and that have a genuine connection to their location, interests, or experience. Use reliable, recent sources rather than recycling an old sample-answer list. Do not assume a topic will appear on the exam or chase an unusual example simply to sound original. [Source: TR-1464]
+
+Build a compact explanation chain for each selected issue: identify an underlying cause, explain the mechanism through which it operates, connect it to a practical or local effect, and consider a plausible response or trade-off. This creates a coherent line of reasoning and helps the learner move beyond a disconnected list of topic words. [Source: TR-1464]
+
+Keep verified facts separate from interpretation and prediction. Check dates and source quality before repeating a claim; qualify uncertain forecasts and avoid presenting one local anecdote as a universal pattern. For references to affected groups, use precise and respectful terminology suited to the people and context, taking current local usage into account rather than claiming that one contested term is universally preferred. [Source: TR-1464]
+
+Turn research into brief original practice: explain the cause-and-effect chain aloud, create a short writing outline, or answer a related prompt in the learner's own words. Use feedback to identify gaps and refine the explanation; do not memorize complete sample answers or allow topic research to displace deliberate task practice. [Source: TR-1464]
