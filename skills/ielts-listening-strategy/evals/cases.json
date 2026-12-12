@@ -830,5 +830,80 @@
       "verifies_delivery_specifics": 1,
       "avoids_inventing_format": 1
     }
+  },
+  {
+    "id": "listening-multi-speaker-contribution-map",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1pN62xwqVSU"
+    ],
+    "input": "A learner follows a three-person conversation but mixes up which person gave each reason and example.",
+    "expected": "Recommend a compact speaker map: identify each speaker, their main point or preference, and one supporting reason or example. Check the map against a second listen or transcript when available. [Source: YT-1pN62xwqVSU]",
+    "rubric": {
+      "tracks_speaker_identity": 1,
+      "records_main_point": 1,
+      "records_supporting_detail": 1,
+      "uses_review_evidence": 1
+    }
+  },
+  {
+    "id": "listening-multi-speaker-follow-up-and-clarification",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1pN62xwqVSU"
+    ],
+    "input": "In a fast conversation, a speaker asks a follow-up question and another speaker responds with a clarification rather than a new opinion.",
+    "expected": "Track the interaction as a question-response or clarification pair and update the original speaker's contribution only when the response actually adds or changes information. [Source: YT-1pN62xwqVSU]",
+    "rubric": {
+      "identifies_follow_up_function": 1,
+      "links_response_to_prompt": 1,
+      "distinguishes_clarification_from_new_view": 1,
+      "updates_notes_accurately": 1
+    }
+  },
+  {
+    "id": "listening-backchannels-vs-substantive-turns",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1pN62xwqVSU"
+    ],
+    "input": "A learner records every brief 'yeah' or 'right' as a separate opinion in a group discussion.",
+    "expected": "Explain that short backchannels often signal attention or acknowledgement rather than a new substantive position; use surrounding turns and intonation/context to decide whether the speaker contributes a new point. [Source: YT-1pN62xwqVSU]",
+    "rubric": {
+      "identifies_backchannel_function": 1,
+      "uses_context": 1,
+      "avoids_false_new_view": 1,
+      "retains_uncertainty_when_ambiguous": 1
+    }
+  },
+  {
+    "id": "listening-viewpoint-change-after-example",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1pN62xwqVSU"
+    ],
+    "input": "A speaker initially gives a preference, hears another person's example, then qualifies or changes the original position.",
+    "expected": "Record the initial view and the later qualification or change separately; listen for the reason or example that prompted the adjustment instead of flattening the whole exchange into one fixed opinion. [Source: YT-1pN62xwqVSU]",
+    "rubric": {
+      "records_initial_view": 1,
+      "records_later_qualification": 1,
+      "links_change_to_context": 1,
+      "avoids_flattening_opinions": 1
+    }
+  },
+  {
+    "id": "listening-natural-overlap-is-supplementary",
+    "category": "boundary",
+    "source_ids": [
+      "YT-1pN62xwqVSU"
+    ],
+    "input": "A learner asks whether all IELTS Listening recordings contain speakers interrupting or talking over each other because natural conversation practice includes overlap.",
+    "expected": "Clarify that rapid turn-taking or occasional overlap can be useful supplementary listening exposure, but it is not a universal claim about IELTS recordings; practise the official task types and instructions separately. [Source: YT-1pN62xwqVSU]",
+    "rubric": {
+      "labels_supplementary_practice": 1,
+      "avoids_universal_exam_claim": 1,
+      "keeps_official_task_practice": 1,
+      "does_not_invent_test_format": 1
+    }
   }
 ]
