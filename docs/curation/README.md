@@ -13,6 +13,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Writing
 
+- [Qualifiers and semantic precision](writing-qualifiers-and-semantic-precision.md)
 - [Grammar practice and error review](grammar-practice-and-error-review.md)
 - [Comparison language and usage](comparison-language-and-usage.md)
 - [Task 2 introductions and thesis alignment](writing-task2-introductions-and-thesis-alignment.md)
@@ -93,6 +94,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Recent incremental batch records
 
+- [Batch 70 — Qualifiers and semantic precision](../knowledge-curation-batch-70.md)
 - [Batch 68 — Task 1 precision and study-practice routines](../knowledge-curation-batch-68.md)
 - [Batch 67 — Cross-skill strategies and delivery-mode practice](../knowledge-curation-batch-67.md)
 - [Batch 61 — Relative-clause accuracy in Writing and Speaking](../knowledge-curation-batch-61.md)
