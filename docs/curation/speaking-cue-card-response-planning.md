@@ -5,6 +5,7 @@
 | Source ID | Skill destination | Generalized learning areas |
 |---|---|---|
 | TR-1603 | Speaking Feedback | Cue-card planning, main-task focus, flexible use of supporting points, preparation notes, response-window boundaries |
+| TR-1649 | Speaking Feedback | Timed rehearsal as preparation, narrative organization for event prompts, no duration inference from transcript text |
 
 ## Quality constraints
 
