@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.14.0
+  version: 0.15.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -51,6 +51,8 @@ Do not request or process audio, recordings, official test passages, answer keys
 For a single-speaker monologue on an everyday social topic, prepare for an extended information sequence and use concise question-led attention cues to stay engaged. Do not assume that every Part 2 task has the same topic or question format. [Source: TR-1519]
 
 Before the recording, inspect the task instructions and scan the upcoming questions or visual prompts. Identify the key relationship in each question (for example, original purpose, date of conversion, floor/location, current exhibit, permission, or closing time) rather than trying to memorize the full sentence. [Source: TR-1519]
+
+If the task introduction identifies the general topic before the audio begins, briefly activate a few related concepts and vocabulary categories that may help you follow the situation. Keep this brainstorm short and provisional; it must not replace reading the questions, predict exact answers, or distract from evidence in the recording. [Source: TR-967]
 
 Make a quick prediction about the answer type or semantic category: a date, time, place, person, event, object, or activity. Treat this as a listening hypothesis, never as the answer itself; revise it when the recording provides contrary evidence. [Source: TR-1519]
 
