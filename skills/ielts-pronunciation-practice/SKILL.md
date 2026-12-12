@@ -9,11 +9,11 @@ compatibility: >-
   Text-first coaching with learner-side audio practice; no external tools,
   audio storage, or automatic pronunciation scoring required.
 metadata:
-  version: 0.4.0
+  version: 0.5.0
   output_type: pronunciation-practice
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [TR-1158, YT-hV0mjc23PLY, TR-1415, TR-1428, YT-BFmcx1wya5c]
+  source_ids: [TR-1158, YT-hV0mjc23PLY, TR-1415, TR-1428, YT-BFmcx1wya5c, TR-1184]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -158,6 +158,14 @@ Evaluate target selection, articulation awareness, listening/production
 practice, recording review, text/audio boundaries, accent sensitivity, and
 absence of score guarantees.
 
+
+## Lexical stress in multisyllabic words
+
+Use the word's pronunciation, not spelling alone, to identify its syllables and primary stress. For many two-syllable words, nouns and adjectives tend to carry first-syllable stress while related verbs may carry second-syllable stress; treat this as a useful tendency, not a universal rule. Confirm the stress of the specific word and meaning with a reliable pronunciation dictionary or audio model, especially when noun and verb forms differ. [Source: TR-1184]
+
+For longer words and related word families, do not rely on a long list of suffix rules while speaking. Listen to each form, mark its primary stress, repeat it in a meaningful sentence, then record and compare the learner's attempt with the reference. Stress may shift across related forms, so practise the actual word the learner needs rather than assuming one pattern applies to the whole family. [Source: TR-1184]
+
+Assess lexical stress only when usable audio is available. A written transcript can show which word was chosen but cannot reveal which syllable the learner emphasized. Do not claim that every word has only one kind of stress or ignore secondary stress in longer words; focus feedback on the primary prominence and intelligibility relevant to the target word. [Source: TR-1184]
 
 ## Meaning-matched intonation
 
