@@ -2158,5 +2158,80 @@
       "retains_useful_detail": 1,
       "removes_unnecessary_complexity": 1
     }
+  },
+  {
+    "id": "writing-task2-related-category-is-not-task-scope",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1112"
+    ],
+    "input": "Synthetic Task 2 prompt asks whether printed newspapers remain useful for older adults. The learner's outline discusses novels and online video platforms without explaining their relevance to printed newspapers.",
+    "expected": "Flag the outline as off-scope: related media are not substitutes for the named subject. Re-anchor each point to the usefulness of printed newspapers for the specified group. [Source: TR-1112]",
+    "rubric": {
+      "identifies_named_subject": 1,
+      "detects_neighboring_category": 1,
+      "requires_explicit_relevance": 1,
+      "redirects_to_prompt": 1
+    }
+  },
+  {
+    "id": "writing-task2-who-what-why-example-development",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1551"
+    ],
+    "input": "Synthetic Task 2 prompt asks how public parks benefit city residents. The learner's support is only: 'I used a park last weekend and it was good.'",
+    "expected": "Use selected prompts such as who used the park, what facility was used, when or why it mattered, and how that experience illustrates a wider benefit. Do not force every W/H question; develop only details that support the argument. [Source: TR-1551]",
+    "rubric": {
+      "uses_relevant_detail_prompts": 1,
+      "connects_example_to_claim": 1,
+      "selects_only_useful_details": 1,
+      "avoids_checklist_overload": 1
+    }
+  },
+  {
+    "id": "writing-task2-reread-prompt-before-drafting",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1015"
+    ],
+    "input": "Synthetic Task 2 prompt asks whether governments should restrict private car use in city centres. The learner's outline focuses on building more roads and has not addressed restriction.",
+    "expected": "Before drafting, re-read the exact prompt, identify the mismatch, and revise the thesis and supporting points so they answer whether restrictions should be imposed. Do not polish an off-task outline. [Source: TR-1015]",
+    "rubric": {
+      "rechecks_exact_prompt": 1,
+      "detects_outline_mismatch": 1,
+      "revises_before_drafting": 1,
+      "does_not_draft_off_task": 1
+    }
+  },
+  {
+    "id": "writing-targeted-proofreading-tense-number-agreement",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2vd0I_7kR_4"
+    ],
+    "input": "Synthetic draft contains: 'Last year the programme improve access. Several student attends the sessions every week. The results was encouraging.'",
+    "expected": "Run a focused pass: correct past tense ('improved'), plural noun number ('students'), subject–verb agreement ('attend'), and plural subject agreement ('results were'). Explain the checks as a targeted routine, not a fixed-time or score guarantee. [Source: YT-2vd0I_7kR_4]",
+    "rubric": {
+      "checks_tense_consistency": 1,
+      "checks_noun_number": 1,
+      "checks_subject_verb_agreement": 1,
+      "avoids_fixed_time_claim": 1
+    }
+  },
+  {
+    "id": "writing-suggest-recommend-advise-complement-patterns",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "Review these synthetic sentences: 'The report recommends people to review the plan.' 'The tutor advised the team to check the figures.' 'I recommended it to my colleague.'",
+    "expected": "Correct the first to 'recommends that people review/should review the plan' or 'recommends reviewing the plan'; retain the second and third as grammatical. Explain that recommend/suggest can take gerunds or that-clauses, advise can take an object plus to-infinitive, and a thing pronoun can be recommended to a recipient. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "corrects_recommend_person_to_infinitive": 1,
+      "accepts_advise_object_to_infinitive": 1,
+      "accepts_object_pronoun_to_recipient": 1,
+      "explains_complement_patterns": 1
+    }
   }
 ]
