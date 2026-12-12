@@ -284,5 +284,51 @@
       "describes_limited_scope": 1,
       "offers_realistic_practice": 1
     }
+  },
+  {
+    "id": "intonation-matches-positive-personal-meaning",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1428",
+      "YT-BFmcx1wya5c"
+    ],
+    "input": "A learner records an original answer about a genuinely exciting personal achievement, but the delivery sounds uniformly flat.",
+    "expected": "Use the recording as evidence to practise meaningful variation in pitch, emphasis, and vocal energy on key content, while keeping the delivery natural and intelligible. Do not prescribe exaggerated excitement or claim that one intonation pattern guarantees a score. [Source: TR-1428] [Source: YT-BFmcx1wya5c]",
+    "rubric": {
+      "uses_audio_evidence": 1,
+      "targets_meaningful_variation": 1,
+      "keeps_delivery_natural": 1,
+      "no_score_guarantee": 1
+    }
+  },
+  {
+    "id": "intonation-measured-tone-for-serious-content",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1428",
+      "YT-BFmcx1wya5c"
+    ],
+    "input": "A learner practises a serious discussion about public health and makes every sentence sound excited because they think expressive speech always means high energy.",
+    "expected": "Explain that expression should match the communicative meaning. A serious analytical response may need measured emphasis and a restrained tone; avoid both monotony and forced enthusiasm. [Source: TR-1428] [Source: YT-BFmcx1wya5c]",
+    "rubric": {
+      "matches_tone_to_meaning": 1,
+      "avoids_monotony": 1,
+      "avoids_forced_enthusiasm": 1,
+      "prioritizes_intelligibility": 1
+    }
+  },
+  {
+    "id": "intonation-not-inferred-from-transcript",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1428"
+    ],
+    "input": "A learner provides only a written answer with exclamation marks and asks whether their intonation sounded excited and varied.",
+    "expected": "State that text alone cannot reveal pitch, vocal energy, stress, or intonation. Offer a learner-side recording and review method instead of inferring delivery from punctuation or vocabulary. [Source: TR-1428]",
+    "rubric": {
+      "states_text_audio_boundary": 1,
+      "does_not_infer_delivery": 1,
+      "offers_recording_review": 1
+    }
   }
 ]
