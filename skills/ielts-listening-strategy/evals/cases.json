@@ -904,5 +904,95 @@
       "uses_context_carefully": 1,
       "does_not_overstate_process": 1
     }
+  },
+  {
+    "id": "listening-recovery-resume-current-question",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1587"
+    ],
+    "input": "During a practice recording, a learner realizes they missed one answer and starts mentally replaying the previous sentence while the next two questions are being discussed.",
+    "expected": "Advise the learner to release the missed item, identify the current question, and resume listening for its cues. Do not prescribe a fixed reset duration or encourage replaying missed content while the recording continues. [Source: TR-1587]",
+    "rubric": {
+      "releases_missed_item": 1,
+      "resumes_current_question": 1,
+      "avoids_mental_replay": 1,
+      "no_fixed_reset_quota": 1
+    }
+  },
+  {
+    "id": "listening-no-mid-audio-second-guessing",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1587"
+    ],
+    "input": "A learner has written a plausible answer but repeatedly changes it while the speaker is already discussing the next question.",
+    "expected": "Recommend keeping the answer provisional and returning to it only in a review period permitted by the current test format. Do not make an absolute claim that answers can never be revised. [Source: TR-1587]",
+    "rubric": {
+      "protects_current_attention": 1,
+      "defers_rechecking": 1,
+      "qualifies_review_by_test_format": 1,
+      "avoids_absolute_rule": 1
+    }
+  },
+  {
+    "id": "listening-sustained-attention-neutral-content",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1587"
+    ],
+    "input": "A learner listens only to short, highly entertaining clips and loses focus during longer, calm informational passages.",
+    "expected": "Add manageable practice with clear neutral or less engaging informational speech and gradually build sustained attention toward a complete IELTS-style section. Keep this supplementary to actual task-format practice and avoid a universal daily quota. [Source: TR-1587]",
+    "rubric": {
+      "adds_neutral_informational_input": 1,
+      "builds_attention_gradually": 1,
+      "retains_ielts_format_practice": 1,
+      "no_universal_quota": 1
+    }
+  },
+  {
+    "id": "listening-practise-concurrent-question-audio-answer-load",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1587"
+    ],
+    "input": "A learner understands a recording when listening casually but loses their place when they must read the next question, listen, and write an answer at the same time.",
+    "expected": "Practise the combined task demands in short, timed IELTS-style sections: track the current question, listen for paraphrased evidence, and record concise answers. Diagnose which part of the concurrent task causes the breakdown and target it without unrelated multitasking. [Source: TR-1587]",
+    "rubric": {
+      "rehearses_concurrent_demands": 1,
+      "tracks_question_position": 1,
+      "records_concisely": 1,
+      "uses_error_diagnosis": 1
+    }
+  },
+  {
+    "id": "listening-varied-topics-and-registers-beyond-entertainment",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1509"
+    ],
+    "input": "A learner listens almost exclusively to familiar entertainment podcasts and struggles with formal informational passages on unfamiliar subjects.",
+    "expected": "Recommend a balanced supplementary audio mix that includes clear informational or explanatory speech across varied topics and registers. Keep material understandable but occasionally challenging, and retain IELTS-format listening practice as the core exam preparation. [Source: TR-1509]",
+    "rubric": {
+      "broadens_genres": 1,
+      "broadens_topics": 1,
+      "includes_informational_register": 1,
+      "retains_ielts_task_practice": 1
+    }
+  },
+  {
+    "id": "listening-select-vocabulary-from-authentic-audio",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1509"
+    ],
+    "input": "A learner pauses after every sentence in a documentary to record every unfamiliar word and rarely completes a full listening segment.",
+    "expected": "Recommend selecting a small, useful set of unfamiliar expressions with context rather than collecting every word. Preserve time for comprehension and complete listening practice, then activate selected items in an original summary or response. [Source: TR-1509]",
+    "rubric": {
+      "selects_manageable_vocabulary": 1,
+      "records_context": 1,
+      "protects_comprehension_practice": 1,
+      "includes_active_reuse": 1
+    }
   }
 ]

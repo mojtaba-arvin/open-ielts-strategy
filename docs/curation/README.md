@@ -53,6 +53,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Personal-topic preparation across contrasting frames](speaking-personal-topic-preparation.md)
 - [Transcript feedback and self-review](speaking-transcript-feedback-and-self-review.md)
 - [Part 1 specificity and lexical precision](speaking-part1-specificity-and-lexical-precision.md)
+- [Part 1: partial and distant recollections](speaking-partial-recollection.md)
 - [Opinion attribution and reasoning](speaking-opinion-attribution-and-reasoning.md)
 - [Hypothetical conditionals](speaking-hypothetical-conditionals.md)
 - [Conditionals and consequences](speaking-conditionals-and-consequences.md)
@@ -83,6 +84,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Spelling and grammatical prediction](listening-spelling-and-grammatical-prediction.md)
 - [Multi-speaker listening and vocabulary learning](vocabulary-learning-and-multi-speaker-listening.md)
 - [Spelling and attention recovery](listening-spelling-and-attention-recovery.md)
+- [Sustained attention and recovery under listening load](listening-sustained-attention-and-recovery.md)
+- [Topical and register diversity in listening practice](listening-topical-and-register-diversity.md)
 - [Practice review and answer-key discipline](listening-practice-review-and-answer-key-discipline.md)
 
 ## Pronunciation
@@ -100,6 +103,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Recent incremental batch records
 
+- [Batch 80 — Topical and register diversity in listening](../knowledge-curation-batch-80.md)
+- [Batch 79 — Listening recovery and partial recollection](../knowledge-curation-batch-79.md)
 - [Batch 78 — Cue-card scope and scale constraints](../knowledge-curation-batch-78.md)
 - [Batch 77 — Future intentions, task-specific rehearsal, and expressive intonation](../knowledge-curation-batch-77.md)
 - [Batch 76 — Speaking test opening etiquette](../knowledge-curation-batch-76.md)
