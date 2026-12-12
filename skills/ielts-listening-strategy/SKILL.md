@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.16.0
+  version: 0.17.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967, YT-7J4vhY0U49M]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967, YT-7J4vhY0U49M, TR-1587]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -152,6 +152,9 @@ Treat conversational audio as a supplement, not a substitute for IELTS-format pr
 
 
 ## Recovering after a missed answer
+While the recording continues, avoid spending attention rechecking or changing an answer you have already recorded. Keep a provisional response if needed, then return to it only during a review period that the current test format actually provides. This protects attention for the next question; do not teach an absolute rule that answers can never be revised. [Source: TR-1587]
+
+
 
 If an answer is missed, release that item and rejoin the audio at the next question cue instead of replaying the missed section mentally while later information is arriving. Keep tracking the current item and preserve attention for the remaining questions. [Source: TR-1163]
 
@@ -200,6 +203,14 @@ Make supplementary listening deliberate rather than relying only on background a
 Use captions or subtitles as a temporary scaffold when the learner cannot yet follow the material. Check them after an initial attempt to locate missed words or phrases, then replay a suitable portion without captions. Reduce caption dependence as comprehension improves; do not make captions mandatory or treat them as evidence of listening ability. [Source: YT-3Dy0XOfh3VI]
 
 Record a small number of specific comprehension gaps after each attempt (such as an unfamiliar word, connected speech, reduced form, speaker change, or missed contrast). Choose the next replay or practice target from that error record rather than replaying the entire item without a purpose. Do not prescribe a universal daily-minute quota or promise a score increase. [Source: YT-3Dy0XOfh3VI]
+## Sustained attention under test-like listening demands
+
+Supplement varied-accent exposure with practice that builds sustained attention to clear, neutral, or less engaging informational speech, not only highly entertaining content. Gradually work toward a complete IELTS-style Listening section so the learner can maintain focus across longer passages. Choose material and duration to fit the learner's current level; do not prescribe a universal daily quota or require deliberately boring content. [Source: TR-1587]
+
+Practise the combined demands of following the current question, listening for paraphrased evidence, and recording a concise answer. Reduce unrelated multitasking during this practice. Review whether attention was lost through mind-wandering, question-position confusion, spelling effort, or premature answer revision, then target one cause in the next session. [Source: TR-1587]
+
+If attention slips or an answer is missed, acknowledge it briefly and resume at the current question's cues. Do not mentally replay the missed section or dwell on a fixed reset interval; the priority is to protect the information that is still arriving. [Source: TR-1587]
+
 ## Connected speech and standard spelling
 
 Recognize that connected speech can change how neighbouring sounds are realized or make a sound less audible. Assimilation occurs when a sound is influenced by a nearby sound; elision occurs when a sound is omitted in fluent speech. These processes vary with speaker, accent, rate, and context, so do not treat one surface pronunciation as a universal rule. [Source: YT-7J4vhY0U49M]
