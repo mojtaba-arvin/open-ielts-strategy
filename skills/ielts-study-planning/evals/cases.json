@@ -502,5 +502,65 @@
       "connects_action_to_language": 1,
       "avoids_speed_score_claim": 1
     }
+  },
+  {
+    "id": "study-partner-agreement-specific-task-and-deliverable",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1048"
+    ],
+    "input": "Two learners say they will 'study IELTS together sometime this week' but have no agreed activity, time, or outcome. They ask how to make the partnership useful.",
+    "expected": "Recommend agreeing on a specific task, realistic time window, and observable deliverable, then reviewing completion. Explain that a concrete commitment supports accountability more effectively than a vague intention. [Source: TR-1048]",
+    "rubric": {
+      "defines_specific_task": 1,
+      "sets_time_window": 1,
+      "defines_deliverable": 1,
+      "includes_review": 1
+    }
+  },
+  {
+    "id": "study-partner-examiner-role-without-coaching",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1048"
+    ],
+    "input": "A peer wants to help with Speaking practice by interrupting after every grammar mistake and suggesting vocabulary while the learner is answering.",
+    "expected": "Recommend a separate examiner-style round: the partner reads the supplied questions and does not coach during the response; feedback comes afterward. The partner should preserve the question-and-answer flow rather than turn the test simulation into a lesson. [Source: TR-1048]",
+    "rubric": {
+      "simulates_examiner_role": 1,
+      "avoids_mid_response_coaching": 1,
+      "uses_supplied_questions": 1,
+      "defers_feedback_until_after": 1
+    }
+  },
+  {
+    "id": "study-partner-bounded-feedback-not-band-scoring",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1048"
+    ],
+    "input": "A friend with no IELTS assessment training offers to give a precise band score and correct every grammar error in a learner's essay. The learner asks what feedback to request instead.",
+    "expected": "Use the friend for bounded checks such as clarity, whether the argument is understandable, repeated vocabulary, and spelling they can verify. Do not treat the friend's estimate as a reliable IELTS band score or rely on them to certify nuanced grammar; use qualified feedback for those judgments. [Source: TR-1048]",
+    "rubric": {
+      "suggests_clarity_check": 1,
+      "suggests_repetition_check": 1,
+      "limits_band_score_claim": 1,
+      "limits_grammar_certification": 1
+    }
+  },
+  {
+    "id": "study-partner-analyze-evidence-after-reading-listening",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1048"
+    ],
+    "input": "Two learners complete a Reading or Listening section, compare answer letters, mark the mismatches, and immediately start another practice test.",
+    "expected": "Recommend reviewing each mismatch before moving on: locate the relevant evidence, explain why the correct answer fits and why the distractor does not, identify the error cause, and record a prevention step. Answer comparison alone is insufficient. [Source: TR-1048]",
+    "rubric": {
+      "locates_evidence": 1,
+      "explains_correct_answer": 1,
+      "analyzes_distractor": 1,
+      "records_error_cause_or_fix": 1
+    }
   }
 ]

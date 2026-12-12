@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.10.0
+  version: 0.11.0
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464, TR-1339, YT-3RJmdolWhjs, TR-946, TR-1018, TR-1413, TR-1026, YT-54nua7l-Vuc, TR-1004]
+  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464, TR-1339, YT-3RJmdolWhjs, TR-946, TR-1018, TR-1413, TR-1026, YT-54nua7l-Vuc, TR-1004, TR-1048]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -167,6 +167,16 @@ For longer media practice, listen to or read once for the overall message before
 When a local speaking partner is unavailable, use a remote voice or video call for interactive practice. Agree on a short topic or question set, take turns asking and answering, and give focused feedback; a remote partner is a practical alternative, not a reason to replace all interaction with solo monologues. [Source: YT-3RJmdolWhjs]
 
 Use low-pressure self-talk as an optional way to generate ideas, rehearse possible question themes, and practise expressing a thought without a partner. Treat it as a supplement rather than a replacement for interactive conversation, listening to another speaker, or feedback on actual responses. Do not prescribe an immersion-only routine, a fixed number of study hours, or a particular preparation duration based on one learner's experience. [Source: TR-1163]
+
+### Structured peer practice and feedback boundaries
+
+When a study partner is available, agree on a specific task, a realistic time window, and a concrete deliverable before the session begins. Make the commitment observable—for example, complete one timed speaking round or compare one reading section—then review whether it was completed. A shared plan supports accountability; vague promises to "study together" do not define useful practice. [Source: TR-1048]
+
+For Speaking rehearsal, the partner can act as an examiner: read the supplied questions, keep the interaction close to the test's question-and-answer format, and avoid coaching or interrupting during the response. Give feedback after the round. In-person or video interaction can help rehearse turn-taking and face-to-face communication; audio-only practice remains useful when those options are unavailable. [Source: TR-1048]
+
+A peer does not need to be an IELTS expert to give bounded feedback. Ask whether the main idea was understandable, whether the explanation was convincing, and whether vocabulary or points were repeated. Do not ask a non-specialist to assign a reliable band score or certify complex grammar; use qualified feedback for those judgments. [Source: TR-1048]
+
+For Reading and Listening, each learner should attempt the task independently first. Then compare answers, locate the supporting evidence, explain why a distractor or alternative interpretation is wrong, and record the reason for each recurring error. Simply checking which answers match, without explaining the reasoning, provides little diagnostic value. [Source: TR-1048]
 
 
 ## Building broad ideas for discussion topics
