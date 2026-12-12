@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.30.0
+  version: 0.31.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -394,3 +394,25 @@ In analytical or academic writing, prefer precise neutral wording for punishment
 Treat expressions such as "get away with it" and "get off scot-free" as conversational idioms. They may be suitable in a quoted example or an intentionally informal context, but they are usually less appropriate than a precise neutral expression in a formal Task 2 argument. Do not ban a phrase mechanically; assess register, meaning, and the task's communicative purpose. [Source: TR-1186]
 
 Do not confuse "born with a silver spoon"—an expression about being born into wealth or privilege—with language describing whether someone was punished. Use each expression only for the meaning it actually carries. [Source: TR-1186]
+
+## Efficient response length, planning, and review
+
+Meet the official minimum length for the task: at least 150 words for Task 1 and at least 250 words for Task 2. These are minimum requirements, not targets to exceed for their own sake. The official IELTS format guidance for [Academic Writing](https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-writing) and [General Training Writing](https://ielts.org/take-a-test/test-types/ielts-general-training-test/ielts-general-training-format-writing) states these minimums and the approximate task times.
+
+Do not tell learners that IELTS Writing has no minimum word requirement. Equally, do not claim that crossing a particular higher word count automatically triggers a score deduction. The practical risk of unnecessary length is indirect: it can consume time needed for planning and checking, increase opportunities for grammar or vocabulary errors, repeat points, and introduce material that does not answer the task. [Source: TR-1529]
+
+Treat the time available as a limited resource across understanding the prompt, planning, drafting, and reviewing. Practise a repeatable sequence, but adapt the time split to the task, learner speed, and response complexity rather than enforcing one universal minute-by-minute formula. Before submitting, check that every requested part is addressed, the main ideas are sufficiently supported, and time remains to review language and logic. [Source: TR-1529]
+
+For Task 2, select a manageable line of reasoning before drafting. Build each paragraph around a clear point that directly advances the response; explain why it matters, connect it to the question, and add relevant supporting detail or an apt example. A list of unrelated reasons, repeated claims, or late ideas added without development can weaken coherence and task response even when individual sentences contain advanced vocabulary. [Source: TR-1418]
+
+Do not equate length or idea count with depth. If a point cannot be explained and supported within the available time, prefer a smaller set of relevant, developed ideas. Keep the plan visible while drafting; add a new point only if it is necessary to answer the prompt and can be integrated coherently. [Source: TR-1418]
+
+Reserve a deliberate final review. Check whether each sentence contributes to the task, whether the paragraph's reasoning follows, and whether grammar, word order, spelling, punctuation, and lexical choices are accurate. Extra sentences create more material to review, so remove repetition or tangents rather than trying to proofread an unnecessarily expanded draft. [Source: TR-1529] [Source: TR-1418]
+
+## Lexical chunks and register control
+
+Teach useful expressions together with their natural grammatical frame, collocations, and syntactic role. A phrase that works as a fixed idiom or noun phrase should not be mechanically converted into a verb or altered to fit a guessed grammar pattern. Check the expression in a complete original sentence and preserve its established form unless a reliable usage pattern supports a change. [Source: TR-1418]
+
+Develop a usable range of precise vocabulary rather than relying repeatedly on a small set of impressive phrases. Vary wording when a natural alternative preserves the meaning, but do not force synonyms or rare expressions merely to avoid repetition. In Academic Task 1, select language that accurately describes the visual's function and data pattern; distinguish vocabulary for static comparisons from vocabulary for change over time. [Source: TR-1418]
+
+For General Training letters, identify the audience, relationship, and purpose before choosing a personal, semi-formal, or formal register. Keep that register consistent through the whole letter, including transitions and vocabulary. A connector may be grammatically correct but pragmatically unsuitable for the intended reader; assess naturalness and communicative fit rather than sophistication alone. [Source: TR-1418]

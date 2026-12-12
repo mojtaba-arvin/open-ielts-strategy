@@ -1848,5 +1848,139 @@
       "uses_current_official_criteria": 1,
       "avoids_false_precision": 1
     }
+  },
+  {
+    "id": "writing-task1-minimum-length-not-optional",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1529"
+    ],
+    "input": "A learner plans to submit a 135-word Academic Task 1 response because a podcast said there is no minimum word count.",
+    "expected": "Correct the misinformation: Task 1 requires at least 150 words. Treat the minimum as a requirement, not a target to exceed unnecessarily; check the current official test-format guidance. [Source: TR-1529]",
+    "rubric": {
+      "corrects_minimum_to_150": 1,
+      "distinguishes_minimum_from_target": 1,
+      "uses_current_official_guidance": 1,
+      "does_not_repeat_no_minimum_claim": 1
+    }
+  },
+  {
+    "id": "writing-task2-minimum-length-not-optional",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1529"
+    ],
+    "input": "A learner asks whether a 230-word Task 2 response is acceptable because they heard IELTS no longer has a minimum word count.",
+    "expected": "Explain that Task 2 requires at least 250 words. Encourage completing the task and developing relevant support rather than adding filler after the minimum is met. [Source: TR-1529]",
+    "rubric": {
+      "corrects_minimum_to_250": 1,
+      "discourages_filler": 1,
+      "prioritizes_task_completion": 1
+    }
+  },
+  {
+    "id": "writing-longer-answer-no-automatic-deduction",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1529"
+    ],
+    "input": "A learner has written 320 words for Task 2 and fears an automatic penalty solely for exceeding 250 words.",
+    "expected": "Do not claim an automatic deduction for exceeding the minimum. Review whether the extra material remains relevant and developed, and whether it has displaced planning or proofreading time. [Source: TR-1529]",
+    "rubric": {
+      "rejects_automatic_length_penalty": 1,
+      "checks_relevance": 1,
+      "checks_development": 1,
+      "checks_time_tradeoff": 1
+    }
+  },
+  {
+    "id": "writing-plan-draft-review-balanced",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1529"
+    ],
+    "input": "A learner uses the entire Task 2 time drafting and has no time left to check the essay.",
+    "expected": "Recommend a flexible plan that reserves time for understanding and planning, drafting, and final review; adapt the split to the task and learner rather than imposing a rigid universal schedule. [Source: TR-1529]",
+    "rubric": {
+      "includes_planning": 1,
+      "includes_drafting": 1,
+      "includes_review": 1,
+      "avoids_rigid_timing_formula": 1
+    }
+  },
+  {
+    "id": "writing-task2-coherent-paragraph-not-idea-list",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1418"
+    ],
+    "input": "A learner's Task 2 paragraph lists four unrelated benefits of a policy but gives no explanation or evidence for any of them.",
+    "expected": "Choose a relevant controlling point and develop it with an explanation and apt supporting detail or example; remove unrelated points that cannot be coherently supported. [Source: TR-1418]",
+    "rubric": {
+      "selects_controlling_point": 1,
+      "explains_reasoning": 1,
+      "uses_relevant_support": 1,
+      "removes_unrelated_list": 1
+    }
+  },
+  {
+    "id": "writing-task2-no-late-unsupported-tangent",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1418"
+    ],
+    "input": "While drafting, a learner adds a new argument in the final paragraph that was not planned and is not connected to the essay's position.",
+    "expected": "Keep the response aligned with the prompt and planned line of reasoning; include a new point only if it is necessary, relevant, and can be developed coherently. [Source: TR-1418]",
+    "rubric": {
+      "checks_prompt_alignment": 1,
+      "protects_coherence": 1,
+      "requires_development": 1,
+      "avoids_unsupported_tangent": 1
+    }
+  },
+  {
+    "id": "writing-lexical-chunk-preserve-grammar-frame",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1418"
+    ],
+    "input": "A learner memorizes a useful multiword expression, then changes its noun into a verb because they assume all phrases can be freely inflected.",
+    "expected": "Teach the expression with its natural grammatical frame and collocations; do not mechanically change its form without evidence that the new construction is idiomatic. Practise it in an original sentence. [Source: TR-1418]",
+    "rubric": {
+      "identifies_lexical_chunk": 1,
+      "explains_grammatical_frame": 1,
+      "avoids_forced_inflection": 1,
+      "uses_original_context": 1
+    }
+  },
+  {
+    "id": "writing-vocabulary-range-without-forced-synonyms",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1418"
+    ],
+    "input": "A learner repeats one impressive expression in every paragraph and asks for rare synonyms to replace it, even where they change the meaning.",
+    "expected": "Build a broader usable range of accurate vocabulary and natural collocations; vary wording only when the alternative preserves meaning, and do not force rare synonyms. [Source: TR-1418]",
+    "rubric": {
+      "encourages_usable_range": 1,
+      "checks_collocation": 1,
+      "avoids_forced_synonyms": 1,
+      "preserves_meaning": 1
+    }
+  },
+  {
+    "id": "writing-general-training-register-consistency",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1418"
+    ],
+    "input": "A General Training letter begins as a friendly note to a neighbour but switches to formal academic transitions and vocabulary halfway through.",
+    "expected": "Identify the audience, relationship, and purpose, choose the appropriate personal, semi-formal, or formal register, and maintain it consistently through vocabulary and transitions. [Source: TR-1418]",
+    "rubric": {
+      "identifies_audience": 1,
+      "selects_appropriate_register": 1,
+      "maintains_consistency": 1,
+      "checks_transition_fit": 1
+    }
   }
 ]
