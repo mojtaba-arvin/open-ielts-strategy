@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.34.0
+  version: 1.35.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY, YT-2_KXCPOWR7E, YT-2R9cXNltf1c, YT-2sWSjbmErow, YT-2cSkrbEshHI]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY, YT-2_KXCPOWR7E, YT-2R9cXNltf1c, YT-2sWSjbmErow, YT-2cSkrbEshHI, YT-2rPO1Sjou1w]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -507,6 +507,13 @@ Prepare for discussion questions by building broad, flexible knowledge of common
 A useful adaptable Part 3 shape is a direct answer or position, a reason, a specific example or consequence, and a brief concluding link where it adds value. Keep the response proportional to the question. If the prompt names a particular place or context and the learner lacks a direct example, acknowledge that and make the closest relevant comparison explicit rather than quietly substituting a different context. [Source: YT-0i0rIusqR0k]
 
 
+
+
+### Representing cultural diversity accurately
+
+When a Part 3 question asks about a country's traditions, arts, or social practices, avoid treating one example as the single national norm. A country or community may contain several traditions, regional practices, and historical influences. Use a specific example to illustrate one part of that picture, and qualify its scope when necessary (for example, a particular region, community, or period). [Source: YT-2rPO1Sjou1w]
+
+If an example is historically contested or has multiple influences, distinguish what is known from what is interpretation. State only the detail you can support, acknowledge limits where relevant, and avoid presenting a simplified origin story as settled fact. Keep the historical context proportionate to the question: one concise example and its relevance are usually more useful than a long background account. [Source: YT-2rPO1Sjou1w]
 
 ## Supporting Part 3 answers with real-world examples
 
