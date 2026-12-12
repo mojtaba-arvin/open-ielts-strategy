@@ -562,5 +562,35 @@
       "analyzes_distractor": 1,
       "records_error_cause_or_fix": 1
     }
+  },
+  {
+    "id": "study-plan-start-ielts-speaking-practice-early",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1241"
+    ],
+    "input": "A learner speaks English at work and with friends but has not practised IELTS Part 2 or Part 3. Their test is several weeks away and they plan to start speaking preparation in the final week.",
+    "expected": "Build IELTS-specific speaking rehearsal into the plan now, including the relevant question styles and timed response practice. Everyday fluency is useful but does not replace task-format preparation; avoid last-minute cramming. [Source: TR-1241]",
+    "rubric": {
+      "uses_existing_english_exposure": 1,
+      "adds_ielts_specific_rehearsal": 1,
+      "starts_early": 1,
+      "includes_timed_practice": 1
+    }
+  },
+  {
+    "id": "study-plan-turn-authentic-input-into-active-output",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1241"
+    ],
+    "input": "A learner listens to English podcasts during their commute and reads academic articles for university, but never reuses any ideas or vocabulary and does not practise IELTS tasks.",
+    "expected": "Keep relevant authentic input as supplementary exposure, select a small number of useful ideas or expressions, and activate them in an original Speaking or Writing task. Preserve task-specific IELTS practice and feedback rather than treating background exposure as sufficient preparation. [Source: TR-1241]",
+    "rubric": {
+      "keeps_input_supplementary": 1,
+      "selects_manageable_items": 1,
+      "activates_in_original_output": 1,
+      "retains_ielts_task_practice": 1
+    }
   }
 ]
