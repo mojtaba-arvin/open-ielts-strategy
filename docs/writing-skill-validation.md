@@ -19,7 +19,7 @@ The repository case suite is the stable test set. It currently lives at `skills/
 
 1. Choose a fixed model/version and record its identifier, date, and relevant settings in a private experiment note. If the interface does not expose a stable model version, record that limitation.
 2. Use a fresh conversation for each case and condition. Do not reuse hidden conversation context.
-3. For each case, run the exact case input once without the Writing Skill and once with the exact `0.2.2` Skill text supplied. Keep all other instructions identical.
+3. Resolve the Writing Skill version from the `ielts-writing-feedback` entry in `skills.lock`. Supply the exact `SKILL.md` contents from the commit being evaluated; record the Skill version and 40-character commit SHA in the private experiment note. Do not use an older version copied from this protocol or a floating branch URL. Run the exact case input once without the Writing Skill and once with that exact Skill text. Keep all other instructions identical.
 4. Judge each output against that case's expected behavior and rubric. Prefer a human reviewer who did not author the response; if only self-review is available, mark the result as self-judged and treat it as exploratory.
 5. Set `passed` to true only when every required rubric dimension is met. Use `score` from 0.0 to 1.0 as a descriptive partial score; do not treat it as an official IELTS or calibrated probability. Write only short, non-sensitive notes.
 6. Copy the blank result array from `templates/skill-evaluation-results.template.json` into two separate local files, for example `baseline-results.json` and `with-skill-results.json`. Fill each file using the exact same case IDs. Do not commit completed result files unless they contain only synthetic inputs and non-sensitive summaries.
@@ -32,11 +32,11 @@ python3 scripts/evaluate.py \
   --with-skill /path/to/with-skill-results.json
 ```
 
-The evaluator reports descriptive resolution rates and their difference. The result is valid only for the selected cases, model, prompts, settings, and judging process. A positive difference is not proof that the Skill caused better learning or predicts an IELTS score.
+The evaluator reports descriptive resolution rates and their difference. The result is valid only for the selected cases, model, prompts, settings, Skill revision, and judging process. A positive difference is not proof that the Skill caused better learning or predicts an IELTS score.
 
 ## B. Run one private learner practice session
 
-Use the approved Writing Skill `0.2.2` in a normal ChatGPT conversation. Attach or paste the complete Skill file; a GitHub URL alone does not activate it.
+Use the approved Writing Skill version recorded in `skills.lock` at the commit selected for the session. Attach or paste the complete matching Skill file; a GitHub URL alone does not activate it. Record the Skill version and commit SHA in the private note.
 
 1. Choose one task the learner actually wants to practice. Cover the relevant subtype: Academic Task 1 report, General Training Task 1 letter, or Task 2 essay.
 2. The learner supplies only work they are comfortable processing. Do not request identity, contact details, school, employer, candidate number, or unrelated personal history.
@@ -85,7 +85,7 @@ A learner's consent to receive feedback is not consent to publish their work. If
 
 For a private session, keep a note outside this repository with only:
 
-- Skill version:
+- Skill version and commit SHA:
 - Task subtype:
 - Model/interface and date (if known):
 - Was the feedback grounded in supplied evidence? yes / partly / no
