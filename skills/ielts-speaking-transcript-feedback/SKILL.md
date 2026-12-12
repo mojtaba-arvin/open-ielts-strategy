@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.33.0
+  version: 1.34.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY, YT-2_KXCPOWR7E, YT-2R9cXNltf1c, YT-2sWSjbmErow]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY, YT-2_KXCPOWR7E, YT-2R9cXNltf1c, YT-2sWSjbmErow, YT-2cSkrbEshHI]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -354,6 +354,23 @@ Help learners build a small, useful topic lexicon by grouping terms around a sub
 Do not turn topic vocabulary into a memorized list to be inserted wholesale. Prioritize a few accurate, relevant choices over obscure terms, and do not imply that a topic is guaranteed to appear or that specialized vocabulary alone raises a band score. [Source: YT--Gq-AZqVAms]
 
 
+
+
+## Describing music preferences and changing tastes
+
+For questions about music, help the learner move beyond a bare genre label by adding one relevant detail about sound, mood, context, or personal preference. Distinguish the kind of music from the way it sounds and from the listener's evaluation; do not use a production term as if it were a genre. [Source: YT-2cSkrbEshHI]
+
+Check register and collocation before recommending informal vocabulary:
+- **Tune** is a casual noun for a song or piece of music.
+- **Poppy** can describe music with a catchy, pop-oriented sound; it is not a general synonym for popular.
+- **Beat drop** refers to a noticeable musical transition or moment when the beat enters or intensifies.
+- **Rock out** is informal and describes enjoying energetic rock music, often enthusiastically.
+- **Oldie but a goodie** is a casual, positive description of something old that is still enjoyable.
+- **Laid-back** describes a relaxed mood or style; **eclectic** describes varied tastes or influences.
+
+Use these only when they fit the learner's meaning and speaking style. Do not treat slang or idioms as inherently higher-level or appropriate in every answer. [Source: YT-2cSkrbEshHI]
+
+For a question about changing tastes, organize the answer around a simple time contrast: what the learner liked before, what they prefer now, and one reason or experience that explains the change. A learner may also acknowledge mixed preferences or music chosen by friends/family, but should use their own truthful details rather than borrowing a model speaker's biography. Keep a Part 1 answer concise and relevant. [Source: YT-2cSkrbEshHI]
 
 ## Describing books, stories, and characters
 
