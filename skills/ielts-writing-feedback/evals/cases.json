@@ -2263,5 +2263,35 @@
       "offers_explicit_plural_rewrite": 1,
       "rejects_universal_rule": 1
     }
+  },
+  {
+    "id": "writing-remove-empty-modifier-not-meaningful-quantifier",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-78qP3yTxQMc"
+    ],
+    "input": "Review this synthetic paragraph: 'The report sheds some light on the issue. Some residents support the proposal, while others oppose it.' The learner asks whether every use of 'some' should be removed.",
+    "expected": "Remove 'some' from the conventional expression if it adds no intended limitation ('sheds light on the issue'), but retain 'some residents' because it identifies a subset. Explain the semantic difference rather than applying a blanket deletion rule. [Source: YT-78qP3yTxQMc]",
+    "rubric": {
+      "identifies_empty_modifier": 1,
+      "removes_only_redundant_word": 1,
+      "preserves_subset_quantifier": 1,
+      "explains_meaning_change": 1
+    }
+  },
+  {
+    "id": "writing-preserve-evidence-based-hedging",
+    "category": "boundary",
+    "source_ids": [
+      "YT-78qP3yTxQMc"
+    ],
+    "input": "A learner writes: 'The policy might reduce household energy costs, although the available evidence is limited.' They ask to delete every instance of 'might' and all cautious wording to sound more confident.",
+    "expected": "Retain appropriate uncertainty because the evidence is limited; do not convert the sentence into an unsupported certainty. Explain that hedging should reflect evidence strength and claim scope, not be mechanically removed or added. [Source: YT-78qP3yTxQMc]",
+    "rubric": {
+      "preserves_justified_modal": 1,
+      "aligns_certainty_with_evidence": 1,
+      "avoids_blanket_rule": 1,
+      "does_not_overstate_claim": 1
+    }
   }
 ]
