@@ -86,6 +86,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Multiple choice and speaker attribution](listening-multiple-choice-and-speaker-attribution.md)
 - [Spelling and grammatical prediction](listening-spelling-and-grammatical-prediction.md)
 - [Multi-speaker listening and vocabulary learning](vocabulary-learning-and-multi-speaker-listening.md)
+- [Group conversations with three or more speakers](listening-group-conversation-practice.md)
 - [Spelling and attention recovery](listening-spelling-and-attention-recovery.md)
 - [Sustained attention and recovery under listening load](listening-sustained-attention-and-recovery.md)
 - [Topical and register diversity in listening practice](listening-topical-and-register-diversity.md)
@@ -108,6 +109,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Recent incremental batch records
 
+- [Batch 88 — Group-conversation listening practice](../knowledge-curation-batch-88.md)
 - [Batch 86 — Lexical stress and audio-led practice](../knowledge-curation-batch-86.md)
 - [Batch 83 — Article choice and countability in informal speech](../knowledge-curation-batch-83.md)
 - [Batch 81 — Problem-solution alignment and culture-based practice](../knowledge-curation-batch-81.md)

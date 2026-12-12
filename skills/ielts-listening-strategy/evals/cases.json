@@ -994,5 +994,49 @@
       "protects_comprehension_practice": 1,
       "includes_active_reuse": 1
     }
+  },
+  {
+    "id": "listening-group-conversation-track-three-speakers",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-D28ndw65EMA"
+    ],
+    "input": "A learner can follow one speaker or a two-host podcast but loses track when three people contribute to a group discussion and interrupt one another.",
+    "expected": "Recommend supplementary group-conversation practice with three or more voices. First identify each speaker and their main position; on a second listen, track responses, interruptions, and changes of view. Retain IELTS-format question practice as the core preparation. [Source: YT-D28ndw65EMA]",
+    "rubric": {
+      "uses_three_or_more_speakers": 1,
+      "tracks_speaker_identity": 1,
+      "tracks_response_or_position_changes": 1,
+      "retains_ielts_task_practice": 1
+    }
+  },
+  {
+    "id": "listening-group-conversation-avoid-speaker-attribution-errors",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-D28ndw65EMA"
+    ],
+    "input": "In a group recording, the learner writes a point under Speaker A even though Speaker B said it while responding to A.",
+    "expected": "Ask the learner to replay the relevant turn and verify who produced the statement, then distinguish the original position from the response. Encourage speaker labels and a second-pass check; do not infer identity when the audio is unclear. [Source: YT-D28ndw65EMA]",
+    "rubric": {
+      "checks_speaker_attribution": 1,
+      "distinguishes_original_from_response": 1,
+      "uses_replay_or_second_pass": 1,
+      "does_not_guess_unclear_identity": 1
+    }
+  },
+  {
+    "id": "listening-group-practice-is-supplement-not-test-format-rule",
+    "category": "boundary",
+    "source_ids": [
+      "YT-D28ndw65EMA"
+    ],
+    "input": "A learner asks whether every IELTS Listening conversation will contain three or more speakers and overlapping interruptions.",
+    "expected": "Clarify that group-conversation audio is supplementary practice for speaker tracking, not a universal prediction about IELTS recordings. Direct the learner to practise the actual question types and instructions for their test format. [Source: YT-D28ndw65EMA]",
+    "rubric": {
+      "rejects_universal_format_claim": 1,
+      "explains_supplementary_purpose": 1,
+      "retains_test_format_practice": 1
+    }
   }
 ]

@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.18.0
+  version: 0.19.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967, YT-7J4vhY0U49M, TR-1587, TR-1509]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -143,6 +143,12 @@ For multiple-choice items, scan the stem and options for the differences that di
 For note or gap completion, use the surrounding sentence, heading, and task wording to predict a likely answer category or grammatical form. Treat this as preparation, not a guess about the exact answer: remain ready to adjust when the recording supplies the evidence. Repeated practice can make this preview process faster and more automatic, but do not promise a particular score outcome. [Source: TR-1480]
 
 Some practice publishers use brackets in answer keys to mark optional wording. When this notation appears, consult the specific key's legend and distinguish the required core answer from an optional modifier. Do not copy explanatory brackets into the response. Do not generalize one publisher's notation to every resource or treat a dated discussion as current official marking policy; follow the actual task instructions and verify test-delivery questions with current authoritative guidance. [Source: TR-1480]
+
+## Group conversations with three or more speakers
+
+Supplement two-speaker dialogue and single-speaker recordings with occasional group conversations involving three or more voices, interruptions, or quick changes of turn. On the first listen, identify each speaker and record their main position or role; on a second pass, add who responds to whom, where views differ, and whether a speaker changes or qualifies a position. This builds speaker attribution under less predictable conversational conditions. [Source: YT-D28ndw65EMA]
+
+Use this as supplementary listening practice, not as a claim that every IELTS conversation has three or more speakers or contains overlapping speech. Transfer the speaker-tracking habit to the actual question types, instructions, timing, and answer requirements in the learner's registered IELTS format. [Source: YT-D28ndw65EMA]
 
 ## Multi-speaker listening practice
 
