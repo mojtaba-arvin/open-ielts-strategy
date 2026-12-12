@@ -2191,5 +2191,94 @@
       "prioritizes_truthfulness": 1,
       "requires_semantic_and_pragmatic_fit": 1
     }
+  },
+  {
+    "id": "speaking-future-prediction-calibrated-certainty",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2VQY5eP41UE"
+    ],
+    "input": "A learner predicts that every school will replace printed textbooks with wearable displays within five years, despite having no evidence for that timeline.",
+    "expected": "Calibrate the prediction to the evidence: use language such as 'might', 'could', or 'is likely to' according to confidence, and avoid presenting a speculative timeline as certain fact. [Source: YT-2VQY5eP41UE]",
+    "rubric": {
+      "calibrates_modal_certainty": 1,
+      "avoids_unfounded_timeline": 1,
+      "distinguishes_speculation_from_fact": 1
+    }
+  },
+  {
+    "id": "speaking-future-prediction-reasoned-causal-link",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2VQY5eP41UE"
+    ],
+    "input": "A learner answers a question about future education by listing several inventions without explaining why they may become common.",
+    "expected": "Choose a clear prediction and explain the trend or cause that could lead to it; connect the reason directly to the forecast rather than listing unrelated futuristic ideas. [Source: YT-2VQY5eP41UE]",
+    "rubric": {
+      "states_clear_prediction": 1,
+      "explains_causal_driver": 1,
+      "connects_reason_to_forecast": 1,
+      "avoids_unrelated_idea_list": 1
+    }
+  },
+  {
+    "id": "speaking-future-prediction-specific-plausible-scenario",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2VQY5eP41UE"
+    ],
+    "input": "A learner gives a vague answer that restaurants will be different in the future and asks how to make it more developed.",
+    "expected": "Add one specific, plausible scenario that illustrates the prediction, explain how it would work or affect people, and keep the detail relevant to the question. [Source: YT-2VQY5eP41UE]",
+    "rubric": {
+      "adds_specific_scenario": 1,
+      "keeps_scenario_plausible": 1,
+      "explains_implication": 1,
+      "maintains_question_relevance": 1
+    }
+  },
+  {
+    "id": "speaking-future-prediction-qualify-tradeoff",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2VQY5eP41UE"
+    ],
+    "input": "A learner predicts that automated services will make restaurants faster but says nothing about possible disadvantages.",
+    "expected": "Where relevant, qualify the forecast with a trade-off or alternative consequence, such as greater efficiency alongside reduced personal interaction; do not force a qualification when it adds nothing to the answer. [Source: YT-2VQY5eP41UE]",
+    "rubric": {
+      "identifies_relevant_tradeoff": 1,
+      "explains_both_sides": 1,
+      "keeps_qualification_relevant": 1,
+      "avoids_forced_padding": 1
+    }
+  },
+  {
+    "id": "speaking-future-prediction-no-forced-sci-fi-theme",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2VQY5eP41UE"
+    ],
+    "input": "A learner asks whether every answer about the future must mention robots, computers, or space travel to sound creative.",
+    "expected": "Explain that technology is only one possible topic; use the learner's own interests, broad knowledge, and the question's subject to generate relevant ideas, including ordinary social or practical changes. [Source: YT-2VQY5eP41UE]",
+    "rubric": {
+      "rejects_forced_technology": 1,
+      "uses_learner_interests": 1,
+      "keeps_ideas_topic_relevant": 1,
+      "offers_non_technology_possibilities": 1
+    }
+  },
+  {
+    "id": "speaking-future-prediction-original-not-memorized",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2VQY5eP41UE"
+    ],
+    "input": "A learner memorizes a single futuristic answer about robots and repeats it for unrelated questions about education, travel, and family life.",
+    "expected": "Discourage a canned response; adapt the prediction, reason, and example to the exact question, using original language and only details the learner can explain coherently. [Source: YT-2VQY5eP41UE]",
+    "rubric": {
+      "rejects_canned_response": 1,
+      "adapts_to_exact_prompt": 1,
+      "uses_original_language": 1,
+      "requires_coherent_explanation": 1
+    }
   }
 ]
