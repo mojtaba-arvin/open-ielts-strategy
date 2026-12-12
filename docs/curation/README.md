@@ -41,6 +41,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Discourse markers and register](speaking-discourse-markers-and-register.md)
 - [Idioms and context](speaking-idioms-and-context.md)
 - [Articles, countability, and informal noun meanings](speaking-articles-countability-and-informal-nouns.md)
+- [Neither...nor for parallel negative alternatives](speaking-neither-nor-parallel-negatives.md)
 - [Rephrasing and answer relevance](speaking-rephrasing-and-answer-relevance.md)
 - [Discourse markers and colloquial register](speaking-discourse-markers-and-colloquial-register.md)
 - [Cue-card planning and personal narratives](speaking-cue-card-planning-and-personal-narratives.md)
@@ -109,6 +110,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Recent incremental batch records
 
+- [Batch 91 — Neither...nor and parallel negative alternatives](../knowledge-curation-batch-91.md)
 - [Batch 88 — Group-conversation listening practice](../knowledge-curation-batch-88.md)
 - [Batch 86 — Lexical stress and audio-led practice](../knowledge-curation-batch-86.md)
 - [Batch 83 — Article choice and countability in informal speech](../knowledge-curation-batch-83.md)
