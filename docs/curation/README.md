@@ -93,6 +93,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Recent incremental batch records
 
+- [Batch 68 — Task 1 precision and study-practice routines](../knowledge-curation-batch-68.md)
 - [Batch 67 — Cross-skill strategies and delivery-mode practice](../knowledge-curation-batch-67.md)
 - [Batch 61 — Relative-clause accuracy in Writing and Speaking](../knowledge-curation-batch-61.md)
 - [Batch 62 — Speaking response planning and timed rehearsal](../knowledge-curation-batch-62.md)
@@ -106,3 +107,6 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 The sequence labels retained inside individual records are historical identifiers only. A missing sequence number is not evidence of a missing document or an unprocessed source. Coverage must be established from the private processing manifest and must never be inferred from this public index.
 
 - [Complement patterns: suggest, recommend, and advise](suggest-recommend-advise-patterns.md)
+
+- [Speaking and study-practice routines](speaking-and-study-practice-routines.md)
+- [Task 1 label precision and collective-noun agreement](task1-precision-and-collective-agreement.md)
