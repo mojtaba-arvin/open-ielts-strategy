@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.28.0
+  version: 1.29.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1299]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -547,3 +547,11 @@ Use `whether or not` when explicitly covering both alternatives and stating that
 Use `only if` to introduce a necessary condition: the result is available or valid only when that condition is met. Distinguish this from `if only`, which expresses a wish or regret. Check the word order and intended logic rather than treating the two sequences as variants of the same conditional. [Source: TR-875]
 
 A transcript can show which expression was chosen and the logical relation expressed by the words. It cannot establish whether the speaker used appropriate stress, intonation, or vocal emphasis; do not infer delivery from text alone. [Source: TR-875]
+
+## Relative clauses for precise spoken detail
+
+Use relative clauses to identify a person or thing or to add one useful supplementary detail in a speaking answer. Choose **who** for people, **which** for things and animals, and **that** for defining clauses where it fits the register. **Who** and **which** can introduce either defining or non-defining clauses; **that** is not used for a non-defining clause. [Source: TR-1299] [Reference: Cambridge Grammar](https://dictionary.cambridge.org/grammar/british-grammar/pronouns-relative)
+
+A defining clause narrows the reference; a non-defining clause adds an aside about an already identifiable person or thing. In speech, a non-defining clause is often set off by natural pausing or intonation, while a defining clause is integrated into the phrase. Do not treat commas as audible marks or prescribe a pause at every relative clause. [Source: TR-1299] [Reference: Cambridge Grammar](https://dictionary.cambridge.org/grammar/british-grammar/defining-and-non-defining)
+
+When reviewing a transcript without audio, assess only the grammatical construction, pronoun choice, and punctuation where written punctuation is supplied. Do not claim to have evaluated the learner's actual pause, stress, or intonation. Encourage one accurate, useful relative clause at a time rather than adding complex clauses only to appear advanced. [Source: TR-1299]
