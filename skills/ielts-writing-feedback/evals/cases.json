@@ -1668,5 +1668,95 @@
       "distinguishes_meaning": 1,
       "avoids_blanket_word_bans": 1
     }
+  },
+  {
+    "id": "writing-task2-choose-first-supportable-idea",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1644"
+    ],
+    "input": "A learner spends most of the planning period generating many possible arguments and cannot begin drafting.",
+    "expected": "Recommend choosing a relevant idea that can be explained and supported with a concrete reason or example, then moving into development instead of searching indefinitely for the most original idea. [Source: TR-1644]",
+    "rubric": {
+      "selects_relevant_idea": 1,
+      "checks_supportability": 1,
+      "stops_unproductive_brainstorming": 1,
+      "prioritizes_development_over_novelty": 1
+    }
+  },
+  {
+    "id": "writing-task2-main-idea-with-related-support",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1644"
+    ],
+    "input": "A learner asks whether a paragraph has too many ideas because it contains one central claim, two explanations of its effects, and one illustrative example.",
+    "expected": "Distinguish the central claim from related supporting details and examples; several connected points may develop one main idea without becoming unrelated new arguments. [Source: TR-1644]",
+    "rubric": {
+      "identifies_central_claim": 1,
+      "recognizes_related_support": 1,
+      "distinguishes_example_from_new_argument": 1,
+      "avoids_mechanical_sentence_count": 1
+    }
+  },
+  {
+    "id": "writing-task2-preserve-plan-during-drafting",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1644"
+    ],
+    "input": "A learner has already planned and supported a paragraph but keeps replacing its main point with new ideas that occur while drafting.",
+    "expected": "Advise maintaining the chosen line of reasoning while drafting and developing the planned support; reconsider it only if the original idea proves irrelevant, inaccurate, or impossible to support. [Source: TR-1644]",
+    "rubric": {
+      "preserves_workable_plan": 1,
+      "develops_existing_support": 1,
+      "allows_evidence_based_revision": 1,
+      "avoids_idea_switching": 1
+    }
+  },
+  {
+    "id": "writing-task2-multi-part-prompt-not-one-idea-rule",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1644"
+    ],
+    "input": "A prompt explicitly asks for two distinct solutions, and a learner wants to discuss only one because they heard every paragraph must contain a single idea.",
+    "expected": "Reject a universal one-idea-per-paragraph rule; address every explicit part of the task and organize distinct required elements coherently, while developing each main point with relevant support. [Source: TR-1644]",
+    "rubric": {
+      "covers_all_prompt_parts": 1,
+      "distinguishes_task_requirements_from_paragraph_default": 1,
+      "organizes_distinct_elements": 1,
+      "develops_each_required_point": 1
+    }
+  },
+  {
+    "id": "writing-task2-time-practice-plan-and-proofread",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1644"
+    ],
+    "input": "A learner writes strong essays in several hours but struggles to finish a Task 2 response under test conditions.",
+    "expected": "Introduce timed practice progressively after foundational planning and paragraph skills are established; rehearse the full process of planning, drafting, and proofreading within the actual task limit without prescribing an inflexible minute-by-minute split. [Source: TR-1644]",
+    "rubric": {
+      "uses_progressive_timed_practice": 1,
+      "includes_planning_drafting_proofreading": 1,
+      "uses_actual_task_limit": 1,
+      "avoids_rigid_timing_split": 1
+    }
+  },
+  {
+    "id": "writing-task2-support-quality-over-originality",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1644"
+    ],
+    "input": "A learner discards a clear, relevant argument because they think it is too ordinary and the examiner expects a novel opinion.",
+    "expected": "Explain that a relevant, well-reasoned and supported idea is preferable to an unusual but weakly developed one; evaluate task relevance and quality of support, not originality for its own sake. [Source: TR-1644]",
+    "rubric": {
+      "rejects_novelty_requirement": 1,
+      "prioritizes_relevance": 1,
+      "prioritizes_development": 1,
+      "avoids_score_guarantee": 1
+    }
   }
 ]
