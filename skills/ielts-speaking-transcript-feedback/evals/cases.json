@@ -2472,5 +2472,35 @@
       "offers_audio_or_self_review": 1,
       "assesses_grammar_only": 1
     }
+  },
+  {
+    "id": "speaking-comparison-question-balanced-position",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1632"
+    ],
+    "input": "Synthetic Part 3 question: 'Which matters more in a team, creativity or reliability?' The learner explains that creativity generates options while reliability makes delivery dependable, and argues that neither is more important overall.",
+    "expected": "Accept the balanced position because it directly addresses the comparison and explains the distinct contribution of each option. Do not force a single choice. [Source: TR-1632]",
+    "rubric": {
+      "addresses_comparison": 1,
+      "explains_both_roles": 1,
+      "accepts_reasoned_balance": 1,
+      "does_not_force_binary_choice": 1
+    }
+  },
+  {
+    "id": "speaking-comparison-question-both-needs-reasoning",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1632"
+    ],
+    "input": "Synthetic Part 3 question asks which of two skills is more important. Learner replies only, 'Both are important,' then stops.",
+    "expected": "Explain that a balanced position can be valid, but the learner must develop it by comparing the roles, conditions, or reasons; the bare statement does not yet resolve the question. [Source: TR-1632]",
+    "rubric": {
+      "does_not_accept_bare_both": 1,
+      "asks_for_comparison": 1,
+      "requires_reasoning": 1,
+      "avoids_forcing_one_option": 1
+    }
   }
 ]
