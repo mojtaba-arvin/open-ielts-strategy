@@ -2608,5 +2608,80 @@
       "avoids_fabrication": 1,
       "avoids_score_shortcut": 1
     }
+  },
+  {
+    "id": "speaking-part3-example-claim-link",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2sWSjbmErow"
+    ],
+    "input": "A candidate gives a broad opinion about public education in Part 3 but does not support it with any concrete detail.",
+    "expected": "Suggest adding one relevant public example or personal observation, briefly explaining the detail and how it supports the point, then linking back to the question. [Source: YT-2sWSjbmErow]",
+    "rubric": {
+      "states_clear_point": 1,
+      "uses_relevant_example": 1,
+      "explains_example_relevance": 1,
+      "links_back_to_question": 1
+    }
+  },
+  {
+    "id": "speaking-part3-headline-not-evidence",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2sWSjbmErow"
+    ],
+    "input": "A learner quotes a dramatic headline and treats it as proof of a national trend without checking the underlying report.",
+    "expected": "Explain that a headline is a lead, not sufficient evidence; check the underlying report and date, avoid unsupported statistics, and use a safer example or general explanation if the claim cannot be verified. [Source: YT-2sWSjbmErow]",
+    "rubric": {
+      "distinguishes_headline_from_evidence": 1,
+      "checks_underlying_report": 1,
+      "checks_date": 1,
+      "avoids_unverified_claim": 1
+    }
+  },
+  {
+    "id": "speaking-part3-avoid-single-example-generalization",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2sWSjbmErow"
+    ],
+    "input": "A candidate uses one local school project to claim that all schools in the country have solved a complex education problem.",
+    "expected": "Limit the conclusion to what the example supports; describe it as an illustration or case study, not proof of a universal trend, and avoid broad claims that exceed the evidence. [Source: YT-2sWSjbmErow]",
+    "rubric": {
+      "limits_scope": 1,
+      "distinguishes_example_from_general_proof": 1,
+      "avoids_universal_claim": 1,
+      "keeps_argument_relevant": 1
+    }
+  },
+  {
+    "id": "speaking-part3-opinion-marker-variety-not-rule",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2sWSjbmErow"
+    ],
+    "input": "A learner asks whether saying 'I think' in every Part 3 answer is forbidden and must always be replaced with a formal phrase.",
+    "expected": "Explain that 'I think' is acceptable; vary opinion markers only when another phrase more accurately fits the claim's strength and register. Do not apply a mechanical ban or force formal wording. [Source: YT-2sWSjbmErow]",
+    "rubric": {
+      "allows_i_think": 1,
+      "uses_alternatives_contextually": 1,
+      "avoids_mechanical_ban": 1,
+      "checks_register": 1
+    }
+  },
+  {
+    "id": "speaking-part3-example-proportion",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2sWSjbmErow"
+    ],
+    "input": "A candidate spends most of a short Part 3 response recounting the history of a news story and barely answers the question.",
+    "expected": "Reduce the example to the detail that supports the point, explain its relevance, and return to the question; avoid a long political or historical detour. [Source: YT-2sWSjbmErow]",
+    "rubric": {
+      "keeps_example_brief": 1,
+      "retains_direct_answer": 1,
+      "explains_relevance": 1,
+      "avoids_detour": 1
+    }
   }
 ]
