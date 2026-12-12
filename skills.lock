@@ -169,7 +169,7 @@
     },
     {
       "name": "ielts-study-planning",
-      "version": "0.7.0",
+      "version": "0.6.0",
       "path": "skills/ielts-study-planning/SKILL.md",
       "evals": "skills/ielts-study-planning/evals/cases.json",
       "content_origin": "original",
@@ -179,8 +179,7 @@
         "TR-1524",
         "TR-66",
         "YT--zH5LznlJro",
-        "YT-0i0rIusqR0k",
-        "TR-1464"
+        "YT-0i0rIusqR0k"
       ],
       "dependencies": [],
       "environment_contracts": [
@@ -191,7 +190,7 @@
     },
     {
       "name": "ielts-writing-feedback",
-      "version": "0.29.0",
+      "version": "0.30.0",
       "path": "skills/ielts-writing-feedback/SKILL.md",
       "evals": "skills/ielts-writing-feedback/evals/cases.json",
       "content_origin": "original",
@@ -226,7 +225,8 @@
         "TR-871",
         "TR-874",
         "TR-1186",
-        "TR-1644"
+        "TR-1644",
+        "TR-1298"
       ],
       "dependencies": [],
       "environment_contracts": [
