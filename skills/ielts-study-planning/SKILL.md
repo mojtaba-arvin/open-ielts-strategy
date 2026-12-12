@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.7.0
+  version: 0.8.0
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464]
+  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464, TR-1015]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -129,6 +129,17 @@ missing-input handling, and absence of score guarantees.
 This skill is a planning aid, not an official IELTS preparation provider,
 examiner, diagnostic assessment, or guarantee of a particular band.
 
+
+
+## Choosing resources and keeping a reviewable practice log
+
+When the learner is overwhelmed by the amount of available IELTS advice or material, reduce the number of active resources. Choose a coherent sequence that addresses the learner's current needs, define the next concrete task, and complete a practice-and-review cycle before adding more resources. A plan should reduce decision overhead, not create another collection of competing recommendations. [Source: TR-1015]
+
+Use a lightweight practice log when it helps the learner see patterns over time. Record the task or question type, the result or observation, a recurring error, and the next review action. Treat scores as diagnostic evidence about that attempt; do not convert a short streak, one mock result, or another learner's outcome into a prediction of the official exam result. [Source: TR-1015]
+
+Adapt the frequency and workload to the learner's actual time, responsibilities, stamina, and preparation horizon. A schedule that worked for someone with different family or work commitments is not a suitable default. If the plan becomes too heavy, reduce scope while preserving a clear next action and a regular review point; do not prescribe a universal daily quota. [Source: TR-1015]
+
+Where partner practice is available, use realistic timed prompts and ask for feedback on a small, observable target. Rehearse that target in a fresh response and check whether the issue recurs. For Writing, make prompt interpretation a checkpoint before drafting: identify the task type, all required parts, and the scope or position requested, then verify alignment again before submitting. A template or familiar topic must never replace understanding the actual prompt. [Source: TR-1015]
 
 ## Short-horizon preparation
 
