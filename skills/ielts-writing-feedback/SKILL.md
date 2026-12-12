@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.37.0
+  version: 0.38.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -258,6 +258,12 @@ Use the thesis as a concise guide to the essay's actual direction. It should pre
 
 When paraphrasing, preserve qualifiers, comparisons, conditions, and the strength of the original claim. If the learner's paraphrase changes the proposition, explain the meaning shift and correct it before evaluating the essay's argument. [Source: TR-1426]
 
+
+### Task 2: problem-solution alignment
+
+For a problem-solution prompt, map each requested part before drafting: identify the cause or causes the task asks about, then plan a remedy that directly addresses the selected cause. Keep each paragraph focused on its assigned question and make the connection between the proposed remedy and the cause explicit. Do not list many loosely related causes or solutions when a smaller, well-supported line of reasoning answers the prompt; equally, do not omit plural requirements or other elements the prompt explicitly requests. [Source: TR-1433]
+
+If an initial solution is unrealistic or unlikely to be implemented, state that limitation accurately and develop a more feasible alternative that still addresses the identified cause. Do not present an impractical proposal as if it were readily achievable, and do not use an unrelated example merely to add detail. [Source: TR-1433]
 
 ### Task 2: develop and support ideas before drafting
 

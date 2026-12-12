@@ -2323,5 +2323,49 @@
       "does_not_reward_connector_presence": 1,
       "offers_relevant_revision": 1
     }
+  },
+  {
+    "id": "writing-problem-solution-pair-remedy-with-cause",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1433"
+    ],
+    "input": "Synthetic Task 2 prompt: 'Many residents do not know their neighbours. Why is this, and what can be done?' A learner plans five unrelated causes and four solutions that do not address those causes.",
+    "expected": "Help the learner select a manageable, well-supported cause and pair it with a remedy that directly addresses it. Keep the two requested parts distinct and ensure each supporting detail advances the relevant paragraph. Do not impose one cause or one solution when the prompt explicitly requests more. [Source: TR-1433]",
+    "rubric": {
+      "identifies_requested_parts": 1,
+      "pairs_solution_with_cause": 1,
+      "limits_unrelated_idea_lists": 1,
+      "respects_plural_prompt_requirements": 1
+    }
+  },
+  {
+    "id": "writing-problem-solution-qualify-impractical-remedy",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1433"
+    ],
+    "input": "A learner proposes that a national government should force every resident to visit neighbours weekly, then gives no explanation of how this could work.",
+    "expected": "Flag the feasibility gap. The learner may acknowledge the proposal as unrealistic, then develop a more practicable measure that addresses the stated cause, with a specific explanation of how it would help. Do not reward an unqualified impractical suggestion. [Source: TR-1433]",
+    "rubric": {
+      "recognizes_feasibility_issue": 1,
+      "qualifies_impractical_proposal": 1,
+      "offers_cause_aligned_alternative": 1,
+      "explains_mechanism": 1
+    }
+  },
+  {
+    "id": "writing-problem-solution-support-remains-on-cause",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1433"
+    ],
+    "input": "A body paragraph explains that digital communication reduces face-to-face contact, but its example describes the writer's own strong relationship with neighbours and does not illustrate the claimed cause.",
+    "expected": "Identify that the example does not support the paragraph's cause. Replace it with a relevant example or explain the causal connection; keep each sentence aligned with the paragraph's main point. [Source: TR-1433]",
+    "rubric": {
+      "detects_example_mismatch": 1,
+      "connects_support_to_cause": 1,
+      "maintains_paragraph_focus": 1
+    }
   }
 ]

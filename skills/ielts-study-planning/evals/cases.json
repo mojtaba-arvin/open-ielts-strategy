@@ -592,5 +592,35 @@
       "activates_in_original_output": 1,
       "retains_ielts_task_practice": 1
     }
+  },
+  {
+    "id": "study-plan-culture-retelling-integrates-writing-and-speaking",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Bs0nf_obj14"
+    ],
+    "input": "A learner wants to improve fluency when describing local traditions and cultural experiences but does not know how to turn that knowledge into regular English practice.",
+    "expected": "Suggest choosing a familiar cultural story, custom, dish, or place; outline it in original words; write a short English retelling; then retell it aloud without reading and review vocabulary gaps. Keep the material flexible for relevant future prompts. [Source: YT-Bs0nf_obj14]",
+    "rubric": {
+      "uses_familiar_cultural_knowledge": 1,
+      "creates_original_english_account": 1,
+      "integrates_writing_and_speaking": 1,
+      "includes_review_of_language_gaps": 1
+    }
+  },
+  {
+    "id": "study-plan-culture-retelling-not-memorized-universal-answer",
+    "category": "boundary",
+    "source_ids": [
+      "YT-Bs0nf_obj14"
+    ],
+    "input": "A learner asks whether they should memorize one translated folktale and insert it into every Speaking Part 2 or Writing Task 2 response.",
+    "expected": "Reject word-for-word translation and universal insertion. Recommend an original retelling as practice material, then use a detail only when it genuinely answers the specific task. Do not memorize a prepared answer or force a cultural example into an unrelated prompt. [Source: YT-Bs0nf_obj14]",
+    "rubric": {
+      "rejects_literal_translation": 1,
+      "rejects_memorized_answer": 1,
+      "requires_prompt_relevance": 1,
+      "retains_practice_value": 1
+    }
   }
 ]

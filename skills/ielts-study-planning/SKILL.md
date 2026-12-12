@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.12.0
+  version: 0.13.0
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464, TR-1339, YT-3RJmdolWhjs, TR-946, TR-1018, TR-1413, TR-1026, YT-54nua7l-Vuc, TR-1004, TR-1048, TR-1241]
+  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464, TR-1339, YT-3RJmdolWhjs, TR-946, TR-1018, TR-1413, TR-1026, YT-54nua7l-Vuc, TR-1004, TR-1048, TR-1241, YT-Bs0nf_obj14]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -183,6 +183,12 @@ A peer does not need to be an IELTS expert to give bounded feedback. Ask whether
 
 For Reading and Listening, each learner should attempt the task independently first. Then compare answers, locate the supporting evidence, explain why a distractor or alternative interpretation is wrong, and record the reason for each recurring error. Simply checking which answers match, without explaining the reasoning, provides little diagnostic value. [Source: TR-1048]
 
+
+## Culture-based retelling as integrated practice
+
+Use familiar cultural knowledge as material for an original English retelling. A learner may choose a traditional story, a local custom, a family celebration, a familiar dish, or a historical place they can describe accurately. First make a short outline in the learner's own words, then draft a concise English account, retell it aloud without reading, and review the vocabulary or explanations that were difficult to express. This can build ideas and language for relevant Speaking prompts while also providing low-stakes writing practice. [Source: YT-Bs0nf_obj14]
+
+Do not translate sentence by sentence or memorize the retelling as a ready-made IELTS answer. Explain culturally specific details briefly for an unfamiliar listener, preserve the intended meaning, and use the material in an exam response only when it directly answers the actual prompt. A cultural example is optional supporting material, not a requirement for every topic. [Source: YT-Bs0nf_obj14]
 
 ## Building broad ideas for discussion topics
 

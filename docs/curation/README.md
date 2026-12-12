@@ -23,6 +23,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Task 1 data and unfamiliar topics](speaking-unfamiliar-topics-and-writing-task1-data.md)
 - [Counterarguments and examples](writing-task2-counterarguments-and-speaking-examples.md)
 - [Prompt scope and idea selection](writing-task2-prompt-scope-and-idea-selection.md)
+- [Problem-solution alignment](writing-task2-problem-solution-alignment.md)
 - [Map comparison and change](writing-task1-map-comparison-and-change.md)
 - [Process diagrams and voice](writing-process-diagrams-and-voice-selection.md)
 - [Discuss-both-views essays](writing-task2-discuss-both-views.md)
@@ -54,6 +55,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Transcript feedback and self-review](speaking-transcript-feedback-and-self-review.md)
 - [Part 1 specificity and lexical precision](speaking-part1-specificity-and-lexical-precision.md)
 - [Part 1: partial and distant recollections](speaking-partial-recollection.md)
+- [Respectful descriptions of older people](speaking-respectful-age-descriptions.md)
 - [Opinion attribution and reasoning](speaking-opinion-attribution-and-reasoning.md)
 - [Hypothetical conditionals](speaking-hypothetical-conditionals.md)
 - [Conditionals and consequences](speaking-conditionals-and-consequences.md)
@@ -98,11 +100,14 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 - [Structured peer-assisted practice](peer-assisted-practice.md)
 - [Study-planning foundations](study-planning-foundations.md)
+- [Culture-based retelling practice](culture-based-retelling-practice.md)
 - [Short-horizon study planning](short-horizon-study-planning.md)
 - [Study prioritization](reading-evidence-elimination-and-study-prioritization.md)
 
 ## Recent incremental batch records
 
+- [Batch 81 — Problem-solution alignment and culture-based practice](../knowledge-curation-batch-81.md)
+- [Batch 82 — Respectful descriptions of older people](../knowledge-curation-batch-82.md)
 - [Batch 80 — Topical and register diversity in listening](../knowledge-curation-batch-80.md)
 - [Batch 79 — Listening recovery and partial recollection](../knowledge-curation-batch-79.md)
 - [Batch 78 — Cue-card scope and scale constraints](../knowledge-curation-batch-78.md)
