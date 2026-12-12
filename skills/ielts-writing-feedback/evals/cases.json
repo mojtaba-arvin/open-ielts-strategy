@@ -1982,5 +1982,64 @@
       "maintains_consistency": 1,
       "checks_transition_fit": 1
     }
+  },
+  {
+    "id": "writing-paragraph-direction-self-check",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1642"
+    ],
+    "input": "Synthetic Task 2 paragraph discusses technology, offices, and computers but never states a clear reason supporting the essay's position.",
+    "expected": "Identify the missing paragraph direction; ask whether the main point can be summarized in one sentence and directly answers the prompt before suggesting more details. [Source: TR-1642]",
+    "rubric": {
+      "identifies_missing_main_point": 1,
+      "checks_prompt_alignment": 1,
+      "does_not_add_unrelated_details": 1
+    }
+  },
+  {
+    "id": "writing-paragraph-development-not-repetition",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1642"
+    ],
+    "input": "Synthetic Task 2 paragraph states that flexible hours are beneficial, then repeats that flexibility is convenient without explaining why or how.",
+    "expected": "Diagnose insufficient development and recommend explaining the mechanism or consequence rather than restating the claim. [Source: TR-1642]",
+    "rubric": {
+      "recognizes_restatement": 1,
+      "asks_why_or_how": 1,
+      "recommends_explanation": 1,
+      "avoids_padding": 1
+    }
+  },
+  {
+    "id": "writing-paragraph-detail-explicitly-supports-claim",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1642"
+    ],
+    "input": "A paragraph claims remote work improves family life and mentions that a relative no longer commutes, but gives no detail about what changed in that person's life.",
+    "expected": "Explain that the example's relevance is not self-evident; add a concrete, truthful consequence and explicitly connect it to the claim, or choose a better-supported example. [Source: TR-1642]",
+    "rubric": {
+      "detects_missing_evidence_link": 1,
+      "requires_specific_relevant_detail": 1,
+      "connects_example_to_claim": 1,
+      "does_not_invent_facts": 1
+    }
+  },
+  {
+    "id": "writing-paragraph-self-review-integrated",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1642"
+    ],
+    "input": "Synthetic Task 2 paragraph has one clear prompt-aligned claim, explains the mechanism, and gives a specific example whose relevance is explicitly connected.",
+    "expected": "Recognize adequate direction, development, and supporting detail; do not demand extra ideas or length solely for its own sake. [Source: TR-1642]",
+    "rubric": {
+      "recognizes_clear_direction": 1,
+      "recognizes_explanation": 1,
+      "recognizes_relevant_detail": 1,
+      "avoids_unnecessary_expansion": 1
+    }
   }
 ]
