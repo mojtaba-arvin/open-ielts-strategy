@@ -1982,5 +1982,65 @@
       "maintains_consistency": 1,
       "checks_transition_fit": 1
     }
+  },
+  {
+    "id": "writing-suggest-gerund-or-that-clause",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "A Task 2 sentence reads 'I suggest to build more parks' and the learner asks for a natural correction.",
+    "expected": "Offer 'I suggest building more parks' or 'I suggest that the city build/should build more parks'; explain that suggest is followed by a gerund-participial clause or a that-clause, not a to-infinitive in this meaning. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "corrects_to_infinitive": 1,
+      "offers_gerund_pattern": 1,
+      "offers_that_clause": 1,
+      "explains_complement": 1
+    }
+  },
+  {
+    "id": "writing-recommend-gerund-and-that-clause",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "A learner writes 'I recommend people to use public transport' in a problem-solution essay.",
+    "expected": "Correct to 'I recommend using public transport' or 'I recommend that people use/should use public transport'; explain that recommend does not normally take a direct person object followed by a to-infinitive for this meaning. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "corrects_person_to_infinitive": 1,
+      "offers_gerund_pattern": 1,
+      "offers_that_clause": 1,
+      "avoids_overgeneralization": 1
+    }
+  },
+  {
+    "id": "writing-advise-person-to-infinitive",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "A learner writes 'I advise that students to revise their essays' and asks how to express advice to a specific group.",
+    "expected": "Use 'I advise students to revise their essays' or 'I advise that students revise/should revise their essays'; explain the person + to-infinitive pattern and the separate that-clause pattern. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "uses_person_object": 1,
+      "uses_to_infinitive": 1,
+      "offers_that_clause": 1,
+      "explains_clause_difference": 1
+    }
+  },
+  {
+    "id": "writing-recommend-item-to-recipient",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "A learner thinks 'I recommend it to students' is wrong because recommend cannot be followed by a pronoun.",
+    "expected": "Explain that 'I recommend it to students' is grammatical: it means the item/action is recommended to the recipient. The restriction concerns 'recommend someone to do something' as a way to give advice, not all pronoun objects or recipient phrases. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "recognizes_valid_object_pronoun": 1,
+      "distinguishes_recipient_phrase": 1,
+      "explains_specific_restriction": 1,
+      "avoids_blanket_ban": 1
+    }
   }
 ]
