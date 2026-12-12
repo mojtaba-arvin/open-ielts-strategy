@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.36.0
+  version: 0.37.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -132,6 +132,12 @@ Do not claim that common vocabulary automatically caps a score at a particular b
 Assess the logical progression of ideas across sentences and paragraphs. A response should make the relationship between claims, explanations, qualifications, contrasts, and examples clear; merely inserting many linking expressions does not create coherence or cohesion. [Source: TR-1517]
 
 Check the meaning and discourse function of each transition in context. A contrast marker should introduce a genuine contrast, an additive marker should add a related point, and an exemplification marker should introduce evidence or an illustration. Flag connectors that are grammatically possible but logically mismatched to the relationship being expressed. [Source: TR-1517]
+
+### Task 2: use narrowing transitions precisely
+
+Use `more specifically` only when the next statement genuinely narrows, clarifies, or gives a concrete instance of the preceding general point. The follow-up should add a more precise detail—such as a particular mechanism, subset, or example—not merely repeat the same claim in slightly different words. [Source: TR-741]
+
+If the next sentence only restates the previous one, remove the transition or revise the sentence so it contributes a distinct, narrower detail. Choose a different connector when the relationship is paraphrase, contrast, addition, or consequence rather than specification. Do not use a sophisticated-looking transition as a generic sentence opener. [Source: TR-741]
 
 A paragraph-opening transition may help orient the reader when it clarifies the relationship to the previous paragraph, but do not require a stock phrase at the start of every paragraph. Prefer a clear topic sentence and a logical progression over formulaic signposting. [Source: TR-1517]
 
