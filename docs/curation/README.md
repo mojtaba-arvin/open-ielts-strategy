@@ -108,6 +108,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Recent incremental batch records
 
+- [Batch 88 — Group-conversation listening practice](../knowledge-curation-batch-88.md)
 - [Batch 86 — Lexical stress and audio-led practice](../knowledge-curation-batch-86.md)
 - [Batch 83 — Article choice and countability in informal speech](../knowledge-curation-batch-83.md)
 - [Batch 81 — Problem-solution alignment and culture-based practice](../knowledge-curation-batch-81.md)
