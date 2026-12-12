@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.28.0
+  version: 0.29.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -88,6 +88,19 @@ Build each body paragraph around a clear main point and develop its reasoning: e
 Keep the number and distribution of main ideas responsive to the task type. A focused opinion response may develop one principal reason in each supporting paragraph; a task asking for both views, multiple problems, or several solutions requires coverage of those requested elements. Do not impose a universal one-idea essay formula. [Source: TR-1517]
 
 When diagnosing Task Response, distinguish among an absent idea, an idea that is merely asserted, an idea with explanation but weak support, and a fully relevant, developed line of reasoning. Give feedback on the depth and relevance of support, not just the number of ideas listed. [Source: TR-1517]
+
+
+### Task 2: choosing and sustaining a supportable line of reasoning
+
+During brainstorming, select a relevant idea that you can explain and support with a specific reason, consequence, or apt example. Once a workable idea is available, move into development instead of spending the planning period searching for the most original or supposedly perfect argument. The strength of the response comes from relevance and development, not novelty for its own sake. [Source: TR-1644]
+
+Keep the distinction between a main idea and its supporting material clear. Several connected explanations, consequences, or examples can develop one central claim; they do not automatically count as unrelated new arguments. Conversely, a list of loosely connected claims without enough explanation can make the paragraph difficult to follow and leave points unsupported. [Source: TR-1644]
+
+After choosing and outlining a workable line of reasoning, use it as the plan while drafting. Do not repeatedly abandon a developed paragraph to add new ideas that occur during writing. Reconsider the plan only if the original point turns out to be irrelevant to the prompt, inaccurate, or genuinely impossible to support. [Source: TR-1644]
+
+This is a useful paragraph-level default, not a universal one-idea-per-paragraph rule. If the task explicitly asks for multiple distinct elements—such as several solutions or both sides of an issue—cover all of them and organize the response coherently. Do not omit a required part merely to preserve a simplified paragraph formula. [Source: TR-1644]
+
+Once foundational planning and paragraph-development skills are stable, practise the complete task under realistic time limits. Rehearse planning, drafting, and proofreading within the actual task window, then review where time was lost. Adjust the allocation to the learner's needs rather than prescribing one fixed minute-by-minute split for every writer. [Source: TR-1644]
 
 ### Task 2: lexical resource and vocabulary development
 
