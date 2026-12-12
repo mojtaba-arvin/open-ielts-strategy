@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.31.0
+  version: 0.32.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -255,6 +255,10 @@ Brainstorming should usually happen before the main draft, but allow a learner t
 
 Check the prompt's number and scope carefully. If it asks for one consequence, one reason, or a specific set of views, make sure the plan answers that requirement rather than expanding into a generic list of loosely related points. [Source: TR-1331]
 
+
+### Task 2: paragraph self-diagnosis
+
+After drafting a body paragraph, review it in three passes. First, **direction**: can its main point be summarized in one sentence, and does that point answer the relevant part of the prompt? Second, **development**: does the paragraph explain why or how the point matters, rather than restating the claim in different words? Third, **details**: do the example and supporting details specifically demonstrate the claim, with the connection made explicit instead of left for the reader to assume? If a pass fails, revise that component before adding more ideas, vocabulary, or length. This is a practical self-review checklist, not an official IELTS rubric or a band-score guarantee. [Source: TR-1642]
 
 ### Factual integrity in examples and supporting evidence
 
