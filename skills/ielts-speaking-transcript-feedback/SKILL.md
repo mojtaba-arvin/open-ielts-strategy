@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.31.0
+  version: 1.32.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY, YT-2_KXCPOWR7E]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY, YT-2_KXCPOWR7E, YT-2R9cXNltf1c]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -353,6 +353,17 @@ Help learners build a small, useful topic lexicon by grouping terms around a sub
 
 Do not turn topic vocabulary into a memorized list to be inserted wholesale. Prioritize a few accurate, relevant choices over obscure terms, and do not imply that a topic is guaranteed to appear or that specialized vocabulary alone raises a band score. [Source: YT--Gq-AZqVAms]
 
+
+
+## Describing books, stories, and characters
+
+When a learner discusses a book or story, distinguish its **genre** (the kind of work, such as a mystery or science-fiction novel) from its **subject**, **theme**, and **plot**. Do not accept a broad topic word as a precise genre label when a more accurate category is available. [Source: YT-2R9cXNltf1c]
+
+Choose evaluative expressions by the point they make. **A page-turner** describes a story that keeps the reader eager to continue; **a great read** gives a broader positive evaluation of the reading experience. Expressions such as **it drew me in from the opening** describe how quickly the story engaged the reader. These are optional conversational choices, not phrases to insert into every answer. [Source: YT-2R9cXNltf1c]
+
+When describing character depth, support the evaluation with a specific feature: a believable motivation, a change over the story, conflicting priorities, or a detail that makes the character feel more than one-dimensional. Do not use "deep characters" as an unexplained label when the learner can give a concrete reason. [Source: YT-2R9cXNltf1c]
+
+Encourage honest, specific reactions. A learner may explain that a book did not work for them and briefly say why; they do not need to praise every book or invent a personal experience. For Part 1, keep the answer direct and add one or two relevant details. Avoid stacking several idioms or treating uncommon wording as a score shortcut. [Source: YT-2R9cXNltf1c]
 
 ## Explaining culturally specific items concisely
 
