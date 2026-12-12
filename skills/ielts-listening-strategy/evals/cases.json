@@ -964,5 +964,35 @@
       "records_concisely": 1,
       "uses_error_diagnosis": 1
     }
+  },
+  {
+    "id": "listening-varied-topics-and-registers-beyond-entertainment",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1509"
+    ],
+    "input": "A learner listens almost exclusively to familiar entertainment podcasts and struggles with formal informational passages on unfamiliar subjects.",
+    "expected": "Recommend a balanced supplementary audio mix that includes clear informational or explanatory speech across varied topics and registers. Keep material understandable but occasionally challenging, and retain IELTS-format listening practice as the core exam preparation. [Source: TR-1509]",
+    "rubric": {
+      "broadens_genres": 1,
+      "broadens_topics": 1,
+      "includes_informational_register": 1,
+      "retains_ielts_task_practice": 1
+    }
+  },
+  {
+    "id": "listening-select-vocabulary-from-authentic-audio",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1509"
+    ],
+    "input": "A learner pauses after every sentence in a documentary to record every unfamiliar word and rarely completes a full listening segment.",
+    "expected": "Recommend selecting a small, useful set of unfamiliar expressions with context rather than collecting every word. Preserve time for comprehension and complete listening practice, then activate selected items in an original summary or response. [Source: TR-1509]",
+    "rubric": {
+      "selects_manageable_vocabulary": 1,
+      "records_context": 1,
+      "protects_comprehension_practice": 1,
+      "includes_active_reuse": 1
+    }
   }
 ]
