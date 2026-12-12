@@ -2681,5 +2681,35 @@
       "keeps_response_proportionate": 1,
       "does_not_invent_or_force_anecdote": 1
     }
+  },
+  {
+    "id": "speaking-part3-qualify-anecdotal-example",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1250"
+    ],
+    "input": "Synthetic Part 3 question: 'Do people in large cities prefer public transport?' The learner's only support is that two friends usually drive, and they want to use this as an example.",
+    "expected": "Allow the personal observation as an illustration, but qualify it as limited anecdotal experience. Do not present two friends' habits as evidence of what city residents generally prefer; connect the example to a narrower point or add broader support if available. [Source: TR-1250]",
+    "rubric": {
+      "labels_personal_observation": 1,
+      "limits_generalization": 1,
+      "uses_example_as_illustration": 1,
+      "connects_to_question": 1
+    }
+  },
+  {
+    "id": "speaking-do-not-present-anecdote-as-research",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1250"
+    ],
+    "input": "A learner says: 'Research proves that most workers dislike remote meetings,' but the only basis they can explain is a conversation with one colleague.",
+    "expected": "Flag the mismatch between the claim and its support. Reframe it as a personal observation or anecdote, or use verified broader evidence; do not call a single conversation research or proof. [Source: TR-1250]",
+    "rubric": {
+      "detects_evidence_mismatch": 1,
+      "distinguishes_anecdote_from_research": 1,
+      "offers_qualified_reframe": 1,
+      "avoids_false_evidence_claim": 1
+    }
   }
 ]
