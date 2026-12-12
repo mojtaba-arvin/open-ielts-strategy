@@ -300,5 +300,96 @@
       "states_individual_variability": 1,
       "offers_evidence_based_planning": 1
     }
+  },
+  {
+    "id": "study-plan-research-current-local-topic",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1464"
+    ],
+    "input": "A learner prepares for a broad environment question by memorizing a generic vocabulary list from an old sample answer.",
+    "expected": "Suggest researching one or two current issues that are genuinely relevant to the learner's location or interests using reliable, recent sources; extract a few useful facts and ideas rather than relying on an outdated generic list. [Source: TR-1464]",
+    "rubric": {
+      "uses_current_reliable_sources": 1,
+      "connects_to_local_or_personal_context": 1,
+      "avoids_outdated_lists": 1,
+      "keeps_research_bounded": 1
+    }
+  },
+  {
+    "id": "study-plan-topic-causal-chain",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1464"
+    ],
+    "input": "A learner has collected facts about an environmental issue but cannot explain how the problem affects people or what could address it.",
+    "expected": "Organize the topic as a chain from underlying cause to mechanism, practical or local effect, and a plausible response or trade-off; make the links explicit rather than presenting disconnected facts. [Source: TR-1464]",
+    "rubric": {
+      "identifies_cause": 1,
+      "explains_mechanism": 1,
+      "connects_to_effect": 1,
+      "offers_plausible_response_or_tradeoff": 1
+    }
+  },
+  {
+    "id": "study-plan-distinguish-fact-interpretation-prediction",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1464"
+    ],
+    "input": "A learner repeats a dramatic claim from an old sample answer as a current fact and then predicts it will happen everywhere.",
+    "expected": "Separate verified current facts from interpretation and prediction; check dates and reliable evidence, qualify uncertainty, and avoid universalizing one local anecdote. [Source: TR-1464]",
+    "rubric": {
+      "checks_freshness": 1,
+      "distinguishes_fact_from_opinion": 1,
+      "qualifies_prediction": 1,
+      "avoids_universal_claim": 1
+    }
+  },
+  {
+    "id": "study-plan-choose-explainable-topic-not-novelty",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1464"
+    ],
+    "input": "A learner wants to use an unusual environmental issue solely to sound original, but cannot explain its causes or effects.",
+    "expected": "Choose a topic the learner can explain accurately and develop with relevant evidence; novelty is not a goal in itself and should not displace clarity or relevance to the prompt. [Source: TR-1464]",
+    "rubric": {
+      "prioritizes_explainability": 1,
+      "requires_relevance": 1,
+      "avoids_novelty_chasing": 1,
+      "uses_supportable_information": 1
+    }
+  },
+  {
+    "id": "study-plan-respectful-terminology-context",
+    "category": "boundary",
+    "source_ids": [
+      "TR-1464"
+    ],
+    "input": "A learner asks whether one contested term for a vulnerable group must always replace every other term in every English-speaking country.",
+    "expected": "Recommend precise, respectful terminology appropriate to the people, context, and current local usage; do not present one contested term as universally preferred or treat terminology as a substitute for accurate analysis. [Source: TR-1464]",
+    "rubric": {
+      "uses_respectful_language": 1,
+      "considers_context_and_local_usage": 1,
+      "avoids_universal_term_claim": 1,
+      "keeps_topic_analysis_central": 1
+    }
+  },
+  {
+    "id": "study-plan-turn-research-into-original-practice",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1464"
+    ],
+    "input": "A learner has researched several public issues and asks how to use the notes without memorizing complete sample answers.",
+    "expected": "Convert each topic note into a short original speaking response or writing outline, practise explaining the cause and impact in the learner's own words, and use feedback to identify gaps; do not memorize a complete answer. [Source: TR-1464]",
+    "rubric": {
+      "creates_original_output": 1,
+      "uses_own_words": 1,
+      "practises_explanation": 1,
+      "uses_feedback": 1,
+      "avoids_memorization": 1
+    }
   }
 ]
