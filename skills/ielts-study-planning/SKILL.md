@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.8.0
+  version: 0.9.0
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464, TR-1339]
+  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464, TR-1339, YT-3RJmdolWhjs, TR-946, TR-1018, TR-1413, TR-1026, YT-54nua7l-Vuc]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -136,11 +136,17 @@ When the available preparation window is short, narrow the plan to the learner's
 
 Balance task-specific practice with broader English exposure where it supports the learner's goals. General reading or listening can build familiarity with language, but it does not replace timed IELTS task practice or learning how to apply the relevant task strategies. [Source: YT--zH5LznlJro]
 
+If repeated timed IELTS reading practice overwhelms the learner and causes them to disengage, a temporary bridge can use short, accessible reading-comprehension tasks with clear questions. Rebuild confidence through manageable work, then reintroduce IELTS passages gradually; this is a temporary scaffold, not a replacement for exam-specific practice or a guaranteed score intervention. Do not deliberately add distracting conditions as a universal requirement. [Source: YT-54nua7l-Vuc]
+
 Include opportunities to produce work and receive useful feedback, especially for writing and speaking. Practice volume alone is not enough if the learner cannot identify recurring errors or whether the response meets the task. Use feedback to revise the next cycle's priorities rather than adding more undirected exercises. [Source: YT--zH5LznlJro]
 
 Adapt the balance across sections to the learner's current evidence. A short plan should not automatically allocate equal time to every section if the learner's results show different needs; retain enough maintenance practice to avoid neglecting other sections. [Source: YT--zH5LznlJro]
 
 Near the end of preparation, consider a limited number of full timed simulations under the learner's booked test format. Use each simulation to rehearse pacing and identify errors, then spend time reviewing those errors; repeated full tests without analysis are not a substitute for targeted practice. Choose the number according to the remaining time, readiness, and recovery needs rather than prescribing a universal quota. [Source: TR-1339]
+
+## Learner-generated speaking practice
+
+Invite learners to turn an interesting topic into an original IELTS-style question rather than relying only on randomly collected prompts. Check that the wording and response function fit the intended part: a personal preference or familiar topic for short personal responses, a describable person/place/event for a long turn, or a broader comparison, cause, effect, evaluation, or prediction for discussion practice. Answer in the expected IELTS style and within the relevant practice limits; casual conversation alone is not a substitute for task-shaped practice. [Source: TR-1026]
 
 
 ## Topic-based vocabulary development
@@ -155,6 +161,10 @@ Activate new items soon after recording them: summarize a short reading or liste
 ## Combining focused preparation with everyday English
 
 Pair focused IELTS tasks with sustainable English exposure through reading, listening, media, and real conversations where available. Choose subjects the learner genuinely enjoys so that broader input is easier to maintain, but keep it supplementary to timed task practice, feedback, and deliberate work on demonstrated gaps. [Source: TR-1163]
+
+For longer media practice, listen to or read once for the overall message before investigating language. On a second pass, select a small number of useful expressions or structures, verify their meaning, grammar, collocation, and register, then use them in an original sentence or short summary. Do not pause at every unknown word or try to transcribe copyrighted lyrics or entire passages. [Source: TR-946]
+
+When a local speaking partner is unavailable, use a remote voice or video call for interactive practice. Agree on a short topic or question set, take turns asking and answering, and give focused feedback; a remote partner is a practical alternative, not a reason to replace all interaction with solo monologues. [Source: YT-3RJmdolWhjs]
 
 Use low-pressure self-talk as an optional way to generate ideas, rehearse possible question themes, and practise expressing a thought without a partner. Treat it as a supplement rather than a replacement for interactive conversation, listening to another speaker, or feedback on actual responses. Do not prescribe an immersion-only routine, a fixed number of study hours, or a particular preparation duration based on one learner's experience. [Source: TR-1163]
 
@@ -174,3 +184,10 @@ Build a compact explanation chain for each selected issue: identify an underlyin
 Keep verified facts separate from interpretation and prediction. Check dates and source quality before repeating a claim; qualify uncertain forecasts and avoid presenting one local anecdote as a universal pattern. For references to affected groups, use precise and respectful terminology suited to the people and context, taking current local usage into account rather than claiming that one contested term is universally preferred. [Source: TR-1464]
 
 Turn research into brief original practice: explain the cause-and-effect chain aloud, create a short writing outline, or answer a related prompt in the learner's own words. Use feedback to identify gaps and refine the explanation; do not memorize complete sample answers or allow topic research to displace deliberate task practice. [Source: TR-1464]
+
+
+## Final preparation and test-day logistics
+
+Before test day, check the current official confirmation for the Speaking appointment, module schedule or order, venue, reporting time, identification requirements, and any centre-specific instructions. Plan the route and an arrival buffer in advance; do not assume every centre uses the same sequence or logistics. [Source: TR-1018]
+
+On the day before the exam, avoid intensive new test practice or cramming. Prepare essential items and alarms, choose a familiar low-effort activity that helps the learner relax, and protect the normal sleep routine as far as practical. Keep this advice flexible; do not prescribe supplements, extreme temperature routines, or a single relaxation method for everyone. [Source: TR-1413]
