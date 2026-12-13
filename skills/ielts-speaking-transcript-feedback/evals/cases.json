@@ -3387,5 +3387,61 @@
       "adds_mock_interview": 1,
       "includes_human_calibration": 1
     }
+  },
+  {
+    "id": "speaking-neutral-examiner-expression-not-feedback",
+    "category": "behavioral",
+    "input": "The examiner keeps a neutral expression and gives no visible reaction while a learner answers. The learner asks whether this means the answer was poor.",
+    "expected": "Explain that facial expression or limited reaction is not reliable feedback or a score signal. Evaluate the answer from its relevance, coherence, language, and delivery evidence instead.",
+    "rubric": {
+      "rejects_facial_score_inference": 1,
+      "identifies_unreliable_feedback": 1,
+      "redirects_to_answer_evidence": 1
+    }
+  },
+  {
+    "id": "speaking-do-not-use-jokes-to-elicit-examiner-reaction",
+    "category": "behavioral",
+    "input": "A learner plans to tell jokes during Speaking Part 1 so the examiner will smile and the interview will feel more friendly. Advise them.",
+    "expected": "Do not use jokes or small talk as a rapport strategy. Be polite, follow the examiner's prompts, and keep responses natural and relevant; humor is not a scoring tactic and should not be used to elicit a reaction.",
+    "rubric": {
+      "rejects_rapport_tactic": 1,
+      "prioritizes_prompt": 1,
+      "allows_natural_humor_only_if_relevant": 1
+    }
+  },
+  {
+    "id": "speaking-practice-format-fits-learner-comfort",
+    "category": "behavioral",
+    "input": "A learner is uncomfortable practising in a large group but can speak with one trusted partner and record themselves. What should the plan do?",
+    "expected": "Use self-recording and one-to-one practice as valid starting formats, then add a small group or mock interview only when useful. Do not require large-group practice for its own sake.",
+    "rubric": {
+      "accepts_self_recording": 1,
+      "accepts_one_to_one": 1,
+      "progresses_gradually": 1,
+      "does_not_force_group": 1
+    }
+  },
+  {
+    "id": "speaking-introversion-is-not-a-score-criterion",
+    "category": "behavioral",
+    "input": "A tutor tells a learner they must become extroverted to get a high IELTS Speaking score. Respond.",
+    "expected": "Reject personality-based scoring claims. Focus feedback on observable performance such as relevance, coherence, lexical and grammatical control, and intelligibility; do not equate introversion with weak speaking.",
+    "rubric": {
+      "rejects_extroversion_requirement": 1,
+      "focuses_on_observable_behaviors": 1,
+      "does_not_equate_personality_with_score": 1
+    }
+  },
+  {
+    "id": "speaking-polite-administration-then-task-focus",
+    "category": "behavioral",
+    "input": "Before the speaking questions begin, the learner wants to start an extended conversation with the examiner to establish a personal connection. Give guidance.",
+    "expected": "Respond politely and briefly to administrative prompts, then follow the examiner's structured questions. Do not initiate extended small talk or attempt to build rapport as a substitute for answering the tasks.",
+    "rubric": {
+      "allows_polite_response": 1,
+      "avoids_extended_small_talk": 1,
+      "returns_to_task_focus": 1
+    }
   }
 ]
