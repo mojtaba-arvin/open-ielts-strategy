@@ -3835,5 +3835,108 @@
       "avoids_examiner_mindreading": 1,
       "maintains_relevance": 1
     }
+  },
+  {
+    "id": "speaking-common-adjective-not-forbidden",
+    "category": "behavioral",
+    "input": "A learner says 'The meal was good' once in a detailed answer and worries that the word 'good' automatically lowers the IELTS vocabulary score. Advise them.",
+    "expected": "Explain that a common word is not forbidden and one accurate use does not automatically lower a score. Assess the whole response for precision, range, naturalness, and unnecessary repetition; suggest a more specific descriptor only when it better matches the meaning.",
+    "rubric": {
+      "rejects_word_ban": 1,
+      "rejects_single_word_penalty": 1,
+      "assesses_whole_response": 1,
+      "suggests_contextual_precision": 1
+    }
+  },
+  {
+    "id": "speaking-evaluative-idiom-intensity-and-comparison",
+    "category": "behavioral",
+    "input": "A learner uses 'top-notch', 'a cut above the rest', 'out of this world', and 'mind-blowing' as exact synonyms. Explain their differences.",
+    "expected": "Explain that top-notch describes very high quality; a cut above the rest makes an explicit favourable comparison with others in a category; out of this world expresses exceptional quality; mind-blowing emphasizes astonishment or an extraordinary effect. Choose by intended meaning and intensity.",
+    "rubric": {
+      "defines_quality": 1,
+      "defines_comparison": 1,
+      "defines_exceptional_quality": 1,
+      "defines_astonishment": 1
+    }
+  },
+  {
+    "id": "speaking-negated-evaluative-idiom-polarity",
+    "category": "behavioral",
+    "input": "A learner says 'The film was not exactly mind-blowing' but thinks any idiom must be positive. Explain the meaning.",
+    "expected": "Explain that the negated phrase can express a qualified or disappointing evaluation: the film was not especially astonishing or impressive. Preserve the polarity and tone; do not convert it into a positive compliment.",
+    "rubric": {
+      "recognizes_negation": 1,
+      "explains_qualified_evaluation": 1,
+      "preserves_polarity": 1
+    }
+  },
+  {
+    "id": "speaking-heartwarming-versus-heart-touching",
+    "category": "behavioral",
+    "input": "A learner says 'The neighbours' kindness was heart-touching' to mean it made them feel warmly happy and emotional. Correct the collocation.",
+    "expected": "Use 'heartwarming' for an event or gesture that creates warm positive feelings, or 'touching' for something that evokes emotion. Avoid the blended form 'heart-touching'.",
+    "rubric": {
+      "selects_heartwarming": 1,
+      "offers_touching_alternative": 1,
+      "rejects_blended_form": 1
+    }
+  },
+  {
+    "id": "speaking-moving-versus-moved-grammar",
+    "category": "behavioral",
+    "input": "A learner writes 'I was very moving by the speech' and 'The audience was moved'. Correct both patterns.",
+    "expected": "Use 'The speech was moving' for the thing that causes emotion and 'I was moved by the speech' for the person affected. The -ing form describes the cause; the -ed form describes the experiencer.",
+    "rubric": {
+      "corrects_cause_form": 1,
+      "corrects_experiencer_form": 1,
+      "explains_ing_ed_difference": 1
+    }
+  },
+  {
+    "id": "speaking-resonate-with-personal-meaning",
+    "category": "behavioral",
+    "input": "A learner wants to say a handmade gift was meaningful because it reflected their hometown and values. Explain whether 'resonated with me' fits.",
+    "expected": "Yes, if the gift connected personally with the learner's experiences, values, or feelings. Use 'resonated with me' for that personal connection, not as a generic substitute for 'was good'.",
+    "rubric": {
+      "defines_personal_connection": 1,
+      "confirms_contextual_fit": 1,
+      "rejects_generic_synonym": 1
+    }
+  },
+  {
+    "id": "speaking-food-rich-and-bland-not-opposites",
+    "category": "behavioral",
+    "input": "A learner describes a creamy soup as rich but bland because it has little seasoning. They think these adjectives contradict each other. Explain.",
+    "expected": "The terms describe different features. Rich can describe a heavy, full-bodied texture or flavour, while bland describes insufficient seasoning or flavour. A dish can be both rich and bland.",
+    "rubric": {
+      "defines_rich": 1,
+      "defines_bland": 1,
+      "distinguishes_features": 1,
+      "allows_both_together": 1
+    }
+  },
+  {
+    "id": "speaking-food-sensory-adjective-selection",
+    "category": "behavioral",
+    "input": "A learner describes a strongly scented herb rice, a soft slow-cooked meat, a water-filled peach, and a sauce whose garlic taste dominates the dish. Choose precise adjectives.",
+    "expected": "Use aromatic for the noticeable pleasant smell, tender for soft easy-to-chew meat, juicy for the peach's liquid content, and overpowering for the excessively dominant garlic flavour.",
+    "rubric": {
+      "selects_aromatic": 1,
+      "selects_tender": 1,
+      "selects_juicy": 1,
+      "selects_overpowering": 1
+    }
+  },
+  {
+    "id": "speaking-savory-not-identical-to-salty",
+    "category": "behavioral",
+    "input": "A learner describes a vegetable-and-cheese pie as 'salty' but means that it is not sweet and has a savoury flavour. Suggest a more precise adjective.",
+    "expected": "Use 'savory' for a non-sweet flavour profile that may include herbs, vegetables, cheese, or meat. Salty refers specifically to saltiness and is not an exact synonym.",
+    "rubric": {
+      "selects_savory": 1,
+      "defines_non_sweet_profile": 1,
+      "distinguishes_salty": 1
+    }
   }
 ]
