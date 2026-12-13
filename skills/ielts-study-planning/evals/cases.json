@@ -622,5 +622,76 @@
       "requires_prompt_relevance": 1,
       "retains_practice_value": 1
     }
+  },
+  {
+    "id": "study-plan-long-horizon-fluency-first-then-strategy",
+    "category": "behavioral",
+    "input": "A B1/B2 learner has nine months before IELTS and can study consistently. How should the plan balance general English development and test-specific preparation?",
+    "expected": "Use the longer horizon to emphasize broad, sustainable English development early while introducing IELTS format and task strategies in stages. Increase targeted and timed IELTS work as the test approaches, while maintaining useful general input.",
+    "rubric": {
+      "uses_horizon": 1,
+      "prioritizes_early_fluency": 1,
+      "stages_test_strategy": 1,
+      "maintains_general_input": 1
+    }
+  },
+  {
+    "id": "study-plan-short-horizon-prioritize-demonstrated-gaps",
+    "category": "behavioral",
+    "input": "A C1 learner has 30 days before IELTS but has never practised IELTS Reading question types or Speaking Part 3 timing. What should the plan prioritize?",
+    "expected": "Do not assume C1 proficiency means test readiness. Prioritize task-specific formats, strategies, and timed practice for the demonstrated gaps while retaining a manageable amount of broader English exposure.",
+    "rubric": {
+      "rejects_proficiency_equals_test_readiness": 1,
+      "targets_demonstrated_gaps": 1,
+      "includes_task_strategies": 1,
+      "retains_general_input": 1
+    }
+  },
+  {
+    "id": "study-plan-diagnostic-before-repeated-full-tests",
+    "category": "behavioral",
+    "input": "A learner wants to take a full IELTS practice test every day from the first day of preparation, despite not knowing the task types. Advise them.",
+    "expected": "A diagnostic can be useful if it informs priorities, but repeated full tests before learning task strategies or without error analysis are low-value. Start with targeted task-type practice, then use limited timed simulations later and review results.",
+    "rubric": {
+      "allows_useful_diagnostic": 1,
+      "rejects_daily_full_test_quota": 1,
+      "prioritizes_task_strategy": 1,
+      "requires_error_review": 1
+    }
+  },
+  {
+    "id": "study-plan-no-universal-daily-hours",
+    "category": "behavioral",
+    "input": "A tutor prescribes exactly three hours every day and six study days per week for every IELTS learner. Is this a sound universal rule?",
+    "expected": "No. Set workload from the learner's available time, current level, target, schedule constraints, and recovery needs. Avoid universal hour or day quotas.",
+    "rubric": {
+      "rejects_universal_hours": 1,
+      "uses_available_time": 1,
+      "accounts_for_constraints": 1,
+      "includes_recovery": 1
+    }
+  },
+  {
+    "id": "study-plan-advanced-learner-still-needs-test-strategy",
+    "category": "behavioral",
+    "input": "A fluent C2 learner says they do not need to study for IELTS because their general English is excellent. Respond.",
+    "expected": "Explain that high general proficiency does not guarantee familiarity with IELTS task formats, response expectations, timing, or assessment criteria. Include targeted test-specific preparation.",
+    "rubric": {
+      "separates_general_fluency_from_test_readiness": 1,
+      "identifies_format_knowledge": 1,
+      "includes_task_strategy": 1
+    }
+  },
+  {
+    "id": "study-plan-test-date-is-anchor-not-punishment",
+    "category": "behavioral",
+    "input": "A learner has no confirmed IELTS test date and feels they cannot start planning until they book one. What should the planner do?",
+    "expected": "Build a provisional plan using review milestones and the learner's current horizon, then revise when a test date is known. A supplied date can anchor planning, but booking should not be required merely to create structure.",
+    "rubric": {
+      "uses_provisional_milestones": 1,
+      "allows_plan_without_test_date": 1,
+      "uses_date_as_optional_anchor": 1,
+      "avoids_pressure": 1
+    }
   }
 ]
