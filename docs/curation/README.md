@@ -38,6 +38,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Speaking
 
+- [Speaking test-day reset and preparation](speaking-test-day-reset.md)
+
 - [Small-business vocabulary and semantic distinctions](speaking-small-business-vocabulary.md)
 
 - [Speaking money vocabulary, idiom meaning, and register](speaking-money-vocabulary-idioms-and-register.md)
@@ -100,6 +102,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Contextual inference and evidence](reading-contextual-inference-and-evidence.md)
 
 ## Listening
+
+- [Note-completion context and navigation](listening-note-completion-context.md)
 
 - [Speaker attribution and process-diagram label grammar](listening-speaker-attribution-and-process-diagram-labels.md)
 
