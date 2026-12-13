@@ -2367,5 +2367,53 @@
       "connects_support_to_cause": 1,
       "maintains_paragraph_focus": 1
     }
+  },
+  {
+    "id": "writing-spelling-self-review-before-tool",
+    "category": "behavioral",
+    "input": "A learner immediately runs every practice essay through autocorrect and never reviews spelling independently. Recommend a better workflow.",
+    "expected": "First proofread the draft without tools, then run a spell-checker and compare corrections. Record the misspellings the learner failed to notice and practise those forms so the tool is diagnostic, not a substitute for independent review.",
+    "rubric": {
+      "self_proofreads_first": 1,
+      "uses_tool_afterward": 1,
+      "compares_corrections": 1,
+      "logs_missed_forms": 1
+    }
+  },
+  {
+    "id": "writing-spelling-active-orthographic-noticing",
+    "category": "behavioral",
+    "input": "A learner reads extensively but repeatedly misspells words with doubled consonants. Suggest a focused spelling practice method.",
+    "expected": "Use attentive reading to notice unusual letter sequences and doubled consonants, briefly pause to encode the pattern, then cover the word and retrieve its spelling from memory before checking it. Repeat the error-prone forms in later practice.",
+    "rubric": {
+      "notices_letter_patterns": 1,
+      "uses_active_retrieval": 1,
+      "checks_after_recall": 1,
+      "repeats_error_prone_forms": 1
+    }
+  },
+  {
+    "id": "writing-spelling-no-autocorrect-on-test-day",
+    "category": "behavioral",
+    "input": "A learner plans to use a sophisticated word in the exam even though they have only heard it and do not know its spelling. What should they do?",
+    "expected": "Do not introduce a word whose spelling they cannot confidently reproduce under exam conditions. Experiment with it in practice, check the spelling, and use it in the test only when they can write it accurately; do not assume autocorrect will be available.",
+    "rubric": {
+      "rejects_unverified_test_word": 1,
+      "practises_before_exam": 1,
+      "checks_conventional_spelling": 1,
+      "does_not_assume_autocorrect": 1
+    }
+  },
+  {
+    "id": "writing-audio-text-spelling-alignment",
+    "category": "behavioral",
+    "input": "A learner recognizes a word in audio but writes a phonetic approximation because the pronunciation differs from its spelling. Recommend a training exercise.",
+    "expected": "Follow a short audio passage with the written text, compare the heard form with the conventional spelling, notice the letter pattern, then practise writing the word from memory. Do not treat reduced pronunciation as the spelling.",
+    "rubric": {
+      "pairs_audio_and_text": 1,
+      "identifies_conventional_spelling": 1,
+      "uses_memory_retrieval": 1,
+      "distinguishes_sound_from_spelling": 1
+    }
   }
 ]
