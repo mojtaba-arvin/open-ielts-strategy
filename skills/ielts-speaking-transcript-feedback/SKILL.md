@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.53.0
+  version: 1.54.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
@@ -46,7 +46,7 @@ Do not trigger for writing drafts, live speaking practice, requests to generate 
 
 ## AI-assisted text feedback: use as a first pass, not a score
 
-When a learner uses an AI system to review their own speaking transcript, provide both the actual question/task and the learner's response. Without the task, an AI may comment on wording and organization, but it cannot reliably judge relevance or whether the answer fulfilled the request. Ask for a small number of observations tied to visible evidence in the learner's text, not an unsupported overall band estimate. [Source: TR-1567]
+When a learner uses an AI system to review their own speaking transcript, provide both the actual question/task and the learner's response. Without the task, an AI may comment on wording and organization, but it cannot reliably judge relevance or whether the answer fulfilled the request. Ask for a small number of observations tied to visible evidence in the learner's text, not an unsupported overall band estimate. [Source: TR-1567, TR-1562, TR-1592]
 
 Treat generated scores and improvement suggestions as hypotheses, not calibrated IELTS results. Check each suggestion against the task, the public assessment criteria, and the learner's actual wording. Do not add a complex clause, idiom, or rare word merely because an AI system recommends it; use it only when it is accurate, natural, relevant, and improves the intended meaning. [Source: TR-1567]
 
@@ -188,6 +188,8 @@ two-way social conversation. Do not advise learners to depend on examiner
 responses or to turn answers into extended exchanges; rhetorical tag questions
 may be appropriate when natural, but should not be inserted as a memorized
 device. [Source: TR-1521]
+
+The examiner's facial expression, limited reaction, or lack of laughter is not reliable feedback about answer quality. Do not try to elicit a response with jokes, change the answer to win approval, or infer a score from a neutral manner. Be polite when responding to administrative prompts, then keep attention on the actual speaking question and the quality of the response. [Source: TR-1562]
 
 
 ## Everyday technology and battery problems
@@ -476,6 +478,8 @@ When available, combine independent rehearsal with real speaking partners or sup
 Use self-talk as an optional rehearsal method: generate likely question themes, form an original response aloud, and notice where ideas or wording become difficult. Combine it with real conversation and response feedback when possible; do not memorize complete scripts or treat self-talk as a substitute for interactive listening and turn-taking. [Source: TR-1163]
 
 After low-pressure self-talk, progress to realistic but manageable constraints: an unfamiliar prompt, a timer, a recording, or a live partner/mock interview. Increase one challenge at a time, review one or two observable targets after each attempt, and repeat before adding another challenge. The aim is to practise retrieving useful strategies under ordinary test-like pressure, not to manufacture distress or assume anxiety is required. [Source: TR-1634, TR-1584]
+
+Choose a rehearsal format that lets the learner practise consistently: self-recording, one-to-one practice, a supportive small group, or a mock interview can all be useful. Increase social complexity only when it serves the learner's next practice goal. Do not treat shyness or introversion as a defect to eliminate or as a score criterion; assess observable speaking behaviours such as answering the prompt, extending ideas, maintaining coherence, and being intelligible. [Source: TR-1592]
 
 When describing preferences or experiences, connect the evaluation to a concrete feature or reason. Choose adjectives according to the property they actually describe, and allow neutral or negative evaluations when they match the experience; do not force only positive or luxury-related vocabulary into every answer. [Source: TR-1556]
 
