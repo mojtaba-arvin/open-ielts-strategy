@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.39.0
+  version: 0.40.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -302,6 +302,13 @@ Do not apply a blanket ban to words such as `some`, `few`, `maybe`, or modal ver
 Prefer a precise edit over a stronger-sounding sentence. Do not remove a qualifier merely to make an argument appear more confident, and do not add hedging that weakens a claim the evidence supports. Evaluation should reward semantic accuracy and appropriate register, not categorical or forceful wording. [Source: YT-78qP3yTxQMc]
 
 ### Task 2: lexical precision and regional usage
+
+
+### Education-technology vocabulary and the complement/compliment distinction
+
+When paraphrasing education topics, preserve role and scope. *Educator* or *instructor* may refer broadly to someone who teaches; *professor* usually denotes an academic post in higher education in contexts where that title is used; *mentor* emphasizes guidance rather than simply classroom instruction. Replace the broad word *technology* with a specific system or tool only when the prompt or argument supports that specificity. [Source: TR-1575]
+
+Distinguish *complement* from *compliment*. To *complement* teaching means to work well with it or add something that improves it; a *compliment* is praise. In an argument that technology and teachers should work together, write that technology can *complement* or *augment* teacher-led instruction, not *compliment* it. Use *pedagogical expertise*, *individualized guidance*, *context-sensitive teaching*, *scalability*, *cost-effectiveness*, and *accessibility* only when their precise meanings fit the claim. A *blended approach* integrates the two modes; it does not necessarily mean replacing one with the other. [Source: TR-1575]
 
 Prefer precise, natural vocabulary over substitutions chosen only because they appear more advanced or less common. Before accepting a synonym, check whether it preserves the original claim's meaning, degree, connotation, grammatical pattern, collocation, and register. If a replacement changes the strength or implication of the argument, retain or restore the clearer term. [Source: YT---wivPCMhzE]
 
