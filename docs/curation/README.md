@@ -1,5 +1,7 @@
 # Curation record index
 
+- [Order-aware sequencing and timed recovery](order-aware-reading-sequencing-and-timed-recovery.md)
+
 These records document previously reviewed additions to the repository's IELTS Skills. They are organized by subject rather than processing sequence.
 
 They are historical curation/audit records, not learner-facing lessons, not a substitute for the current Skill files, and not proof that any source collection has been fully processed. The current Skill instructions and their inline permitted source attributions remain authoritative. Evaluation cases remain beside their Skills.
