@@ -20,6 +20,6 @@ This batch adds a conditional workflow for mixed Reading question sets and a pra
 ## Evaluation and privacy constraints
 
 - Evaluation scenarios are synthetic and independently authored.
-- No transcript text, transcript title, source URL, private path, or source metadata is included.
+- No private-source metadata or verbatim source content is included.
 - The source IDs above are the only attribution retained.
 - The Reading skill remains text-only and does not retrieve or reproduce official test material.
