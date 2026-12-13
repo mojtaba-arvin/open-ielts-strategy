@@ -3443,5 +3443,87 @@
       "avoids_extended_small_talk": 1,
       "returns_to_task_focus": 1
     }
+  },
+  {
+    "id": "speaking-lexical-repair-must-add-precision",
+    "category": "behavioral",
+    "input": "A learner says, 'The city was nice,' then immediately adds, 'It was stunning,' although they mean exactly the same thing. Give feedback.",
+    "expected": "Do not add a synonym merely to sound advanced. Keep the first accurate word or refine it only when the second phrase genuinely adds precision, degree, or a clearer meaning; avoid repetitive restatement.",
+    "rubric": {
+      "rejects_mechanical_synonym": 1,
+      "requires_added_precision": 1,
+      "allows_accurate_simple_word": 1,
+      "avoids_repetition": 1
+    }
+  },
+  {
+    "id": "speaking-natural-clarification-of-broad-word",
+    "category": "behavioral",
+    "input": "A learner says a project was difficult, then realizes the main problem was coordinating several teams and clarifies that it was more accurately a coordination challenge. Is this useful self-repair?",
+    "expected": "Yes, if the clarification is natural and genuinely narrows the meaning. The revised phrase should add useful precision rather than simply replace a correct word with a more impressive synonym.",
+    "rubric": {
+      "recognizes_genuine_refinement": 1,
+      "requires_meaningful_precision": 1,
+      "requires_natural_delivery": 1
+    }
+  },
+  {
+    "id": "speaking-do-not-replace-every-common-word",
+    "category": "behavioral",
+    "input": "A learner asks whether they should replace every occurrence of common words such as 'good' or 'difficult' with rare synonyms during the test.",
+    "expected": "No. Retain common wording when it is accurate and natural. Choose alternatives only when they express the intended meaning more precisely and fit the collocation and register.",
+    "rubric": {
+      "rejects_synonym_quota": 1,
+      "retains_accurate_wording": 1,
+      "checks_collocation": 1,
+      "checks_register": 1
+    }
+  },
+  {
+    "id": "speaking-repair-marker-not-a-fixed-script",
+    "category": "behavioral",
+    "input": "A learner wants to insert 'I mean' or 'more accurately' into every answer to demonstrate self-correction. Advise them.",
+    "expected": "Treat clarification markers as optional discourse tools, not a fixed script. Use one only when the speaker is genuinely refining or correcting meaning; do not add it mechanically.",
+    "rubric": {
+      "rejects_fixed_marker": 1,
+      "conditions_marker_on_real_refinement": 1,
+      "prioritizes_naturalness": 1
+    }
+  },
+  {
+    "id": "speaking-staged-part3-rehearsal-progression",
+    "category": "behavioral",
+    "input": "A learner struggles to organize abstract Part 3 answers spontaneously. Design a preparation progression that does not create memorized scripts.",
+    "expected": "Brainstorm a position and a few supporting ideas, write a short outline or brief model if needed, speak from it, hide the notes and answer again in the learner's own words, then transfer the reasoning structure to a new prompt.",
+    "rubric": {
+      "starts_with_brainstorm": 1,
+      "uses_outline_as_scaffold": 1,
+      "rehearses_without_notes": 1,
+      "tests_transfer_to_new_prompt": 1
+    }
+  },
+  {
+    "id": "speaking-written-model-is-not-test-day-script",
+    "category": "behavioral",
+    "input": "A learner memorizes a polished written Part 3 answer and repeats it verbatim whenever a similar topic appears. Give corrective guidance.",
+    "expected": "Explain that written models are temporary preparation scaffolds, not scripts for the test. Hide notes, answer in the learner's own words, and practise adapting the reasoning to unfamiliar prompts.",
+    "rubric": {
+      "rejects_verbatim_memorization": 1,
+      "removes_notes": 1,
+      "uses_own_words": 1,
+      "adapts_to_unfamiliar_prompt": 1
+    }
+  },
+  {
+    "id": "speaking-practice-model-to-spontaneous-with-time",
+    "category": "behavioral",
+    "input": "A learner can read a prepared answer fluently but cannot answer a related question within normal Speaking timing. What should the next practice step be?",
+    "expected": "Move from reading the model to speaking from a short outline, then answer without notes under a realistic time constraint and repeat with a different prompt. Do not keep polishing the written script as a substitute for spontaneous retrieval.",
+    "rubric": {
+      "reduces_scaffold": 1,
+      "adds_time_constraint": 1,
+      "uses_new_prompt": 1,
+      "prioritizes_spontaneous_retrieval": 1
+    }
   }
 ]

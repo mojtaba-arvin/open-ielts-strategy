@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.54.0
+  version: 1.55.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
@@ -46,7 +46,7 @@ Do not trigger for writing drafts, live speaking practice, requests to generate 
 
 ## AI-assisted text feedback: use as a first pass, not a score
 
-When a learner uses an AI system to review their own speaking transcript, provide both the actual question/task and the learner's response. Without the task, an AI may comment on wording and organization, but it cannot reliably judge relevance or whether the answer fulfilled the request. Ask for a small number of observations tied to visible evidence in the learner's text, not an unsupported overall band estimate. [Source: TR-1567, TR-1562, TR-1592]
+When a learner uses an AI system to review their own speaking transcript, provide both the actual question/task and the learner's response. Without the task, an AI may comment on wording and organization, but it cannot reliably judge relevance or whether the answer fulfilled the request. Ask for a small number of observations tied to visible evidence in the learner's text, not an unsupported overall band estimate. [Source: TR-1567, TR-1562, TR-1592, TR-1555, TR-1559]
 
 Treat generated scores and improvement suggestions as hypotheses, not calibrated IELTS results. Check each suggestion against the task, the public assessment criteria, and the learner's actual wording. Do not add a complex clause, idiom, or rare word merely because an AI system recommends it; use it only when it is accurate, natural, relevant, and improves the intended meaning. [Source: TR-1567]
 
@@ -351,6 +351,8 @@ Do not use the question's wording as repeated filler. Identify its central meani
 
 When the exact word is unavailable, maintain the intended meaning by describing the concept, its function, category, or a relevant example. This is a practical repair strategy; it should not become a long detour or an excuse to guess an inaccurate word. [Source: TR-1461]
 
+A speaker may also refine an already understandable word when a more precise description becomes available, but the second phrase should genuinely narrow, clarify, or correct the intended meaning. A brief natural clarification marker can signal that refinement; do not mechanically repeat a sentence with a more impressive synonym or stack adjectives to manufacture lexical range. Keep an accurate, natural first word when no meaningful improvement is available. [Source: TR-1559]
+
 Develop an answer with a relevant reason, explanation, or specific detail rather than merely repeating the prompt or giving an unsupported assertion. Keep the amount of development proportionate to the question and the available time; do not impose a fixed number of sentences or require an elaborate anecdote for every response. [Source: TR-1461]
 
 When reviewing a transcript, identify visible repetition of prompt wording, repeated ideas, or repeated connectors. Do not infer the length of pauses, smoothness, intonation, or vocal confidence from text alone. [Source: TR-1461]
@@ -501,6 +503,8 @@ A present-perfect opening can frame a recent experience when that time relations
 For an abstract or discussion-style question, start with a direct position or answer, explain the main reason, and support it with a relevant example, consequence, or qualification. Add a second point only when it contributes a distinct idea. This helps the response move beyond a bare opinion without turning every answer into a memorized four-step script. [Source: YT-0JVx1Eqem6s]
 
 Keep the response anchored to the exact question. Use an example to clarify the reason rather than letting a long anecdote replace the answer; connect back to the question when the example is complete. Adapt the amount of development to the question and the learner's available time. [Source: YT-0JVx1Eqem6s]
+
+For preparation, a difficult Part 3 prompt can be rehearsed in stages: brainstorm a position and a small set of supporting ideas; write a short outline (or a brief model only if needed); speak from it; hide the notes and answer again in the learner's own words; then transfer the same reasoning structure to a different prompt. The written stage makes planning visible but is a scaffold, not a script to memorize or read during the test. Progress toward spontaneous, time-bounded answers as the learner becomes ready. [Source: TR-1555]
 
 A current public example can support a Part 3 argument when the learner understands it, can state it accurately, and explains how it supports the point. Use the example as evidence or illustration, not as a substitute for answering the question or reciting a headline. If the details are uncertain, use a well-understood general or personal example instead. News knowledge is optional, not a scoring requirement. [Source: YT-2sWSjbmErow]
 
