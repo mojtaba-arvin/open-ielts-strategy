@@ -80,6 +80,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Contextual inference and evidence](reading-contextual-inference-and-evidence.md)
 
 ## Listening
+- [Accent familiarization and signpost prediction](listening-accent-familiarization-and-signpost-prediction.md)
 - [Connected speech and standard spelling](listening-connected-speech-and-spelling.md)
 
 - [Paraphrase and attention recovery](listening-paraphrase-and-attention-recovery.md)
