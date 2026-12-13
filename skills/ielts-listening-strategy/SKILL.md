@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.19.0
+  version: 0.20.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -233,3 +233,22 @@ For targeted practice, replay only the short segment containing the difficulty. 
 Entertainment, interviews, and other authentic audio can build familiarity with varied voices, but they do not replace practice with IELTS-style instructions, question formats, answer limits, and timed sections. Keep those two practice purposes distinct and transfer one listening habit at a time into task-format exercises. [Source: YT-3Dy0XOfh3VI]
 
 This skill remains text-only: it can plan an audio-only routine and review the learner's own notes, but it cannot play, hear, transcribe, or verify audio. The learner performs listening independently and may report what they understood; do not ask them to upload protected test recordings or third-party transcripts.
+
+
+## Accent familiarization as supplementary practice
+
+Broaden supplementary listening beyond the accent varieties the learner already understands comfortably. Choose engaging, sustained material from more than one English-speaking context so that unfamiliar pronunciation patterns become less surprising over time. This is general language exposure, not a prediction of which accent will appear in a test. [Source: TR-90]
+
+For an initial encounter with an unfamiliar accent, captions may be used briefly as a scaffold to connect heard forms with known words. Then replay a short segment without captions when the goal is to check auditory recognition rather than reading comprehension. Keep this progression optional and learner-controlled; captions are not a substitute for listening-only practice, and no fixed number of episodes or daily minutes is required. [Source: TR-90]
+
+Do not imply that familiarity with one accent guarantees comprehension of every other variety. Combine accent-diverse exposure with current IELTS-format listening practice, and keep the distinction between broad comprehension development and test-task rehearsal. [Source: TR-90]
+
+## Predicting answer forms and following signpost cues
+
+For completion tasks, inspect the words around each gap before listening. Predict the grammatical form likely to fit (for example, noun, verb, or adjective) and, when the context supports it, a broad semantic category. Treat both predictions as attention cues, not as guessed answers; accept only information supported by the recording. [Source: TR-1389]
+
+For map or plan tasks, use the printed layout and fixed landmarks to anticipate the kinds of spatial relationships that may matter, such as direction, adjacency, or movement between locations. During listening, connect directional language to those anchors and verify the full route; never invent an orientation that the diagram does not show. [Source: TR-1389]
+
+Listen for signpost expressions that announce a transition, introduce a new item, or signal a correction. These expressions help you keep your place in a sequence, but they are not themselves proof of an answer. When a speaker revises an earlier detail, wait for the complete corrected statement before recording the final information. [Source: TR-1389]
+
+Practise the routine with original synthetic notes and maps: identify the expected answer form, mark one or two likely navigation cues, listen or read through the complete statement, and explain which evidence confirms the answer. Keep question-type differences explicit; a map cue, a gap-completion cue, and a correction cue serve different purposes. [Source: TR-1389]
