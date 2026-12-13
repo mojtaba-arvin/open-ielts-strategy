@@ -38,6 +38,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Speaking
 
+- [Part 1 interruptions and response timing](speaking-part1-interruptions-and-response-timing.md)
+
 - [Resetting after Part 1 topic changes](speaking-resetting-after-part1-topic-changes.md)
 
 - [Speaking scope, examples, and realistic rehearsal](speaking-scope-examples-and-realistic-rehearsal.md)
