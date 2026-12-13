@@ -38,6 +38,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Speaking
 
+- [Speaking scope, examples, and realistic rehearsal](speaking-scope-examples-and-realistic-rehearsal.md)
+
 - [Flexible Speaking openings as planning bridges](speaking-flexible-openings-as-planning-bridges.md)
 - [Future intentions and IELTS-specific rehearsal](speaking-future-intentions-and-task-practice.md)
 - [Qualifying anecdotal examples](speaking-anecdotal-evidence.md)

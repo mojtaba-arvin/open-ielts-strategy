@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.49.0
+  version: 1.50.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
@@ -367,6 +367,8 @@ If a question asks about a distant event and the learner cannot recall every det
 
 A hesitation or framing phrase is useful only if it leads into a relevant answer. Help the learner move from the memory limitation to the real information they can provide; do not reward filler that replaces the answer or encourage unsupported details merely to keep speaking. [Source: TR-1154]
 
+When a cue-card label or time reference has more than one ordinary interpretation, choose one plausible, specific scope and state it briefly before answering. If the prompt concerns a distant memory, combine that interpretation with the genuine details the learner can recall. Do not spend the response listing every possible interpretation or use ambiguity to avoid the task; ask for repetition or clarification only when the prompt cannot reasonably be understood. [Source: TR-1624]
+
 ## Part 2: developing a coherent personal narrative
 
 When the prompt asks for a time, event, or experience, help the learner organize a story with enough context to orient the listener, a clear event or decision, relevant actions or complications, an outcome, and a brief reflection where useful. Keep the sequence easy to follow and select details that advance the story rather than adding unrelated background. [Source: TR-1278] [Source: TR-1514]
@@ -461,6 +463,8 @@ When available, combine independent rehearsal with real speaking partners or sup
 
 Use self-talk as an optional rehearsal method: generate likely question themes, form an original response aloud, and notice where ideas or wording become difficult. Combine it with real conversation and response feedback when possible; do not memorize complete scripts or treat self-talk as a substitute for interactive listening and turn-taking. [Source: TR-1163]
 
+After low-pressure self-talk, progress to realistic but manageable constraints: an unfamiliar prompt, a timer, a recording, or a live partner/mock interview. Increase one challenge at a time, review one or two observable targets after each attempt, and repeat before adding another challenge. The aim is to practise retrieving useful strategies under ordinary test-like pressure, not to manufacture distress or assume anxiety is required. [Source: TR-1634]
+
 When describing preferences or experiences, connect the evaluation to a concrete feature or reason. Choose adjectives according to the property they actually describe, and allow neutral or negative evaluations when they match the experience; do not force only positive or luxury-related vocabulary into every answer. [Source: TR-1556]
 
 Check that a descriptive word fits its noun and the intended degree. If a learner uses an impressive-looking adjective for a feature it does not naturally characterize, explain the semantic mismatch and suggest a precise alternative. Specific, relevant detail is more useful than a string of high-register labels. [Source: TR-1556]
@@ -487,6 +491,8 @@ A current public example can support a Part 3 argument when the learner understa
 When a Part 3 answer uses a personal story or observation, present it as an illustration or anecdote rather than as representative evidence about a whole population. Make the source and limits clear (for example, distinguish what the speaker has personally observed from what broader research would establish). Connect the example to the argument, but do not generalize beyond what it can support. [Source: TR-1250]
 
 Do not relabel an anecdote as research, a survey, or proof. If a broader factual claim is needed, qualify it appropriately or use evidence the learner can describe accurately; a personal example can make reasoning concrete without proving prevalence or causation. [Source: TR-1250]
+
+For a Part 3 question about a society-wide issue, answer at the requested general level first, then optionally narrow to one personal, family, or workplace observation as an illustration. Signal that it is an example, explain how it relates to the broader point, and do not present one anecdote as proof of prevalence or causation. If the prompt asks about the learner's personal experience, answer personally first. [Source: TR-1616]
 
 ## Pauses, fillers, and idiom register in Part 3
 
@@ -580,7 +586,7 @@ An examiner's interruption alone does not establish that an answer was too short
 
 ## Answer openings and sentence-frame variety
 
-When reviewing several answers together, notice whether the learner repeatedly relies on the same opening or sentence frame. Treat this as a pattern to review, not an automatic error in an isolated answer. [Source: TR-1636, TR-1638]
+When reviewing several answers together, notice whether the learner repeatedly relies on the same opening or sentence frame. Treat this as a pattern to review, not an automatic error in an isolated answer. [Source: TR-1636, TR-1638, TR-1616, TR-1624, TR-1634]
 
 Recommend a short review after practice: compare a few responses, identify one recurring pattern, and select a more suitable structure for a later attempt. Do not encourage the learner to monitor every sentence while speaking if that self-monitoring distracts them from communicating. [Source: TR-1636]
 
