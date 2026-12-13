@@ -126,6 +126,8 @@ For a straightforward Part 1 question, answer directly and then add one relevant
 
 Treat each new Part 1 question as a fresh prompt. The examiner may move to a different topic without a conversational bridge; stop developing the previous topic, listen to the complete new question, identify its focus, and answer that question directly. Do not force a transition between unrelated topics or continue the previous theme after the prompt has changed. This does not imply a fixed number of topic changes or a guaranteed sequence of topics. [Source: TR-1584]
 
+An examiner may interrupt a Part 1 response to keep the interview on schedule. An interruption by itself is not reliable evidence that the answer was weak or strong; do not interpret it as a score signal or continue speaking over the next prompt. Deliver the direct answer early, keep development proportionate, stop when the examiner moves on, and reset to the new question. Do not prescribe a fixed sentence count or infer the reason for a particular interruption without evidence. [Source: TR-1576]
+
 Allow either positive or negative framing when it matches the learner's story,
 and encourage natural lexical variety across separate answers. Do not repeat
 the same expression mechanically or add idioms solely to demonstrate range.
