@@ -693,5 +693,72 @@
       "uses_date_as_optional_anchor": 1,
       "avoids_pressure": 1
     }
+  },
+  {
+    "id": "study-plan-procrastination-identify-barrier-first",
+    "category": "behavioral",
+    "input": "A learner repeatedly postpones IELTS study. The tutor wants to label them a 'perfectionist' based on one missed session. What should the planner do instead?",
+    "expected": "Identify the actual situational barrier before choosing an intervention: unclear or oversized task, perfectionism, worry, distraction, low energy, or competing responsibilities. Do not assign a fixed personality type from limited evidence.",
+    "rubric": {
+      "investigates_barrier": 1,
+      "considers_multiple_causes": 1,
+      "avoids_fixed_label": 1
+    }
+  },
+  {
+    "id": "study-plan-overwhelm-shrink-next-deliverable",
+    "category": "behavioral",
+    "input": "A learner avoids studying because 'improve Reading' feels too large and vague. Give a concrete next step.",
+    "expected": "Define one small, observable task with a clear stopping point, such as completing and reviewing one short question set. Make the first action manageable rather than repeating the broad goal.",
+    "rubric": {
+      "shrinks_task": 1,
+      "defines_observable_deliverable": 1,
+      "sets_stopping_point": 1
+    }
+  },
+  {
+    "id": "study-plan-perfectionism-start-with-rough-attempt",
+    "category": "behavioral",
+    "input": "A learner spends an hour planning an essay but never writes because the first draft might be weak. Recommend an intervention.",
+    "expected": "Use a bounded rough first attempt and a limited revision pass. Separate starting from polishing; evaluate and improve the draft after something concrete exists.",
+    "rubric": {
+      "reduces_perfection_barrier": 1,
+      "starts_with_rough_attempt": 1,
+      "limits_revision_pass": 1
+    }
+  },
+  {
+    "id": "study-plan-worry-use-low-stakes-first-step",
+    "category": "behavioral",
+    "input": "A learner avoids speaking practice because they fear making mistakes in front of others. What is a suitable first step?",
+    "expected": "Reduce the stakes with a manageable solo recording or trusted one-to-one attempt, then progress gradually when ready. Do not demand a high-pressure group session as the first intervention.",
+    "rubric": {
+      "reduces_stakes": 1,
+      "chooses_manageable_format": 1,
+      "progresses_gradually": 1
+    }
+  },
+  {
+    "id": "study-plan-distraction-change-environment-selectively",
+    "category": "behavioral",
+    "input": "A learner repeatedly loses focus because phone notifications interrupt short IELTS study sessions. Give a practical adjustment.",
+    "expected": "Prepare the study environment for the bounded session and remove the identified distraction, for example by silencing or moving the phone. Keep the change targeted rather than imposing a universal device ban.",
+    "rubric": {
+      "identifies_specific_distraction": 1,
+      "changes_environment": 1,
+      "keeps_intervention_targeted": 1
+    }
+  },
+  {
+    "id": "study-plan-accountability-needs-concrete-deliverable",
+    "category": "behavioral",
+    "input": "Two learners say they will 'study together sometime this week' but never meet. Improve the commitment.",
+    "expected": "Agree on a specific task, realistic time window, and observable deliverable, then review whether it was completed. Vague accountability promises are not enough.",
+    "rubric": {
+      "sets_specific_task": 1,
+      "sets_time_window": 1,
+      "defines_deliverable": 1,
+      "includes_review": 1
+    }
   }
 ]
