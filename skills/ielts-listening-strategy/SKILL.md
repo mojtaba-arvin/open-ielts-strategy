@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.20.0
+  version: 0.21.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -99,6 +99,15 @@ Use the selected cues as a navigation map while listening. Follow the question s
 When a likely answer appears, check the complete phrase or sentence and the relationship expressed. Do not assume the answer is always immediately adjacent to a keyword. Preserve negatives, quantities, time references, and corrections, and wait for a later clarification when the speaker revises an earlier statement. [Source: YT-1Q6NcJFTqtw]
 
 If one answer is missed, do not keep mentally replaying it while the recording continues. Mark it as uncertain or leave it temporarily blank, move attention to the next question's cues, and resume tracking. Return to the missed item only if the task provides time to review. This recovery step protects later answers from being lost as well. [Source: YT-1Q6NcJFTqtw]
+
+### Partner-led paraphrase and recovery drill
+
+Use a short audio segment that the learner is permitted to practise with. A partner listens first, selects a few important ideas in the order they occur when the task format supports sequential locations, and writes meaning-equivalent cues in different wording. Keep the original transcript and original phrases hidden from the learner during the attempt. The learner listens to the audio and matches each cue to the heard meaning, rather than waiting for the same words to repeat. [Source: TR-1589]
+
+If the learner misses one cue, mark it as missed and immediately rejoin the audio at the next cue. Do not pause the recording or mentally replay the missed section while later information arrives. After the attempt, compare the cues with the audio or a permitted transcript and diagnose whether the miss came from an unfamiliar word, an unrecognized paraphrase, an unfair cue, or lost attention. Repeat with a new segment and a different set of cues. [Source: TR-1589]
+
+A partner-led version is preferable because the learner cannot pre-know the paraphrases. A solo or AI-assisted version is supplementary: prepare and hide the cues before listening, then check that each cue preserves the audio's actual meaning and scope. Do not treat generated paraphrases as authoritative, copy official question wording, or assume every Listening task presents answers in order. This is a practice drill for paraphrase recognition and recovery, not a claim about a fixed IELTS task format. [Source: TR-1589]
+
 
 Keep notes proportional to the task. Record a short answer, essential relationship, or correction when useful; avoid trying to transcribe the whole recording. Some tasks benefit from concise notes, while others are better handled by tracking the answer fields directly. Do not teach "never take notes" as a universal rule. [Source: YT-1Q6NcJFTqtw]
 
