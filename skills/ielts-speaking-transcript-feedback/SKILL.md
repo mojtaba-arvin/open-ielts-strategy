@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.61.0
+  version: 1.62.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1643, TR-1641, TR-1637, TR-1625, TR-1613, TR-1610, TR-1606, TR-1601, TR-1600, TR-1594, TR-1593, TR-1591]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1643, TR-1641, TR-1637, TR-1625, TR-1613, TR-1610, TR-1606, TR-1601, TR-1600, TR-1594, TR-1593, TR-1591, TR-1581, TR-1588]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -457,6 +457,22 @@ Use *heartwarming* for an event or gesture that creates warm, positive emotion; 
 ### Food descriptions: match the adjective to the sensory feature
 
 For food-related answers, choose the adjective by the feature being described rather than using a string of uncommon labels. *Rich* describes a heavy, full-bodied, or intense flavour, often associated with ingredients such as cream, butter, or chocolate; *bland* means lacking sufficient flavour or seasoning, so a dish can be rich in texture yet bland in seasoning. *Savory* describes a non-sweet flavour profile, not simply "salty". *Aromatic* describes a noticeable, usually pleasant smell. *Juicy* describes food containing plenty of liquid, especially fruit or meat; *tender* describes food that is soft and easy to chew, especially meat; *overpowering* describes a flavour that is too strong or dominates the dish. Check the actual ingredient, texture, smell, and intensity before choosing a word. [Source: TR-1591]
+
+
+### Music vocabulary: describe sound, preference, and change precisely
+
+Use music adjectives for the feature they describe. *Mellow* suggests a relaxed, gentle, or subdued sound; *upbeat* suggests lively energy or a positive, brisk feel. *Cathartic* describes an experience that helps release or process strong emotion. *Eclectic taste* means enjoying a broad mix of styles, not simply liking one genre. For preferences, *gravitate toward* describes a tendency to choose something, while *have a soft spot for* expresses particular affection. *Go through a phase* describes a period of temporary interest; *taste has evolved* describes gradual change over time; *broaden one's horizons* means becoming open to a wider range of styles or experiences. Use only expressions that fit the learner's real preference and the question; rarity does not guarantee a score increase. [Source: TR-1581]
+
+When naming a musician, band, or work from another language, use a recognizable, intelligible pronunciation. Do not force an unfamiliar accent imitation or alter the proper name beyond recognition; use an established pronunciation when known, and move on without making pronunciation of the name the focus of the answer. [Source: TR-1581]
+
+
+### Food preferences and food culture: explain names, habits, and context
+
+When a dish has no concise English equivalent, keep its familiar original name and immediately explain its broad category and one or two useful features, such as ingredients, preparation, texture, or when it is eaten. Do not invent a translation or claim a cultural origin when uncertain. Use a recognizable pronunciation of the proper name rather than forcing an unfamiliar accent imitation. [Source: TR-1588]
+
+Use food expressions in their natural meanings and registers. *Crave* means strongly desire a particular food; *comfort food* describes familiar food associated with emotional comfort, not necessarily unhealthy food. A *foodie* is an informal term for someone who enjoys exploring food and trying different dishes; use it in conversational Speaking, not as a formal label. *Have a sweet tooth* means particularly enjoy sweet foods. A *home-cooked meal* is prepared at home, often with ingredients assembled or cooked there, rather than simply being a ready-made meal reheated without meaningful preparation. Distinguish *street food* sold for immediate eating in public places, a *food stall* as a vendor's selling point, and a *food truck* as a mobile food business. [Source: TR-1588]
+
+For cultural questions, connect food to the role it plays in family life, celebrations, shared identity, or passing recipes and traditions between generations. Use *revolve around* when an event is organized chiefly around something and *pass along* for transmitting traditions or recipes; add a concrete example rather than listing phrases. [Source: TR-1588]
 ## Explaining culturally specific items concisely
 
 When a learner mentions a locally familiar food, object, custom, or activity that an unfamiliar listener may not recognize, recommend naming its broad category first and then adding one or two distinguishing details, such as what it contains, how it is made or used, or when people commonly encounter it. Keep the explanation tied to the question rather than assuming the listener already knows the local name. [Source: TR-1285]
