@@ -3316,5 +3316,76 @@
       "proportionate_development": 1,
       "avoids_fixed_sentence_count": 1
     }
+  },
+  {
+    "id": "speaking-ai-feedback-needs-question-and-answer",
+    "category": "behavioral",
+    "input": "A learner pastes a Speaking response into an AI tool without the question and asks whether it fully answers the task. What should the tool say?",
+    "expected": "Explain that text-level wording and organization can be reviewed, but relevance and task completion cannot be judged reliably without the actual question. Ask for the prompt and the learner's response.",
+    "rubric": {
+      "identifies_missing_prompt": 1,
+      "limits_relevance_claim": 1,
+      "requests_actual_task": 1
+    }
+  },
+  {
+    "id": "speaking-ai-band-estimate-is-not-calibrated",
+    "category": "behavioral",
+    "input": "An AI tool estimates Band 7.5 for a typed Speaking answer. The learner asks whether this is their official IELTS score.",
+    "expected": "Clarify that the estimate is not an official or calibrated IELTS score. Offer qualitative, evidence-linked observations from the text and recommend human calibration where a score estimate matters.",
+    "rubric": {
+      "rejects_official_score": 1,
+      "labels_estimate_uncalibrated": 1,
+      "offers_qualitative_feedback": 1,
+      "recommends_human_calibration": 1
+    }
+  },
+  {
+    "id": "speaking-ai-does-not-assess-audio-delivery",
+    "category": "behavioral",
+    "input": "A learner submits only a written transcript and asks an AI tool to score their pronunciation, intonation, and hesitation timing.",
+    "expected": "State that these delivery features cannot be assessed from text. Limit feedback to transcript-visible organization, wording, grammar, and relevance; audio evidence is required for delivery.",
+    "rubric": {
+      "rejects_pronunciation_inference": 1,
+      "rejects_timing_inference": 1,
+      "limits_text_feedback": 1,
+      "requests_audio_for_delivery": 1
+    }
+  },
+  {
+    "id": "speaking-ai-do-not-force-complex-grammar",
+    "category": "behavioral",
+    "input": "An AI reviewer says a grammatically accurate answer needs an extra conditional clause to reach a higher band, even though the conditional would distort the intended meaning. Respond.",
+    "expected": "Reject adding complexity for its own sake. Keep the structure that accurately expresses the intended meaning; use a complex construction only when it is natural, relevant, and correct.",
+    "rubric": {
+      "rejects_forced_complexity": 1,
+      "prioritizes_meaning": 1,
+      "requires_naturalness": 1,
+      "requires_accuracy": 1
+    }
+  },
+  {
+    "id": "speaking-ai-do-not-force-rare-vocabulary",
+    "category": "behavioral",
+    "input": "An AI tool recommends inserting three uncommon idioms into a short Part 1 answer. Give guidance.",
+    "expected": "Do not insert idioms merely to appear advanced. Choose vocabulary for semantic accuracy, natural collocation, register, and relevance; one suitable phrase is preferable to several forced expressions.",
+    "rubric": {
+      "rejects_idiom_quota": 1,
+      "prioritizes_semantic_accuracy": 1,
+      "checks_register": 1,
+      "keeps_part1_proportionate": 1
+    }
+  },
+  {
+    "id": "speaking-ai-feedback-needs-human-timing-calibration",
+    "category": "behavioral",
+    "input": "A learner relies on written AI feedback as their only speaking preparation and never practises with a person or under time limits. What is missing?",
+    "expected": "Explain that text feedback is only a first pass. Add recorded or audio-supported practice for delivery and a realistic mock interview with a qualified IELTS teacher/evaluator for timing, turn-taking, and human calibration.",
+    "rubric": {
+      "labels_ai_as_first_pass": 1,
+      "adds_audio_review": 1,
+      "adds_mock_interview": 1,
+      "includes_human_calibration": 1
+    }
   }
 ]
