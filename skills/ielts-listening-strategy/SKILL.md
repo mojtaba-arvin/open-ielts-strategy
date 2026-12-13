@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.22.0
+  version: 0.23.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621, TR-1615]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -117,6 +117,9 @@ Question order can help maintain position when the task type presents informatio
 
 
 For matching or role-assignment questions in a multi-speaker conversation, keep a compact speaker-to-role ledger. Use introductions and turn-taking to establish who is speaking, then record the responsibility or position each person actually takes. A question that proposes a person's earlier role may be followed by a correction or reassignment; do not select the first role or the first option mentioned. The speaker's name may appear before the relevant answer and may not be repeated when the final responsibility is stated, so track pronouns and turns until the complete assignment is clear. [Source: TR-1619]
+
+
+For note- or table-completion tasks, read the whole supplied structure before the recording, not only the numbered blanks. Headings, completed bullet points, and details beside a blank can identify the topic, sequence, and transition to the next answer. Mark a few high-information anchors in the filled-in material as well as the gaps, then follow the structure while listening; do not waste time rewriting information already supplied. Continue to obey the task's actual word limit and answer format. [Source: TR-1615]
 ## Map and plan questions: orientation before listening
 
 Before the recording, inspect the map or plan and identify the starting point, entrance, compass direction if shown, fixed landmarks, and numbered answer locations. Trace the labels in the order presented by the task so that the learner knows which location they are currently listening for. Do not invent a north direction or starting point when the diagram does not provide one. [Source: YT-JJV5gNPFWpc]

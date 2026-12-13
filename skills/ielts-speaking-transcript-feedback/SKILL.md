@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.57.0
+  version: 1.58.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1643, TR-1641, TR-1637, TR-1625]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1643, TR-1641, TR-1637, TR-1625, TR-1613]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -492,6 +492,11 @@ Brief, optional reminders or visible prompts can distribute retrieval practice a
 
 When available, combine independent rehearsal with real speaking partners or supportive communities where advice can be checked by knowledgeable moderators or qualified teachers. Treat unsupported peer claims cautiously, and verify test-policy statements with official sources. During a fluency attempt, avoid stopping after every sentence for correction; note a small number of useful improvements and review them after the response. [Source: TR-1314]
 
+
+
+### A brief pre-speaking-test reset
+
+If the learner reports test-day nerves, suggest a short, familiar reset rather than promising complete calm or prescribing a universal ritual. They may take one or two comfortable, unforced breaths, settle their attention, recall the response strategies they have already practised, and begin with the question in front of them. A brief review of a familiar preparation note or calming lesson beforehand may help if the learner finds it reassuring; avoid last-minute vocabulary cramming, adding new techniques, or claiming that confidence alone determines the result. The aim is to make the next useful action available despite some nerves, not to eliminate every sign of anxiety. [Source: TR-1613]
 ## Low-pressure speaking rehearsal and descriptive precision
 
 Use self-talk as an optional rehearsal method: generate likely question themes, form an original response aloud, and notice where ideas or wording become difficult. Combine it with real conversation and response feedback when possible; do not memorize complete scripts or treat self-talk as a substitute for interactive listening and turn-taking. [Source: TR-1163]

@@ -3632,5 +3632,41 @@
       "rejects_literal_slogan_equivalence": 1,
       "avoids_absolute_claim": 1
     }
+  },
+  {
+    "id": "speaking-test-day-brief-grounding-routine",
+    "category": "behavioral",
+    "input": "A learner knows the Speaking strategies but feels nervous just before the interview. Suggest a short, realistic reset without promising a score outcome.",
+    "expected": "Suggest one or two comfortable, unforced breaths, a brief grounding pause, and recalling familiar response strategies already practised. Then focus on listening to and answering the first question. The goal is to proceed while some nerves may remain, not to eliminate anxiety completely.",
+    "rubric": {
+      "uses_comfortable_breathing": 1,
+      "recalls_practised_strategies": 1,
+      "focuses_on_next_question": 1,
+      "does_not_promise_anxiety_elimination": 1
+    }
+  },
+  {
+    "id": "speaking-pretest-review-not-last-minute-cramming",
+    "category": "behavioral",
+    "input": "On the morning of the Speaking test, a learner wants to memorize twenty new idioms to feel more confident. Recommend a better preparation choice.",
+    "expected": "Avoid adding a large new vocabulary load immediately before the test. If reassuring, briefly review a familiar strategy note or calming routine, then rely on practised language and respond naturally to the actual prompts.",
+    "rubric": {
+      "rejects_last_minute_cramming": 1,
+      "uses_familiar_review": 1,
+      "relies_on_practised_language": 1,
+      "adapts_to_actual_prompt": 1
+    }
+  },
+  {
+    "id": "speaking-confidence-not-a-score-guarantee",
+    "category": "behavioral",
+    "input": "A tutor tells a learner that confidence alone guarantees a high Speaking band. Correct this claim.",
+    "expected": "Confidence may help the learner access prepared strategies and stay engaged, but it does not guarantee a score. Performance still depends on the response and the assessment criteria; a learner can proceed effectively even if some nerves remain.",
+    "rubric": {
+      "rejects_guarantee": 1,
+      "describes_confidence_as_supportive": 1,
+      "retains_assessment_criteria": 1,
+      "normalizes_some_nerves": 1
+    }
   }
 ]
