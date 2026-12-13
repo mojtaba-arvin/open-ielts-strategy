@@ -1038,5 +1038,81 @@
       "explains_supplementary_purpose": 1,
       "retains_test_format_practice": 1
     }
+  },
+  {
+    "id": "listening-predict-answer-form-not-exact-answer",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1389"
+    ],
+    "input": "A synthetic note-completion item reads: 'The workshop will be held in the ___.' The learner asks what to do before the recording.",
+    "expected": "Use the sentence frame to predict a likely grammatical form and broad category (a place noun), but do not guess the specific answer; confirm it only from the recording. [Source: TR-1389]",
+    "rubric": {
+      "uses_sentence_frame": 1,
+      "predicts_grammatical_form": 1,
+      "avoids_exact_answer_guess": 1,
+      "requires_audio_evidence": 1
+    }
+  },
+  {
+    "id": "listening-signpost-cue-is-not-the-answer",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1389"
+    ],
+    "input": "In an original practice recording, a speaker says that the meeting was first planned for Tuesday, then signals a change and confirms Thursday. The learner records Tuesday as the answer.",
+    "expected": "Treat the change marker as a cue to keep listening, distinguish the earlier plan from the revised decision, and record Thursday only after the complete correction is clear. [Source: TR-1389]",
+    "rubric": {
+      "recognizes_change_cue": 1,
+      "distinguishes_initial_from_final": 1,
+      "waits_for_complete_statement": 1,
+      "does_not_select_first_mention": 1
+    }
+  },
+  {
+    "id": "listening-map-predict-spatial-cues-from-visible-anchors",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1389"
+    ],
+    "input": "A synthetic map shows a labelled entrance, a central hall, and two rooms on opposite sides. The learner asks how to prepare for the audio directions.",
+    "expected": "Use only the visible landmarks and orientation to anticipate relevant spatial relationships; track directional expressions against those anchors and do not invent a compass direction or route not shown by the map. [Source: TR-1389]",
+    "rubric": {
+      "uses_visible_anchors": 1,
+      "anticipates_spatial_relationships": 1,
+      "tracks_directions_against_map": 1,
+      "does_not_invent_orientation": 1
+    }
+  },
+  {
+    "id": "listening-accent-variety-with-caption-scaffold",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-90"
+    ],
+    "input": "A learner understands familiar North American speech but struggles with unfamiliar English accents and asks how to broaden listening practice.",
+    "expected": "Recommend engaging supplementary material from a range of English-speaking contexts. Captions may briefly scaffold initial exposure, followed by short caption-free checks when the learner wants to test auditory recognition; retain IELTS-format practice as the exam-preparation core. [Source: TR-90]",
+    "rubric": {
+      "broadens_accent_exposure": 1,
+      "uses_interest_to_sustain_practice": 1,
+      "uses_captions_as_optional_scaffold": 1,
+      "includes_caption_free_check": 1,
+      "retains_ielts_format_practice": 1
+    }
+  },
+  {
+    "id": "listening-accent-exposure-does-not-predict-test-format",
+    "category": "boundary",
+    "source_ids": [
+      "TR-90"
+    ],
+    "input": "A learner asks whether practising one regional accent means they are prepared for every accent that might occur in IELTS Listening.",
+    "expected": "Reject a guarantee of transfer across all varieties. Explain that varied accent exposure is supplementary comprehension practice and does not replace preparation with current IELTS-format tasks or establish which accent will appear. [Source: TR-90]",
+    "rubric": {
+      "rejects_transfer_guarantee": 1,
+      "labels_exposure_as_supplementary": 1,
+      "retains_test_format_practice": 1,
+      "avoids_predicting_exam_accent": 1
+    }
   }
 ]
