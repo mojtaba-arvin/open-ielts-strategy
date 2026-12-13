@@ -14,6 +14,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Integrated study habits and descriptive vocabulary](integrated-study-habits-and-descriptive-vocabulary.md)
 
 ## Writing
+
+- [Spelling practice and independent review](writing-spelling-practice.md)
 - [Qualifiers and semantic precision](writing-qualifiers-and-semantic-precision.md)
 
 - [Grammar practice and error review](grammar-practice-and-error-review.md)
@@ -37,6 +39,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Active and passive voice](writing-active-passive-voice.md)
 
 ## Speaking
+
+- [Music vocabulary and proper-name pronunciation](speaking-music-vocabulary.md)
 
 - [Evaluative, emotional, and food vocabulary](speaking-evaluation-emotion-and-food-vocabulary.md)
 
