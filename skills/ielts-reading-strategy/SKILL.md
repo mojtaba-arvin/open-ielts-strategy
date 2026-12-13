@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 1.7.0
+  version: 1.8.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169, TR-1444]
+  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169, TR-1444, TR-1614, TR-1620]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -186,6 +186,16 @@ During review, record which element caused the decision: explicit support, expli
 For matching headings, use the paragraph's opening and closing sentences as efficient starting cues for its main idea, then verify the candidate heading against the whole paragraph. Do not select a heading merely because it matches one example, repeated word, or supporting detail. [Source: YT-n3KbAnl28bw]
 
 When information-location questions are consuming disproportionate time, consider postponing that group until after other question types that may build familiarity with the passage and its likely evidence areas. Apply this only when the task structure and remaining time allow it; do not make "answer this type last" a universal rule. [Source: YT-n3KbAnl28bw]
+
+## Order-aware sequencing and controlled recovery
+
+When a mixed set includes question types whose answers follow passage order, identify those sets from the actual task format and answer them first. Continue from the location of the previous answer rather than restarting at the beginning, and keep a compact mental map of paragraph topics as you progress. Use that map to orient later non-sequential matching tasks. This is a strategy option, not a universal rule: confirm that the task type supports ordered answers, and never force sequence when the passage does not support it. [Source: TR-1620]
+
+For difficult non-sequential items that consume disproportionate time, use a soft time budget calibrated through timed practice. If targeted scanning and context verification do not resolve the item, record a provisional best-supported answer, flag it, and move on; return if time remains or later questions provide useful context. Avoid repeatedly rereading whole paragraphs or comparing every paragraph solely to prove the candidate. [Source: TR-1614]
+
+A time budget is a practice aid, not a fixed one-minute-per-question rule or an official certainty threshold. Do not equate a confidence percentage with evidence: verify the full proposition, paraphrase, scope, polarity, and qualification in the passage before treating an answer as supported. Adjust the budget to the learner's accuracy, question type, and test-delivery conditions. [Source: TR-1614]
+
+When a task has mixed difficulty, secure questions that can be answered efficiently before devoting a disproportionate share of available time to a difficult matching item. This is a flexible prioritization decision; do not assume one question type is always easy, always first, or worth less. [Source: TR-1614]
 
 ## Building a passage-level gist map
 
