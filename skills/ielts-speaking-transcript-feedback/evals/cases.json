@@ -3248,5 +3248,73 @@
       "labels_topic_as_practice_only": 1,
       "maintains_broad_preparation": 1
     }
+  },
+  {
+    "id": "speaking-part1-reset-after-topic-change",
+    "category": "behavioral",
+    "input": "In Part 1, the examiner moves directly from a question about a favourite meal to a question about public transport. The learner keeps talking about food. Give feedback.",
+    "expected": "Treat the new question as a fresh prompt, stop the previous answer, listen to the complete new question, identify its focus, and answer about public transport directly.",
+    "rubric": {
+      "recognizes_topic_change": 1,
+      "resets_to_new_prompt": 1,
+      "answers_new_topic": 1,
+      "avoids_previous_topic_drift": 1
+    }
+  },
+  {
+    "id": "speaking-part1-no-forced-topic-bridge",
+    "category": "behavioral",
+    "input": "A learner tries to connect every Part 1 answer to the previous topic with a transition, even when the examiner has moved to an unrelated subject. Advise them.",
+    "expected": "Explain that examiner-led topic changes may be abrupt and do not require a conversational bridge. Answer each new question naturally and directly; do not force a connection between unrelated topics.",
+    "rubric": {
+      "rejects_forced_bridge": 1,
+      "recognizes_examiner_topic_shift": 1,
+      "prioritizes_direct_response": 1
+    }
+  },
+  {
+    "id": "speaking-part1-topic-count-not-guaranteed",
+    "category": "behavioral",
+    "input": "A learner asks whether Part 1 will always contain exactly three topics because a podcast described that pattern.",
+    "expected": "Do not promise a fixed number of topic changes or a guaranteed sequence based on one teaching source. Prepare to respond to the actual question and follow the examiner's transitions.",
+    "rubric": {
+      "rejects_fixed_topic_count": 1,
+      "rejects_guaranteed_sequence": 1,
+      "adapts_to_actual_prompt": 1
+    }
+  },
+  {
+    "id": "speaking-part1-stop-after-examiner-interruption",
+    "category": "behavioral",
+    "input": "A learner is halfway through a Part 1 answer when the examiner interrupts and asks the next question. What should the learner do?",
+    "expected": "Stop promptly, listen to the next complete question, and answer it directly. Do not speak over the examiner or try to finish the previous answer.",
+    "rubric": {
+      "stops_promptly": 1,
+      "listens_to_new_prompt": 1,
+      "resets_to_new_question": 1,
+      "does_not_talk_over_examiner": 1
+    }
+  },
+  {
+    "id": "speaking-part1-interruption-is-not-a-score-signal",
+    "category": "behavioral",
+    "input": "A learner says, 'The examiner interrupted me, so I must have done badly.' Respond.",
+    "expected": "Explain that an interruption alone is not a reliable indicator of a weak or strong answer; it may simply be time management. Review the answer's actual relevance, language, and development rather than inferring a score from the interruption.",
+    "rubric": {
+      "rejects_score_inference": 1,
+      "allows_time_management": 1,
+      "uses_answer_evidence": 1
+    }
+  },
+  {
+    "id": "speaking-part1-answer-core-before-extra-detail",
+    "category": "behavioral",
+    "input": "A learner delays their direct answer while giving background, and is often interrupted before stating their preference. Give a practical correction.",
+    "expected": "State the direct answer or position near the beginning, then add a proportionate reason or detail. Do not impose a fixed sentence count; ensure the core response is clear before optional development.",
+    "rubric": {
+      "direct_answer_early": 1,
+      "proportionate_development": 1,
+      "avoids_fixed_sentence_count": 1
+    }
   }
 ]

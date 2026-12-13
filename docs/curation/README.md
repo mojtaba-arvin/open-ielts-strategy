@@ -38,6 +38,10 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Speaking
 
+- [Part 1 interruptions and response timing](speaking-part1-interruptions-and-response-timing.md)
+
+- [Resetting after Part 1 topic changes](speaking-resetting-after-part1-topic-changes.md)
+
 - [Speaking scope, examples, and realistic rehearsal](speaking-scope-examples-and-realistic-rehearsal.md)
 
 - [Flexible Speaking openings as planning bridges](speaking-flexible-openings-as-planning-bridges.md)
@@ -86,6 +90,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Contextual inference and evidence](reading-contextual-inference-and-evidence.md)
 
 ## Listening
+
+- [Partner-led paraphrase and recovery drill](listening-paraphrase-recovery-drill.md)
 - [Accent familiarization and signpost prediction](listening-accent-familiarization-and-signpost-prediction.md)
 - [Connected speech and standard spelling](listening-connected-speech-and-spelling.md)
 
