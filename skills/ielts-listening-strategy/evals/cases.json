@@ -1231,5 +1231,28 @@
       "checks_audio_evidence": 1,
       "checks_word_limit": 1
     }
+  },
+  {
+    "id": "listening-note-completion-read-filled-context",
+    "category": "behavioral",
+    "input": "A note-completion task has a heading, several filled-in bullet points, and four numbered blanks. A learner plans to read only the four blanks before the audio. Give guidance.",
+    "expected": "Read the complete note structure, including headings and already-filled details. Use a few high-information items as navigation anchors for the topic and sequence; do not rewrite the supplied content, and track the gaps within that context.",
+    "rubric": {
+      "reads_full_structure": 1,
+      "uses_filled_details_as_anchors": 1,
+      "tracks_sequence": 1,
+      "avoids_rewriting_provided_content": 1
+    }
+  },
+  {
+    "id": "listening-nonblank-bullets-as-navigation-cues",
+    "category": "behavioral",
+    "input": "During a note-completion recording, a learner skips a filled-in line because it has no answer blank and loses track of where the conversation has moved. What should the practice routine change?",
+    "expected": "Treat nonblank bullets and headings as signposts for the next topic or section, not as irrelevant text. Mark a small number of useful anchors before listening and follow them to maintain position.",
+    "rubric": {
+      "recognizes_filled_lines_as_signposts": 1,
+      "uses_preview_marking": 1,
+      "maintains_position": 1
+    }
   }
 ]
