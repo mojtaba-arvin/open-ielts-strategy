@@ -3086,5 +3086,64 @@
       "prioritizes_natural_accuracy": 1,
       "avoids_score_guarantee": 1
     }
+  },
+  {
+    "id": "speaking-flexible-opening-as-thinking-bridge",
+    "category": "behavioral",
+    "input": "A learner freezes on an abstract Part 3 question because they need a moment to choose a position. Suggest a way to begin without giving them a memorized answer.",
+    "expected": "Offer a short, well-understood and flexible opening frame only if useful; practise it across varied prompts until retrieval is easy, then move immediately to a direct position or relevant reason. Explain that it is a bridge to planning, not empty filler or a script.",
+    "rubric": {
+      "uses_short_flexible_frame": 1,
+      "connects_to_direct_answer": 1,
+      "avoids_empty_filler": 1,
+      "avoids_script": 1
+    }
+  },
+  {
+    "id": "speaking-counterpoint-must-lead-to-own-position",
+    "category": "behavioral",
+    "input": "A learner begins a Part 3 response by acknowledging one side of a debate, then stops without stating their own view. What feedback is appropriate?",
+    "expected": "Explain that an acknowledgment is only an entry point; the learner must make their own position or qualification explicit and support it with relevant reasoning. Do not require a counterpoint in every answer.",
+    "rubric": {
+      "requires_own_position": 1,
+      "requires_relevant_support": 1,
+      "does_not_make_counterpoint_mandatory": 1
+    }
+  },
+  {
+    "id": "speaking-pivot-after-opening-frame",
+    "category": "behavioral",
+    "input": "In a synthetic Part 3 response, the learner begins by describing why some people support a policy, then decides they actually agree with that view. How should they continue?",
+    "expected": "Use a natural, explicit pivot to state agreement, then explain the reason or implication. A change of direction is acceptable when the relationship is clear; do not force disagreement to fit the opening.",
+    "rubric": {
+      "signals_pivot": 1,
+      "states_actual_position": 1,
+      "develops_reason": 1,
+      "does_not_force_disagreement": 1
+    }
+  },
+  {
+    "id": "speaking-no-opposing-view-template-for-every-answer",
+    "category": "behavioral",
+    "input": "A learner wants to start every Speaking answer with an opposing perspective because they think it always sounds advanced. Respond.",
+    "expected": "Reject a universal formula. Acknowledge another view only when the question is genuinely debatable and doing so clarifies the answer; otherwise start directly or choose another functionally appropriate opening.",
+    "rubric": {
+      "rejects_universal_formula": 1,
+      "conditions_counterpoint": 1,
+      "allows_direct_start": 1,
+      "prioritizes_prompt_fit": 1
+    }
+  },
+  {
+    "id": "speaking-flexible-frame-not-memorized-script",
+    "category": "behavioral",
+    "input": "A learner memorizes a long opening paragraph and uses it unchanged for unrelated Part 1 and Part 3 questions. Give corrective guidance.",
+    "expected": "Recommend replacing the long fixed script with a small number of short, flexible frames practised across varied prompts. Adapt the continuation to the actual question and learner's meaning; avoid forced formality and repeated filler.",
+    "rubric": {
+      "rejects_long_script": 1,
+      "recommends_flexible_frames": 1,
+      "adapts_to_prompt": 1,
+      "avoids_forced_formality": 1
+    }
   }
 ]
