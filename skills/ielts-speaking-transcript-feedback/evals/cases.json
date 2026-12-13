@@ -3282,5 +3282,39 @@
       "rejects_guaranteed_sequence": 1,
       "adapts_to_actual_prompt": 1
     }
+  },
+  {
+    "id": "speaking-part1-stop-after-examiner-interruption",
+    "category": "behavioral",
+    "input": "A learner is halfway through a Part 1 answer when the examiner interrupts and asks the next question. What should the learner do?",
+    "expected": "Stop promptly, listen to the next complete question, and answer it directly. Do not speak over the examiner or try to finish the previous answer.",
+    "rubric": {
+      "stops_promptly": 1,
+      "listens_to_new_prompt": 1,
+      "resets_to_new_question": 1,
+      "does_not_talk_over_examiner": 1
+    }
+  },
+  {
+    "id": "speaking-part1-interruption-is-not-a-score-signal",
+    "category": "behavioral",
+    "input": "A learner says, 'The examiner interrupted me, so I must have done badly.' Respond.",
+    "expected": "Explain that an interruption alone is not a reliable indicator of a weak or strong answer; it may simply be time management. Review the answer's actual relevance, language, and development rather than inferring a score from the interruption.",
+    "rubric": {
+      "rejects_score_inference": 1,
+      "allows_time_management": 1,
+      "uses_answer_evidence": 1
+    }
+  },
+  {
+    "id": "speaking-part1-answer-core-before-extra-detail",
+    "category": "behavioral",
+    "input": "A learner delays their direct answer while giving background, and is often interrupted before stating their preference. Give a practical correction.",
+    "expected": "State the direct answer or position near the beginning, then add a proportionate reason or detail. Do not impose a fixed sentence count; ensure the core response is clear before optional development.",
+    "rubric": {
+      "direct_answer_early": 1,
+      "proportionate_development": 1,
+      "avoids_fixed_sentence_count": 1
+    }
   }
 ]
