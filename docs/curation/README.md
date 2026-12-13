@@ -38,6 +38,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Speaking
 
+- [Rest, recovery, and environmental vocabulary](speaking-rest-and-environmental-vocabulary.md)
+
 - [Risk decisions and social-connection vocabulary](speaking-risk-and-social-connection-vocabulary.md)
 
 - [Speaking test-day reset and preparation](speaking-test-day-reset.md)
