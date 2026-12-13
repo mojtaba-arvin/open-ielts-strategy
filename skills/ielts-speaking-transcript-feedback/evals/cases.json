@@ -3668,5 +3668,100 @@
       "retains_assessment_criteria": 1,
       "normalizes_some_nerves": 1
     }
+  },
+  {
+    "id": "speaking-risk-calculated-versus-leap-of-faith",
+    "category": "behavioral",
+    "input": "A learner describes accepting a new job after comparing salary, relocation costs, and likely outcomes, then says the decision was both a calculated risk and a leap of faith. Explain the difference.",
+    "expected": "A calculated risk emphasizes assessing plausible outcomes before deciding; a leap of faith emphasizes proceeding despite uncertainty about what will happen. The expressions can overlap in one event but highlight different aspects; neither means acting recklessly.",
+    "rubric": {
+      "defines_calculated_risk": 1,
+      "defines_leap_of_faith": 1,
+      "distinguishes_emphasis": 1,
+      "rejects_recklessness": 1
+    }
+  },
+  {
+    "id": "speaking-risk-expression-matches-stage",
+    "category": "behavioral",
+    "input": "A learner uses 'weighed the pros and cons', 'face the consequences', and 'step out of my comfort zone' as if they all mean the same thing. Give precise feedback.",
+    "expected": "Explain that weighing pros and cons is pre-decision evaluation; stepping out of a comfort zone is doing something unfamiliar or challenging; facing consequences is accepting the outcomes afterward. Choose the phrase that matches the stage and meaning.",
+    "rubric": {
+      "distinguishes_before_decision": 1,
+      "distinguishes_challenge": 1,
+      "distinguishes_after_decision": 1,
+      "selects_by_context": 1
+    }
+  },
+  {
+    "id": "speaking-risk-language-proportionate-to-stakes",
+    "category": "behavioral",
+    "input": "A learner describes trying a new café as a life-threatening risk and wants to use several dramatic risk idioms. Advise them.",
+    "expected": "The learner may use light, humorous exaggeration if clearly playful, but should not misrepresent the actual stakes. Select one proportionate expression or explain that the experience was simply unfamiliar or outside their comfort zone.",
+    "rubric": {
+      "recognizes_low_stakes": 1,
+      "allows_clearly_playful_hyperbole": 1,
+      "avoids_false_danger_claim": 1,
+      "selects_proportionate_phrase": 1
+    }
+  },
+  {
+    "id": "speaking-alienating-versus-alienated",
+    "category": "behavioral",
+    "input": "A learner writes 'I felt alienating after moving to a new city' but means that they personally felt disconnected. Correct the word form.",
+    "expected": "Use 'I felt alienated' for the person's state. Use 'the experience was alienating' for something that caused the feeling. Explain the difference between the -ed state and -ing cause.",
+    "rubric": {
+      "corrects_alienated_form": 1,
+      "defines_alienating_cause": 1,
+      "defines_alienated_state": 1
+    }
+  },
+  {
+    "id": "speaking-transient-versus-alienating",
+    "category": "behavioral",
+    "input": "A learner says a friendship is 'alienating' when they mean it is short-lived because people move away frequently. Suggest the more precise word.",
+    "expected": "Use 'transient' for a friendship or social connection that is temporary or short-lived. 'Alienating' means it causes a feeling of isolation or disconnection; it does not mean temporary.",
+    "rubric": {
+      "chooses_transient": 1,
+      "defines_temporary": 1,
+      "distinguishes_alienating": 1,
+      "uses_natural_collocation": 1
+    }
+  },
+  {
+    "id": "speaking-overstimulating-not-just-busy",
+    "category": "behavioral",
+    "input": "A learner describes a crowded, noisy indoor venue as 'overstimulating'. Explain when this adjective is accurate and how it differs from simply 'busy'.",
+    "expected": "Overstimulating is appropriate when the combined sensory input, such as noise, lights, or activity, feels excessive or overwhelming. Busy only describes high activity or occupancy and does not necessarily imply sensory overload.",
+    "rubric": {
+      "defines_sensory_input": 1,
+      "distinguishes_busy": 1,
+      "links_to_context": 1,
+      "avoids_overgeneralization": 1
+    }
+  },
+  {
+    "id": "speaking-close-knit-and-sense-of-belonging",
+    "category": "behavioral",
+    "input": "A learner wants to explain why joining a local club helped them feel accepted in a new neighbourhood. Use 'close-knit' and 'a sense of belonging' accurately.",
+    "expected": "Describe a close-knit group or community as one with strong supportive relationships; describe a sense of belonging as the individual's feeling of being accepted and part of that group. Show how participation helped build that feeling.",
+    "rubric": {
+      "defines_close_knit_group": 1,
+      "defines_belonging_feeling": 1,
+      "connects_participation": 1,
+      "uses_terms_distinctly": 1
+    }
+  },
+  {
+    "id": "speaking-urban-rural-social-stereotype",
+    "category": "behavioral",
+    "input": "A learner claims city life is always alienating and rural communities are always close-knit. Give corrective guidance.",
+    "expected": "Avoid universal stereotypes. Urban and rural settings can differ in opportunities, density, and patterns of contact, but social connection depends on individual and local circumstances. Use a qualified claim and a specific example.",
+    "rubric": {
+      "rejects_city_universal": 1,
+      "rejects_rural_universal": 1,
+      "qualifies_claim": 1,
+      "uses_specific_example": 1
+    }
   }
 ]
