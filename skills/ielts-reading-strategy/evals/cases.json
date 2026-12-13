@@ -1060,5 +1060,65 @@
       "retains_answer_form_checks": 1,
       "avoids_universal_interface_claim": 1
     }
+  },
+  {
+    "id": "ordered-reading-items-build-passage-map",
+    "category": "behavioral",
+    "input": "Synthetic Reading task: the first set is sentence completion with answers located sequentially; the second set is matching information across paragraphs. What sequence should the learner consider and why?",
+    "expected": "If the task instructions and question types support sequential locations, complete the ordered set first while tracking the current passage position and building a compact topic map; then use that map to orient the non-sequential matching set. State that this is conditional, not universal.",
+    "rubric": {
+      "identifies_ordered_set": 1,
+      "uses_progress_location": 1,
+      "builds_passage_map": 1,
+      "qualifies_sequence": 1
+    }
+  },
+  {
+    "id": "mark-and-return-nonsequential-reading-item",
+    "category": "behavioral",
+    "input": "During timed practice, a learner has scanned likely paragraphs for a difficult matching-information item but cannot verify the match. They are rereading every paragraph repeatedly. Give a next step.",
+    "expected": "Recommend recording a provisional best-supported answer, flagging the item, moving to the next question, and returning if time remains or later context helps. Keep a targeted evidence check; do not encourage endless whole-passage rereading.",
+    "rubric": {
+      "uses_provisional_answer": 1,
+      "marks_and_moves_on": 1,
+      "allows_later_return": 1,
+      "avoids_repeated_full_rereading": 1
+    }
+  },
+  {
+    "id": "later-reading-question-may-resolve-earlier-item",
+    "category": "behavioral",
+    "input": "A learner leaves one difficult matching item flagged. A later question leads them to a paragraph that clarifies the earlier item. What should they do?",
+    "expected": "Use the newly noticed context to revisit the flagged item if time and task navigation allow, then verify the complete proposition. Do not assume later questions always reveal earlier answers.",
+    "rubric": {
+      "uses_later_context_conditionally": 1,
+      "returns_to_flagged_item": 1,
+      "verifies_full_proposition": 1,
+      "avoids_universal_claim": 1
+    }
+  },
+  {
+    "id": "reading-time-budget-is-not-official-rule",
+    "category": "behavioral",
+    "input": "A learner asks whether every IELTS Reading question must be answered within exactly one minute and whether an 80% confidence estimate is an official pass threshold.",
+    "expected": "Clarify that neither is an official universal rule. A time budget may be used as a flexible practice constraint calibrated to question type, learner accuracy, and remaining time; confidence never replaces passage evidence.",
+    "rubric": {
+      "rejects_fixed_official_minute_rule": 1,
+      "rejects_official_confidence_threshold": 1,
+      "calibrates_practice_budget": 1,
+      "prioritizes_evidence": 1
+    }
+  },
+  {
+    "id": "reading-confidence-does-not-replace-evidence",
+    "category": "behavioral",
+    "input": "A learner says, 'I'm 80% sure this paragraph matches, so I will lock it in without rereading the candidate sentence.' Respond.",
+    "expected": "Explain that confidence alone is not evidence. Read the candidate sentence and relevant context, then compare the full meaning, scope, polarity, and qualification with the question before deciding.",
+    "rubric": {
+      "rejects_confidence_as_evidence": 1,
+      "requires_context_check": 1,
+      "compares_scope_and_polarity": 1,
+      "does_not_force_answer": 1
+    }
   }
 ]
