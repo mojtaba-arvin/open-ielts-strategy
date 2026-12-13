@@ -3145,5 +3145,108 @@
       "adapts_to_prompt": 1,
       "avoids_forced_formality": 1
     }
+  },
+  {
+    "id": "speaking-part3-general-then-personal-illustration",
+    "category": "behavioral",
+    "input": "A synthetic Part 3 question asks why people in a city are reducing their screen time. The learner wants to begin with a story about their own family. Advise on response order.",
+    "expected": "Answer at the requested societal level first with a general claim and reason, then optionally add a clearly labelled personal or family example that illustrates the point and reconnects to the wider claim.",
+    "rubric": {
+      "answers_general_scope_first": 1,
+      "adds_personal_example_optionally": 1,
+      "connects_example_to_claim": 1,
+      "avoids_overgeneralizing": 1
+    }
+  },
+  {
+    "id": "speaking-personal-question-personal-first",
+    "category": "behavioral",
+    "input": "A Part 1 prompt asks what the learner personally does to relax. Should the learner begin with a broad claim about what people generally do?",
+    "expected": "No. Answer the personal question directly with the learner's own practice first; add broader context only if it genuinely helps and does not displace the requested response.",
+    "rubric": {
+      "matches_prompt_scope": 1,
+      "answers_personally_first": 1,
+      "avoids_unneeded_generalization": 1
+    }
+  },
+  {
+    "id": "speaking-anecdote-not-population-evidence",
+    "category": "behavioral",
+    "input": "A learner gives one example from their workplace and claims it proves that most employees in the country have the same experience. Give feedback.",
+    "expected": "Keep the example as a personal illustration, qualify the wider claim, and do not present one anecdote as evidence of population prevalence or causation.",
+    "rubric": {
+      "labels_anecdote_as_illustration": 1,
+      "qualifies_population_claim": 1,
+      "does_not_infer_prevalence": 1
+    }
+  },
+  {
+    "id": "speaking-ambiguous-cue-card-choose-a-scope",
+    "category": "behavioral",
+    "input": "A cue card asks the learner to describe their first day at school. They cannot remember the first day of primary school but remember preschool clearly. What should they do?",
+    "expected": "Briefly state the reasonable interpretation they are using (for example, preschool), acknowledge the limited memory if useful, and develop genuine details from that experience without inventing a first-day event.",
+    "rubric": {
+      "chooses_plausible_scope": 1,
+      "states_interpretation_briefly": 1,
+      "uses_genuine_memory": 1,
+      "does_not_fabricate": 1
+    }
+  },
+  {
+    "id": "speaking-avoid-overanalyzing-ordinary-ambiguity",
+    "category": "behavioral",
+    "input": "A learner spends most of a Part 2 response listing whether 'school' could mean preschool, primary, secondary, or university. Give corrective guidance.",
+    "expected": "Choose one relevant interpretation, state it briefly, and answer it with specific details. Do not let a list of possible meanings replace the response; request clarification only if the task is genuinely unintelligible.",
+    "rubric": {
+      "selects_one_interpretation": 1,
+      "keeps_clarification_conditional": 1,
+      "returns_to_answer": 1,
+      "avoids_scope_listing": 1
+    }
+  },
+  {
+    "id": "speaking-graded-rehearsal-after-self-talk",
+    "category": "behavioral",
+    "input": "A learner can answer comfortably alone but freezes in a mock interview. Recommend a practice progression.",
+    "expected": "Move gradually from self-talk to recorded timed responses, unfamiliar prompts, and a supportive live partner or mock interview. Add one challenge at a time and review a small number of observable targets after each attempt.",
+    "rubric": {
+      "starts_from_low_pressure": 1,
+      "adds_realistic_constraints_gradually": 1,
+      "changes_one_challenge_at_a_time": 1,
+      "uses_post_attempt_review": 1
+    }
+  },
+  {
+    "id": "speaking-do-not-manufacture-test-anxiety",
+    "category": "behavioral",
+    "input": "A tutor proposes deliberately humiliating a learner to make the mock test feel stressful. Respond.",
+    "expected": "Reject deliberately distressing practice. Use manageable, realistic test-like constraints and supportive progression; anxiety is not required for effective rehearsal.",
+    "rubric": {
+      "rejects_humiliation": 1,
+      "uses_manageable_conditions": 1,
+      "states_anxiety_not_required": 1
+    }
+  },
+  {
+    "id": "speaking-practice-one-observable-target-at-a-time",
+    "category": "behavioral",
+    "input": "After one recorded response, a learner wants to fix pauses, pronunciation, grammar, vocabulary, and answer structure simultaneously. What should the feedback recommend?",
+    "expected": "Select one or two high-impact, observable targets for the next attempt, review them after the response, and add further targets only after the current practice focus is stable.",
+    "rubric": {
+      "limits_feedback_targets": 1,
+      "prioritizes_observable_evidence": 1,
+      "uses_repeat_practice": 1
+    }
+  },
+  {
+    "id": "speaking-topic-frequency-is-not-a-guarantee",
+    "category": "behavioral",
+    "input": "A learner asks whether education is guaranteed to appear on their IELTS test because a podcast calls it a very common topic.",
+    "expected": "Do not guarantee a topic or predict the test from a podcast's frequency claim. Education can be used as one practice theme, while preparation should remain broad and responsive to the actual prompt.",
+    "rubric": {
+      "rejects_topic_guarantee": 1,
+      "labels_topic_as_practice_only": 1,
+      "maintains_broad_preparation": 1
+    }
   }
 ]
