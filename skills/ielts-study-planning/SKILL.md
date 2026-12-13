@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.13.0
+  version: 0.14.0
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464, TR-1339, YT-3RJmdolWhjs, TR-946, TR-1018, TR-1413, TR-1026, YT-54nua7l-Vuc, TR-1004, TR-1048, TR-1241, YT-Bs0nf_obj14]
+  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464, TR-1339, YT-3RJmdolWhjs, TR-946, TR-1018, TR-1413, TR-1026, YT-54nua7l-Vuc, TR-1004, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -129,6 +129,16 @@ missing-input handling, and absence of score guarantees.
 This skill is a planning aid, not an official IELTS preparation provider,
 examiner, diagnostic assessment, or guarantee of a particular band.
 
+
+## Phase balance by preparation horizon
+
+Set the balance between broad English development and IELTS-specific preparation from the learner's actual level, target, available time, and test horizon. For a longer horizon, give more early time to sustained reading, listening, speaking, and writing that build general fluency, while introducing the test format and task-specific strategies in stages. As the exam approaches, increase focused question-type practice, feedback, and timed IELTS work without abandoning useful general English exposure. [Source: TR-1574]
+
+For a short horizon, prioritize the learner's highest-impact demonstrated gaps and the specific strategies required by the relevant IELTS tasks. Do not assume that advanced general English proficiency means the learner already understands IELTS task formats, response expectations, timing, or assessment criteria. Maintain enough broad language practice to support fluency, but do not let it displace urgent task-specific work. [Source: TR-1574]
+
+Use full tests deliberately. An initial diagnostic can be useful when it will reveal priorities, but repeated full tests before the learner has practised the relevant task strategies—or without reviewing errors—are low-value. After focused strategy practice, use a limited number of timed simulations to test pacing and integration, then review the evidence and adjust the plan. [Source: TR-1574]
+
+A supplied test date can serve as a planning anchor; otherwise, use review milestones and revise the horizon as the learner's readiness becomes clearer. Do not prescribe a universal number of study hours, days per week, or minimum preparation duration. Set workload from the learner's available time, current performance, target, responsibilities, and recovery needs. [Source: TR-1574]
 
 ## Short-horizon preparation
 

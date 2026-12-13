@@ -117,6 +117,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Study planning
 
+- [Study planning by preparation horizon](study-planning-horizon-balance.md)
+
 - [Structured peer-assisted practice](peer-assisted-practice.md)
 - [Study-planning foundations](study-planning-foundations.md)
 - [Culture-based retelling practice](culture-based-retelling-practice.md)
