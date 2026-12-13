@@ -3938,5 +3938,62 @@
       "defines_non_sweet_profile": 1,
       "distinguishes_salty": 1
     }
+  },
+  {
+    "id": "speaking-music-mellow-versus-upbeat",
+    "category": "behavioral",
+    "input": "A learner describes quiet, relaxed instrumental music and energetic dance music. They are unsure whether to use 'mellow' or 'upbeat'.",
+    "expected": "Use mellow for relaxed, gentle, or subdued music and upbeat for lively, energetic music. Choose based on the sound and context, not as a vocabulary score trick.",
+    "rubric": {
+      "defines_mellow": 1,
+      "defines_upbeat": 1,
+      "selects_by_sound": 1,
+      "avoids_score_claim": 1
+    }
+  },
+  {
+    "id": "speaking-music-cathartic-meaning",
+    "category": "behavioral",
+    "input": "A learner says listening to a song after a stressful day feels cathartic. Explain whether the adjective fits.",
+    "expected": "Yes, if listening helps release or process strong emotions or stress. It does not simply mean enjoyable or popular; connect it to the emotional release.",
+    "rubric": {
+      "defines_emotional_release": 1,
+      "confirms_contextual_fit": 1,
+      "distinguishes_enjoyable": 1
+    }
+  },
+  {
+    "id": "speaking-music-eclectic-and-soft-spot",
+    "category": "behavioral",
+    "input": "A learner listens only to classical music but says they have an eclectic taste because they enjoy it very much. Correct the word choice.",
+    "expected": "Eclectic means varied across different styles or genres, not simply strong enjoyment. If the learner has a special affection for classical music, 'I have a soft spot for classical music' is more precise.",
+    "rubric": {
+      "defines_eclectic_variety": 1,
+      "rejects_single_genre": 1,
+      "offers_soft_spot": 1
+    }
+  },
+  {
+    "id": "speaking-music-gravitate-toward-and-evolve",
+    "category": "behavioral",
+    "input": "A learner wants to explain that their music preferences have gradually changed and they now tend to choose instrumental music when working.",
+    "expected": "Use 'my taste has evolved over time' for gradual change and 'I gravitate toward instrumental music when I work' for a tendency or habitual preference. Explain each with a concrete example.",
+    "rubric": {
+      "uses_evolved_for_change": 1,
+      "uses_gravitate_for_tendency": 1,
+      "adds_concrete_example": 1
+    }
+  },
+  {
+    "id": "speaking-music-proper-name-pronunciation",
+    "category": "behavioral",
+    "input": "A learner is afraid to mention a foreign-language band because they cannot imitate the band's original accent perfectly. Advise them.",
+    "expected": "Use a recognizable, intelligible pronunciation, using an established form when known. Do not force an accent imitation or distort the proper name; mention the band naturally and continue the answer.",
+    "rubric": {
+      "prioritizes_intelligibility": 1,
+      "rejects_forced_imitation": 1,
+      "preserves_proper_name": 1,
+      "returns_to_answer": 1
+    }
   }
 ]
