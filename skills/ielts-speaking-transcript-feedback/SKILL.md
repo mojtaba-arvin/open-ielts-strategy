@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.50.0
+  version: 1.51.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
@@ -123,6 +123,8 @@ learner's life. [Source: TR-1522]
 If a question presupposes a practice the learner does not follow, answer that factually rather than relabelling a related practice to fit. For example, ordinary business-casual clothing is not automatically a uniform. A past role or a relevant example may be mentioned only if it genuinely answers the question. [Source: YT-43xi-9m-wX0]
 
 For a straightforward Part 1 question, answer directly and then add one relevant concrete personal detail, brief reason, or example when it helps make the response specific. Stop when the question is answered; do not turn every short response into a long story or invent an unusual detail merely to appear distinctive. [Source: YT-6SRoamRF7gM]
+
+Treat each new Part 1 question as a fresh prompt. The examiner may move to a different topic without a conversational bridge; stop developing the previous topic, listen to the complete new question, identify its focus, and answer that question directly. Do not force a transition between unrelated topics or continue the previous theme after the prompt has changed. This does not imply a fixed number of topic changes or a guaranteed sequence of topics. [Source: TR-1584]
 
 Allow either positive or negative framing when it matches the learner's story,
 and encourage natural lexical variety across separate answers. Do not repeat
@@ -463,7 +465,7 @@ When available, combine independent rehearsal with real speaking partners or sup
 
 Use self-talk as an optional rehearsal method: generate likely question themes, form an original response aloud, and notice where ideas or wording become difficult. Combine it with real conversation and response feedback when possible; do not memorize complete scripts or treat self-talk as a substitute for interactive listening and turn-taking. [Source: TR-1163]
 
-After low-pressure self-talk, progress to realistic but manageable constraints: an unfamiliar prompt, a timer, a recording, or a live partner/mock interview. Increase one challenge at a time, review one or two observable targets after each attempt, and repeat before adding another challenge. The aim is to practise retrieving useful strategies under ordinary test-like pressure, not to manufacture distress or assume anxiety is required. [Source: TR-1634]
+After low-pressure self-talk, progress to realistic but manageable constraints: an unfamiliar prompt, a timer, a recording, or a live partner/mock interview. Increase one challenge at a time, review one or two observable targets after each attempt, and repeat before adding another challenge. The aim is to practise retrieving useful strategies under ordinary test-like pressure, not to manufacture distress or assume anxiety is required. [Source: TR-1634, TR-1584]
 
 When describing preferences or experiences, connect the evaluation to a concrete feature or reason. Choose adjectives according to the property they actually describe, and allow neutral or negative evaluations when they match the experience; do not force only positive or luxury-related vocabulary into every answer. [Source: TR-1556]
 
