@@ -2415,5 +2415,53 @@
       "uses_memory_retrieval": 1,
       "distinguishes_sound_from_spelling": 1
     }
+  },
+  {
+    "id": "writing-complement-versus-compliment",
+    "category": "behavioral",
+    "input": "In an IELTS Task 2 essay, a learner writes 'digital tools can compliment teachers' to mean that the tools work well alongside classroom teaching. Correct it.",
+    "expected": "Use 'complement' for working well with or adding to something; 'compliment' means praise. The intended wording is 'digital tools can complement teachers' or 'complement teacher-led instruction.'",
+    "rubric": {
+      "selects_complement": 1,
+      "defines_complement": 1,
+      "distinguishes_compliment": 1,
+      "corrects_contextual_phrase": 1
+    }
+  },
+  {
+    "id": "writing-education-roles-paraphrase-accurately",
+    "category": "behavioral",
+    "input": "A learner repeatedly replaces 'teachers' with 'professors' in an essay about primary-school education. Give feedback on lexical precision.",
+    "expected": "Do not use professor as a universal synonym for teacher; it usually refers to a higher-education academic role in contexts where that title is used. Use teacher or educator where accurate, and mentor only when the guidance relationship is the point.",
+    "rubric": {
+      "identifies_scope_mismatch": 1,
+      "offers_accurate_alternative": 1,
+      "explains_professor_scope": 1,
+      "avoids_forced_synonyms": 1
+    }
+  },
+  {
+    "id": "writing-education-technology-specificity",
+    "category": "behavioral",
+    "input": "A learner repeats 'technology' in every sentence of an essay about digital education, even when they specifically mean online learning platforms and automated assessment tools. Suggest a revision principle.",
+    "expected": "Use the specific system or tool when the argument supports it, such as online learning platforms or automated assessment systems. Do not substitute a narrower term unless it accurately matches the claim; maintain clarity and avoid synonym variety for its own sake.",
+    "rubric": {
+      "identifies_overbroad_term": 1,
+      "uses_supported_specificity": 1,
+      "avoids_unjustified_narrowing": 1,
+      "maintains_coherence": 1
+    }
+  },
+  {
+    "id": "writing-education-distinguish-scalability-cost-effectiveness-accessibility",
+    "category": "behavioral",
+    "input": "A learner claims an online course is scalable, cost-effective, and accessible as if the three terms were interchangeable. Explain the distinctions.",
+    "expected": "Scalability is the ability to serve more users without proportional resource growth; cost-effectiveness relates cost to benefit; accessibility concerns whether learners can reach and use the course. Support each claim separately with relevant reasoning.",
+    "rubric": {
+      "defines_scalability": 1,
+      "defines_cost_effectiveness": 1,
+      "defines_accessibility": 1,
+      "requires_separate_support": 1
+    }
   }
 ]

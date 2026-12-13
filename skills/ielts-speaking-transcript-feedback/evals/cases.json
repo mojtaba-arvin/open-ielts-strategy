@@ -4043,5 +4043,74 @@
       "explains_cultural_role": 1,
       "adds_concrete_example": 1
     }
+  },
+  {
+    "id": "speaking-childhood-innate-curiosity-versus-inquisitive",
+    "category": "behavioral",
+    "input": "A learner says they became interested in science after joining a school club at age 15, and describes this as 'innate curiosity from birth'. Correct the distinction.",
+    "expected": "Innate curiosity means an inborn or natural desire to explore. If the interest developed through the school club, say they developed an interest or became more inquisitive through experience.",
+    "rubric": {
+      "defines_innate": 1,
+      "distinguishes_developed_interest": 1,
+      "offers_accurate_alternative": 1
+    }
+  },
+  {
+    "id": "speaking-childhood-boundless-energy-and-exuberance",
+    "category": "behavioral",
+    "input": "A learner wants to describe a lively childhood and asks whether 'youthful exuberance' and 'boundless energy' are literal claims.",
+    "expected": "Youthful exuberance describes lively enthusiasm associated with youth; boundless energy emphasizes apparently abundant energy. Both are expressive descriptions, not literal claims that energy has no limit.",
+    "rubric": {
+      "defines_exuberance": 1,
+      "defines_boundless_energy": 1,
+      "qualifies_nonliteral_intensity": 1
+    }
+  },
+  {
+    "id": "speaking-childhood-vulnerability-not-required",
+    "category": "behavioral",
+    "input": "A learner does not want to share a painful childhood memory but thinks they must be vulnerable to get a high Speaking score. Advise them.",
+    "expected": "They do not need to disclose painful or private experiences. Vulnerable can describe an emotionally open story when the learner genuinely chooses to share one, but a coherent, relevant, accurate response can use a comfortable memory or observation instead.",
+    "rubric": {
+      "rejects_forced_disclosure": 1,
+      "defines_vulnerability_contextually": 1,
+      "offers_safe_alternative": 1,
+      "keeps_prompt_relevance": 1
+    }
+  },
+  {
+    "id": "speaking-education-professor-not-universal-synonym",
+    "category": "behavioral",
+    "input": "A learner replaces every use of 'teacher' with 'professor' in an answer about primary school. Correct the paraphrase.",
+    "expected": "Professor is not a universal synonym for teacher and usually refers to a higher-education academic role where that title is used. Use teacher, educator, or instructor when they fit the actual role; use mentor only when emphasizing guidance.",
+    "rubric": {
+      "rejects_professor_overgeneralization": 1,
+      "selects_teacher_or_educator": 1,
+      "distinguishes_mentor": 1
+    }
+  },
+  {
+    "id": "speaking-education-complement-not-compliment",
+    "category": "behavioral",
+    "input": "A learner says 'AI tools can compliment teacher-led instruction' but means that the tools work well alongside teachers. Correct the word.",
+    "expected": "Use 'complement' to mean work well with or add to something; 'compliment' means praise. The intended sentence is 'AI tools can complement teacher-led instruction.'",
+    "rubric": {
+      "selects_complement": 1,
+      "defines_complement": 1,
+      "distinguishes_compliment": 1,
+      "corrects_sentence": 1
+    }
+  },
+  {
+    "id": "speaking-education-scalability-and-accessibility",
+    "category": "behavioral",
+    "input": "A learner claims scalability, cost-effectiveness, and accessibility all mean the same thing. Explain their differences in an online education example.",
+    "expected": "Scalability concerns serving more learners without proportional resource growth; cost-effectiveness concerns costs relative to benefits; accessibility concerns whether learners can reach and use the opportunity. They may reinforce one another but are not synonyms.",
+    "rubric": {
+      "defines_scalability": 1,
+      "defines_cost_effectiveness": 1,
+      "defines_accessibility": 1,
+      "distinguishes_concepts": 1
+    }
   }
 ]
