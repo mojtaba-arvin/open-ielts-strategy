@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.38.0
+  version: 0.39.0
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -395,6 +395,15 @@ Use verbs that describe the actual stage precisely. Vary generic verbs when a mo
 
 Paraphrase common labels naturally when the meaning is clear. Preserve technical or specific labels when no safe equivalent exists, and do not guess the meaning of an unfamiliar label. Accurate naming is more important than avoiding every repeated word. [Source: YT-3egZ9sBTMl4]
 
+
+
+## Spelling practice: active noticing and independent review
+
+Build spelling accuracy through active noticing rather than passive exposure alone. While reading, pause briefly on unfamiliar or error-prone forms and notice letter patterns such as doubled consonants or unexpected sequences. Practise retrieving the spelling from memory, then check it; when useful, follow an audio passage with its written text to connect the spoken form with the conventional written form. Do not assume a visual-memory technique works identically for every learner. [Source: TR-1582]
+
+For practice drafts, proofread once without spelling or grammar tools first, then run a spell-checker and compare its corrections with the learner's own review. Record recurring misspellings in a private error log, note the specific letter pattern or word boundary that caused the error, and practise those forms through later recall. This makes automated tools a diagnostic aid rather than a substitute for independent proofreading. [Source: TR-1582]
+
+On test day, do not rely on autocorrect or a spell-checker unless the actual test platform explicitly provides one. Avoid introducing an unfamiliar word whose spelling the learner cannot confidently reproduce; experiment with new vocabulary during practice, where it can be checked and corrected before it is used under exam conditions. Apply spelling checks to written responses across modules, while following each task's own instructions and answer limits. [Source: TR-1582]
 ## Countable and uncountable nouns: linked accuracy checks
 
 Determine countability from the noun's intended meaning in the sentence, not from a memorized list alone. In common academic meanings, nouns such as `information`, `advice`, `knowledge`, `research`, `evidence`, and `equipment` are uncountable. Some nouns can shift between mass and count uses when the meaning changes, so inspect the actual reference before editing. [Source: TR-1340] [Source: TR-1152]
