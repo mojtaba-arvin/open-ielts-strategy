@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.60.0
+  version: 1.61.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1643, TR-1641, TR-1637, TR-1625, TR-1613, TR-1610, TR-1606, TR-1601, TR-1600]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1643, TR-1641, TR-1637, TR-1625, TR-1613, TR-1610, TR-1606, TR-1601, TR-1600, TR-1594, TR-1593, TR-1591]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -442,6 +442,21 @@ Use expressions for rest according to the intended action. A figurative *detox* 
 Use environmental terms for the specific concept they name. *Environmental degradation* is damage or deterioration to the environment or an ecosystem. *Emissions* are substances released from a source into the air; specify greenhouse-gas or carbon emissions when discussing climate effects rather than assuming every emission has the same impact. *Sustainability* concerns maintaining an activity or system over time without undermining the resources or environmental conditions it depends on. *Biodiversity* is the variety of living organisms in an area or ecosystem. *Contamination* is the presence or introduction of harmful substances in air, water, or soil. These concepts can be connected in a causal explanation, but do not use them as interchangeable synonyms or make scientific claims more specific than the learner can support. [Source: TR-1600]
 
 For a controversial environmental question, answer the actual prompt and explain the relevant causes, effects, trade-offs, or possible responses. The learner does not need to guess the examiner's personal opinion or manufacture a strong personal position; they may describe competing views or give a qualified position. Relevance, clarity, reasoning, and language control still matter. Do not claim that any provocative or offensive statement is automatically acceptable merely because the examiner is not assessing agreement. [Source: TR-1600]
+
+
+### Evaluative language: intensity, comparison, and negation
+
+Do not treat common words such as *good* or *bad* as forbidden, or claim that one use automatically lowers a score. Assess whether the learner gives a sufficiently precise description and avoids repetitive, vague wording. Evaluative expressions also differ in intensity and function: *top-notch* describes very high quality; *a cut above (the rest)* explicitly compares something favourably with its category; *out of this world* and *mind-blowing* express exceptional quality or astonishment; *to die for* is a strong, often playful expression of desirability, especially for food. These are not universal replacements for *good*. A negated form such as *not particularly mind-blowing* can express a qualified or disappointing evaluation; preserve the intended polarity and intensity rather than mechanically inserting a positive idiom. [Source: TR-1594]
+
+
+### Emotional adjectives: distinguish the experience from the person affected
+
+Use *heartwarming* for an event or gesture that creates warm, positive emotion; use *touching* or *moving* for something that evokes sympathy, affection, or a strong emotional response. The standard combinations are *a touching/moving experience* and *I was touched/moved by it*: the *-ing* form describes what causes the response, while the *-ed* form describes the person who experiences it. Avoid blended forms such as *heart-touching* when *heartwarming* or *touching* expresses the intended meaning. *Resonate with someone* means connect with that person's experience, values, or feelings; use it when the personal connection is relevant, not as a generic synonym for "good". [Source: TR-1593]
+
+
+### Food descriptions: match the adjective to the sensory feature
+
+For food-related answers, choose the adjective by the feature being described rather than using a string of uncommon labels. *Rich* describes a heavy, full-bodied, or intense flavour, often associated with ingredients such as cream, butter, or chocolate; *bland* means lacking sufficient flavour or seasoning, so a dish can be rich in texture yet bland in seasoning. *Savory* describes a non-sweet flavour profile, not simply "salty". *Aromatic* describes a noticeable, usually pleasant smell. *Juicy* describes food containing plenty of liquid, especially fruit or meat; *tender* describes food that is soft and easy to chew, especially meat; *overpowering* describes a flavour that is too strong or dominates the dish. Check the actual ingredient, texture, smell, and intensity before choosing a word. [Source: TR-1591]
 ## Explaining culturally specific items concisely
 
 When a learner mentions a locally familiar food, object, custom, or activity that an unfamiliar listener may not recognize, recommend naming its broad category first and then adding one or two distinguishing details, such as what it contains, how it is made or used, or when people commonly encounter it. Keep the explanation tied to the question rather than assuming the listener already knows the local name. [Source: TR-1285]
