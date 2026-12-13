@@ -38,6 +38,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Speaking
 
+- [Speaking lexical repair and staged Part 3 practice](speaking-repair-and-staged-part3-practice.md)
+
 - [Examiner neutrality and comfortable Speaking practice](speaking-examiner-neutrality-and-practice-comfort.md)
 
 - [AI-assisted Speaking feedback boundaries](speaking-ai-feedback-boundaries.md)
