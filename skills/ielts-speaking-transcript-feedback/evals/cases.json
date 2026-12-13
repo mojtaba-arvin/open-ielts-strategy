@@ -3995,5 +3995,53 @@
       "preserves_proper_name": 1,
       "returns_to_answer": 1
     }
+  },
+  {
+    "id": "speaking-food-original-name-with-explanation",
+    "category": "behavioral",
+    "input": "A learner wants to describe a traditional dish that has no concise English translation. They plan to say only its local name and move on.",
+    "expected": "Keep the familiar original dish name, then briefly explain its category and one or two distinguishing features such as ingredients, preparation, texture, or when it is eaten. Do not invent a translation or uncertain cultural origin.",
+    "rubric": {
+      "keeps_original_name": 1,
+      "explains_category": 1,
+      "adds_distinguishing_features": 1,
+      "avoids_invented_origin": 1
+    }
+  },
+  {
+    "id": "speaking-foodie-versus-sweet-tooth",
+    "category": "behavioral",
+    "input": "A learner calls someone a 'foodie' because they eat a lot of food, and uses 'sweet tooth' to mean they like trying unfamiliar cuisines. Correct both.",
+    "expected": "A foodie is someone who enjoys exploring food and trying different dishes; having a sweet tooth means having a particular liking for sweet foods. Neither phrase simply means eating a large quantity.",
+    "rubric": {
+      "defines_foodie": 1,
+      "defines_sweet_tooth": 1,
+      "distinguishes_quantity": 1,
+      "uses_conversational_register": 1
+    }
+  },
+  {
+    "id": "speaking-home-cooked-versus-ready-made",
+    "category": "behavioral",
+    "input": "A learner describes a packaged ready-made meal that they only heat in a microwave as a home-cooked meal. Explain the distinction carefully.",
+    "expected": "A home-cooked meal is prepared at home, often involving meaningful preparation or cooking with ingredients. A ready-made packaged meal that is only reheated is more accurately described as a prepared or ready-made meal; avoid treating every home-heated item as home-cooked.",
+    "rubric": {
+      "defines_home_cooked": 1,
+      "distinguishes_reheating": 1,
+      "offers_precise_alternative": 1,
+      "avoids_overly_rigid_claim": 1
+    }
+  },
+  {
+    "id": "speaking-food-culture-revolve-around-and-pass-along",
+    "category": "behavioral",
+    "input": "A learner wants to explain that a holiday meal is central to a family celebration and that older relatives teach younger family members traditional recipes.",
+    "expected": "Use 'the celebration revolves around the meal' to show that the meal is central, and 'older relatives pass along recipes or traditions' to describe transmission between generations. Support each phrase with a concrete example.",
+    "rubric": {
+      "uses_revolve_around": 1,
+      "uses_pass_along": 1,
+      "explains_cultural_role": 1,
+      "adds_concrete_example": 1
+    }
   }
 ]
