@@ -1114,5 +1114,76 @@
       "retains_test_format_practice": 1,
       "avoids_predicting_exam_accent": 1
     }
+  },
+  {
+    "id": "listening-partner-paraphrase-recovery-drill",
+    "category": "behavioral",
+    "input": "Design a short practice activity for a learner who recognizes exact words but misses IELTS Listening paraphrases. The learner has a partner and a short audio clip.",
+    "expected": "Have the partner identify a few key ideas in order only when the task format supports sequence, create meaning-equivalent cues in different wording, hide the transcript and original phrases, and ask the learner to match the cues while listening. Review cue fairness and missed-meaning causes afterward.",
+    "rubric": {
+      "partner_prepares_cues": 1,
+      "cues_are_paraphrased": 1,
+      "hides_original_text": 1,
+      "qualifies_sequence": 1,
+      "includes_post_attempt_review": 1
+    }
+  },
+  {
+    "id": "listening-recovery-after-missed-paraphrase-cue",
+    "category": "behavioral",
+    "input": "In a partner-led listening drill, a learner misses the second paraphrased cue and starts mentally replaying the missed section while the recording continues. What should they do?",
+    "expected": "Mark the cue as missed, release it, and immediately rejoin the audio at the next cue. Review the missed item after playback if the exercise allows; do not sacrifice later answers to recover it in real time.",
+    "rubric": {
+      "marks_missed_cue": 1,
+      "rejoins_next_cue": 1,
+      "avoids_mental_replay": 1,
+      "defers_review": 1
+    }
+  },
+  {
+    "id": "listening-diagnose-paraphrase-drill-miss",
+    "category": "behavioral",
+    "input": "After a paraphrase drill, the learner missed one cue. What should the partner and learner review before repeating the activity?",
+    "expected": "Compare the cue with the actual audio meaning and diagnose whether the cue was unfair or too broad, the learner lacked the key vocabulary, failed to recognize the paraphrase, or lost attention. Revise the cue if it did not preserve meaning and scope.",
+    "rubric": {
+      "checks_cue_fairness": 1,
+      "checks_vocabulary": 1,
+      "checks_paraphrase_recognition": 1,
+      "checks_attention": 1
+    }
+  },
+  {
+    "id": "listening-do-not-reveal-original-phrases-before-attempt",
+    "category": "behavioral",
+    "input": "A tutor plans to show the learner the transcript and original phrases before playing the audio in a paraphrase-recognition drill. Is this a valid test of listening for paraphrase?",
+    "expected": "No. Hide the transcript and original wording during the attempt so the learner must recognize meaning from audio. Reveal them only during the post-attempt review.",
+    "rubric": {
+      "rejects_preexposure": 1,
+      "hides_source_wording": 1,
+      "uses_post_attempt_review": 1
+    }
+  },
+  {
+    "id": "listening-paraphrase-drill-not-universal-order-rule",
+    "category": "behavioral",
+    "input": "A learner asks whether the partner should always place paraphrase cues in the order they occur because every IELTS Listening question follows the recording order.",
+    "expected": "Clarify that the drill may preserve order when practising a task type with sequential answer locations, but not every Listening task should be assumed to follow one universal order. Follow the actual task instructions.",
+    "rubric": {
+      "qualifies_order_by_task": 1,
+      "rejects_universal_order": 1,
+      "prioritizes_instructions": 1
+    }
+  },
+  {
+    "id": "listening-ai-generated-cues-require-validation",
+    "category": "behavioral",
+    "input": "An AI tool generates four paraphrase cues for a listening clip. The learner wants to assume they are correct without checking them against the audio.",
+    "expected": "Treat generated cues as drafts. Check that each preserves the audio's actual proposition, scope, and order where relevant; remove cues that are inaccurate, too broad, or merely repeat the original wording.",
+    "rubric": {
+      "treats_generated_cues_as_drafts": 1,
+      "checks_semantic_equivalence": 1,
+      "checks_scope": 1,
+      "avoids_exact_repetition": 1
+    }
   }
 ]
