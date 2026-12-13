@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.56.0
+  version: 1.57.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1643, TR-1641, TR-1637]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1643, TR-1641, TR-1637, TR-1625]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -415,6 +415,11 @@ Help learners build a small, useful topic lexicon by grouping terms around a sub
 Do not turn topic vocabulary into a memorized list to be inserted wholesale. Prioritize a few accurate, relevant choices over obscure terms, and do not imply that a topic is guaranteed to appear or that specialized vocabulary alone raises a band score. [Source: YT--Gq-AZqVAms]
 
 
+
+
+### Vocabulary for small businesses and market position
+
+For a business-related answer, select expressions by the relationship they describe. *Carve out a niche* means establish a distinct position in a market; *customer-centric* describes an approach organized around customers' needs and experience; *make a name for itself* describes building recognition or reputation through its work. *Word of mouth* refers to information or recommendations spreading informally between people; a *word-of-mouth reputation* is often positive when it is built through satisfied customers, but the phrase should not be used to disguise negative feedback. Keep each expression in its natural grammatical frame and connect it to a specific reason or example. Do not insert all of them into one answer or claim that business vocabulary is automatically high-scoring. [Source: TR-1625]
 ## Explaining culturally specific items concisely
 
 When a learner mentions a locally familiar food, object, custom, or activity that an unfamiliar listener may not recognize, recommend naming its broad category first and then adding one or two distinguishing details, such as what it contains, how it is made or used, or when people commonly encounter it. Keep the explanation tied to the question rather than assuming the listener already knows the local name. [Source: TR-1285]
