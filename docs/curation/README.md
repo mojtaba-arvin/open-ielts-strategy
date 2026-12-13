@@ -117,6 +117,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Study planning
 
+- [Procrastination recovery for IELTS study planning](study-planning-procrastination-recovery.md)
+
 - [Study planning by preparation horizon](study-planning-horizon-balance.md)
 
 - [Structured peer-assisted practice](peer-assisted-practice.md)

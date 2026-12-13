@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.14.0
+  version: 0.15.0
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464, TR-1339, YT-3RJmdolWhjs, TR-946, TR-1018, TR-1413, TR-1026, YT-54nua7l-Vuc, TR-1004, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574]
+  source_ids: [TR-1163, TR-1505, YT--zH5LznlJro, TR-66, YT-0i0rIusqR0k, TR-1524, TR-1464, TR-1339, YT-3RJmdolWhjs, TR-946, TR-1018, TR-1413, TR-1026, YT-54nua7l-Vuc, TR-1004, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574, TR-1597]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -91,6 +91,14 @@ to revise. Never require a long intake form.
    if known, and how the learner will judge completion.
 10. State uncertainties and avoid score guarantees. A plan improves structure
     and consistency; it cannot guarantee an exam result.
+
+## Recovering from procrastination and stalled study
+
+When a learner repeatedly delays preparation, identify the practical barrier before choosing an intervention. Possible barriers include an unclear task, an oversized task, perfectionism, worry about performance, distraction, low energy, or competing responsibilities. Treat these as situational explanations to investigate, not fixed personality types or diagnoses. [Source: TR-1597]
+
+Match the next step to the barrier: define one small, observable deliverable when the task is vague or overwhelming; use a rough first attempt and a limited revision pass when perfectionism blocks starting; reduce the stakes and begin with a manageable action when worry is high; prepare the study environment and remove one obvious distraction when attention is fragmented. A specific start time and a concrete accountability commitment can help when the learner keeps postponing the session. [Source: TR-1597]
+
+Keep the intervention proportionate. Do not prescribe a universal timer length, daily-hour quota, or personality label. Record whether the small action was completed, review what prevented it if not, and adjust the next step without treating one missed session as failure. [Source: TR-1597]
 
 ## Output contract
 
