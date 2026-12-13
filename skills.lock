@@ -231,7 +231,8 @@
         "TR-1594",
         "TR-1593",
         "TR-1591",
-        "TR-1581"
+        "TR-1581",
+        "TR-1588"
       ],
       "dependencies": [],
       "environment_contracts": [
