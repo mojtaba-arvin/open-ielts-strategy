@@ -3597,5 +3597,40 @@
       "qualifies_tone": 1,
       "avoids_overgeneralization": 1
     }
+  },
+  {
+    "id": "speaking-business-phrase-semantic-distinction",
+    "category": "behavioral",
+    "input": "A learner wants to describe a small business and asks what 'carve out a niche', 'customer-centric', and 'make a name for itself' each mean. Explain the distinctions.",
+    "expected": "Explain that carving out a niche is establishing a distinct market position; customer-centric describes a customer-needs-focused approach; making a name for itself means building recognition or reputation through its work. Show each in a natural grammatical frame and do not treat them as synonyms.",
+    "rubric": {
+      "defines_market_position": 1,
+      "defines_customer_focus": 1,
+      "defines_reputation_growth": 1,
+      "distinguishes_functions": 1
+    }
+  },
+  {
+    "id": "speaking-word-of-mouth-positive-and-negative",
+    "category": "behavioral",
+    "input": "A learner says 'word of mouth' can only mean positive recommendations and asks whether it can describe negative customer comments.",
+    "expected": "Explain that word of mouth is informal person-to-person communication and can spread positive recommendations or negative experiences. A phrase such as 'a strong word-of-mouth reputation' often implies favourable recommendations, so check the surrounding wording and intended polarity.",
+    "rubric": {
+      "defines_informal_spread": 1,
+      "allows_positive_and_negative": 1,
+      "distinguishes_reputation_collocation": 1,
+      "checks_polarity": 1
+    }
+  },
+  {
+    "id": "speaking-customer-centric-not-customer-always-right",
+    "category": "behavioral",
+    "input": "A learner claims a customer-centric business must always agree with every customer because the phrase means 'the customer is always right'. Correct the explanation.",
+    "expected": "Clarify that customer-centric means the business prioritizes understanding and meeting customer needs and providing a suitable experience; it does not mean every customer demand is correct or must be accepted.",
+    "rubric": {
+      "defines_customer_focus": 1,
+      "rejects_literal_slogan_equivalence": 1,
+      "avoids_absolute_claim": 1
+    }
   }
 ]

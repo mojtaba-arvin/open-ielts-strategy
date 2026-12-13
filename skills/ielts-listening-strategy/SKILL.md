@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.21.0
+  version: 0.22.0
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589]
+  source_ids: [TR-1163, TR-1519, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9ei5uyDjEKc, YT-9Ge70q3IgFE, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, TR-1526, TR-1480, TR-1203, TR-967, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -114,6 +114,9 @@ Keep notes proportional to the task. Record a short answer, essential relationsh
 Question order can help maintain position when the task type presents information sequentially, but verify the task format rather than assuming every listening item follows one universal order. If a cue does not appear where expected, continue listening for paraphrased evidence instead of forcing an answer. [Source: YT-1Q6NcJFTqtw]
 
 
+
+
+For matching or role-assignment questions in a multi-speaker conversation, keep a compact speaker-to-role ledger. Use introductions and turn-taking to establish who is speaking, then record the responsibility or position each person actually takes. A question that proposes a person's earlier role may be followed by a correction or reassignment; do not select the first role or the first option mentioned. The speaker's name may appear before the relevant answer and may not be repeated when the final responsibility is stated, so track pronouns and turns until the complete assignment is clear. [Source: TR-1619]
 ## Map and plan questions: orientation before listening
 
 Before the recording, inspect the map or plan and identify the starting point, entrance, compass direction if shown, fixed landmarks, and numbered answer locations. Trace the labels in the order presented by the task so that the learner knows which location they are currently listening for. Do not invent a north direction or starting point when the diagram does not provide one. [Source: YT-JJV5gNPFWpc]
@@ -159,6 +162,11 @@ Supplement two-speaker dialogue and single-speaker recordings with occasional gr
 
 Use this as supplementary listening practice, not as a claim that every IELTS conversation has three or more speakers or contains overlapping speech. Transfer the speaker-tracking habit to the actual question types, instructions, timing, and answer requirements in the learner's registered IELTS format. [Source: YT-D28ndw65EMA]
 
+
+
+### Process-diagram labels: match the diagram's grammar and stage
+
+For a process diagram, inspect the existing labels before listening and identify their grammatical pattern as well as the sequence. If the steps are expressed as gerunds, a missing step should normally use the corresponding *-ing* form; if the labels are nouns or another construction, match that pattern instead. Use the arrows and neighbouring stages to determine whether the blank names an action, an object, or a method. A picture of equipment or an intermediate product may represent an action rather than the noun pictured; do not copy the pictured object's name when the diagram is asking for the process step. Preserve the named method or technical label the task requires, respect the stated word limit, and do not assume every process diagram uses gerunds. [Source: TR-1618, TR-1621]
 ## Multi-speaker listening practice
 
 Use independently selected multi-speaker conversations as supplementary practice for tracking speaker identity and viewpoint. On a first listen, note who is speaking and the main position or preference each person expresses; on a second pass, add reasons, agreement or disagreement, and any change of mind. Check the notes against a transcript or comprehension questions when available. [Source: YT--iqWxnC7hcw]

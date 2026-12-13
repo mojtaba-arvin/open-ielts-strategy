@@ -1185,5 +1185,51 @@
       "checks_scope": 1,
       "avoids_exact_repetition": 1
     }
+  },
+  {
+    "id": "listening-role-reassignment-overrides-first-mention",
+    "category": "behavioral",
+    "input": "A two-speaker dialogue asks whether Maya is still handling scheduling. The other speaker says, 'Actually, no. She's moved over to publicity.' What should a learner record?",
+    "expected": "Record publicity as Maya's current responsibility. The initial scheduling suggestion is a distractor or outdated role; keep listening through the correction and use the final confirmed assignment.",
+    "rubric": {
+      "notices_correction": 1,
+      "records_final_role": 1,
+      "does_not_select_first_mention": 1
+    }
+  },
+  {
+    "id": "listening-speaker-ledger-when-name-not-repeated",
+    "category": "behavioral",
+    "input": "The host addresses Sam by name, Sam replies, and later says 'I'll arrange the payment' without repeating their own name. The question asks who will pay. How should the learner track this?",
+    "expected": "Use turn-taking and the speaker map established earlier to attribute the first-person statement to Sam. A name need not be repeated beside the answer; track who is speaking, not just nearby name mentions.",
+    "rubric": {
+      "uses_turn_taking": 1,
+      "maintains_speaker_identity": 1,
+      "attributes_first_person_statement": 1
+    }
+  },
+  {
+    "id": "listening-process-diagram-gerund-label-form",
+    "category": "behavioral",
+    "input": "A process diagram labels every stage with gerunds such as 'planting', 'drying', and 'packaging'. The audio describes the next stage using a finite or past-tense verb. What form should the answer use?",
+    "expected": "Match the diagram's label pattern and use the gerund form for the missing process stage, provided the label structure clearly requires it. Do not copy the audio's tense mechanically or generalize gerunds to every diagram.",
+    "rubric": {
+      "identifies_label_pattern": 1,
+      "matches_gerund_form": 1,
+      "uses_audio_meaning": 1,
+      "avoids_universal_gerund_rule": 1
+    }
+  },
+  {
+    "id": "listening-diagram-picture-action-versus-object",
+    "category": "behavioral",
+    "input": "A process diagram shows beans entering a machine between roasting and packaging. The blank labels a process stage, not the pictured beans. How should the learner decide what to write?",
+    "expected": "Use arrows, neighbouring stages, and the diagram's grammar to infer the action being performed (for example, grinding) rather than naming the object visible in the picture. Confirm the stage against the audio and word limit.",
+    "rubric": {
+      "uses_sequence_arrows": 1,
+      "identifies_action_not_object": 1,
+      "checks_audio_evidence": 1,
+      "checks_word_limit": 1
+    }
   }
 ]
