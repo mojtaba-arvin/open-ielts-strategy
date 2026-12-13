@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.55.0
+  version: 1.56.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259]
+  source_ids: [TR-1163, TR-1176, TR-1278, TR-1383, TR-1463, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1609, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, TR-1349, YT-0JVx1Eqem6s, TR-1507, TR-1461, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-3MLkIGzuz1E, TR-1312, TR-1603, TR-1636, TR-1285, TR-1472, TR-1153, TR-1629, TR-885, TR-875, TR-1384, TR-1314, TR-1261, YT-2VQY5eP41UE, TR-1186, TR-1647, TR-1649, TR-1299, TR-1632, TR-1630, TR-1514, TR-1318, YT-2vKbwAuVzw4, YT-2sWSjbmErow, YT-3LmnJ8JnG5k, YT-2_KXCPOWR7E, TR-1315, YT-4xdktuh6B3U, YT-43xi-9m-wX0, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1643, TR-1641, TR-1637]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -144,6 +144,18 @@ in varied, independently worded prompts—not whether they can insert a memorize
 phrase into every answer. [Source: TR-1522]
 
 Do not treat an idiom as a score shortcut or a required feature of every response. A memorized expression is useful only when its meaning, grammatical form, register, and context fit the learner's intended point; a familiar accurate phrase may be better than an impressive-sounding but unsuitable one. Do not promise a band increase from inserting idioms or recommend a phrase quota. [Source: TR-1649]
+
+
+
+### Money vocabulary: countability, register, and pragmatic fit
+
+When reviewing informal money vocabulary, distinguish the grammatical role of the expression rather than treating all substitutes for *money* as interchangeable. A currency-unit noun such as *bucks* can take a numeral and plural marking (for example, *thirty bucks*); mass-noun slang such as *dough* or *moolah* normally takes quantity expressions instead (for example, *a little dough*), not a numeral plus a plural form. Check the intended meaning and natural collocation before correcting the learner. [Source: TR-1641]
+
+Assess slang and idioms by their actual conversational function and the task's register. A familiar idiom is not automatically a cliché; overuse, stale wording, or a mismatch with the speaker's meaning can make an expression sound formulaic. Do not ban a phrase merely because it is common, and do not recommend a rare phrase simply to appear original. In analytical answers, prefer precise neutral vocabulary when slang would distract from the point. Do not impose a rigid rule that every Speaking part requires a fixed register. [Source: TR-1641]
+
+For vocabulary describing expensive social events, check the noun each adjective naturally modifies and the degree it conveys. Words for an upscale venue or an unusually luxurious event are not interchangeable with words describing abundant or extravagant food, decoration, or spending. Recommend a term only when it accurately matches the specific feature being described; do not label it high-scoring or guarantee a band increase because it is uncommon. [Source: TR-1643]
+
+Treat idioms containing *dead* as separate expressions with distinct meanings and pragmatic force. For example, *dead tired* intensifies fatigue, *dead center* means exactly in the centre, *wouldn't be caught dead doing something* expresses strong aversion, and *knock them dead* is an encouraging wish for an impressive performance. A place described as *dead* is lifeless or unusually quiet. Check the complete phrase, grammatical frame, tone, and context; do not infer one meaning from the word *dead* alone or stack several such idioms into one answer. [Source: TR-1637]
 
 ## Accent, intelligibility, and dialectal language
 
