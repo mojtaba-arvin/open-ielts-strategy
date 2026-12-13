@@ -3668,5 +3668,77 @@
       "retains_assessment_criteria": 1,
       "normalizes_some_nerves": 1
     }
+  },
+  {
+    "id": "speaking-figurative-detox-versus-medical-detox",
+    "category": "behavioral",
+    "input": "A learner says, 'I need an IELTS detox this weekend,' meaning they want a break from studying. Explain whether the figurative use is possible and what context should make clear.",
+    "expected": "The figurative noun 'detox' can describe taking a break from something overwhelming, and the verb can describe stepping away from it. Make clear from context that this is a light metaphorical break from study, not a medical or substance-withdrawal treatment; use it only if the tone fits.",
+    "rubric": {
+      "recognizes_figurative_use": 1,
+      "distinguishes_medical_sense": 1,
+      "checks_context": 1,
+      "checks_tone": 1
+    }
+  },
+  {
+    "id": "speaking-switch-off-breather-recharge-distinction",
+    "category": "behavioral",
+    "input": "A learner uses 'switch off', 'take a breather', and 'recharge my batteries' interchangeably. Explain the main difference in emphasis.",
+    "expected": "'Switch off' emphasizes mentally disengaging from work or stress; 'take a breather' emphasizes a short pause or rest; 'recharge my batteries' emphasizes restoring energy for later activity. Choose by intended meaning and duration.",
+    "rubric": {
+      "defines_switch_off": 1,
+      "defines_breather": 1,
+      "defines_recharge": 1,
+      "selects_by_context": 1
+    }
+  },
+  {
+    "id": "speaking-environment-terms-not-synonyms",
+    "category": "behavioral",
+    "input": "A learner uses 'emissions', 'contamination', 'biodiversity', and 'sustainability' as interchangeable words for environmental damage. Correct the approach.",
+    "expected": "Distinguish released substances (emissions), harmful substances present in air/water/soil (contamination), variety of living organisms (biodiversity), and the ability to maintain a system over time without undermining its resources (sustainability). Environmental degradation is the broader damage or deterioration. Connect terms causally only where the explanation supports it.",
+    "rubric": {
+      "defines_emissions": 1,
+      "defines_contamination": 1,
+      "defines_biodiversity": 1,
+      "defines_sustainability": 1,
+      "distinguishes_degradation": 1
+    }
+  },
+  {
+    "id": "speaking-emissions-versus-contamination",
+    "category": "behavioral",
+    "input": "A learner says 'water emissions' when they mean harmful substances present in a river, and 'air contamination' when they mean gases released by vehicles. Suggest precise wording.",
+    "expected": "Use water contamination for harmful substances present in water; use vehicle or greenhouse-gas emissions for substances released into the air. Choose the noun based on whether the sentence describes the released material or the resulting presence of harmful substances in a medium.",
+    "rubric": {
+      "uses_water_contamination": 1,
+      "uses_vehicle_emissions": 1,
+      "distinguishes_release_from_presence": 1
+    }
+  },
+  {
+    "id": "speaking-sustainability-versus-biodiversity",
+    "category": "behavioral",
+    "input": "A learner says a forest has 'high sustainability' when they mean it contains many different plant and animal species. Correct the term.",
+    "expected": "Use biodiversity to describe the variety of plant and animal life in the forest. Sustainability concerns whether practices or systems can be maintained over time without undermining the resources or environmental conditions they rely on.",
+    "rubric": {
+      "selects_biodiversity": 1,
+      "defines_biodiversity": 1,
+      "distinguishes_sustainability": 1
+    }
+  },
+  {
+    "id": "speaking-controversial-topic-without-forced-opinion",
+    "category": "behavioral",
+    "input": "A Part 3 question asks whether economic growth should take priority over environmental protection. The learner has no strong personal view and worries the examiner will dislike a balanced answer. Advise them.",
+    "expected": "Answer the comparison directly by explaining relevant trade-offs or contrasting views, then give a qualified position if useful. There is no need to guess the examiner's beliefs or invent certainty, but the response must remain relevant, reasoned, and coherent.",
+    "rubric": {
+      "answers_comparison": 1,
+      "explains_tradeoffs_or_views": 1,
+      "allows_qualified_position": 1,
+      "avoids_examiner_mindreading": 1,
+      "maintains_relevance": 1
+    }
   }
 ]
