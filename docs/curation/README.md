@@ -40,6 +40,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Speaking
 
+- [Food names, preferences, and cultural context](speaking-food-culture-vocabulary.md)
+
 - [Music vocabulary and proper-name pronunciation](speaking-music-vocabulary.md)
 
 - [Evaluative, emotional, and food vocabulary](speaking-evaluation-emotion-and-food-vocabulary.md)
