@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.48.0
+  version: 1.49.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
@@ -580,13 +580,18 @@ An examiner's interruption alone does not establish that an answer was too short
 
 ## Answer openings and sentence-frame variety
 
-When reviewing several answers together, notice whether the learner repeatedly relies on the same opening or sentence frame. Treat this as a pattern to review, not an automatic error in an isolated answer. [Source: TR-1636]
+When reviewing several answers together, notice whether the learner repeatedly relies on the same opening or sentence frame. Treat this as a pattern to review, not an automatic error in an isolated answer. [Source: TR-1636, TR-1638]
 
 Recommend a short review after practice: compare a few responses, identify one recurring pattern, and select a more suitable structure for a later attempt. Do not encourage the learner to monitor every sentence while speaking if that self-monitoring distracts them from communicating. [Source: TR-1636]
 
 Choose an opening by its communicative function rather than by memorizing a list of impressive phrases. Useful functions include stating a direct position, foregrounding the particular aspect that answers the question, making a supported evaluation, introducing a genuine personal observation, or adding a relevant contrast after an initial point. These are optional choices, not a required sequence or phrase quota. [Source: TR-1636]
 
 A focus-oriented construction can help make the relevant feature or reason explicit, but recommend it only when it clarifies the answer. Preserve simpler wording when it is already direct and accurate; do not treat structural complexity or novelty as evidence of stronger performance. [Source: TR-1636]
+
+A short, well-understood opening frame can reduce the effort of getting started while the learner formulates the next point. Practise a small set of flexible frames across varied prompts until retrieval is easy, then connect the opening immediately to a direct answer, reason, or supported qualification. The frame is a bridge to thinking, not an empty filler or a prewritten answer; do not memorize complete scripts or force a frame when a direct start is clearer. [Source: TR-1638]
+
+For a genuinely debatable Part 3 prompt, a concise acknowledgment of one plausible alternative may provide a useful entry point, but it must lead clearly to the learner's own position or qualification. If the learner changes direction after beginning, signal the pivot naturally so the logical relationship remains explicit. Do not present both sides by default, use a counterpoint merely to delay, or treat a phrase as inherently higher-scoring because it sounds formal or uncommon. [Source: TR-1638]
+
 
 Calibrate evaluative language to the scope of the question and the support the learner provides. Strong or absolute wording is not inherently better; suggest qualification when a broad claim exceeds the available reasoning or turns a personal preference into an unsupported universal rule. [Source: TR-1636]
 
