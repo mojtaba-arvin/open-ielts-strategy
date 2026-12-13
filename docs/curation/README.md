@@ -15,6 +15,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Writing
 
+- [Education technology and precise paraphrasing](writing-education-technology-vocabulary.md)
+
 - [Spelling practice and independent review](writing-spelling-practice.md)
 - [Qualifiers and semantic precision](writing-qualifiers-and-semantic-precision.md)
 
@@ -39,6 +41,8 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Active and passive voice](writing-active-passive-voice.md)
 
 ## Speaking
+
+- [Childhood and education-topic vocabulary](speaking-childhood-and-education-vocabulary.md)
 
 - [Food names, preferences, and cultural context](speaking-food-culture-vocabulary.md)
 
