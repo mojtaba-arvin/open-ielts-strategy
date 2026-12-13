@@ -3525,5 +3525,77 @@
       "uses_new_prompt": 1,
       "prioritizes_spontaneous_retrieval": 1
     }
+  },
+  {
+    "id": "speaking-money-slang-countability",
+    "category": "behavioral",
+    "input": "A learner writes: 'I spent twenty doughs on dinner.' They intended to use informal English for money. Give a precise correction and explain the contrast.",
+    "expected": "Use a countable currency-unit form such as 'twenty bucks' for a specific amount, or a mass-noun construction such as 'a lot of dough'. Do not pluralize or put a numeral directly before 'dough' in this meaning.",
+    "rubric": {
+      "identifies_countable_unit": 1,
+      "identifies_mass_noun": 1,
+      "corrects_collocation": 1,
+      "explains_meaning_not_rarity": 1
+    }
+  },
+  {
+    "id": "speaking-money-slang-register-choice",
+    "category": "behavioral",
+    "input": "A learner wants to use a casual money slang term in a Part 3 discussion of household finances and asks whether all slang is forbidden there.",
+    "expected": "Do not impose a blanket part-based ban. Assess whether the expression is clear, natural, and appropriate to the analytical point; neutral wording may be more precise when slang would distract. The actual register and context matter.",
+    "rubric": {
+      "rejects_rigid_part_rule": 1,
+      "assesses_contextual_fit": 1,
+      "offers_neutral_option_when_needed": 1,
+      "avoids_score_guarantee": 1
+    }
+  },
+  {
+    "id": "speaking-idiom-versus-cliche",
+    "category": "behavioral",
+    "input": "A learner asks whether every familiar idiom should be avoided because it is common, and whether a rare expression is always more impressive.",
+    "expected": "Explain that familiarity alone does not make an idiom a cliché and rarity does not make an expression better. Judge whether the phrase is current, accurate, natural, and suited to the speaker's intended meaning and register; avoid overuse or formulaic insertion.",
+    "rubric": {
+      "distinguishes_idiom_from_cliche": 1,
+      "rejects_rarity_as_score_proxy": 1,
+      "checks_naturalness_and_register": 1,
+      "avoids_blanket_ban": 1
+    }
+  },
+  {
+    "id": "speaking-luxury-adjective-semantic-fit",
+    "category": "behavioral",
+    "input": "A learner describes a venue, a meal, and decorations using the same luxury adjective repeatedly. What should feedback check before suggesting alternatives?",
+    "expected": "Check which feature each adjective naturally describes and its degree: a venue or event may be upscale or ritzy, while food or decorations may be lavish. Recommend only a meaning-accurate collocation, not a rare word for its own sake.",
+    "rubric": {
+      "checks_target_noun": 1,
+      "distinguishes_event_from_feature": 1,
+      "checks_degree_and_collocation": 1,
+      "rejects_rarity_score_claim": 1
+    }
+  },
+  {
+    "id": "speaking-dead-idiom-polysemy",
+    "category": "behavioral",
+    "input": "A learner interprets 'dead tired', 'dead center', and 'knock them dead' as having the same meaning because they contain the word 'dead'. Explain the difference.",
+    "expected": "Explain each fixed expression in its own frame: 'dead tired' intensifies fatigue, 'dead center' means exactly in the center, and 'knock them dead' encourages someone to perform impressively. The shared word does not make their meanings interchangeable.",
+    "rubric": {
+      "distinguishes_intensifier": 1,
+      "distinguishes_exact_position": 1,
+      "distinguishes_encouragement": 1,
+      "explains_fixed_phrase_context": 1
+    }
+  },
+  {
+    "id": "speaking-idiom-strong-aversion-frame",
+    "category": "behavioral",
+    "input": "A learner wants to say they strongly dislike an activity and asks how to use 'wouldn't be caught dead'.",
+    "expected": "Use the complete frame 'wouldn't be caught dead doing something' to express strong, often emphatic or humorous aversion. Check that the tone fits; do not use it as a neutral synonym for every mild dislike.",
+    "rubric": {
+      "uses_complete_gerund_frame": 1,
+      "explains_strong_aversion": 1,
+      "qualifies_tone": 1,
+      "avoids_overgeneralization": 1
+    }
   }
 ]
