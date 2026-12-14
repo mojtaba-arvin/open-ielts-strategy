@@ -765,3 +765,75 @@ Use relative clauses to identify a person or thing or to add one useful suppleme
 A defining clause narrows the reference; a non-defining clause adds an aside about an already identifiable person or thing. In speech, a non-defining clause is often set off by natural pausing or intonation, while a defining clause is integrated into the phrase. Do not treat commas as audible marks or prescribe a pause at every relative clause. [Source: TR-1299] [Reference: Cambridge Grammar](https://dictionary.cambridge.org/grammar/british-grammar/defining-and-non-defining)
 
 When reviewing a transcript without audio, assess only the grammatical construction, pronoun choice, and punctuation where written punctuation is supplied. Do not claim to have evaluated the learner's actual pause, stress, or intonation. Encourage one accurate, useful relative clause at a time rather than adding complex clauses only to appear advanced. [Source: TR-1299]
+
+## Advice verbs in spoken answers
+
+When a supplied Speaking transcript uses **suggest**, **recommend**, or **advise**, check the complement against the intended meaning:
+
+- **Suggest / recommend + gerund**: *suggest taking a short break*; *recommend practising with a partner*.
+- **Suggest / recommend + that-clause**: *suggest that the group meet/should meet earlier*; *recommend that learners review/should review the prompt*.
+- **Advise + person + to-infinitive**: *advise learners to check the instructions*. **Advise + gerund** and **advise + that-clause** are also available.
+- **Recommend + item + to + recipient** is valid: *recommend it to a friend*. Do not turn the restriction on *recommend someone to do something* into a ban on all pronoun objects.
+
+Offer a concise correction and explain the grammatical role of the person, action, and recipient. Because this Skill receives text only, assess visible grammar and wording; do not infer pronunciation, stress, intonation, or delivery from the transcript. [Source: YT-2_KXCPOWR7E]
+
+## Describing music preferences and changing tastes
+
+For questions about music, help the learner move beyond a bare genre label by adding one relevant detail about sound, mood, context, or personal preference. Distinguish the kind of music from the way it sounds and from the listener's evaluation; do not use a production term as if it were a genre. [Source: YT-2cSkrbEshHI]
+
+Check register and collocation before recommending informal vocabulary:
+- **Tune** is a casual noun for a song or piece of music.
+- **Poppy** can describe music with a catchy, pop-oriented sound; it is not a general synonym for popular.
+- **Beat drop** refers to a noticeable musical transition or moment when the beat enters or intensifies.
+- **Rock out** is informal and describes enjoying energetic rock music, often enthusiastically.
+- **Oldie but a goodie** is a casual, positive description of something old that is still enjoyable.
+- **Laid-back** describes a relaxed mood or style; **eclectic** describes varied tastes or influences.
+
+Use these only when they fit the learner's meaning and speaking style. Do not treat slang or idioms as inherently higher-level or appropriate in every answer. [Source: YT-2cSkrbEshHI]
+
+For a question about changing tastes, organize the answer around a simple time contrast: what the learner liked before, what they prefer now, and one reason or experience that explains the change. A learner may also acknowledge mixed preferences or music chosen by friends/family, but should use their own truthful details rather than borrowing a model speaker's biography. Keep a Part 1 answer concise and relevant. [Source: YT-2cSkrbEshHI]
+
+## Describing books, stories, and characters
+
+When a learner discusses a book or story, distinguish its **genre** (the kind of work, such as a mystery or science-fiction novel) from its **subject**, **theme**, and **plot**. Do not accept a broad topic word as a precise genre label when a more accurate category is available. [Source: YT-2R9cXNltf1c]
+
+Choose evaluative expressions by the point they make. **A page-turner** describes a story that keeps the reader eager to continue; **a great read** gives a broader positive evaluation of the reading experience. Expressions such as **it drew me in from the opening** describe how quickly the story engaged the reader. These are optional conversational choices, not phrases to insert into every answer. [Source: YT-2R9cXNltf1c]
+
+When describing character depth, support the evaluation with a specific feature: a believable motivation, a change over the story, conflicting priorities, or a detail that makes the character feel more than one-dimensional. Do not use "deep characters" as an unexplained label when the learner can give a concrete reason. [Source: YT-2R9cXNltf1c]
+
+Encourage honest, specific reactions. A learner may explain that a book did not work for them and briefly say why; they do not need to praise every book or invent a personal experience. For Part 1, keep the answer direct and add one or two relevant details. Avoid stacking several idioms or treating uncommon wording as a score shortcut. [Source: YT-2R9cXNltf1c]
+
+## Explaining personal names and naming traditions
+
+For a question about a name, distinguish three things: the name's linguistic or historical meaning, the reason a family chose it, and any person or tradition it commemorates. These may be related, but they are not the same claim. A concise answer can explain the family connection even when the exact etymology is unknown. [Source: YT-1rxzXsdFVEY]
+
+When describing a naming practice, scope the statement to what the speaker knows: "in my family", "among some relatives", or "in the community I grew up in". Do not turn one family's practice into a rule for an entire culture or assume that everyone who shares a cultural identity follows the same custom. [Source: YT-1rxzXsdFVEY]
+
+If the origin or meaning is uncertain, use a brief hedge ("I think it may mean..." / "I'm not completely sure about the origin") or leave that detail out. Do not invent a confident etymology. For Part 1, answer directly and add one or two relevant details—such as who chose the name or why it matters to the speaker—rather than delivering an extended family history. [Source: YT-1rxzXsdFVEY]
+
+## Expressing near-equivalence and proximity precisely
+
+Choose the expression according to the relationship being described, not simply because it sounds sophisticated.
+
+- **Virtually / practically + adjective or verb phrase** can express that something is almost entirely or nearly the case (for example, *virtually impossible*). Check the intended degree and the natural collocation; these adverbs are not interchangeable in every context. [Source: YT-1j9LOX3JZCQ]
+- **Verge on / border on + noun phrase or adjective** describes approaching a boundary or quality (for example, *verges on chaos* or *borders on absurd*). Do not insert *to* after *on*. A gerund phrase can also follow where it fits naturally (for example, *verges on becoming unmanageable*). [Source: YT-1j9LOX3JZCQ]
+- **Come within an inch of + noun phrase or gerund** describes coming extremely close to an outcome, whether narrowly avoiding it or nearly achieving it (for example, *came within an inch of missing the connection*). Because *of* is a preposition here, use a noun phrase or gerund, not an infinitive. [Source: YT-1j9LOX3JZCQ]
+- **Within striking distance of + target** commonly frames a goal, threshold, or measurable outcome as close to being reached. It is often figurative; for ordinary physical proximity, choose a more direct expression when that is what you mean. [Source: YT-1j9LOX3JZCQ]
+
+In Speaking, one well-chosen expression is more effective than stacking several near-synonyms into a short answer. Evaluate meaning, grammatical pattern, collocation, and register together. If the phrase makes the answer less clear or sounds rehearsed, use simpler language. Lexical rarity or idiom density does not guarantee a higher band score. [Source: YT-1j9LOX3JZCQ]
+
+## Representing cultural diversity accurately
+
+When a Part 3 question asks about a country's traditions, arts, or social practices, avoid treating one example as the single national norm. A country or community may contain several traditions, regional practices, and historical influences. Use a specific example to illustrate one part of that picture, and qualify its scope when necessary (for example, a particular region, community, or period). [Source: YT-2rPO1Sjou1w]
+
+If an example is historically contested or has multiple influences, distinguish what is known from what is interpretation. State only the detail you can support, acknowledge limits where relevant, and avoid presenting a simplified origin story as settled fact. Keep the historical context proportionate to the question: one concise example and its relevance are usually more useful than a long background account. [Source: YT-2rPO1Sjou1w]
+
+## Supporting Part 3 answers with real-world examples
+
+For an abstract Part 3 question, a relevant public example or current-affairs story can make a reason more concrete. Use a short sequence: state the point, introduce one relevant example, summarize only the verified detail needed, explain how it illustrates the point, and connect back to the question. Do not let the example replace the answer itself. [Source: YT-2sWSjbmErow]
+
+A headline is a lead to a story, not sufficient evidence for a factual claim. When using news, distinguish the headline from the reported detail; check the underlying report and its date where possible. Avoid unsupported statistics, unverified anecdotes, and claims that one local case proves a broad trend. If the example cannot be represented confidently, use a familiar personal observation or a more general explanation instead. [Source: YT-2sWSjbmErow]
+
+Keep examples proportionate and relevant. A brief, neutral example is usually more useful than a long political or historical detour. Explain the connection between the example and the argument rather than assuming the examiner will infer it. Do not invent a personal experience or present an illustrative hypothetical as a real news event. [Source: YT-2sWSjbmErow]
+
+Opinion markers are flexible. "I think" is acceptable when it sounds natural; alternatives such as "I feel", "I would argue", or "I'm of the view" may be used when they fit the strength and register of the claim. Do not mechanically avoid one phrase or replace it with a more formal expression that sounds unnatural. [Source: YT-2sWSjbmErow]

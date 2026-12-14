@@ -234,3 +234,13 @@ For optional pronunciation and listening practice, choose a short, authorized au
 Before test day, check the current official confirmation for the Speaking appointment, module schedule or order, venue, reporting time, identification requirements, and any centre-specific instructions. Plan the route and an arrival buffer in advance; do not assume every centre uses the same sequence or logistics. [Source: TR-1018]
 
 On the day before the exam, avoid intensive new test practice or cramming. Prepare essential items and alarms, choose a familiar low-effort activity that helps the learner relax, and protect the normal sleep routine as far as practical. Keep this advice flexible; do not prescribe supplements, extreme temperature routines, or a single relaxation method for everyone. [Source: TR-1413]
+
+## Choosing resources and keeping a reviewable practice log
+
+When the learner is overwhelmed by the amount of available IELTS advice or material, reduce the number of active resources. Choose a coherent sequence that addresses the learner's current needs, define the next concrete task, and complete a practice-and-review cycle before adding more resources. A plan should reduce decision overhead, not create another collection of competing recommendations. [Source: TR-1015]
+
+Use a lightweight practice log when it helps the learner see patterns over time. Record the task or question type, the result or observation, a recurring error, and the next review action. Treat scores as diagnostic evidence about that attempt; do not convert a short streak, one mock result, or another learner's outcome into a prediction of the official exam result. [Source: TR-1015]
+
+Adapt the frequency and workload to the learner's actual time, responsibilities, stamina, and preparation horizon. A schedule that worked for someone with different family or work commitments is not a suitable default. If the plan becomes too heavy, reduce scope while preserving a clear next action and a regular review point; do not prescribe a universal daily quota. [Source: TR-1015]
+
+Where partner practice is available, use realistic timed prompts and ask for feedback on a small, observable target. Rehearse that target in a fresh response and check whether the issue recurs. For Writing, make prompt interpretation a checkpoint before drafting: identify the task type, all required parts, and the scope or position requested, then verify alignment again before submitting. A template or familiar topic must never replace understanding the actual prompt. [Source: TR-1015]
