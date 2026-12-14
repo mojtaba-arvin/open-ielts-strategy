@@ -20,3 +20,7 @@
 - Six synthetic behavioral evaluations were added.
 - No transcript quotations, private filenames, source URLs, or private metadata are included.
 - Attribution is limited to the approved source IDs.
+
+## Reviewed without new changes
+
+- No additional source in this batch was marked no-change.
