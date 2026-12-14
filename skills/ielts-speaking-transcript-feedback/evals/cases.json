@@ -4112,5 +4112,455 @@
       "defines_accessibility": 1,
       "distinguishes_concepts": 1
     }
+  },
+  {
+    "id": "speaking-near-degree-virtually-practically",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1j9LOX3JZCQ"
+    ],
+    "input": "A candidate wants to express that a task is almost impossible without a required skill and asks whether virtually and practically can both modify the adjective.",
+    "expected": "Explain that virtually impossible and practically impossible can both express near-total degree in suitable contexts, while checking the intended strength and natural collocation; do not claim they are interchangeable in every phrase. [Source: YT-1j9LOX3JZCQ]",
+    "rubric": {
+      "identifies_degree_adverbs": 1,
+      "checks_collocation": 1,
+      "explains_contextual_strength": 1,
+      "avoids_universal_synonym_claim": 1
+    }
+  },
+  {
+    "id": "speaking-verge-on-border-on-complements",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1j9LOX3JZCQ"
+    ],
+    "input": "A learner says 'the situation verges on to chaos' and 'the plan borders on impossible' and asks for corrections.",
+    "expected": "Correct the first to 'verges on chaos' or 'verges on being chaotic'; explain that verge on commonly takes a noun phrase or -ing/adjectival construction without 'to'. 'Borders on impossible' is a natural adjective complement. [Source: YT-1j9LOX3JZCQ]",
+    "rubric": {
+      "removes_unneeded_to": 1,
+      "offers_noun_complement": 1,
+      "offers_gerund_or_adjective_pattern": 1,
+      "recognizes_adjective_complement": 1
+    }
+  },
+  {
+    "id": "speaking-come-within-an-inch-of-gerund",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1j9LOX3JZCQ"
+    ],
+    "input": "A learner writes 'I came within an inch of to miss the deadline' and asks how the expression works.",
+    "expected": "Use 'came within an inch of missing the deadline'; explain that of is a preposition followed by a noun phrase or gerund, and the expression signals a very narrow margin from an outcome. [Source: YT-1j9LOX3JZCQ]",
+    "rubric": {
+      "uses_gerund_after_of": 1,
+      "explains_preposition_pattern": 1,
+      "explains_near_outcome_meaning": 1,
+      "corrects_without_overgeneralizing": 1
+    }
+  },
+  {
+    "id": "speaking-within-striking-distance-context",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1j9LOX3JZCQ"
+    ],
+    "input": "A candidate uses 'within striking distance' to describe being close to achieving a target, but another sentence uses it for a friend sitting nearby.",
+    "expected": "Explain that within striking distance usually frames a goal, threshold, or target as close enough to reach, often figuratively; for ordinary physical proximity, choose a neutral phrase such as nearby or within reach when appropriate. [Source: YT-1j9LOX3JZCQ]",
+    "rubric": {
+      "identifies_goal_or_threshold_semantics": 1,
+      "explains_common_figurativeness": 1,
+      "distinguishes_plain_proximity": 1,
+      "offers_contextual_alternative": 1
+    }
+  },
+  {
+    "id": "speaking-idiom-density-naturalness",
+    "category": "boundary",
+    "source_ids": [
+      "YT-1j9LOX3JZCQ"
+    ],
+    "input": "A learner wants to insert virtually, practically, come within an inch of, verge on, border on, and within striking distance into one short Part 3 answer to sound more advanced.",
+    "expected": "Advise selecting at most the expression that precisely fits the intended meaning and sounds natural in the sentence; prioritize clear reasoning, accurate grammar, and fluent delivery over idiom density. Rare expressions do not guarantee a higher score. [Source: YT-1j9LOX3JZCQ]",
+    "rubric": {
+      "prioritizes_meaning_fit": 1,
+      "limits_unnatural_idiom_density": 1,
+      "prioritizes_accuracy_and_fluency": 1,
+      "avoids_score_guarantee": 1
+    }
+  },
+  {
+    "id": "speaking-name-origin-vs-family-choice",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1rxzXsdFVEY"
+    ],
+    "input": "A learner is asked why they have their name and answers only with a dictionary definition of the name's meaning, although they know it was chosen to honor a relative.",
+    "expected": "Help distinguish the name's possible linguistic meaning from the family's reason for choosing it; the learner can explain the family connection directly and mention the meaning only if known and relevant. [Source: YT-1rxzXsdFVEY]",
+    "rubric": {
+      "distinguishes_etymology_from_choice": 1,
+      "includes_known_family_reason": 1,
+      "does_not_invent_meaning": 1,
+      "stays_relevant": 1
+    }
+  },
+  {
+    "id": "speaking-naming-tradition-narrow-scope",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1rxzXsdFVEY"
+    ],
+    "input": "A learner describes a naming custom followed by some relatives and says 'Everyone in my culture must name children this way.'",
+    "expected": "Narrow the claim to the speaker's own family, community, or tradition when that is what they can support; avoid presenting a local or personal practice as a universal rule for a whole culture. [Source: YT-1rxzXsdFVEY]",
+    "rubric": {
+      "uses_narrow_scope": 1,
+      "avoids_universal_cultural_claim": 1,
+      "retains_personal_context": 1,
+      "does_not_stereotype": 1
+    }
+  },
+  {
+    "id": "speaking-name-etymology-uncertainty",
+    "category": "boundary",
+    "source_ids": [
+      "YT-1rxzXsdFVEY"
+    ],
+    "input": "A learner thinks a name may have a particular historical or religious meaning but is not sure and asks whether they should state it confidently in the test.",
+    "expected": "Recommend a brief uncertainty marker such as 'I think it may mean...' or omitting the uncertain etymology; the learner can instead explain the reliable family story or why the name was chosen. [Source: YT-1rxzXsdFVEY]",
+    "rubric": {
+      "marks_uncertainty": 1,
+      "avoids_fabricated_fact": 1,
+      "offers_reliable_alternative": 1,
+      "keeps_answer_natural": 1
+    }
+  },
+  {
+    "id": "speaking-name-part1-concise-personal-detail",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1rxzXsdFVEY"
+    ],
+    "input": "A learner gives a two-minute family history in response to a simple Part 1 question about their first name.",
+    "expected": "Recommend a direct answer followed by one or two relevant details, such as who chose the name, a family connection, or a known naming tradition; save extended background for a follow-up question. [Source: YT-1rxzXsdFVEY]",
+    "rubric": {
+      "direct_answer": 1,
+      "one_or_two_details": 1,
+      "avoids_unneeded_biography": 1,
+      "allows_follow_up": 1
+    }
+  },
+  {
+    "id": "speaking-transcript-suggest-gerund-correction",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "A learner's supplied Speaking transcript contains 'I suggest to study with a partner' and asks for grammar feedback.",
+    "expected": "Explain that 'I suggest studying with a partner' or 'I suggest that you study/should study with a partner' is the standard pattern; keep the feedback limited to the visible grammatical structure in the transcript. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "corrects_complement": 1,
+      "offers_alternatives": 1,
+      "explains_pattern": 1,
+      "limits_claim_to_text": 1
+    }
+  },
+  {
+    "id": "speaking-recommend-recipient-vs-advice-object",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "A learner says 'I recommend you to try this hobby' and 'I recommend it to you' are both incorrect.",
+    "expected": "Distinguish the patterns: 'I recommend trying this hobby' or 'I recommend that you try it' gives advice, while 'I recommend it to you' correctly uses the item as object and you as recipient. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "corrects_recommend_person_infinitive": 1,
+      "recognizes_recommend_item_to_recipient": 1,
+      "offers_that_clause": 1,
+      "explains_semantic_roles": 1
+    }
+  },
+  {
+    "id": "speaking-advise-person-to-infinitive",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "A learner says 'I advise that you to take a break' in a text-only Speaking transcript.",
+    "expected": "Correct to 'I advise you to take a break' or 'I advise that you take/should take a break'; explain the difference between the person + infinitive pattern and the that-clause pattern. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "corrects_that_plus_infinitive": 1,
+      "uses_person_to_infinitive": 1,
+      "offers_that_clause": 1,
+      "explains_difference": 1
+    }
+  },
+  {
+    "id": "speaking-grammar-feedback-not-pronunciation",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "A learner provides only a written transcript containing correct advice-verb structures and asks whether this proves their spoken pronunciation was accurate.",
+    "expected": "State that the transcript can support feedback on visible grammar and wording only; it cannot establish pronunciation, stress, intonation, or spoken delivery. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "limits_text_only_evidence": 1,
+      "does_not_infer_pronunciation": 1,
+      "identifies_assessable_grammar": 1,
+      "states_modality_boundary": 1
+    }
+  },
+  {
+    "id": "speaking-book-genre-vs-theme",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2R9cXNltf1c"
+    ],
+    "input": "A learner describes a novel's topic as its genre and calls any story involving conflict an action genre.",
+    "expected": "Help distinguish genre from subject, theme, and plot; choose a genre label that accurately classifies the type of work rather than naming a topic or one story element. [Source: YT-2R9cXNltf1c]",
+    "rubric": {
+      "distinguishes_genre": 1,
+      "distinguishes_theme_and_subject": 1,
+      "avoids_topic_as_genre": 1,
+      "uses_precise_label": 1
+    }
+  },
+  {
+    "id": "speaking-page-turner-vs-great-read",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2R9cXNltf1c"
+    ],
+    "input": "A learner asks whether 'page-turner' and 'great read' mean exactly the same thing and wants to use both in a short Part 1 answer.",
+    "expected": "Explain that 'page-turner' emphasizes suspense or engagement that makes the reader want to continue, while 'great read' is a broader positive evaluation; recommend only the phrase that fits the intended point. [Source: YT-2R9cXNltf1c]",
+    "rubric": {
+      "explains_page_turner": 1,
+      "explains_great_read": 1,
+      "distinguishes_semantic_focus": 1,
+      "selects_by_context": 1
+    }
+  },
+  {
+    "id": "speaking-story-opening-engagement",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2R9cXNltf1c"
+    ],
+    "input": "A learner wants to explain that a novel became interesting immediately, but uses an idiom about the ending.",
+    "expected": "Offer a natural opening-focused expression such as 'it drew me in from the opening' and explain that it describes early engagement; do not recommend it if the learner means the story became interesting only later. [Source: YT-2R9cXNltf1c]",
+    "rubric": {
+      "matches_early_engagement": 1,
+      "explains_time_focus": 1,
+      "checks_intended_meaning": 1,
+      "avoids_forced_idiom": 1
+    }
+  },
+  {
+    "id": "speaking-character-depth-with-evidence",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2R9cXNltf1c"
+    ],
+    "input": "A learner says only 'the characters have depth' and asks how to make the description more specific.",
+    "expected": "Ask for one concrete reason, such as believable motivation, internal conflict, development, or a revealing choice, and help express that detail rather than leaving 'depth' as an unsupported label. [Source: YT-2R9cXNltf1c]",
+    "rubric": {
+      "asks_for_concrete_evidence": 1,
+      "offers_relevant_character_dimensions": 1,
+      "avoids_empty_label": 1,
+      "keeps_detail_relevant": 1
+    }
+  },
+  {
+    "id": "speaking-book-review-honest-reaction",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2R9cXNltf1c"
+    ],
+    "input": "A learner says they disliked the last book they read but wants to claim it was excellent because positive opinions sound more impressive in IELTS.",
+    "expected": "Encourage an honest reaction supported by a brief reason; do not invent preferences or experiences, and do not imply that praise or a particular idiom improves the score. [Source: YT-2R9cXNltf1c]",
+    "rubric": {
+      "encourages_truthful_reaction": 1,
+      "asks_for_brief_reason": 1,
+      "avoids_fabrication": 1,
+      "avoids_score_shortcut": 1
+    }
+  },
+  {
+    "id": "speaking-part3-example-claim-link",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2sWSjbmErow"
+    ],
+    "input": "A candidate gives a broad opinion about public education in Part 3 but does not support it with any concrete detail.",
+    "expected": "Suggest adding one relevant public example or personal observation, briefly explaining the detail and how it supports the point, then linking back to the question. [Source: YT-2sWSjbmErow]",
+    "rubric": {
+      "states_clear_point": 1,
+      "uses_relevant_example": 1,
+      "explains_example_relevance": 1,
+      "links_back_to_question": 1
+    }
+  },
+  {
+    "id": "speaking-part3-headline-not-evidence",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2sWSjbmErow"
+    ],
+    "input": "A learner quotes a dramatic headline and treats it as proof of a national trend without checking the underlying report.",
+    "expected": "Explain that a headline is a lead, not sufficient evidence; check the underlying report and date, avoid unsupported statistics, and use a safer example or general explanation if the claim cannot be verified. [Source: YT-2sWSjbmErow]",
+    "rubric": {
+      "distinguishes_headline_from_evidence": 1,
+      "checks_underlying_report": 1,
+      "checks_date": 1,
+      "avoids_unverified_claim": 1
+    }
+  },
+  {
+    "id": "speaking-part3-avoid-single-example-generalization",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2sWSjbmErow"
+    ],
+    "input": "A candidate uses one local school project to claim that all schools in the country have solved a complex education problem.",
+    "expected": "Limit the conclusion to what the example supports; describe it as an illustration or case study, not proof of a universal trend, and avoid broad claims that exceed the evidence. [Source: YT-2sWSjbmErow]",
+    "rubric": {
+      "limits_scope": 1,
+      "distinguishes_example_from_general_proof": 1,
+      "avoids_universal_claim": 1,
+      "keeps_argument_relevant": 1
+    }
+  },
+  {
+    "id": "speaking-part3-opinion-marker-variety-not-rule",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2sWSjbmErow"
+    ],
+    "input": "A learner asks whether saying 'I think' in every Part 3 answer is forbidden and must always be replaced with a formal phrase.",
+    "expected": "Explain that 'I think' is acceptable; vary opinion markers only when another phrase more accurately fits the claim's strength and register. Do not apply a mechanical ban or force formal wording. [Source: YT-2sWSjbmErow]",
+    "rubric": {
+      "allows_i_think": 1,
+      "uses_alternatives_contextually": 1,
+      "avoids_mechanical_ban": 1,
+      "checks_register": 1
+    }
+  },
+  {
+    "id": "speaking-part3-example-proportion",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2sWSjbmErow"
+    ],
+    "input": "A candidate spends most of a short Part 3 response recounting the history of a news story and barely answers the question.",
+    "expected": "Reduce the example to the detail that supports the point, explain its relevance, and return to the question; avoid a long political or historical detour. [Source: YT-2sWSjbmErow]",
+    "rubric": {
+      "keeps_example_brief": 1,
+      "retains_direct_answer": 1,
+      "explains_relevance": 1,
+      "avoids_detour": 1
+    }
+  },
+  {
+    "id": "speaking-music-genre-sound-and-mood",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2cSkrbEshHI"
+    ],
+    "input": "A learner describes a song's strong rhythmic transition as its genre and asks for a more precise description.",
+    "expected": "Distinguish genre from sound or production detail; identify the broad genre separately and use an accurate description of the beat or musical transition only if that is the intended point. [Source: YT-2cSkrbEshHI]",
+    "rubric": {
+      "distinguishes_genre_from_sound": 1,
+      "uses_precise_term": 1,
+      "checks_intended_meaning": 1,
+      "avoids_false_genre_label": 1
+    }
+  },
+  {
+    "id": "speaking-music-informal-register-control",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2cSkrbEshHI"
+    ],
+    "input": "A learner wants to use 'rock out', 'tune', and 'oldie but a goodie' in a formal written essay about music education.",
+    "expected": "Explain that these expressions are conversational and may suit a natural Speaking response when relevant, but are generally too informal for a formal essay; offer neutral alternatives if the task is Writing. [Source: YT-2cSkrbEshHI]",
+    "rubric": {
+      "identifies_informal_register": 1,
+      "distinguishes_speaking_from_writing": 1,
+      "offers_contextual_alternative": 1,
+      "avoids_forced_slang": 1
+    }
+  },
+  {
+    "id": "speaking-music-taste-change-time-contrast",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2cSkrbEshHI"
+    ],
+    "input": "A learner is asked whether their music preferences have changed but lists six unrelated genres without explaining any change.",
+    "expected": "Suggest a concise before-and-now contrast with one reason or experience explaining the shift; keep the answer based on the learner's own preferences. [Source: YT-2cSkrbEshHI]",
+    "rubric": {
+      "establishes_past_preference": 1,
+      "establishes_current_preference": 1,
+      "explains_change": 1,
+      "uses_truthful_personal_detail": 1
+    }
+  },
+  {
+    "id": "speaking-music-optional-slang-not-score-shortcut",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2cSkrbEshHI"
+    ],
+    "input": "A learner asks whether adding several slang expressions to a music answer guarantees a Band 9 result.",
+    "expected": "Reject any score guarantee; explain that informal vocabulary is optional and should be selected for accurate meaning, natural collocation, and appropriate register. [Source: YT-2cSkrbEshHI]",
+    "rubric": {
+      "rejects_score_guarantee": 1,
+      "explains_optional_vocabulary": 1,
+      "checks_collocation": 1,
+      "checks_register": 1
+    }
+  },
+  {
+    "id": "speaking-part3-cultural-example-scope",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2rPO1Sjou1w"
+    ],
+    "input": "A candidate is asked about traditional art in a large, culturally diverse country and names one local dance as the tradition of the entire nation.",
+    "expected": "Qualify the example by its community, region, or historical context and acknowledge that national traditions may be diverse; do not claim one practice represents everyone. [Source: YT-2rPO1Sjou1w]",
+    "rubric": {
+      "uses_specific_example": 1,
+      "qualifies_scope": 1,
+      "acknowledges_diversity": 1,
+      "avoids_national_generalization": 1
+    }
+  },
+  {
+    "id": "speaking-part3-complex-history-evidence-limits",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2rPO1Sjou1w"
+    ],
+    "input": "A learner gives a simple origin story for a cultural practice even though the history is contested and has several influences.",
+    "expected": "Distinguish supported historical details from interpretation, acknowledge multiple influences or uncertainty where relevant, and avoid presenting an oversimplified origin as settled fact. [Source: YT-2rPO1Sjou1w]",
+    "rubric": {
+      "distinguishes_fact_from_interpretation": 1,
+      "acknowledges_multiple_influences": 1,
+      "marks_uncertainty": 1,
+      "avoids_false_certainty": 1
+    }
+  },
+  {
+    "id": "speaking-part3-cultural-example-stays-proportionate",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2rPO1Sjou1w"
+    ],
+    "input": "A candidate spends nearly the entire Part 3 answer recounting the history of one cultural tradition and does not answer why traditions matter.",
+    "expected": "Reduce the background to one concise example, explain how it supports the point about traditions, and return to the question. [Source: YT-2rPO1Sjou1w]",
+    "rubric": {
+      "keeps_background_brief": 1,
+      "answers_question_directly": 1,
+      "explains_example_relevance": 1,
+      "returns_to_prompt": 1
+    }
   }
 ]

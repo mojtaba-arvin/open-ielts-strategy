@@ -15,6 +15,11 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Writing
 
+- [Focused grammar control](writing-focused-grammar-control.md)
+
+- [Advice verb complement patterns](advice-verbs-suggest-recommend-advise.md)
+
+
 - [Education technology and precise paraphrasing](writing-education-technology-vocabulary.md)
 
 - [Spelling practice and independent review](writing-spelling-practice.md)
@@ -41,6 +46,17 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Active and passive voice](writing-active-passive-voice.md)
 
 ## Speaking
+
+- [Music preferences and changing tastes](speaking-music-preferences-and-changing-tastes.md)
+
+- [Evidence-led Part 3 examples](speaking-part3-evidence-led-examples.md)
+
+- [Books, stories, and character descriptions](speaking-books-stories-and-character-descriptions.md)
+
+- [Near-equivalence and proximity expressions](speaking-near-equivalence-and-proximity.md)
+
+- [Personal names and naming traditions](speaking-personal-names-and-naming-traditions.md)
+
 
 - [Childhood and education-topic vocabulary](speaking-childhood-and-education-vocabulary.md)
 
@@ -119,6 +135,9 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 
 ## Listening
 
+- [Multi-speaker contribution tracking](listening-multi-speaker-contribution-tracking.md)
+
+
 - [Note-completion context and navigation](listening-note-completion-context.md)
 
 - [Speaker attribution and process-diagram label grammar](listening-speaker-attribution-and-process-diagram-labels.md)
@@ -146,6 +165,9 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Thought groups and pacing](pronunciation-thought-groups-and-pacing.md)
 
 ## Study planning
+
+- [Resource selection and practice logs](study-planning-resource-selection-and-practice-logs.md)
+
 
 - [Procrastination recovery for IELTS study planning](study-planning-procrastination-recovery.md)
 

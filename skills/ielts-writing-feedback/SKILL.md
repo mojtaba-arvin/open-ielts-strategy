@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.40.0
+  version: 0.41.0
   output_type: feedback
   legal_status: cleared
   source_type: original
@@ -482,3 +482,26 @@ A defining relative clause identifies which person or thing is meant and is not 
 Use **that** only in defining clauses; do not use it to introduce a non-defining clause. In some defining clauses, the relative pronoun may be omitted when it is the object of the relative clause. Do not omit it when it is the subject, and do not omit the pronoun from a non-defining clause. Check the grammatical role before deleting a pronoun. [Reference: Cambridge Grammar](https://dictionary.cambridge.org/grammar/british-grammar/relative-pronouns)
 
 Relative clauses can help make a point more specific, but they are not a complexity target. Prefer a clear, accurate clause that contributes useful information over a longer sentence with unclear reference, faulty agreement, or unnecessary detail. [Source: TR-1299]
+
+## Advice verbs: suggest, recommend, and advise
+
+Teach the complement pattern that matches the verb and the intended roles:
+
+- **Suggest + gerund-participial clause**: *suggest changing the timetable*. **Suggest + that-clause**: *suggest that the council change/should change the timetable*. Do not use *suggest someone to do something* for this meaning.
+- **Recommend + gerund-participial clause**: *recommend using public transport*. **Recommend + that-clause**: *recommend that residents use/should use public transport*. Do not use *recommend someone to do something* as the standard advice pattern.
+- **Advise + person + to-infinitive**: *advise residents to check the notice*. Also possible are **advise + gerund-participial clause** (*advise checking the notice*) and **advise + that-clause** (*advise that residents check/should check the notice*).
+- Distinguish the recommended action from its recipient: *recommend the service to residents* and *recommend it to them* are grammatical. The problem is not every pronoun after *recommend*; it is the non-standard *recommend them to use it* pattern when giving advice.
+
+When correcting, identify the intended meaning first, offer one or two natural alternatives, and explain the complement. Do not teach a blanket ban on pronoun objects or present the listed patterns as an exhaustive account of every use. [Source: YT-2_KXCPOWR7E]
+
+## A focused grammar-control review pass
+
+For timed Writing practice, review grammar in a deliberate, targeted pass rather than rereading the essay without a goal. In addition to the existing checks for punctuation, spelling, and sentence boundaries, inspect three recurring agreement and reference risks separately:
+
+1. **Verb tense:** check that the tense matches the time relationship and remains consistent where the meaning has not changed.
+2. **Noun number:** check whether a noun refers to one item, a countable plural, or a general category, and make its determiner and verb agree.
+3. **Subject–verb agreement:** identify the true subject, especially when a long phrase or relative clause appears between the subject and verb.
+
+Use the learner's own recurring errors to decide which checks deserve the most attention. A short checklist should make review more specific, not force every writer through an identical sequence or a fixed number of minutes. [Source: YT-2vd0I_7kR_4]
+
+Relative clauses and conditionals are useful ways to express relationships such as identification, qualification, cause, or hypothetical consequence. They can contribute to grammatical range when the sentence genuinely needs that relationship and the learner controls the form. Do not insert them merely to make a sentence look complex, require them in every essay, or claim that either structure guarantees a particular band. [Source: YT-2vd0I_7kR_4]

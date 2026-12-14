@@ -2463,5 +2463,125 @@
       "defines_accessibility": 1,
       "requires_separate_support": 1
     }
+  },
+  {
+    "id": "writing-suggest-gerund-or-that-clause",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "A Task 2 sentence reads 'I suggest to build more parks' and the learner asks for a natural correction.",
+    "expected": "Offer 'I suggest building more parks' or 'I suggest that the city build/should build more parks'; explain that suggest is followed by a gerund-participial clause or a that-clause, not a to-infinitive in this meaning. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "corrects_to_infinitive": 1,
+      "offers_gerund_pattern": 1,
+      "offers_that_clause": 1,
+      "explains_complement": 1
+    }
+  },
+  {
+    "id": "writing-recommend-gerund-and-that-clause",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "A learner writes 'I recommend people to use public transport' in a problem-solution essay.",
+    "expected": "Correct to 'I recommend using public transport' or 'I recommend that people use/should use public transport'; explain that recommend does not normally take a direct person object followed by a to-infinitive for this meaning. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "corrects_person_to_infinitive": 1,
+      "offers_gerund_pattern": 1,
+      "offers_that_clause": 1,
+      "avoids_overgeneralization": 1
+    }
+  },
+  {
+    "id": "writing-advise-person-to-infinitive",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "A learner writes 'I advise that students to revise their essays' and asks how to express advice to a specific group.",
+    "expected": "Use 'I advise students to revise their essays' or 'I advise that students revise/should revise their essays'; explain the person + to-infinitive pattern and the separate that-clause pattern. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "uses_person_object": 1,
+      "uses_to_infinitive": 1,
+      "offers_that_clause": 1,
+      "explains_clause_difference": 1
+    }
+  },
+  {
+    "id": "writing-recommend-item-to-recipient",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2_KXCPOWR7E"
+    ],
+    "input": "A learner thinks 'I recommend it to students' is wrong because recommend cannot be followed by a pronoun.",
+    "expected": "Explain that 'I recommend it to students' is grammatical: it means the item/action is recommended to the recipient. The restriction concerns 'recommend someone to do something' as a way to give advice, not all pronoun objects or recipient phrases. [Source: YT-2_KXCPOWR7E]",
+    "rubric": {
+      "recognizes_valid_object_pronoun": 1,
+      "distinguishes_recipient_phrase": 1,
+      "explains_specific_restriction": 1,
+      "avoids_blanket_ban": 1
+    }
+  },
+  {
+    "id": "writing-proofread-tense-number-agreement-separately",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2vd0I_7kR_4"
+    ],
+    "input": "A learner asks for a final grammar checklist after drafting a timed Task 2 essay with tense shifts, singular/plural errors, and subject-verb mismatches.",
+    "expected": "Recommend a focused review pass that checks tense against time meaning, noun number and determiners, and agreement with the actual subject; also retain the existing checks for punctuation, spelling, and sentence boundaries. [Source: YT-2vd0I_7kR_4]",
+    "rubric": {
+      "checks_tense": 1,
+      "checks_noun_number": 1,
+      "checks_subject_verb_agreement": 1,
+      "retains_other_review_checks": 1
+    }
+  },
+  {
+    "id": "writing-relative-clause-range-by-function",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2vd0I_7kR_4"
+    ],
+    "input": "A learner adds a relative clause to every sentence to make a Task 2 essay appear more advanced, even when the sentence becomes difficult to follow.",
+    "expected": "Explain that relative clauses can add identifying or qualifying information when needed, but should be used selectively and accurately; prioritize clear meaning over visible complexity. [Source: YT-2vd0I_7kR_4]",
+    "rubric": {
+      "identifies_relative_clause_function": 1,
+      "selective_use": 1,
+      "prioritizes_clarity": 1,
+      "avoids_complexity_for_its_own_sake": 1
+    }
+  },
+  {
+    "id": "writing-conditionals-express-real-relationship",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2vd0I_7kR_4"
+    ],
+    "input": "A learner asks whether every Task 2 essay should contain an if-clause to demonstrate grammatical range.",
+    "expected": "Explain that conditionals are useful when the argument expresses a real or hypothetical condition and consequence; they are not mandatory in every essay and should not be inserted as a score tactic. [Source: YT-2vd0I_7kR_4]",
+    "rubric": {
+      "explains_condition_consequence": 1,
+      "contextual_use": 1,
+      "not_mandatory": 1,
+      "no_score_shortcut_claim": 1
+    }
+  },
+  {
+    "id": "writing-proofreading-time-is-flexible",
+    "category": "boundary",
+    "source_ids": [
+      "YT-2vd0I_7kR_4"
+    ],
+    "input": "A learner asks whether IELTS officially requires exactly five minutes of proofreading and whether leaving two minutes guarantees fewer grammar errors.",
+    "expected": "Clarify that a deliberate review period is a useful practice habit, but no fixed number of minutes is established as a universal official requirement or a guarantee; adapt review time to the task and available time. [Source: YT-2vd0I_7kR_4]",
+    "rubric": {
+      "rejects_fixed_official_time": 1,
+      "frames_review_as_practice_habit": 1,
+      "adapts_to_available_time": 1,
+      "avoids_guarantee": 1
+    }
   }
 ]

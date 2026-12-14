@@ -272,3 +272,16 @@ For map or plan tasks, use the printed layout and fixed landmarks to anticipate 
 Listen for signpost expressions that announce a transition, introduce a new item, or signal a correction. These expressions help you keep your place in a sequence, but they are not themselves proof of an answer. When a speaker revises an earlier detail, wait for the complete corrected statement before recording the final information. [Source: TR-1389]
 
 Practise the routine with original synthetic notes and maps: identify the expected answer form, mark one or two likely navigation cues, listen or read through the complete statement, and explain which evidence confirms the answer. Keep question-type differences explicit; a map cue, a gap-completion cue, and a correction cue serve different purposes. [Source: TR-1389]
+
+## Tracking contributions across rapid group conversation
+
+For supplementary natural-conversation practice, build a small contribution map rather than trying to transcribe every turn. Record each speaker's identity, main point or preference, and one reason or example. Update the map when a speaker clarifies, qualifies, agrees, disagrees, or changes a view. [Source: YT-1pN62xwqVSU]
+
+Listen for the function of each turn:
+
+- A follow-up question usually asks a speaker to expand, explain, or give an example; connect the response to that prompt.
+- A clarification repairs or narrows an earlier point; do not automatically count it as a new opinion.
+- Brief backchannels such as acknowledgement tokens may show attention or agreement without introducing a substantive new position. Use the surrounding turn and context before attributing a viewpoint.
+- When a speaker's position develops, keep the initial view and later qualification distinct so the change is not lost. [Source: YT-1pN62xwqVSU]
+
+On review, compare the speaker map with a second listen or transcript when available. Then transfer the habit of tracking speaker identity, viewpoint, and supporting detail to IELTS matching and multiple-choice tasks. Fast turn-taking or occasional overlap in natural conversations is supplementary exposure, not evidence that every IELTS recording uses overlapping speech or informal group discussion. Continue to practise the actual test task types and instructions separately. [Source: YT-1pN62xwqVSU]
