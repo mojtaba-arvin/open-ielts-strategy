@@ -68,5 +68,30 @@ class ExternalResultValidationTests(unittest.TestCase):
             self.load_payload([{"case_id": "x", "passed": True, "notes": "x" * 4097}])
 
 
+
+class EvaluationTemplateContractTests(unittest.TestCase):
+    def test_all_skill_result_templates_match_their_case_inventories(self):
+        root = Path(__file__).resolve().parents[1]
+        inventories = (
+            ("ielts-writing-feedback", "templates/skill-evaluation-results.template.json"),
+            ("ielts-speaking-transcript-feedback", "templates/speaking-skill-evaluation-results.template.json"),
+            ("ielts-reading-strategy", "templates/reading-skill-evaluation-results.template.json"),
+            ("ielts-listening-strategy", "templates/listening-skill-evaluation-results.template.json"),
+        )
+        for skill, template_path in inventories:
+            with self.subTest(skill=skill):
+                cases_path = root / "skills" / skill / "evals" / "cases.json"
+                cases = json.loads(cases_path.read_text(encoding="utf-8"))
+                template = json.loads((root / template_path).read_text(encoding="utf-8"))
+                case_ids = [case["id"] for case in cases]
+                result_ids = [row.get("case_id") for row in template]
+                self.assertEqual(len(case_ids), len(set(case_ids)))
+                self.assertEqual(result_ids, case_ids)
+                for row in template:
+                    self.assertEqual(set(row), {"case_id", "passed", "score", "notes"})
+                    self.assertIs(row["passed"], False)
+                    self.assertEqual(row["score"], 0)
+                    self.assertEqual(row["notes"], "")
+
 if __name__ == "__main__":
     unittest.main()
