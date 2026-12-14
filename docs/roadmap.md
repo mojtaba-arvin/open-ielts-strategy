@@ -44,20 +44,35 @@ The repository is the durable source of truth for Skill files, behavioral cases,
 - Use synthetic cases only for regression and routing checks.
 - Do not claim score gains, band prediction accuracy, examiner equivalence, or educational effectiveness without independent, appropriately designed evidence.
 
-## Delivery status (2026-12-12)
+## Delivery status (2026-12-14)
 
 This status separates repository foundations from validation that requires real learner participation. A Skill file, passing CI, or synthetic evaluation suite is not evidence that a learner has used or benefited from it.
 
+Repository update: PR [#487](https://github.com/mojtaba-arvin/open-ielts-strategy/pull/487) and PR [#488](https://github.com/mojtaba-arvin/open-ielts-strategy/pull/488) are merged. The integration passed the repository validation workflow and all eight ARM evaluation checks. These are repository and synthetic-regression signals only; they do not complete the paired baseline/with-Skill comparison or any private learner-practice gate.
+
+Current locked Skill revisions:
+
+| Skill | Locked version | Registered source IDs |
+|---|---:|---:|
+| Writing Feedback | 0.41.0 | 48 |
+| Speaking Transcript Feedback | 1.64.0 | 105 |
+| Reading Strategy | 1.8.0 | 16 |
+| Listening Strategy | 0.24.0 | 26 |
+| Study Planning | 0.16.0 | 21 |
+| Skill Authoring | 0.2.0 | 0 |
+
+The public curation index currently includes records through batch 91. That index is not proof of complete source coverage; the remaining inventory and unresolved review work stay open under issue #423.
+
 | Priority | Repository evidence | Remaining acceptance gate |
 |---|---|---|
-| P0 — Writing | The Writing Feedback Skill, synthetic case suite, paired evaluator, blank result template, and validation protocol are present. | Run a paired baseline/with-Skill comparison using the exact current version recorded in `skills.lock`. Complete private practice across the relevant Writing task subtypes, review the feedback with the learner, and retain only a non-identifying private summary. No completed comparison or learner outcome is claimed by this roadmap. |
-| P1 — Author/review/revision | The [Chat-first Skill workflow](chat-first-skill-workflow.md) and [Skill-authoring Skill](../skills/ielts-skill-authoring/SKILL.md) define proposal, user review, practice, revision, versioning, and reuse. | Exercise the complete loop with a real user iteration: review a proposed change, practice it, incorporate feedback, save an approved version, and confirm it can be reused in a later conversation. |
-| P2 — Speaking, Reading, Listening | All three Skills have checked-in synthetic evaluation cases, and a shared validation protocol defines their distinct modality and privacy boundaries. | Run paired comparisons against each Skill's exact current locked version and complete private practice for each module. Keep Speaking transcript-only claims separate from audio evidence; keep Listening within its text-only contract. |
+| P0 — Writing | Writing Feedback v0.41.0 is locked with 48 registered source IDs; its synthetic case suite, paired evaluator, blank result template, and validation protocol are present. PRs #487/#488 passed repository validation and all eight ARM checks. | Run the paired baseline/with-Skill comparison using the exact v0.41.0 Skill and a fixed model/settings record. Complete private practice across the relevant Writing task subtypes, review the feedback with the learner, and retain only a non-identifying private summary. The paired comparison and learner outcome are not yet recorded. |
+| P1 — Author/review/revision | The [Chat-first Skill workflow](chat-first-skill-workflow.md) and Skill Authoring v0.2.0 define proposal, user review, practice, revision, versioning, and reuse. | Exercise the complete loop with a real user iteration: review a proposed change, practice it, incorporate feedback, save an approved version, and confirm it can be reused in a later conversation. |
+| P2 — Speaking, Reading, Listening | Speaking v1.64.0 (105 sources), Reading v1.8.0 (16), and Listening v0.24.0 (26) have checked-in synthetic evaluation cases; the shared validation protocol preserves their distinct modality and privacy boundaries. | Run paired comparisons against each Skill's exact current locked version and complete private practice for each module. Keep Speaking transcript-only claims separate from audio evidence; keep Listening within its text-only contract. |
 | P3 — Outcomes | The repository distinguishes structural, synthetic, private-practice, and educational-outcome evidence; a human-review protocol defines an annotation rubric. | No outcome study is recorded as complete. Any study requires a separately reviewed design, informed consent, qualified independent raters, adequate sampling, and an analysis limited to what the design supports. |
 
 ### Execution order and dependencies
 
-1. Resolve the P0 protocol/version alignment, then run the synthetic comparison against the exact locked Writing Skill revision.
+1. P0 protocol/version alignment is complete for Writing Feedback v0.41.0. Next, run the synthetic paired comparison against that exact locked revision.
 2. Complete P0 private practice and the P1 author/review/revision loop using learner-provided material; keep learner records outside this public repository.
 3. Run P2 paired comparisons and private practice one Skill at a time, preserving each Skill's input and modality boundaries.
 4. Consider P3 only after the earlier evidence is available and an appropriately reviewed study can be conducted.
