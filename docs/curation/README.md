@@ -220,3 +220,4 @@ The sequence labels retained inside individual records are historical identifier
 - [Computer-delivery Reading and active practice](computer-reading-and-active-practice.md)
 
 - [Part 3 future prediction calibration](speaking-future-prediction-calibration.md) — plausible reasoning, conditional forecasts, and limits on dramatic speculation.
+- [Speaking self-correction and continuation](speaking-self-correction.md) — brief, meaning-preserving repairs without repeated restarts.
