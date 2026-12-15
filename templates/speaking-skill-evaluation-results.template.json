@@ -2022,12 +2022,6 @@
     "notes": ""
   },
   {
-    "case_id": "speaking-part2-event-temporal-arc",
-    "passed": false,
-    "score": 0,
-    "notes": ""
-  },
-  {
     "case_id": "speaking-part3-future-prediction-not-extreme-speculation",
     "passed": false,
     "score": 0,
