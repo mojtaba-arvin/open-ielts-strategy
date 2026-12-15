@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.64.0
+  version: 1.65.0
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1153, TR-1163, TR-1176, TR-1186, TR-1261, TR-1278, TR-1285, TR-1299, TR-1312, TR-1314, TR-1315, TR-1318, TR-1349, TR-1383, TR-1384, TR-1461, TR-1463, TR-1472, TR-1507, TR-1514, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1603, TR-1609, TR-1629, TR-1630, TR-1632, TR-1636, TR-1647, TR-1649, TR-875, TR-885, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, YT-0JVx1Eqem6s, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-2VQY5eP41UE, YT-2_KXCPOWR7E, YT-2sWSjbmErow, YT-2vKbwAuVzw4, YT-3LmnJ8JnG5k, YT-3MLkIGzuz1E, YT-43xi-9m-wX0, YT-4xdktuh6B3U, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1638, TR-1616, TR-1624, TR-1634, TR-1584, TR-1576, TR-1567, TR-1562, TR-1592, TR-1555, TR-1559, TR-1643, TR-1641, TR-1637, TR-1625, TR-1613, TR-1610, TR-1606, TR-1601, TR-1600, TR-1594, TR-1593, TR-1591, TR-1581, TR-1588, TR-1573, TR-1575, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY, YT-2R9cXNltf1c, YT-2cSkrbEshHI, YT-2rPO1Sjou1w]
+  source_ids: [TR-1153, TR-1163, TR-1176, TR-1186, TR-1261, TR-1278, TR-1285, TR-1299, TR-1312, TR-1314, TR-1315, TR-1318, TR-1349, TR-1383, TR-1384, TR-1461, TR-1463, TR-1472, TR-1507, TR-1514, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1603, TR-1609, TR-1629, TR-1630, TR-1632, TR-1636, TR-1647, TR-1649, TR-875, TR-885, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, YT-0JVx1Eqem6s, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-2VQY5eP41UE, YT-2_KXCPOWR7E, YT-2sWSjbmErow, YT-2vKbwAuVzw4, YT-3LmnJ8JnG5k, YT-3MLkIGzuz1E, YT-43xi-9m-wX0, YT-4xdktuh6B3U, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1638, TR-1616, TR-1624, TR-1634, TR-1584, TR-1576, TR-1567, TR-1562, TR-1592, TR-1555, TR-1559, TR-1643, TR-1641, TR-1637, TR-1625, TR-1613, TR-1610, TR-1606, TR-1601, TR-1600, TR-1594, TR-1593, TR-1591, TR-1581, TR-1588, TR-1573, TR-1575, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY, YT-2R9cXNltf1c, YT-2cSkrbEshHI, YT-2rPO1Sjou1w, YT-3PXssT4MpMM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -839,3 +839,11 @@ A headline is a lead to a story, not sufficient evidence for a factual claim. Wh
 Keep examples proportionate and relevant. A brief, neutral example is usually more useful than a long political or historical detour. Explain the connection between the example and the argument rather than assuming the examiner will infer it. Do not invent a personal experience or present an illustrative hypothetical as a real news event. [Source: YT-2sWSjbmErow]
 
 Opinion markers are flexible. "I think" is acceptable when it sounds natural; alternatives such as "I feel", "I would argue", or "I'm of the view" may be used when they fit the strength and register of the claim. Do not mechanically avoid one phrase or replace it with a more formal expression that sounds unnatural. [Source: YT-2sWSjbmErow]
+
+
+
+## Part 3: calibrate speculative future answers
+
+For a question about a future in which something may disappear or change, answer the actual possibility first, then give a plausible reason or condition and explain its likely effect. A vivid imagined scenario can illustrate an idea, but label it as imagination and keep it proportionate; do not let an extreme or entertaining prediction replace a reasoned answer. Where several outcomes are plausible, qualify the forecast or acknowledge a relevant alternative instead of presenting speculation as certainty. [Source: YT-3PXssT4MpMM]
+
+A useful check is whether the answer would still make sense without its dramatic example. If not, add the missing causal explanation or replace the example with a more credible one. Do not treat confidence, novelty, or science-fiction detail as evidence of answer quality. [Source: YT-3PXssT4MpMM]

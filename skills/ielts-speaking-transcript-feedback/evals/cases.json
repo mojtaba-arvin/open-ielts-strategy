@@ -4562,5 +4562,21 @@
       "explains_example_relevance": 1,
       "returns_to_prompt": 1
     }
+  },
+  {
+    "id": "speaking-part3-future-prediction-not-extreme-speculation",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-3PXssT4MpMM"
+    ],
+    "input": "Synthetic Part 3 question: 'Will human teachers still be needed in twenty years?' The learner answers that all schools will become floating hologram academies and teachers will vanish everywhere, but gives no reason or conditions.",
+    "expected": "State a direct, appropriately qualified view; explain a plausible trend or condition (for example, wider use of learning technology while human support remains useful), then give a relevant consequence or example. Treat a dramatic imagined future as hypothetical rather than fact and avoid unsupported certainty. [Source: YT-3PXssT4MpMM]",
+    "rubric": {
+      "answers_future_question_directly": 1,
+      "explains_plausible_reason_or_condition": 1,
+      "calibrates_uncertainty": 1,
+      "uses_relevant_support": 1,
+      "avoids_unqualified_extreme_claim": 1
+    }
   }
 ]

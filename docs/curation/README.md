@@ -218,3 +218,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Task 1 label precision and collective-noun agreement](task1-precision-and-collective-agreement.md)
 
 - [Computer-delivery Reading and active practice](computer-reading-and-active-practice.md)
+
+- [Part 3 future prediction calibration](speaking-future-prediction-calibration.md) — plausible reasoning, conditional forecasts, and limits on dramatic speculation.
