@@ -2744,5 +2744,19 @@
       "avoids_fabricated_evidence": 1,
       "connects_detail_to_reasoning": 1
     }
+  },
+  {
+    "id": "writing-task2-related-topic-is-not-prompt-relevance",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1IJEDS3f9_8"
+    ],
+    "input": "The Task 2 prompt asks about printed newspapers and magazines as sources of news. The learner's paragraph discusses printed novels versus e-readers without connecting this to news access.",
+    "expected": "Explain that a related subject is not automatically relevant. Keep the paragraph focused on the exact subject and relationship specified by the prompt; include adjacent context only when it directly supports the answer.",
+    "rubric": {
+      "identifies_prompt_scope": 1,
+      "distinguishes_related_from_relevant": 1,
+      "redirects_to_exact_task_focus": 1
+    }
   }
 ]
