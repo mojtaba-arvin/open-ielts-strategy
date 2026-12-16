@@ -418,5 +418,21 @@
       "recommends_reliable_variant_check": 1,
       "avoids_score_guarantee": 1
     }
+  },
+  {
+    "id": "pronunciation-final-s-inflectional-ending-diagnostic",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-L4hZVByJvvs"
+    ],
+    "input": "A learner repeatedly says 'three book' instead of 'three books' and 'she walk' instead of 'she walks'. They say they know the grammar but the final -s seems to disappear. Diagnose the issue and create a focused practice routine.",
+    "expected": "Separate grammatical selection from audible production. Confirm that the learner knows when plural nouns and third-person singular verbs require -s, then train the ending in speech. Explain /s/ after voiceless non-sibilants, /z/ after voiced sounds, and /ɪz/ after sibilants. Practise listening discrimination, then production in words, meaningful phrases, and connected sentences; review a recording to check whether the ending is audible. Do not assume every omission is purely phonological or promise a score outcome.",
+    "rubric": {
+      "separates_grammar_from_sound_production": 1,
+      "explains_s_z_iz_allomorphs_correctly": 1,
+      "includes_perception_and_production_practice": 1,
+      "checks_realization_in_connected_speech": 1,
+      "avoids_unsupported_score_claims": 1
+    }
   }
 ]
