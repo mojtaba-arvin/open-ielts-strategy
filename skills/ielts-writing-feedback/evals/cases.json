@@ -2758,5 +2758,20 @@
       "distinguishes_related_from_relevant": 1,
       "redirects_to_exact_task_focus": 1
     }
+  },
+  {
+    "id": "writing-task2-idea-bank-and-example-relevance-check",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1Il-Fij2Ibk"
+    ],
+    "input": "A learner struggles to brainstorm a Task 2 response and has an interesting example that is only loosely connected to the exact claim in the prompt.",
+    "expected": "Recommend building topic knowledge through regular reading and listening, then using a relevant real, observed, or clearly hypothetical example and simple who/what/when/where/why/how prompts to develop support. Check the example against the exact task and do not present invented facts as verified evidence.",
+    "rubric": {
+      "recommends_pre_exam_topic_knowledge": 1,
+      "uses_example_to_generate_support": 1,
+      "checks_exact_prompt_relationship": 1,
+      "distinguishes_hypothetical_from_verified_evidence": 1
+    }
   }
 ]
