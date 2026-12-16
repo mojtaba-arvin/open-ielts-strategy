@@ -1150,5 +1150,35 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "writing-task2-introduction-no-fixed-formula",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "writing-task2-semantic-synonym-check",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "writing-task2-cover-all-prompt-components",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "writing-task2-concession-is-optional-and-qualified",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "writing-task2-avoid-fabricated-supporting-facts",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
