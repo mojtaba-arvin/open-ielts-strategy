@@ -2669,5 +2669,80 @@
       "explains_key_grammar": 1,
       "avoids_unnecessary_elaboration": 1
     }
+  },
+  {
+    "id": "writing-task2-introduction-no-fixed-formula",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0UK-Op4pLrM"
+    ],
+    "input": "A learner asks whether every Task 2 introduction must contain exactly two sentences and a memorized hook.",
+    "expected": "Explain that no fixed sentence count or universal opening formula is required. Analyse the exact prompt, state a clear position when needed, and use a concise introduction suited to the task.",
+    "rubric": {
+      "rejects_fixed_sentence_count": 1,
+      "avoids_memorized_hook": 1,
+      "aligns_with_prompt": 1,
+      "states_position_when_required": 1
+    }
+  },
+  {
+    "id": "writing-task2-semantic-synonym-check",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0Wfw1Bmt3lQ",
+      "YT-0bg7LrooAYM"
+    ],
+    "input": "A learner replaces repeated words with several advanced near-synonyms, but some change the intended scope or collocation.",
+    "expected": "Check meaning, scope, connotation, grammar, collocation, and register before recommending variation. Keep the original word when it is most accurate and do not equate rarity with a higher score.",
+    "rubric": {
+      "checks_semantic_equivalence": 1,
+      "checks_collocation_and_register": 1,
+      "retains_precise_original_when_needed": 1,
+      "rejects_rarity_score_shortcut": 1
+    }
+  },
+  {
+    "id": "writing-task2-cover-all-prompt-components",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0_hs78yWck8"
+    ],
+    "input": "The prompt asks for several related measures, but the learner develops only one in depth and ignores the remaining requested elements.",
+    "expected": "Identify every required component, including plural or grouped instructions. Recommend relevant coverage and developed supporting detail rather than a list of unrelated points.",
+    "rubric": {
+      "identifies_all_requirements": 1,
+      "notices_plural_or_grouped_scope": 1,
+      "prioritizes_relevant_development": 1,
+      "avoids_unrelated_idea_list": 1
+    }
+  },
+  {
+    "id": "writing-task2-concession-is-optional-and-qualified",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0rMq-q_kGDY"
+    ],
+    "input": "A learner adds 'although some people disagree' but gives no reason and loses their own position.",
+    "expected": "Explain that concession is optional. If included, state a credible opposing consideration, qualify it with a reason or example, and reconnect it to a clear overall position.",
+    "rubric": {
+      "states_concession_optional": 1,
+      "explains_opposing_view": 1,
+      "qualifies_with_reason_or_example": 1,
+      "maintains_clear_position": 1
+    }
+  },
+  {
+    "id": "writing-task2-avoid-fabricated-supporting-facts",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-0_hs78yWck8"
+    ],
+    "input": "A learner invents a personal story and presents it as verified evidence to support a broad essay claim.",
+    "expected": "Use specific illustrative details only as examples, not as fabricated verified facts. Develop the reasoning and distinguish hypothetical illustration from factual evidence.",
+    "rubric": {
+      "distinguishes_example_from_verified_fact": 1,
+      "avoids_fabricated_evidence": 1,
+      "connects_detail_to_reasoning": 1
+    }
   }
 ]
