@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.41.1
+  version: 0.41.2
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -514,3 +514,10 @@ Build a compact vocabulary network around the argument a learner may need to exp
 Check whether apparently related labels are true synonyms or describe different levels of the same issue. A broad term may cover several processes while a narrower term names only one; substituting them mechanically can make an otherwise fluent argument inaccurate. Encourage learners to define a term in their own words, use it in an independently written sentence, and connect it to a relevant reason or consequence. [Source: YT-1DzJ9yb5qZw]
 
 Treat topic vocabulary as a tool for precise reasoning, not decoration. Recommend only the words that fit the learner's actual claim and register, and check factual relationships independently rather than accepting a memorized definition or example uncritically. Do not imply that inserting advanced terminology guarantees a higher band. [Source: YT-1DzJ9yb5qZw]
+
+
+## General Training letter planning under unfamiliar scenarios
+
+For a General Training Task 1 letter, do not require the learner to have personally experienced the situation in the prompt. They may create plausible, internally consistent details when needed, provided those details support the requested purpose and all bullet points. Keep invented details proportionate and relevant; do not let an elaborate backstory displace the task requirements. [Source: YT--FakRg0YWdo]
+
+Before drafting, identify the recipient relationship and choose a suitable formal, semi-formal, or informal tone. Organize the response so each required bullet point is clearly addressed, with specific supporting details where useful. Distinguish this task from Academic Task 1, which reports supplied visual information and must not invent data. [Source: YT--FakRg0YWdo]
