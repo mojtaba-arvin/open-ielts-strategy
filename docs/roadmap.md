@@ -44,30 +44,32 @@ The repository is the durable source of truth for Skill files, behavioral cases,
 - Use synthetic cases only for regression and routing checks.
 - Do not claim score gains, band prediction accuracy, examiner equivalence, or educational effectiveness without independent, appropriately designed evidence.
 
-## Delivery status (2026-12-14)
+## Delivery status (2026-12-16)
 
 This status separates repository foundations from validation that requires real learner participation. A Skill file, passing CI, or synthetic evaluation suite is not evidence that a learner has used or benefited from it.
 
-Repository updates: PRs [#487](https://github.com/mojtaba-arvin/open-ielts-strategy/pull/487), [#488](https://github.com/mojtaba-arvin/open-ielts-strategy/pull/488), [#489](https://github.com/mojtaba-arvin/open-ielts-strategy/pull/489), [#492](https://github.com/mojtaba-arvin/open-ielts-strategy/pull/492), and [#493](https://github.com/mojtaba-arvin/open-ielts-strategy/pull/493) are merged. PR #489 refreshed the roadmap/locked-version status and the merged commit passed CI run [#1398](https://github.com/mojtaba-arvin/open-ielts-strategy/actions/runs/49283149395), including repository metadata, release registry, package/MCP/container/Compose/Kubernetes/Knowledge Pack/Agent System validations, the 185-case Writing evaluation suite, and unit tests. PR #492 corrected the branch-lifecycle record and passed exact-head CI [#49286563539](https://github.com/mojtaba-arvin/open-ielts-strategy/actions/runs/49286563539). PR #493 completed all four blank evaluation templates and added a regression test for exact case-ID parity; its exact-head CI [#49290021123](https://github.com/mojtaba-arvin/open-ielts-strategy/actions/runs/49290021123) and merged-main CI [#49290319124](https://github.com/mojtaba-arvin/open-ielts-strategy/actions/runs/49290319124) passed. The templates now cover Writing 185, Speaking 337, Reading 85, and Listening 100 cases. Earlier PR #488 also passed all eight ARM evaluation checks. These are repository and synthetic-regression signals only; they do not complete the paired baseline/with-Skill comparison or any private learner-practice gate. Branch-lifecycle verification and GH-005 cleanup leave only protected `main`, with zero open PRs and no non-default branches.
+The current protected default-branch head is `2a4b67e229a3fbb716ca3eab024e47b961c9b2ce`; its exact-head CI run [#1449](https://github.com/mojtaba-arvin/open-ielts-strategy/actions/runs/49710306881) succeeded. The repository's synthetic evaluation and structural checks remain distinct from paired baseline/with-Skill comparisons and private learner practice. PR [#514](https://github.com/mojtaba-arvin/open-ielts-strategy/pull/514) proposes pronunciation guidance and two synthetic cases (curation batches 103–104); its exact-head CI, Runtime evaluation, and Commit identity checks succeeded, but it remains draft and unmerged pending the source-specific provenance/exact-use gate in [Issue #495](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/495). PRs #516 and #517 were closed unmerged as superseded/no-op after verifying their useful prompt-practice content was already present on `main`; their branch refs have not been deleted.
 
 Current locked Skill revisions:
 
 | Skill | Locked version | Registered source IDs |
 |---|---:|---:|
-| Writing Feedback | 0.41.0 | 48 |
-| Speaking Transcript Feedback | 1.64.0 | 105 |
+| Writing Feedback | 0.41.8 | 62 |
+| Speaking Transcript Feedback | 1.68.10 | 125 |
 | Reading Strategy | 1.8.0 | 16 |
-| Listening Strategy | 0.24.0 | 26 |
-| Study Planning | 0.16.0 | 21 |
+| Listening Strategy | 0.25.0 | 27 |
+| Study Planning | 0.18.1 | 26 |
+| Pronunciation Practice | 0.6.1 | 8 |
+| Knowledge Curator | 0.8.0 | 4 |
 | Skill Authoring | 0.2.0 | 0 |
 
-The public curation index currently includes records through batch 91. That index is not proof of complete source coverage; the remaining inventory and unresolved review work stay open under issue #423.
+The public curation index on `main` currently includes records through batch 102. PR #514 proposes batches 103–104 but remains unmerged. The index is not proof of complete source coverage. The refreshed 2026-12-16 inventory records 1,279 qualifying sources: 181 processed, 65 reviewed with no new finding, and 1,033 pending (181 + 65 + 1,033 = 1,279); 29 identity-review items and 16 episode-number collision groups remain, of which 2 collision groups are resolved and 14 remain unresolved. These figures require further authorized source review and must not be inferred from the public index or registry.
 
 | Priority | Repository evidence | Remaining acceptance gate |
 |---|---|---|
-| P0 — Writing | Writing Feedback v0.41.0 is locked with 48 registered source IDs; its 185-case synthetic suite, paired evaluator, complete 185-row blank result template, and validation protocol are present. PR #493 added a regression test for exact case-ID parity across all four Skill templates. Repository CI and PR #493's exact-head/merged-main CI passed. | Run the paired baseline/with-Skill comparison using the exact v0.41.0 Skill and a fixed model/settings record. The protocol requires fresh isolated runs and externally judged results for every case; repository CI validates the suite but does not generate those outputs. Complete private practice across relevant Writing task subtypes, review feedback with the learner, and retain only a non-identifying private summary. Neither paired comparison nor learner outcome is recorded. |
+| P0 — Writing | Writing Feedback v0.41.8 is locked with 62 registered source IDs; its 185-case synthetic suite, paired evaluator, complete 185-row blank result template, and validation protocol are present. PR #493 added a regression test for exact case-ID parity across all four Skill templates. Repository CI and PR #493's exact-head/merged-main CI passed. | Run the paired baseline/with-Skill comparison using the exact v0.41.0 Skill and a fixed model/settings record. The protocol requires fresh isolated runs and externally judged results for every case; repository CI validates the suite but does not generate those outputs. Complete private practice across relevant Writing task subtypes, review feedback with the learner, and retain only a non-identifying private summary. Neither paired comparison nor learner outcome is recorded. |
 | P1 — Author/review/revision | The [Chat-first Skill workflow](chat-first-skill-workflow.md) and Skill Authoring v0.2.0 define proposal, user review, practice, revision, versioning, and reuse. | Exercise the complete loop with a real user iteration: review a proposed change, practice it, incorporate feedback, save an approved version, and confirm it can be reused in a later conversation. |
-| P2 — Speaking, Reading, Listening | Speaking v1.64.0 (105 sources; 337 cases), Reading v1.8.0 (16 sources; 85 cases), and Listening v0.24.0 (26 sources; 100 cases) have checked-in synthetic cases and complete matching blank result templates. The shared validation protocol preserves their distinct modality and privacy boundaries. | Run paired comparisons against each Skill's exact current locked version and complete private practice for each module. Keep Speaking transcript-only claims separate from audio evidence; keep Listening within its text-only contract. |
+| P2 — Speaking, Reading, Listening | Speaking v1.68.10 (125 sources; 356 cases), Reading v1.8.0 (16 sources; 85 cases), and Listening v0.25.0 (27 sources; 100 cases) have checked-in synthetic cases and complete matching blank result templates. The shared validation protocol preserves their distinct modality and privacy boundaries. | Run paired comparisons against each Skill's exact current locked version and complete private practice for each module. Keep Speaking transcript-only claims separate from audio evidence; keep Listening within its text-only contract. |
 | P3 — Outcomes | The repository distinguishes structural, synthetic, private-practice, and educational-outcome evidence; a human-review protocol defines an annotation rubric. | No outcome study is recorded as complete. Any study requires a separately reviewed design, informed consent, qualified independent raters, adequate sampling, and an analysis limited to what the design supports. |
 
 ### Execution order and dependencies
