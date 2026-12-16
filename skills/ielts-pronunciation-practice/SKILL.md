@@ -9,7 +9,7 @@ compatibility: >-
   Text-first coaching with learner-side audio practice; no external tools,
   audio storage, or automatic pronunciation scoring required.
 metadata:
-  version: 0.6.1
+  version: 0.6.2
   output_type: pronunciation-practice
   legal_status: original
   source_type: user-supplied-private-reference
@@ -196,3 +196,7 @@ When a response expresses a clear emotion such as surprise, interest, uncertaint
 When a learner repeatedly omits or confuses a sound, distinguish whether the difficulty is hearing the contrast, producing it, or both. Use a focused cycle: learn the relevant sound pattern, listen to examples in meaningful words and phrases, identify the target sound, practise producing it slowly, then use it in an original sentence and review a recording. For inflectional endings, check both the grammatical form and the audible realization; for other contrasts, use suitable minimal-pair practice without assuming the same difficulty applies to every learner. [Source: YT-1qqq9YrkSIw]
 
 Do not infer the cause from a learner's first language or from text alone. Ask for an audio sample when evaluating production, and separate an auditory discrimination exercise from a claim about the learner's actual pronunciation. [Source: YT-1qqq9YrkSIw]
+
+## Pronouncing loanwords adopted into English
+
+For a foreign-origin word that is established in English, use a recognized English pronunciation variant; an accurate source-language pronunciation can also be appropriate when the learner knows it. Do not force a source-language accent or exaggerate pronunciation to sound impressive. Prioritize intelligibility, stable word stress, and clear sounds. Check a reputable pronunciation dictionary for accepted variants, especially where usage differs by region. Do not promise a score benefit from choosing one variant over another. [Source: YT-I-BGzRZtKoY]

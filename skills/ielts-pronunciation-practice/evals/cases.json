@@ -402,5 +402,21 @@
       "requires_audio_for_delivery_claims": 1,
       "avoids_first_language_assumption": 1
     }
+  },
+  {
+    "id": "pronunciation-loanwords-accepted-variants-intelligibility",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-I-BGzRZtKoY"
+    ],
+    "input": "A learner asks whether they must pronounce English loanwords exactly as they are pronounced in the source language, and whether an English-adapted pronunciation will damage their IELTS pronunciation score.",
+    "expected": "For a word established in English, use a recognized English pronunciation variant; an accurate source-language pronunciation may also be appropriate if the learner knows it. Do not force or exaggerate a foreign accent. Prioritize intelligibility, stable stress, and clear sounds; check a reputable pronunciation dictionary for accepted regional variants. Do not promise a score benefit from one variant.",
+    "rubric": {
+      "recognizes_accepted_loanword_variants": 1,
+      "prioritizes_intelligibility_and_clear_sounds": 1,
+      "avoids_forced_source_language_accent": 1,
+      "recommends_reliable_variant_check": 1,
+      "avoids_score_guarantee": 1
+    }
   }
 ]
