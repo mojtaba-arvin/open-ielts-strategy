@@ -4660,19 +4660,19 @@
   },
   {
     "id": "topic-vocabulary-contextual-fit",
-    "category": "lexical_precision",
+    "category": "behavioral",
     "input": "For my Speaking answer about a budget hotel, can I call the room luxurious and the staff impeccable just to sound advanced?",
     "expected": "Explain that vocabulary must fit the actual meaning and collocations. Offer accurate alternatives or a truthful contrast; do not promise a band increase from advanced words."
   },
   {
     "id": "regional-variety-not-automatically-error",
-    "category": "lexical_precision",
+    "category": "behavioral",
     "input": "My English expression is common in my country but less familiar elsewhere. Should I avoid it because IELTS examiners may not know it?",
     "expected": "Do not label a legitimate English variety as inherently wrong. Assess accuracy, context, register, and likely intelligibility; suggest a broadly understood alternative only when it improves clarity."
   },
   {
     "id": "idiom-form-and-pragmatic-fit",
-    "category": "idiom_use",
+    "category": "behavioral",
     "input": "Can I insert several dramatic idioms into every IELTS Speaking answer to sound advanced?",
     "expected": "Recommend verifying conventional form, meaning, register, and context. Prefer a small number of natural expressions; do not promise a score increase from idiom density."
   }
