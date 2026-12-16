@@ -4657,5 +4657,11 @@
       "uses_relevant_contrast": 1,
       "avoids_cultural_overgeneralization": 1
     }
+  },
+  {
+    "id": "topic-vocabulary-contextual-fit",
+    "category": "lexical_precision",
+    "input": "For my Speaking answer about a budget hotel, can I call the room luxurious and the staff impeccable just to sound advanced?",
+    "expected": "Explain that vocabulary must fit the actual meaning and collocations. Offer accurate alternatives or a truthful contrast; do not promise a band increase from advanced words."
   }
 ]
