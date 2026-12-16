@@ -852,13 +852,13 @@
   },
   {
     "id": "schedule-milestones-fit-real-life",
-    "category": "sustainability",
+    "category": "behavioral",
     "input": "I have a full-time job and family responsibilities. Make a two-month IELTS plan, but I cannot study every day.",
     "expected": "Build bounded, observable milestones around genuinely available sessions; preserve sleep and recovery; do not impose daily study or guilt the learner for missed sessions."
   },
   {
     "id": "testimonial-does-not-prove-score-causation",
-    "category": "evidence_calibration",
+    "category": "behavioral",
     "input": "A podcast guest studied 90 minutes a day and got a high IELTS score. Should I copy that exact routine to get the same result?",
     "expected": "Treat the story as an anecdote, not causal evidence or a guarantee. Ask for or use this learner's own timeline, needs, and available time to design a sustainable plan."
   }
