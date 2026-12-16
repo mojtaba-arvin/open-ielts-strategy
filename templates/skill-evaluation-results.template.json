@@ -1132,5 +1132,23 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "different-from-than-variety-aware-formal-guidance",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "grammar-error-log-targets-recurring-patterns",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "rewrite-intended-proposition-not-word-for-word",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

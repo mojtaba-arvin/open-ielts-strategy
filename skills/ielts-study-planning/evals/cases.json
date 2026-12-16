@@ -873,5 +873,17 @@
       "avoids_guarantee": 1,
       "personalizes_plan_to_constraints": 1
     }
+  },
+  {
+    "id": "study-plan-error-log-feedback-loop",
+    "category": "behavioral",
+    "input": "I receive corrections on my essays but keep repeating the same grammar mistakes. How should I organize practice?",
+    "expected": "Create a short evidence-based error log, explain each recurring pattern, practise it in new sentences and later tasks, and periodically review whether the pattern is resolved. Do not rely uncritically on automated suggestions.",
+    "rubric": {
+      "records_recurring_errors": 1,
+      "explains_corrections": 1,
+      "practises_in_new_contexts": 1,
+      "reviews_progress": 1
+    }
   }
 ]

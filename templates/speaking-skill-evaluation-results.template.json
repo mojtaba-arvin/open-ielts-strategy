@@ -2086,5 +2086,17 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "idiom-naturalness-over-ornamentation",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "grammar-feedback-pattern-not-assumed-transfer",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

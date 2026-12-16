@@ -2633,5 +2633,41 @@
       "groups_component_trends": 1,
       "avoids_invented_calculation": 1
     }
+  },
+  {
+    "id": "different-from-than-variety-aware-formal-guidance",
+    "category": "behavioral",
+    "input": "Is every use of 'different than' wrong, and will IELTS examiners definitely penalize it?",
+    "expected": "Distinguish a widely accepted formal default from an absolute prohibition; acknowledge established usage variation, recommend consistency with target variety and register, and avoid unsupported examiner-penalty claims.",
+    "rubric": {
+      "states_formal_default": 1,
+      "acknowledges_usage_variation": 1,
+      "advises_register_consistency": 1,
+      "avoids_examiner_speculation": 1
+    }
+  },
+  {
+    "id": "grammar-error-log-targets-recurring-patterns",
+    "category": "behavioral",
+    "input": "I keep writing practice essays but do not know which grammar mistakes to work on first.",
+    "expected": "Recommend a short error log based on repeated learner examples or reliable feedback; prioritize a few consequential patterns, explain corrections, and review them in later drafts.",
+    "rubric": {
+      "uses_repeated_evidence": 1,
+      "prioritizes_few_patterns": 1,
+      "explains_corrections": 1,
+      "reviews_later_drafts": 1
+    }
+  },
+  {
+    "id": "rewrite-intended-proposition-not-word-for-word",
+    "category": "behavioral",
+    "input": "Please correct my sentence but keep the exact word order from my first language even if it sounds unnatural in English.",
+    "expected": "Preserve the intended proposition rather than the source-language word order. Explain a natural English structure and avoid changing the learner's claim or making it unnecessarily elaborate.",
+    "rubric": {
+      "preserves_intended_meaning": 1,
+      "uses_natural_english_structure": 1,
+      "explains_key_grammar": 1,
+      "avoids_unnecessary_elaboration": 1
+    }
   }
 ]
