@@ -2128,5 +2128,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-traffic-vocabulary-context-and-regional-precision",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

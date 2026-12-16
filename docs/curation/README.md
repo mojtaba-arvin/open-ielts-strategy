@@ -249,3 +249,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 100 — Speaking Part 3 answer depth](knowledge-curation-batch-100.md)
 
 - [Batch 101 — Learner-generated IELTS Speaking prompts](knowledge-curation-batch-101.md)
+ 
+- [Batch 102 — Traffic and road-condition vocabulary](knowledge-curation-batch-102.md)
