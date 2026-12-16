@@ -2032,5 +2032,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-exam-related-detail-remains-topic-relevant",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
