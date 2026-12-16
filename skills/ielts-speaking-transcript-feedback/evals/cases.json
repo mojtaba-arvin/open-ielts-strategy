@@ -4578,5 +4578,21 @@
       "uses_relevant_support": 1,
       "avoids_unqualified_extreme_claim": 1
     }
+  },
+  {
+    "id": "speaking-brief-self-correction-and-continuation",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1398"
+    ],
+    "input": "Synthetic Speaking response: 'The event was historical—sorry, I mean historic—and it changed how our town celebrates.' The learner then apologizes twice and restarts the entire sentence, losing the point they were developing.",
+    "expected": "Make one concise correction to the intended word, then continue the answer from the original point. Avoid repeated apologies or full-sentence restarts; do not treat every hesitation as a required correction. Do not claim a guaranteed band effect. [Source: TR-1398]",
+    "rubric": {
+      "corrects_material_word_choice_once": 1,
+      "resumes_original_point": 1,
+      "avoids_repeated_apologies": 1,
+      "avoids_unnecessary_restart": 1,
+      "avoids_score_guarantee": 1
+    }
   }
 ]
