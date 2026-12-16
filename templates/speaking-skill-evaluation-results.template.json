@@ -2098,5 +2098,17 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-vary-sentence-frame-by-communicative-function",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-sentence-variation-practice-without-overmonitoring",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
