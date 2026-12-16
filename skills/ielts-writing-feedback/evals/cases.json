@@ -2773,5 +2773,21 @@
       "checks_exact_prompt_relationship": 1,
       "distinguishes_hypothetical_from_verified_evidence": 1
     }
+  },
+  {
+    "id": "writing-evaluate-model-answer-quality-not-advertised-band",
+    "category": "behavioral",
+    "source_ids": [
+      "YT--WkLzgxXo4c"
+    ],
+    "input": "A learner finds an online Task 2 sample labelled Band 9, but it contains unsupported ideas, awkward organization, and questionable vocabulary usage.",
+    "expected": "Treat the advertised band as an unverified claim. Assess task relevance and development, organization, and language accuracy; recommend checking against current official public criteria or qualified feedback. Do not copy questionable language or assign a precise band from insufficient evidence.",
+    "rubric": {
+      "treats_band_label_as_unverified": 1,
+      "checks_task_response_and_development": 1,
+      "checks_organization_and_language_accuracy": 1,
+      "avoids_copying_questionable_language": 1,
+      "avoids_unsupported_precise_band": 1
+    }
   }
 ]
