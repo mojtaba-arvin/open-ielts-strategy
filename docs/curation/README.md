@@ -247,3 +247,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 99 — Task 2 scope and Speaking vocabulary register](knowledge-curation-batch-99.md)
 
 - [Batch 100 — Speaking Part 3 answer depth](knowledge-curation-batch-100.md)
+
+- [Batch 101 — Learner-generated IELTS Speaking prompts](knowledge-curation-batch-101.md)
