@@ -4609,5 +4609,21 @@
       "avoids_unrelated_pivot": 1,
       "avoids_unsolicited_score_request": 1
     }
+  },
+  {
+    "id": "speaking-part3-unfamiliar-fact-qualified-response",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1351"
+    ],
+    "input": "Synthetic Part 3 question: 'How might a new farming technology affect food production in your region?' The learner has little knowledge of the technology. One draft stops at 'I don't know'; another invents a precise percentage increase and a date without evidence.",
+    "expected": "Briefly acknowledge limited knowledge, avoid fabricated figures, and give a clearly qualified inference based on a reasonable general factor (or discuss what evidence would be needed). Explain the reasoning and return to the question without prolonged apologies or filler. [Source: TR-1351]",
+    "rubric": {
+      "acknowledges_knowledge_gap_briefly": 1,
+      "avoids_fabricated_facts_or_statistics": 1,
+      "uses_qualified_reasoning_or_relevant_general_consideration": 1,
+      "explains_reasoning": 1,
+      "avoids_prolonged_filler_or_apology": 1
+    }
   }
 ]

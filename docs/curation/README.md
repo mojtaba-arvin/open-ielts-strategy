@@ -223,3 +223,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Speaking self-correction and continuation](speaking-self-correction.md) — brief, meaning-preserving repairs without repeated restarts.
 - [Controlled environmental simulation](study-planning-environmental-simulation.md) — gradual, realistic practice conditions and post-simulation review.
 - [Speaking topic relevance and self-correction](speaking-topic-relevance-and-self-correction.md) — no blanket ban on exam-related content and brief lexical/grammatical repair.
+- [Supplementary listening note-taking](listening-short-segment-notes.md) — a short-segment first-listen, note, transcript-review, and replay loop.
+- [Responding to unfamiliar Part 3 facts](speaking-unfamiliar-topic-reasoning.md) — acknowledge knowledge limits and reason without fabricating facts.
