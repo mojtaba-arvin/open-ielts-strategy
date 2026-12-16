@@ -4625,5 +4625,37 @@
       "explains_reasoning": 1,
       "avoids_prolonged_filler_or_apology": 1
     }
+  },
+  {
+    "id": "speaking-part2-cue-card-prioritize-task-coverage",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1BiNgS_WBVY"
+    ],
+    "input": "Synthetic Part 2 response plan: the learner has six possible anecdotes and many notes, but the cue card asks for one activity they would like to try and why. Their draft begins with a long background story and does not reach the reasons or relevant details.",
+    "expected": "Narrow the plan to one truthful personal anchor, a direct reason for choosing it, and a small number of concrete details that develop the required cue-card points. Remove optional anecdotes that crowd out task coverage. Recommend timed spoken rehearsal; do not infer actual pace or duration from a written transcript.",
+    "rubric": {
+      "selects_one_relevant_anchor": 1,
+      "covers_required_cue_points": 1,
+      "uses_concrete_development": 1,
+      "removes_distracting_anecdotes": 1,
+      "respects_text_only_timing_limit": 1
+    }
+  },
+  {
+    "id": "speaking-part3-qualify-social-generalizations",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1JPX6a0-SXU"
+    ],
+    "input": "Synthetic Part 3 answer: 'People everywhere are less polite now, and being polite is exactly the same as being kind.' The learner gives no context or explanation.",
+    "expected": "Retain a clear position but qualify the broad social claim by relevant context or variation. Explain the relationship between etiquette and kindness, noting that they can overlap without being identical; use a concise contrast or example and avoid treating one culture or generation as universal.",
+    "rubric": {
+      "qualifies_universal_claim": 1,
+      "explains_reasoning": 1,
+      "distinguishes_related_concepts": 1,
+      "uses_relevant_contrast": 1,
+      "avoids_cultural_overgeneralization": 1
+    }
   }
 ]
