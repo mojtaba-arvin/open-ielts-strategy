@@ -2599,5 +2599,11 @@
       "connects_vocabulary_to_reasoning": 1,
       "rejects_rarity_as_score_shortcut": 1
     }
+  },
+  {
+    "id": "gt-letter-plausible-hypothetical-details",
+    "category": "task1_general_training",
+    "input": "I have never complained about a neighbour's noisy dog. How can I write the IELTS General Training letter?",
+    "expected": "Allow plausible, internally consistent hypothetical details while addressing every bullet point and using a tone suited to the recipient. Do not confuse this with Academic Task 1 or invent visual data."
   }
 ]
