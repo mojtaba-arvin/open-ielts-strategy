@@ -241,3 +241,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 96 — Idiom naturalness, grammar variation, and feedback-led practice](knowledge-curation-batch-96.md)
 
 - [Batch 97 — Task 2 structure, prompt coverage, and lexical precision](knowledge-curation-batch-97.md)
+
+- [Batch 98 — Flexible Speaking sentence patterns](knowledge-curation-batch-98.md)
