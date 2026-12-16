@@ -4799,5 +4799,21 @@
       "avoids_repetition_and_padding": 1,
       "prioritizes_language_control": 1
     }
+  },
+  {
+    "id": "speaking-self-generated-prompts-match-ielts-part-function",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-5ZHxHHkmQqY"
+    ],
+    "input": "A learner wants to make speaking practice more engaging by inventing questions about personal interests. They ask whether any interesting question can be used as IELTS practice.",
+    "expected": "Encourage learner-selected topics, but first match the question's communicative function to the correct part: Part 1 familiar personal questions with concise answers, Part 2 a cue-card task about a person/place/object/event/experience with relevant prompts, and Part 3 broader discussion such as comparisons, causes/effects, advantages/disadvantages, or solutions. Practise in the response style appropriate to that part. An unformatted conversation prompt can be useful for general fluency but is not a test simulation and does not predict actual test content.",
+    "rubric": {
+      "uses_learner_selected_topics": 1,
+      "matches_function_to_part": 1,
+      "preserves_part_specific_response_format": 1,
+      "distinguishes_general_conversation_from_test_simulation": 1,
+      "avoids_test_prediction_claim": 1
+    }
   }
 ]
