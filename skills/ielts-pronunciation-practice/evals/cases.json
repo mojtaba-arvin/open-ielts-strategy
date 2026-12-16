@@ -379,6 +379,12 @@
     "id": "meaning-led-surprise-intonation",
     "category": "behavioral",
     "input": "Help me practise sounding natural when I describe a surprising event in IELTS Speaking.",
-    "expected": "Build a meaning-led thought-group and intonation rehearsal around an original response; avoid exaggerated delivery and do not claim to assess audio that was not supplied."
+    "expected": "Build a meaning-led thought-group and intonation rehearsal around an original response; avoid exaggerated delivery and do not claim to assess audio that was not supplied.",
+    "rubric": {
+      "identifies_communicative_intent": 1,
+      "uses_thought_groups": 1,
+      "avoids_exaggeration": 1,
+      "respects_audio_evidence_boundary": 1
+    }
   }
 ]
