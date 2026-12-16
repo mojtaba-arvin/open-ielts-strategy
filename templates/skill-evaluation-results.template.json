@@ -1108,5 +1108,29 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "writing-topic-vocabulary-concept-network-not-word-list",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "gt-letter-plausible-hypothetical-details",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "academic-task1-time-preposition-meaning",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "academic-task1-overall-average-is-aggregate",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
