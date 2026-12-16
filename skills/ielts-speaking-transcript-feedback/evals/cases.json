@@ -4815,5 +4815,22 @@
       "distinguishes_general_conversation_from_test_simulation": 1,
       "avoids_test_prediction_claim": 1
     }
+  },
+  {
+    "id": "speaking-traffic-vocabulary-context-and-regional-precision",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-6eHAkGgNgNA",
+      "YT-FyiJEFFgXik"
+    ],
+    "input": "A learner is practising an IELTS Speaking Part 3 answer about traffic in their city. They use only vague phrases such as 'traffic is bad' and 'the road is damaged'. Give them precise vocabulary and help them avoid assuming that their city has US-style roads.",
+    "expected": "Distinguish general traffic congestion from a specific traffic jam; use pothole for a hole/depression in a road surface; use roadworks or road construction for work affecting roads; distinguish neutral collision from informal fender-bender for a minor collision. Mention carpool/HOV lanes only if the learner's local system actually has them. For an improvement question, connect a relevant measure to the specific problem and explain the likely effect. Do not prescribe a fixed vocabulary list or promise a band increase.",
+    "rubric": {
+      "distinguishes_related_traffic_terms": 1,
+      "qualifies_region_specific_terms": 1,
+      "matches_register_to_context": 1,
+      "links_part_three_measure_to_problem_and_effect": 1,
+      "avoids_band_score_guarantees": 1
+    }
   }
 ]
