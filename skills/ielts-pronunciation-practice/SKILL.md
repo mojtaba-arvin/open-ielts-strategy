@@ -9,11 +9,11 @@ compatibility: >-
   Text-first coaching with learner-side audio practice; no external tools,
   audio storage, or automatic pronunciation scoring required.
 metadata:
-  version: 0.5.0
+  version: 0.6.0
   output_type: pronunciation-practice
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [TR-1158, YT-hV0mjc23PLY, TR-1415, TR-1428, YT-BFmcx1wya5c, TR-1184]
+  source_ids: [TR-1158, YT-hV0mjc23PLY, TR-1415, TR-1428, YT-BFmcx1wya5c, TR-1184, YT--6dKRVTiECk]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -184,3 +184,8 @@ Use syntax and meaning to identify likely groups: a time or setting phrase, a pe
 Avoid both extremes: speaking continuously so quickly that the listener cannot segment the message, and inserting frequent pauses that break tightly connected words apart. Aim for a controlled pace with brief, meaningful pauses that support comprehension. [Source: YT-hV0mjc23PLY]
 
 Practise by marking thought-group boundaries with slashes in an original short answer, listening to a clear reference model, and shadowing its phrasing. Then record a new response and review whether pauses occur at meaningful boundaries and whether the message remains easy to follow. [Source: YT-hV0mjc23PLY]
+
+
+## Meaning-led expressive intonation
+
+When a response expresses a clear emotion such as surprise, interest, uncertainty, or disappointment, practise how intonation can help communicate that meaning. First identify the intended emotion and key information, then mark natural thought groups and likely prominence, listen to a suitable reference, and rehearse the complete original response. Avoid exaggerating pitch movement or forcing a theatrical delivery; clarity and naturalness matter more than performing a memorized pattern. Review an actual recording or learner-side notes before making claims about the learner's delivery. [Source: YT--6dKRVTiECk]

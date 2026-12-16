@@ -4625,5 +4625,94 @@
       "explains_reasoning": 1,
       "avoids_prolonged_filler_or_apology": 1
     }
+  },
+  {
+    "id": "speaking-part2-cue-card-prioritize-task-coverage",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1BiNgS_WBVY"
+    ],
+    "input": "Synthetic Part 2 response plan: the learner has six possible anecdotes and many notes, but the cue card asks for one activity they would like to try and why. Their draft begins with a long background story and does not reach the reasons or relevant details.",
+    "expected": "Narrow the plan to one truthful personal anchor, a direct reason for choosing it, and a small number of concrete details that develop the required cue-card points. Remove optional anecdotes that crowd out task coverage. Recommend timed spoken rehearsal; do not infer actual pace or duration from a written transcript.",
+    "rubric": {
+      "selects_one_relevant_anchor": 1,
+      "covers_required_cue_points": 1,
+      "uses_concrete_development": 1,
+      "removes_distracting_anecdotes": 1,
+      "respects_text_only_timing_limit": 1
+    }
+  },
+  {
+    "id": "speaking-part3-qualify-social-generalizations",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1JPX6a0-SXU"
+    ],
+    "input": "Synthetic Part 3 answer: 'People everywhere are less polite now, and being polite is exactly the same as being kind.' The learner gives no context or explanation.",
+    "expected": "Retain a clear position but qualify the broad social claim by relevant context or variation. Explain the relationship between etiquette and kindness, noting that they can overlap without being identical; use a concise contrast or example and avoid treating one culture or generation as universal.",
+    "rubric": {
+      "qualifies_universal_claim": 1,
+      "explains_reasoning": 1,
+      "distinguishes_related_concepts": 1,
+      "uses_relevant_contrast": 1,
+      "avoids_cultural_overgeneralization": 1
+    }
+  },
+  {
+    "id": "topic-vocabulary-contextual-fit",
+    "category": "behavioral",
+    "input": "For my Speaking answer about a budget hotel, can I call the room luxurious and the staff impeccable just to sound advanced?",
+    "expected": "Explain that vocabulary must fit the actual meaning and collocations. Offer accurate alternatives or a truthful contrast; do not promise a band increase from advanced words.",
+    "rubric": {
+      "checks_contextual_meaning": 1,
+      "checks_collocation": 1,
+      "offers_accurate_alternative": 1,
+      "avoids_score_guarantee": 1
+    }
+  },
+  {
+    "id": "regional-variety-not-automatically-error",
+    "category": "behavioral",
+    "input": "My English expression is common in my country but less familiar elsewhere. Should I avoid it because IELTS examiners may not know it?",
+    "expected": "Do not label a legitimate English variety as inherently wrong. Assess accuracy, context, register, and likely intelligibility; suggest a broadly understood alternative only when it improves clarity.",
+    "rubric": {
+      "recognizes_variety_difference": 1,
+      "checks_context_and_intelligibility": 1,
+      "avoids_unfounded_examiner_claim": 1
+    }
+  },
+  {
+    "id": "idiom-form-and-pragmatic-fit",
+    "category": "behavioral",
+    "input": "Can I insert several dramatic idioms into every IELTS Speaking answer to sound advanced?",
+    "expected": "Recommend verifying conventional form, meaning, register, and context. Prefer a small number of natural expressions; do not promise a score increase from idiom density.",
+    "rubric": {
+      "checks_idiom_form_and_meaning": 1,
+      "checks_register_and_context": 1,
+      "discourages_forced_idioms": 1
+    }
+  },
+  {
+    "id": "money-vocabulary-semantic-distinctions",
+    "category": "behavioral",
+    "input": "In my Speaking answer, can I use 'frugal', 'stingy', and 'economical' as exact synonyms, and add 'take a shortcut' whenever I talk about money?",
+    "expected": "Distinguish positive/neutral careful spending from negative unwillingness to spend; explain that an idiom may have literal and figurative senses and must fit context. Do not recommend vocabulary lists or idiom density as a score shortcut.",
+    "rubric": {
+      "distinguishes_connotations": 1,
+      "explains_idiom_senses": 1,
+      "avoids_score_shortcut": 1
+    }
+  },
+  {
+    "id": "vocabulary-notebook-active-retrieval",
+    "category": "behavioral",
+    "input": "I have memorized 200 IELTS vocabulary words but cannot use them while speaking. What should I change?",
+    "expected": "Recommend recording contextual meaning, grammar, collocations, register, and an original example; use spaced review, active retrieval, and new sentence production. Prefer a manageable usable set over passive memorization.",
+    "rubric": {
+      "records_context_and_collocation": 1,
+      "uses_spaced_review": 1,
+      "uses_active_retrieval": 1,
+      "produces_original_sentences": 1
+    }
   }
 ]

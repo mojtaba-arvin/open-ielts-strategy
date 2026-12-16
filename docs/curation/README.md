@@ -225,3 +225,15 @@ The sequence labels retained inside individual records are historical identifier
 - [Speaking topic relevance and self-correction](speaking-topic-relevance-and-self-correction.md) — no blanket ban on exam-related content and brief lexical/grammatical repair.
 - [Supplementary listening note-taking](listening-short-segment-notes.md) — a short-segment first-listen, note, transcript-review, and replay loop.
 - [Responding to unfamiliar Part 3 facts](speaking-unfamiliar-topic-reasoning.md) — acknowledge knowledge limits and reason without fabricating facts.
+
+
+## Batch 92 — Focused Speaking answers and precise topic vocabulary
+
+- [Batch 92 — Focused Speaking answers and precise topic vocabulary](knowledge-curation-batch-92.md)
+
+
+- [Batch 93 — Sustainable study planning and context-fit vocabulary](knowledge-curation-batch-93.md)
+
+- [Batch 94 — English-variety awareness, expressive intonation, and General Training letters](knowledge-curation-batch-94.md)
+
+- [Batch 95 — Time references, aggregate charts, and active vocabulary use](knowledge-curation-batch-95.md)

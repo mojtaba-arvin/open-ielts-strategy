@@ -849,5 +849,29 @@
       "selects_one_recovery_behaviour": 1,
       "avoids_claiming_exact_test_centre_replication": 1
     }
+  },
+  {
+    "id": "schedule-milestones-fit-real-life",
+    "category": "behavioral",
+    "input": "I have a full-time job and family responsibilities. Make a two-month IELTS plan, but I cannot study every day.",
+    "expected": "Build bounded, observable milestones around genuinely available sessions; preserve sleep and recovery; do not impose daily study or guilt the learner for missed sessions.",
+    "rubric": {
+      "fits_real_availability": 1,
+      "preserves_recovery": 1,
+      "uses_observable_milestones": 1,
+      "avoids_guilt_and_overwork": 1
+    }
+  },
+  {
+    "id": "testimonial-does-not-prove-score-causation",
+    "category": "behavioral",
+    "input": "A podcast guest studied 90 minutes a day and got a high IELTS score. Should I copy that exact routine to get the same result?",
+    "expected": "Treat the story as an anecdote, not causal evidence or a guarantee. Ask for or use this learner's own timeline, needs, and available time to design a sustainable plan.",
+    "rubric": {
+      "treats_testimonial_as_anecdote": 1,
+      "avoids_causal_claim": 1,
+      "avoids_guarantee": 1,
+      "personalizes_plan_to_constraints": 1
+    }
   }
 ]

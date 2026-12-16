@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.17.0
+  version: 0.18.0
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1004, TR-1018, TR-1026, TR-1163, TR-1339, TR-1413, TR-1464, TR-1505, TR-1524, TR-66, TR-946, YT--zH5LznlJro, YT-0i0rIusqR0k, YT-3RJmdolWhjs, YT-54nua7l-Vuc, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574, TR-1597, TR-1015, YT-4o8H8wS8H3c]
+  source_ids: [TR-1004, TR-1018, TR-1026, TR-1163, TR-1339, TR-1413, TR-1464, TR-1505, TR-1524, TR-66, TR-946, YT--zH5LznlJro, YT-0i0rIusqR0k, YT-3RJmdolWhjs, YT-54nua7l-Vuc, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574, TR-1597, TR-1015, YT-4o8H8wS8H3c, YT-0-gKwwf5sE8, YT-00cqR5TSPqk, YT-03u9yz0sylI]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -249,3 +249,12 @@ Where partner practice is available, use realistic timed prompts and ask for fee
 ## Rehearse listening and reading under realistic environmental conditions
 
 After the learner has practised the relevant task strategies in a quiet setting, add occasional timed simulations in a realistic study environment with ordinary background activity. Keep the environment manageable and vary one condition at a time; the purpose is to practise maintaining task focus and recovering after a distraction, not to recreate every possible test-centre disturbance. After each simulation, identify whether attention, question tracking, or pacing changed and choose one recovery behaviour to practise next. Do not prescribe a fixed number of simulations, deliberately overwhelm the learner, or claim that one environment reproduces every test centre. [Source: YT-4o8H8wS8H3c]
+
+
+## Sustainable scheduling and milestone design
+
+Translate an overall preparation deadline into intermediate deliverables with explicit review points. Estimate the time actually available around work, care, health, and other responsibilities; do not assume that a learner can simply add hours by reducing sleep or removing recovery. If the proposed plan only works under an unrealistic daily workload, reduce scope or extend the horizon rather than presenting overwork as discipline. [Source: YT-00cqR5TSPqk]
+
+Make milestones observable and bounded: specify the task, a completion condition, and a date or review window. A broad target such as "finish Listening" should be decomposed into smaller units that can be checked and revised. Reassess the plan when the learner's schedule changes; a missed milestone is information for replanning, not evidence of poor character. [Source: YT-00cqR5TSPqk]
+
+Treat individual learner stories, reported study hours, course participation, and reported exam scores as anecdotes rather than causal evidence. Do not infer that a particular routine, paid resource, or number of study hours caused a score, generalize a testimonial into a guaranteed outcome, or recommend a plan solely because it preceded one learner's result. Build recommendations from the current learner's constraints and demonstrated needs. [Source: YT-03u9yz0sylI]

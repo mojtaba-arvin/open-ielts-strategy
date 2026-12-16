@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.68.0
+  version: 1.68.4
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1153, TR-1163, TR-1176, TR-1186, TR-1261, TR-1278, TR-1285, TR-1299, TR-1312, TR-1314, TR-1315, TR-1318, TR-1349, TR-1383, TR-1384, TR-1461, TR-1463, TR-1472, TR-1507, TR-1514, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1603, TR-1609, TR-1629, TR-1630, TR-1632, TR-1636, TR-1647, TR-1649, TR-875, TR-885, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, YT-0JVx1Eqem6s, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-2VQY5eP41UE, YT-2_KXCPOWR7E, YT-2sWSjbmErow, YT-2vKbwAuVzw4, YT-3LmnJ8JnG5k, YT-3MLkIGzuz1E, YT-43xi-9m-wX0, YT-4xdktuh6B3U, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1638, TR-1616, TR-1624, TR-1634, TR-1584, TR-1576, TR-1567, TR-1562, TR-1592, TR-1555, TR-1559, TR-1643, TR-1641, TR-1637, TR-1625, TR-1613, TR-1610, TR-1606, TR-1601, TR-1600, TR-1594, TR-1593, TR-1591, TR-1581, TR-1588, TR-1573, TR-1575, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY, YT-2R9cXNltf1c, YT-2cSkrbEshHI, YT-2rPO1Sjou1w, YT-3PXssT4MpMM, TR-1398, TR-961, TR-1532, TR-1351]
+  source_ids: [TR-1153, TR-1163, TR-1176, TR-1186, TR-1261, TR-1278, TR-1285, TR-1299, TR-1312, TR-1314, TR-1315, TR-1318, TR-1349, TR-1383, TR-1384, TR-1461, TR-1463, TR-1472, TR-1507, TR-1514, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1603, TR-1609, TR-1629, TR-1630, TR-1632, TR-1636, TR-1647, TR-1649, TR-875, TR-885, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, YT-0JVx1Eqem6s, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-2VQY5eP41UE, YT-2_KXCPOWR7E, YT-2sWSjbmErow, YT-2vKbwAuVzw4, YT-3LmnJ8JnG5k, YT-3MLkIGzuz1E, YT-43xi-9m-wX0, YT-4xdktuh6B3U, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1638, TR-1616, TR-1624, TR-1634, TR-1584, TR-1576, TR-1567, TR-1562, TR-1592, TR-1555, TR-1559, TR-1643, TR-1641, TR-1637, TR-1625, TR-1613, TR-1610, TR-1606, TR-1601, TR-1600, TR-1594, TR-1593, TR-1591, TR-1581, TR-1588, TR-1573, TR-1575, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY, YT-2R9cXNltf1c, YT-2cSkrbEshHI, YT-2rPO1Sjou1w, YT-3PXssT4MpMM, TR-1398, TR-961, TR-1532, TR-1351, YT-1BiNgS_WBVY, YT-1JPX6a0-SXU, YT-0-gKwwf5sE8, YT--31OhAHRWLE, YT--6dKRVTiECk, YT--MDosPDXY1o, YT--g5oTQb1jHM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -862,3 +862,41 @@ Do not advise a learner to avoid mentioning IELTS or the test merely because the
 ## Part 3: respond when the factual topic is unfamiliar
 
 If a Part 3 question asks about a subject the learner does not know well, acknowledge the knowledge gap briefly rather than inventing facts or statistics. Then, if there is a reasonable basis, offer a clearly qualified inference and explain the reasoning. If there is no sound basis for a guess, discuss a relevant general consideration or say what information would be needed. Avoid prolonged apologies, empty filler, and unsupported certainty; the goal is a relevant, reasoned response, not pretending to be an expert. [Source: TR-1351]
+
+
+## Part 2: focused cue-card development
+
+Plan a Part 2 response around the task's required content rather than a long inventory of possible details. Choose one clear personal anchor, explain why it is relevant, and develop a small number of concrete details that make the account understandable. If an additional anecdote does not fit the cue-card focus or the available response window, leave it out rather than rushing through several unfinished points. Rehearse with the actual task instructions and a timer; transcript-only feedback can review coverage and organization but cannot establish spoken pace or duration. [Source: YT-1BiNgS_WBVY]
+
+When reviewing a sample answer, distinguish its useful structure from its topic-specific content. Do not copy the sample, its personal story, or its distinctive wording. Ask whether the answer addresses each cue-card element, develops rather than merely lists details, and uses the speaker's own experience truthfully. [Source: YT-1BiNgS_WBVY]
+
+## Part 3: qualify broad social claims
+
+For abstract questions about social norms, values, or behaviour, assess whether the response moves beyond an unsupported universal claim. A clear answer can state a general position, explain the reasoning, then qualify its scope by context, generation, community, or situation where relevant. A concise contrast or counterexample can show the limits of an absolute claim without making the answer evasive. [Source: YT-1JPX6a0-SXU]
+
+When a question compares related concepts, identify the dimension being compared instead of treating near-synonyms as fully interchangeable. For example, distinguish outward adherence to etiquette from genuine consideration for another person; explain where they overlap and where they can diverge. Keep the answer focused on the question and avoid presenting one personal or cultural example as universal. [Source: YT-1JPX6a0-SXU]
+
+In text-only feedback, assess the wording and logic of a learner's qualification or contrast. Do not infer tone, facial expression, or actual delivery from a transcript, even when the learner writes that a phrase sounded sarcastic, warm, or dismissive.
+
+
+## Contextual topic vocabulary and lexical accuracy
+
+For familiar personal topics, select vocabulary that accurately describes the learner's actual experience and intended meaning. Check the word's sense, grammatical pattern, collocations, register, and the noun or situation it modifies before recommending it. A sophisticated-looking adjective is not automatically suitable for every noun: distinguish, for example, a person's service, a room's comfort, a facility's technology, and a view's visual quality rather than treating general praise words as interchangeable. [Source: YT-0-gKwwf5sE8]
+
+Teach learners to express a contrast or limitation when it is more truthful than forcing a positive descriptor. A response can describe something as comfortable, practical, or good value without pretending it was luxurious or flawless. Prefer accurate, flexible language over rare vocabulary inserted for display, and never claim that using a particular word guarantees a high band. [Source: YT-0-gKwwf5sE8]
+
+
+## English-variety awareness and lexical precision
+
+Do not treat a regional or national variety of English as inherently incorrect merely because a particular speaker or resource is unfamiliar with it. When reviewing a learner's lexical choice, distinguish a legitimate variety-specific expression from a nonstandard formation, a false friend, or a word used with the wrong sense. Evaluate whether the expression is accurate, contextually appropriate, and likely to be understood in the intended communication setting; ask for context or suggest a widely understood alternative when uncertainty matters. Do not make unsupported claims that an examiner will penalize an unfamiliar variety, and do not require imitation of one national standard. [Source: YT--31OhAHRWLE]
+
+For idioms and expressive phrases, verify the conventional form, meaning, register, and pragmatic fit before recommending them. Prefer a small number of natural expressions that genuinely match the speaker's intended meaning over memorized phrases inserted to sound advanced. Where a phrase conveys emotion, encourage the learner to practise the meaning in a complete response rather than memorizing the phrase in isolation. [Source: YT--6dKRVTiECk]
+
+
+## Topic vocabulary: semantic distinctions and natural use
+
+For money and budgeting topics, distinguish concepts that are related but not interchangeable. A person who spends carefully may be economical or frugal; a person who is unwilling to spend even when appropriate may be described more negatively. An expression about reducing effort, time, or cost may have both a literal and a figurative meaning, so explain the intended sense and check whether it fits the situation before recommending it. Do not encourage learners to memorize a large list of idioms or claim that a particular vocabulary set guarantees a higher score. [Source: YT--MDosPDXY1o]
+
+Build vocabulary as usable knowledge rather than a list of isolated translations. For each new item, record its meaning in context, common grammatical pattern, collocations, register, and an original example relevant to the learner. Review items at spaced intervals, retrieve them without looking, and use them in new spoken or written sentences. A compact set of accurately understood words that the learner can retrieve and use naturally is more useful than a long list that remains passive. [Source: YT--g5oTQb1jHM]
+
+When a learner makes a direct-translation error, explain the English pattern and contrast it with the learner's attempted construction without assuming that every error has the same first-language cause. Practise the target form in several original contexts, including a complete answer, rather than memorizing a single example. [Source: YT--J5zMm4W5G4]
