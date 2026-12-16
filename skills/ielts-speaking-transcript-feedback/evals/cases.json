@@ -4738,5 +4738,35 @@
       "explains_english_construction": 1,
       "recommends_contextual_practice": 1
     }
+  },
+  {
+    "id": "speaking-vary-sentence-frame-by-communicative-function",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-10KtwfTX6Sc"
+    ],
+    "input": "Across several answers, a learner repeatedly starts with the same simple frame and asks for more advanced sentence starters to memorize.",
+    "expected": "Identify the repeated frame and its communicative function. Offer a small number of natural alternatives suited to expressing an opinion, highlighting a feature, explaining a reason, sharing an observation, or contrasting ideas. Do not prescribe mandatory starters or claim complexity guarantees a higher score.",
+    "rubric": {
+      "identifies_repeated_frame": 1,
+      "links_alternatives_to_function": 1,
+      "keeps_structures_natural": 1,
+      "avoids_memorized_starter_list": 1
+    }
+  },
+  {
+    "id": "speaking-sentence-variation-practice-without-overmonitoring",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-10KtwfTX6Sc"
+    ],
+    "input": "A learner tries to change every sentence structure while answering and becomes hesitant and loses the thread of the response.",
+    "expected": "Recommend brief reformulation practice outside live speaking: express one idea in two or three accurate structures, compare emphasis, and choose the clearest natural version. During an answer, prioritize continuity and meaning over constant self-monitoring.",
+    "rubric": {
+      "uses_bounded_reformulation_drill": 1,
+      "compares_meaning_or_emphasis": 1,
+      "prioritizes_continuity": 1,
+      "discourages_live_overmonitoring": 1
+    }
   }
 ]
