@@ -2605,5 +2605,17 @@
     "category": "behavioral",
     "input": "I have never complained about a neighbour's noisy dog. How can I write the IELTS General Training letter?",
     "expected": "Allow plausible, internally consistent hypothetical details while addressing every bullet point and using a tone suited to the recipient. Do not confuse this with Academic Task 1 or invent visual data."
+  },
+  {
+    "id": "academic-task1-time-preposition-meaning",
+    "category": "behavioral",
+    "input": "A learner describes a chart covering 2012 to 2024 as 'during 2012 to 2024' and also uses 'during 2018' for a single point.",
+    "expected": "Explain the difference between a point in time, a bounded date range, and duration within a period. Recommend a construction that matches the intended temporal relationship and the visual; do not mechanically translate a first-language pattern."
+  },
+  {
+    "id": "academic-task1-overall-average-is-aggregate",
+    "category": "behavioral",
+    "input": "A line chart shows three component groups and one overall average line. The learner describes the average as a fourth independent group and invents a calculation method.",
+    "expected": "Explain that the average summarizes the components rather than being an unrelated category. Group and compare meaningful trends, mention the aggregate only where useful, and do not invent its calculation."
   }
 ]
