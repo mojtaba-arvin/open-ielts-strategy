@@ -237,3 +237,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 94 — English-variety awareness, expressive intonation, and General Training letters](knowledge-curation-batch-94.md)
 
 - [Batch 95 — Time references, aggregate charts, and active vocabulary use](knowledge-curation-batch-95.md)
+
+- [Batch 96 — Idiom naturalness, grammar variation, and feedback-led practice](knowledge-curation-batch-96.md)
