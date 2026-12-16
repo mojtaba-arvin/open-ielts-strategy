@@ -18,9 +18,15 @@
 - Test every example against the exact claim and relationship in the prompt.
 - Do not let a story replace the argument or present invented facts as verified evidence.
 
+## Pronunciation practice
+
+- Distinguish sound perception from sound production when diagnosing repeated omissions or confusions.
+- Practise target sounds in meaningful words and phrases, then produce them in original sentences and review a recording.
+- Do not infer first-language causes or make delivery claims from text alone.
+
 ## Evaluation
 
-Three synthetic behavioral cases cover exact prompt relevance, context-sensitive vocabulary register, and idea generation with an example-relevance check.
+Four synthetic behavioral cases cover exact prompt relevance, context-sensitive vocabulary register, Task 2 idea generation, and targeted sound-perception/production practice.
 
 ## Source handling
 
