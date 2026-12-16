@@ -4783,5 +4783,21 @@
       "offers_context_fit_alternative": 1,
       "rejects_rarity_score_claim": 1
     }
+  },
+  {
+    "id": "speaking-part3-variable-answer-depth-no-fixed-minute",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-2RI-a_6eVbc"
+    ],
+    "input": "A learner tries to make every IELTS Speaking Part 3 answer last at least one minute, repeats ideas, and forces advanced vocabulary to fill time.",
+    "expected": "Explain that answer length should follow the question's demands, not a fixed timer. Answer directly, then add relevant reasoning and a useful detail, example, consequence, or qualification. Avoid repetition, unrelated padding, and forced vocabulary.",
+    "rubric": {
+      "rejects_fixed_duration_rule": 1,
+      "answers_directly": 1,
+      "develops_with_relevant_support": 1,
+      "avoids_repetition_and_padding": 1,
+      "prioritizes_language_control": 1
+    }
   }
 ]
