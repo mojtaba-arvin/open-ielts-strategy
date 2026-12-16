@@ -2583,5 +2583,21 @@
       "adapts_to_available_time": 1,
       "avoids_guarantee": 1
     }
+  },
+  {
+    "id": "writing-topic-vocabulary-concept-network-not-word-list",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1DzJ9yb5qZw"
+    ],
+    "input": "Synthetic Task 2 draft about environmental policy: the learner inserts several advanced topic terms from a memorized list, treats two related concepts as exact synonyms, and gives no explanation of how the terms support the argument.",
+    "expected": "Explain the relevant concepts in the learner's own words, distinguish broad labels from narrower processes, check grammatical behaviour and collocations, and use only terms that accurately support a reason or consequence. Recommend independent fact-checking and active sentence practice; do not reward vocabulary rarity or promise a band increase.",
+    "rubric": {
+      "distinguishes_related_concepts": 1,
+      "checks_meaning_and_scope": 1,
+      "checks_collocation_and_grammar": 1,
+      "connects_vocabulary_to_reasoning": 1,
+      "rejects_rarity_as_score_shortcut": 1
+    }
   }
 ]
