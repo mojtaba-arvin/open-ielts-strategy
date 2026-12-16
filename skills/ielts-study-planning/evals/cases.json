@@ -835,5 +835,11 @@
       "checks_scope_and_position": 1,
       "rechecks_alignment": 1
     }
+  },
+  {
+    "id": "study-planning-controlled-environmental-simulation",
+    "category": "behavioral",
+    "input": "A learner completes Listening practice accurately in a silent bedroom but loses their place when people move and speak quietly nearby. They have already learned the question-type strategies and have a test in several weeks.",
+    "expected": "Add an occasional timed practice in a manageable, realistic environment with mild background activity; change one condition at a time, then review whether attention, question tracking, or pacing changed and practise one recovery behaviour. Do not deliberately overwhelm the learner or claim to reproduce every test centre. [Source: YT-4o8H8wS8H3c]"
   }
 ]
