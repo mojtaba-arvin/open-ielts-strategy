@@ -2044,5 +2044,47 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-part2-cue-card-prioritize-task-coverage",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-part3-qualify-social-generalizations",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "topic-vocabulary-contextual-fit",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "regional-variety-not-automatically-error",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "idiom-form-and-pragmatic-fit",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "money-vocabulary-semantic-distinctions",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "vocabulary-notebook-active-retrieval",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
