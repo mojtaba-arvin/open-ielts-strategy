@@ -4714,5 +4714,29 @@
       "uses_active_retrieval": 1,
       "produces_original_sentences": 1
     }
+  },
+  {
+    "id": "idiom-naturalness-over-ornamentation",
+    "category": "behavioral",
+    "input": "I want to add a long idiom and several emphatic adverbs to every Speaking answer so the examiner notices my vocabulary.",
+    "expected": "Explain that idioms and intensifiers are optional; check conventional form, meaning, register, grammatical fit, and pragmatic force. Prefer clear natural wording when uncertain and avoid band guarantees.",
+    "rubric": {
+      "checks_expression_accuracy": 1,
+      "checks_register_and_force": 1,
+      "discourages_forced_ornamentation": 1,
+      "avoids_score_guarantee": 1
+    }
+  },
+  {
+    "id": "grammar-feedback-pattern-not-assumed-transfer",
+    "category": "behavioral",
+    "input": "I made one unusual grammar mistake. Can you tell which language I translated it from and assume I always make this error?",
+    "expected": "Do not infer first language or a stable weakness from one example. Explain the intended English construction and ask for repeated examples or feedback before identifying a recurring pattern.",
+    "rubric": {
+      "avoids_first_language_inference": 1,
+      "avoids_overgeneralizing_one_error": 1,
+      "explains_english_construction": 1,
+      "recommends_contextual_practice": 1
+    }
   }
 ]
