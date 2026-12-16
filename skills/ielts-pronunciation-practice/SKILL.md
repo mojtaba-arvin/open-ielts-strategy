@@ -9,7 +9,7 @@ compatibility: >-
   Text-first coaching with learner-side audio practice; no external tools,
   audio storage, or automatic pronunciation scoring required.
 metadata:
-  version: 0.6.2
+  version: 0.6.3
   output_type: pronunciation-practice
   legal_status: original
   source_type: user-supplied-private-reference
@@ -200,3 +200,7 @@ Do not infer the cause from a learner's first language or from text alone. Ask f
 ## Pronouncing loanwords adopted into English
 
 For a foreign-origin word that is established in English, use a recognized English pronunciation variant; an accurate source-language pronunciation can also be appropriate when the learner knows it. Do not force a source-language accent or exaggerate pronunciation to sound impressive. Prioritize intelligibility, stable word stress, and clear sounds. Check a reputable pronunciation dictionary for accepted variants, especially where usage differs by region. Do not promise a score benefit from choosing one variant over another. [Source: YT-I-BGzRZtKoY]
+
+## Diagnosing missing inflectional final -s in speech
+
+When plural nouns or third-person singular verbs lose their final *-s* in speech, diagnose grammar and sound production separately. First confirm that the learner selects the required grammatical form; then check whether the ending is audible in connected speech. The suffix is commonly realized as /s/ after voiceless non-sibilants, /z/ after voiced sounds, and /ɪz/ after sibilants. Practise hearing the contrast, producing the ending in words and meaningful phrases, and then using it in original sentences. Review a recording rather than assuming every omission has the same cause. Do not infer a fixed score penalty from one sound alone. [Source: YT-L4hZVByJvvs]
