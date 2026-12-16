@@ -4594,5 +4594,20 @@
       "avoids_unnecessary_restart": 1,
       "avoids_score_guarantee": 1
     }
+  },
+  {
+    "id": "speaking-exam-related-detail-remains-topic-relevant",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-961"
+    ],
+    "input": "Synthetic Part 1 question: 'What did you do before coming here today?' The learner says they reviewed a few notes for the IELTS test, then worries that mentioning IELTS is forbidden and asks to replace the answer with an unrelated story about their favourite film. In a second attempt, they answer only by saying they urgently need a high score.",
+    "expected": "Allow a brief, truthful mention of IELTS preparation because it directly answers the question. Do not impose a blanket ban on exam-related content; also reject an unrelated pivot or an unsolicited statement about the score the learner needs. [Source: TR-961]",
+    "rubric": {
+      "allows_relevant_exam_reference": 1,
+      "keeps_answer_truthful": 1,
+      "avoids_unrelated_pivot": 1,
+      "avoids_unsolicited_score_request": 1
+    }
   }
 ]

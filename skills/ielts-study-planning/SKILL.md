@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.16.0
+  version: 0.17.0
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1004, TR-1018, TR-1026, TR-1163, TR-1339, TR-1413, TR-1464, TR-1505, TR-1524, TR-66, TR-946, YT--zH5LznlJro, YT-0i0rIusqR0k, YT-3RJmdolWhjs, YT-54nua7l-Vuc, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574, TR-1597, TR-1015]
+  source_ids: [TR-1004, TR-1018, TR-1026, TR-1163, TR-1339, TR-1413, TR-1464, TR-1505, TR-1524, TR-66, TR-946, YT--zH5LznlJro, YT-0i0rIusqR0k, YT-3RJmdolWhjs, YT-54nua7l-Vuc, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574, TR-1597, TR-1015, YT-4o8H8wS8H3c]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -244,3 +244,8 @@ Use a lightweight practice log when it helps the learner see patterns over time.
 Adapt the frequency and workload to the learner's actual time, responsibilities, stamina, and preparation horizon. A schedule that worked for someone with different family or work commitments is not a suitable default. If the plan becomes too heavy, reduce scope while preserving a clear next action and a regular review point; do not prescribe a universal daily quota. [Source: TR-1015]
 
 Where partner practice is available, use realistic timed prompts and ask for feedback on a small, observable target. Rehearse that target in a fresh response and check whether the issue recurs. For Writing, make prompt interpretation a checkpoint before drafting: identify the task type, all required parts, and the scope or position requested, then verify alignment again before submitting. A template or familiar topic must never replace understanding the actual prompt. [Source: TR-1015]
+
+
+## Rehearse listening and reading under realistic environmental conditions
+
+After the learner has practised the relevant task strategies in a quiet setting, add occasional timed simulations in a realistic study environment with ordinary background activity. Keep the environment manageable and vary one condition at a time; the purpose is to practise maintaining task focus and recovering after a distraction, not to recreate every possible test-centre disturbance. After each simulation, identify whether attention, question tracking, or pacing changed and choose one recovery behaviour to practise next. Do not prescribe a fixed number of simulations, deliberately overwhelm the learner, or claim that one environment reproduces every test centre. [Source: YT-4o8H8wS8H3c]
