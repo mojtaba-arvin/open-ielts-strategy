@@ -9,11 +9,11 @@ compatibility: >-
   Text-first coaching with learner-side audio practice; no external tools,
   audio storage, or automatic pronunciation scoring required.
 metadata:
-  version: 0.6.0
+  version: 0.6.1
   output_type: pronunciation-practice
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [TR-1158, YT-hV0mjc23PLY, TR-1415, TR-1428, YT-BFmcx1wya5c, TR-1184, YT--6dKRVTiECk]
+  source_ids: [TR-1158, YT-hV0mjc23PLY, TR-1415, TR-1428, YT-BFmcx1wya5c, TR-1184, YT--6dKRVTiECk, YT-1qqq9YrkSIw]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -189,3 +189,10 @@ Practise by marking thought-group boundaries with slashes in an original short a
 ## Meaning-led expressive intonation
 
 When a response expresses a clear emotion such as surprise, interest, uncertainty, or disappointment, practise how intonation can help communicate that meaning. First identify the intended emotion and key information, then mark natural thought groups and likely prominence, listen to a suitable reference, and rehearse the complete original response. Avoid exaggerating pitch movement or forcing a theatrical delivery; clarity and naturalness matter more than performing a memorized pattern. Review an actual recording or learner-side notes before making claims about the learner's delivery. [Source: YT--6dKRVTiECk]
+
+
+## Connect sound perception with speech production
+
+When a learner repeatedly omits or confuses a sound, distinguish whether the difficulty is hearing the contrast, producing it, or both. Use a focused cycle: learn the relevant sound pattern, listen to examples in meaningful words and phrases, identify the target sound, practise producing it slowly, then use it in an original sentence and review a recording. For inflectional endings, check both the grammatical form and the audible realization; for other contrasts, use suitable minimal-pair practice without assuming the same difficulty applies to every learner. [Source: YT-1qqq9YrkSIw]
+
+Do not infer the cause from a learner's first language or from text alone. Ask for an audio sample when evaluating production, and separate an auditory discrimination exercise from a claim about the learner's actual pronunciation. [Source: YT-1qqq9YrkSIw]

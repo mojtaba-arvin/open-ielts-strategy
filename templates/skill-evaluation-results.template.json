@@ -1180,5 +1180,23 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "writing-task2-related-topic-is-not-prompt-relevance",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "writing-task2-idea-bank-and-example-relevance-check",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "writing-evaluate-model-answer-quality-not-advertised-band",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

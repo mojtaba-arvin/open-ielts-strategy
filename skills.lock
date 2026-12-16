@@ -65,7 +65,7 @@
     },
     {
       "name": "ielts-pronunciation-practice",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "path": "skills/ielts-pronunciation-practice/SKILL.md",
       "evals": "skills/ielts-pronunciation-practice/evals/cases.json",
       "content_origin": "original",
@@ -76,7 +76,8 @@
         "TR-1428",
         "YT-BFmcx1wya5c",
         "TR-1184",
-        "YT--6dKRVTiECk"
+        "YT--6dKRVTiECk",
+        "YT-1qqq9YrkSIw"
       ],
       "dependencies": [],
       "environment_contracts": [
@@ -133,7 +134,7 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "1.68.6",
+      "version": "1.68.7",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
@@ -257,7 +258,8 @@
         "YT--g5oTQb1jHM",
         "YT--pm_ed9f9mI",
         "YT-0R3jq-uSX1U",
-        "YT-10KtwfTX6Sc"
+        "YT-10KtwfTX6Sc",
+        "YT-18IufAd3OyI"
       ],
       "dependencies": [],
       "environment_contracts": [
@@ -309,7 +311,7 @@
     },
     {
       "name": "ielts-writing-feedback",
-      "version": "0.41.5",
+      "version": "0.41.8",
       "path": "skills/ielts-writing-feedback/SKILL.md",
       "evals": "skills/ielts-writing-feedback/evals/cases.json",
       "content_origin": "original",
@@ -372,7 +374,10 @@
         "YT-0Wfw1Bmt3lQ",
         "YT-0_hs78yWck8",
         "YT-0bg7LrooAYM",
-        "YT-0rMq-q_kGDY"
+        "YT-0rMq-q_kGDY",
+        "YT-1IJEDS3f9_8",
+        "YT-1Il-Fij2Ibk",
+        "YT--WkLzgxXo4c"
       ],
       "dependencies": [],
       "environment_contracts": [

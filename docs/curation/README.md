@@ -243,3 +243,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 97 — Task 2 structure, prompt coverage, and lexical precision](knowledge-curation-batch-97.md)
 
 - [Batch 98 — Flexible Speaking sentence patterns](knowledge-curation-batch-98.md)
+
+- [Batch 99 — Task 2 scope and Speaking vocabulary register](knowledge-curation-batch-99.md)

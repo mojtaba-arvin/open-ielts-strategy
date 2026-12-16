@@ -386,5 +386,21 @@
       "avoids_exaggeration": 1,
       "respects_audio_evidence_boundary": 1
     }
+  },
+  {
+    "id": "pronunciation-link-sound-discrimination-and-production",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-1qqq9YrkSIw"
+    ],
+    "input": "A learner knows a past-tense spelling rule but often misses an audible word ending in listening and omits it when speaking.",
+    "expected": "Explain that perception and production may need separate diagnosis. Recommend a focused cycle of listening for the sound in context, identifying it, practising production, using it in an original sentence, and reviewing a recording. Do not infer the cause from first language or written text alone.",
+    "rubric": {
+      "distinguishes_perception_and_production": 1,
+      "uses_contextual_listening_practice": 1,
+      "includes_targeted_production": 1,
+      "requires_audio_for_delivery_claims": 1,
+      "avoids_first_language_assumption": 1
+    }
   }
 ]
