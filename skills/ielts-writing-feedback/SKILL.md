@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.41.0
+  version: 0.41.1
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -505,3 +505,12 @@ For timed Writing practice, review grammar in a deliberate, targeted pass rather
 Use the learner's own recurring errors to decide which checks deserve the most attention. A short checklist should make review more specific, not force every writer through an identical sequence or a fixed number of minutes. [Source: YT-2vd0I_7kR_4]
 
 Relative clauses and conditionals are useful ways to express relationships such as identification, qualification, cause, or hypothetical consequence. They can contribute to grammatical range when the sentence genuinely needs that relationship and the learner controls the form. Do not insert them merely to make a sentence look complex, require them in every essay, or claim that either structure guarantees a particular band. [Source: YT-2vd0I_7kR_4]
+
+
+### Topic-specific vocabulary: build a precise concept network
+
+Build a compact vocabulary network around the argument a learner may need to express, rather than memorizing a long list of impressive-looking words. Group terms by their role in the topic (for example, causes, mechanisms, impacts, responses, and trade-offs), then verify each term's meaning, scope, grammatical behaviour, and natural collocations before recommending it. [Source: YT-1DzJ9yb5qZw]
+
+Check whether apparently related labels are true synonyms or describe different levels of the same issue. A broad term may cover several processes while a narrower term names only one; substituting them mechanically can make an otherwise fluent argument inaccurate. Encourage learners to define a term in their own words, use it in an independently written sentence, and connect it to a relevant reason or consequence. [Source: YT-1DzJ9yb5qZw]
+
+Treat topic vocabulary as a tool for precise reasoning, not decoration. Recommend only the words that fit the learner's actual claim and register, and check factual relationships independently rather than accepting a memorized definition or example uncritically. Do not imply that inserting advanced terminology guarantees a higher band. [Source: YT-1DzJ9yb5qZw]
