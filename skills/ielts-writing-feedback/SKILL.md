@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.41.3
+  version: 0.41.4
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -534,3 +534,12 @@ Do not apply one preposition mechanically to every chart. First identify what th
 When a visual includes an overall average alongside component groups, identify that the aggregate summarizes or combines the component data rather than representing an independent category. Compare the components to one another first, then describe the overall figure only where it adds a meaningful overview or contrast. Do not treat the average as another unrelated series, repeat every value, or invent how the average was calculated unless the visual or prompt provides that information. [Source: YT--ZjKwgvo19o]
 
 For a chart with several lines or categories, organize the report by meaningful trends or relationships. If an aggregate is derived from the components, keep that relationship explicit and avoid grouping the aggregate with a component merely because their lines look similar. [Source: YT--ZjKwgvo19o]
+
+
+## Grammar feedback: variety, contrast, and recurring patterns
+
+For expressions with recognized variation across English varieties or constructions, distinguish a broadly accepted formal default from an absolute claim that every alternative is wrong. For example, explain the common use of a particular preposition after a descriptive adjective in formal edited prose, while noting that other constructions occur in established usage. Recommend consistency with the learner's target variety and the task's register; do not make unsupported claims about how an examiner will penalize a dialect choice. Keep spelling distinctions between homophones explicit in writing, since spoken pronunciation may not reveal which written form is intended. [Source: YT-0GmeoCNA--A]
+
+Use a short error log to identify the learner's most frequent and consequential grammar patterns. For each pattern, record a learner-authored example, the intended meaning, a corrected form, and one concise explanation. Prioritize a small number of recurring errors and review them in later drafts instead of trying to study every grammar rule at once. Feedback from a teacher or a checking tool can help locate patterns, but the learner should understand and verify the correction rather than accept every automated suggestion uncritically. [Source: YT-0R3jq-uSX1U]
+
+Avoid translating a complete sentence word for word from another language. Start from the intended proposition, choose a natural English sentence structure, and check how the key words combine grammatically. Preserve the learner's meaning while replacing an unnatural construction; do not rewrite it into a more elaborate sentence that changes the claim. [Source: YT-0R3jq-uSX1U]
