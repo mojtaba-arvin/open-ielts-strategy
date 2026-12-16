@@ -598,5 +598,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "listening-short-segment-notes-before-transcript-review",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
