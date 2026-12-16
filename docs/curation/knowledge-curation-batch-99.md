@@ -24,9 +24,16 @@
 - Practise target sounds in meaningful words and phrases, then produce them in original sentences and review a recording.
 - Do not infer first-language causes or make delivery claims from text alone.
 
+## Evaluating third-party sample answers
+
+- Treat advertised band levels as claims, not evidence.
+- Check the author's credibility, task relevance and development, organization, grammar accuracy, and contextual vocabulary use.
+- Compare with current official public assessment criteria or qualified feedback where possible.
+- Do not memorize or adopt questionable language, and do not assign a precise band from insufficient evidence.
+
 ## Evaluation
 
-Four synthetic behavioral cases cover exact prompt relevance, context-sensitive vocabulary register, Task 2 idea generation, and targeted sound-perception/production practice.
+Five synthetic behavioral cases cover exact prompt relevance, context-sensitive vocabulary register, Task 2 idea generation, targeted sound-perception/production practice, and critical appraisal of model answers.
 
 ## Source handling
 
