@@ -4768,5 +4768,20 @@
       "prioritizes_continuity": 1,
       "discourages_live_overmonitoring": 1
     }
+  },
+  {
+    "id": "speaking-vocabulary-sense-and-register-fit",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-18IufAd3OyI"
+    ],
+    "input": "A learner uses a slang expression in a formal or neutral response because they believe uncommon idioms always earn a higher score.",
+    "expected": "Explain the expression's context-dependent meaning and register. Offer a neutral alternative where appropriate and reject the idea that rarity or slang automatically improves a score.",
+    "rubric": {
+      "explains_contextual_sense": 1,
+      "identifies_register": 1,
+      "offers_context_fit_alternative": 1,
+      "rejects_rarity_score_claim": 1
+    }
   }
 ]
