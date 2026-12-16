@@ -11,9 +11,16 @@
 - Check whether slang or informal phrasing fits the communicative context; provide neutral alternatives when useful.
 - Do not equate rarity, emphasis, or slang with a higher score.
 
+## Task 2 idea generation
+
+- Build reusable topic knowledge through regular reading and listening about broad social themes.
+- Use relevant examples and simple journalistic prompts (who, what, when, where, why, how) to develop support; treat this as a flexible brainstorming aid, not a formula.
+- Test every example against the exact claim and relationship in the prompt.
+- Do not let a story replace the argument or present invented facts as verified evidence.
+
 ## Evaluation
 
-Two synthetic behavioral cases cover exact prompt relevance and context-sensitive vocabulary register.
+Three synthetic behavioral cases cover exact prompt relevance, context-sensitive vocabulary register, and idea generation with an example-relevance check.
 
 ## Source handling
 
