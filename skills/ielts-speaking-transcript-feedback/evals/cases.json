@@ -4675,5 +4675,17 @@
     "category": "behavioral",
     "input": "Can I insert several dramatic idioms into every IELTS Speaking answer to sound advanced?",
     "expected": "Recommend verifying conventional form, meaning, register, and context. Prefer a small number of natural expressions; do not promise a score increase from idiom density."
+  },
+  {
+    "id": "money-vocabulary-semantic-distinctions",
+    "category": "behavioral",
+    "input": "In my Speaking answer, can I use 'frugal', 'stingy', and 'economical' as exact synonyms, and add 'take a shortcut' whenever I talk about money?",
+    "expected": "Distinguish positive/neutral careful spending from negative unwillingness to spend; explain that an idiom may have literal and figurative senses and must fit context. Do not recommend vocabulary lists or idiom density as a score shortcut."
+  },
+  {
+    "id": "vocabulary-notebook-active-retrieval",
+    "category": "behavioral",
+    "input": "I have memorized 200 IELTS vocabulary words but cannot use them while speaking. What should I change?",
+    "expected": "Recommend recording contextual meaning, grammar, collocations, register, and an original example; use spaced review, active retrieval, and new sentence production. Prefer a manageable usable set over passive memorization."
   }
 ]
