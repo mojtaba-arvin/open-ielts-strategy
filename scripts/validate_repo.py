@@ -72,6 +72,30 @@ def validate_repository_data(lock, registry, root=ROOT):
                         errors.append(f"{sid}: frontmatter missing {field}")
                 if f"version: {version}" not in fm:
                     errors.append(f"{sid}: version mismatch")
+                source_match = re.search(r"^\\s*source_ids:\\s*\\[(.*?)\\]\\s*$", fm, re.MULTILINE)
+                if source_match is None:
+                    errors.append(f"{sid}: frontmatter missing source_ids list")
+                else:
+                    frontmatter_ids = [
+                        item.strip().strip("\\\"'") for item in source_match.group(1).split(",")
+                        if item.strip()
+                    ]
+                    lock_ids = entry.get("source_ids")
+                    if not isinstance(lock_ids, list) or any(
+                        not isinstance(item, str) or not item for item in lock_ids
+                    ):
+                        errors.append(f"{sid}: skills.lock source_ids must be a list of non-empty strings")
+                    else:
+                        if len(frontmatter_ids) != len(set(frontmatter_ids)):
+                            errors.append(f"{sid}: duplicate source ID in Skill frontmatter")
+                        if len(lock_ids) != len(set(lock_ids)):
+                            errors.append(f"{sid}: duplicate source ID in skills.lock")
+                        if set(frontmatter_ids) != set(lock_ids):
+                            missing = sorted(set(lock_ids) - set(frontmatter_ids))
+                            extra = sorted(set(frontmatter_ids) - set(lock_ids))
+                            errors.append(
+                                f"{sid}: source_ids mismatch (missing_from_skill={missing}, extra_in_skill={extra})"
+                            )
         if cases.is_file():
             try:
                 data = json.loads(cases.read_text(encoding="utf-8"))
