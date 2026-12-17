@@ -36,6 +36,7 @@ Skill files define normative behavior. Evaluation cases live beside each Skill i
 | Evaluation design and review | [Evaluation strategy](agent-system/eval-strategy.md) · [Independent validation protocol](evaluation/independent-validation-protocol.md) · [Practice human review](evaluation/practice-human-review.md) |
 | Writing behavior | [Writing Skill validation](writing-skill-validation.md) |
 | Speaking, Reading, Listening behavior | [Speaking, Reading, and Listening validation](speaking-reading-listening-validation.md) |
+| Pronunciation behavior | [Pronunciation Practice validation](pronunciation-practice-validation.md) |
 | Retained platform evaluation | [Retrieval quality](retrieval-quality-evaluation.md) · [Calibration](calibration.md) · [Calibration audit](calibration-audit.md) · [LLM judge](llm-judge.md) · [Rule-based judge](rule-based-judge.md) |
 
 Synthetic evaluations verify observable Skill behavior and repository contracts. They do not establish learning gains, official band accuracy, examiner agreement, or legal permission.
