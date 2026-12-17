@@ -1,9 +1,5 @@
 {
   "schema_version": 1,
   "trusted_actor_ids": [],
-  "enabled_task_types": [
-    "inspect",
-    "test",
-    "build"
-  ]
+  "enabled_task_types": ["inspect", "test", "build"]
 }
