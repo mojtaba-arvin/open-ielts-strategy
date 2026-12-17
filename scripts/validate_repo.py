@@ -72,12 +72,12 @@ def validate_repository_data(lock, registry, root=ROOT):
                         errors.append(f"{sid}: frontmatter missing {field}")
                 if f"version: {version}" not in fm:
                     errors.append(f"{sid}: version mismatch")
-                source_match = re.search(r"^\\s*source_ids:\\s*\\[(.*?)\\]\\s*$", fm, re.MULTILINE)
+                source_match = re.search(r"^\s*source_ids:\s*\[(.*?)\]\s*$", fm, re.MULTILINE)
                 if source_match is None:
                     errors.append(f"{sid}: frontmatter missing source_ids list")
                 else:
                     frontmatter_ids = [
-                        item.strip().strip("\\\"'") for item in source_match.group(1).split(",")
+                        item.strip().strip('"').strip("'") for item in source_match.group(1).split(",")
                         if item.strip()
                     ]
                     lock_ids = entry.get("source_ids")
