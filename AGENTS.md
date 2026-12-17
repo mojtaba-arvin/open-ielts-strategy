@@ -81,4 +81,4 @@ Use `skills/routing.json` for triggers/exclusions and run
 publication requires independent content, rights, and leakage approvals.
 
 Bootstrap Agent Skills: `.agents/skills/README.md`.
-GitHub operation routing: `.github/agent-capabilities.md`.
+GitHub operation routing: read `.github/agent-capabilities.md`, `.github/agent-gateway.json`, and `.github/agent-gateway-skill.json` before privileged operations.
