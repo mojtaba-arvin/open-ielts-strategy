@@ -63,10 +63,11 @@ def validate_repository_data(lock, registry, root=ROOT):
             errors.append(f"missing {cases.relative_to(root)}")
         if skill.is_file() and valid_version:
             body = skill.read_text(encoding="utf-8")
-            if not body.startswith("---\n") or "\n---\n" not in body[4:]:
+            frontmatter_match = re.match(r"\\A---\\r?\\n(.*?)\\r?\\n---(?:\\r?\\n|\\Z)", body, re.DOTALL)
+            if frontmatter_match is None:
                 errors.append(f"{sid}: invalid frontmatter fence")
             else:
-                fm = body.split("---", 2)[1]
+                fm = frontmatter_match.group(1)
                 for field in ("name:", "description:", "license:", "version:"):
                     if field not in fm:
                         errors.append(f"{sid}: frontmatter missing {field}")
