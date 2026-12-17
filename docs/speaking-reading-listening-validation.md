@@ -17,7 +17,7 @@ Never combine these levels into a single accuracy or quality score.
 
 The checked-in evaluation case files are the stable case inventories:
 
-- Speaking: `skills/ielts-speaking-transcript-feedback/evals/cases.json` (337 cases); blank output template: [speaking results](../templates/speaking-skill-evaluation-results.template.json).
+- Speaking: `skills/ielts-speaking-transcript-feedback/evals/cases.json` (356 cases); blank output template: [speaking results](../templates/speaking-skill-evaluation-results.template.json).
 - Reading: `skills/ielts-reading-strategy/evals/cases.json` (85 cases); blank output template: [reading results](../templates/reading-skill-evaluation-results.template.json).
 - Listening: `skills/ielts-listening-strategy/evals/cases.json` (100 cases); blank output template: [listening results](../templates/listening-skill-evaluation-results.template.json).
 
