@@ -88,6 +88,7 @@ jobs:
           python scripts/evaluate.py --skill ielts-speaking-transcript-feedback
           python scripts/evaluate.py --skill ielts-reading-strategy
           python scripts/evaluate.py --skill ielts-listening-strategy
+          python scripts/evaluate.py --skill ielts-pronunciation-practice
           python scripts/evaluate.py --skill ielts-knowledge-curator
           python scripts/evaluate.py --skill ielts-skill-authoring
       - name: Check source metadata freshness
@@ -98,6 +99,7 @@ jobs:
           python scripts/compose_skills.py --select ielts-speaking-transcript-feedback
           python scripts/compose_skills.py --select ielts-reading-strategy
           python scripts/compose_skills.py --select ielts-listening-strategy
+          python scripts/compose_skills.py --select ielts-pronunciation-practice
           python scripts/compose_skills.py --select ielts-skill-authoring
           python scripts/compose_skills.py --select ielts-knowledge-curator
       - name: Run unit tests
