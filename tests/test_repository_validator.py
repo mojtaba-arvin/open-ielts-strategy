@@ -54,7 +54,7 @@ class RepositoryValidatorShapeTests(unittest.TestCase):
             skill_dir = root / "skills" / "sample-skill"
             (skill_dir / "evals").mkdir(parents=True)
             (skill_dir / "SKILL.md").write_text(
-                "---\nname: sample-skill\ndescription: Sample\nlicense: LICENSE-CONTENT\nversion: 1.0.0\n---\n",
+                "---\nname: sample-skill\ndescription: Sample\nlicense: LICENSE-CONTENT\nversion: 1.0.0\nsource_ids: []\n---\n",
                 encoding="utf-8",
             )
             (skill_dir / "evals" / "cases.json").write_text(
@@ -68,12 +68,41 @@ class RepositoryValidatorShapeTests(unittest.TestCase):
             )
             lock = {
                 "lockfile_version": 1,
-                "skills": [{"name": "sample-skill", "version": "1.0.0", "dependencies": []}],
+                "skills": [{"name": "sample-skill", "version": "1.0.0", "source_ids": [], "dependencies": []}],
             }
             errors, _, _ = validate_repository_data(lock, {"sources": []}, root)
             self.assertIn("sample-skill: evaluation suite must contain at least five cases", errors)
             for category in ("routing_negative", "boundary", "behavioral"):
                 self.assertIn(f"sample-skill: evaluation suite missing required category: {category}", errors)
+
+    def test_skill_source_ids_must_match_lockfile(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            skill_dir = root / "skills" / "sample-skill"
+            (skill_dir / "evals").mkdir(parents=True)
+            (skill_dir / "SKILL.md").write_text(
+                "---\nname: sample-skill\ndescription: Sample\nlicense: LICENSE-CONTENT\nversion: 1.0.0\nsource_ids: [source-a]\n---\n",
+                encoding="utf-8",
+            )
+            valid_cases = [
+                {"id": "positive", "category": "routing_positive", "input": "synthetic input", "expected": "synthetic expected behavior"},
+                {"id": "negative", "category": "routing_negative", "input": "synthetic input", "expected": "synthetic expected behavior"},
+                {"id": "boundary", "category": "boundary", "input": "synthetic input", "expected": "synthetic expected behavior"},
+                {"id": "behavior-a", "category": "behavioral", "input": "synthetic input", "expected": "synthetic expected behavior", "rubric": {"criterion": 1}},
+                {"id": "behavior-b", "category": "behavioral", "input": "synthetic input", "expected": "synthetic expected behavior", "rubric": {"criterion": 1}},
+            ]
+            (skill_dir / "evals" / "cases.json").write_text(json.dumps(valid_cases), encoding="utf-8")
+            lock = {
+                "lockfile_version": 1,
+                "skills": [{
+                    "name": "sample-skill",
+                    "version": "1.0.0",
+                    "source_ids": ["source-a", "source-b"],
+                    "dependencies": [],
+                }],
+            }
+            errors, _, _ = validate_repository_data(lock, {"sources": []}, root)
+            self.assertTrue(any("source_ids mismatch" in error for error in errors))
 
     def test_valid_minimal_repository_metadata_passes(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -81,7 +110,7 @@ class RepositoryValidatorShapeTests(unittest.TestCase):
             skill_dir = root / "skills" / "sample-skill"
             (skill_dir / "evals").mkdir(parents=True)
             (skill_dir / "SKILL.md").write_text(
-                "---\nname: sample-skill\ndescription: Sample\nlicense: LICENSE-CONTENT\nversion: 1.0.0\n---\n",
+                "---\nname: sample-skill\ndescription: Sample\nlicense: LICENSE-CONTENT\nversion: 1.0.0\nsource_ids: []\n---\n",
                 encoding="utf-8",
             )
             valid_cases = [

@@ -13,7 +13,7 @@ metadata:
   output_type: pronunciation-practice
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [TR-1158, YT-hV0mjc23PLY, TR-1415, TR-1428, YT-BFmcx1wya5c, TR-1184, YT--6dKRVTiECk, YT-1qqq9YrkSIw]
+  source_ids: [TR-1158, YT-hV0mjc23PLY, TR-1415, TR-1428, YT-BFmcx1wya5c, TR-1184, YT--6dKRVTiECk, YT-1qqq9YrkSIw, YT-I-BGzRZtKoY, YT-L4hZVByJvvs]
   source_url: ""
   source_timestamp: ""
   source_id: ""

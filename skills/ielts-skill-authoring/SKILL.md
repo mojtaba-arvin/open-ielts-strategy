@@ -10,6 +10,7 @@ metadata:
   version: 0.2.0
   output_type: skill-package-authoring
   legal_status: original
+  source_ids: []
   environment_contracts: "offline-first; evals-before-implementation; semver; lockfile-required"
 ---
 
