@@ -81,7 +81,7 @@ class RepositoryValidatorShapeTests(unittest.TestCase):
             skill_dir = root / "skills" / "sample-skill"
             (skill_dir / "evals").mkdir(parents=True)
             (skill_dir / "SKILL.md").write_text(
-                "---\nname: sample-skill\ndescription: Sample\nlicense: LICENSE-CONTENT\nversion: 1.0.0\nsource_ids: [source-a]\n---\n",
+                "---\nname: sample-skill\ndescription: Sample\nlicense: LICENSE-CONTENT\nversion: 1.0.0\nsource_ids: [YT---source-a]\n---\n",
                 encoding="utf-8",
             )
             valid_cases = [
@@ -97,7 +97,7 @@ class RepositoryValidatorShapeTests(unittest.TestCase):
                 "skills": [{
                     "name": "sample-skill",
                     "version": "1.0.0",
-                    "source_ids": ["source-a", "source-b"],
+                    "source_ids": ["YT---source-a", "source-b"],
                     "dependencies": [],
                 }],
             }
