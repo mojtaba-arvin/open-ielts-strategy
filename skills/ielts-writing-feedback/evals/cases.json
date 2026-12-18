@@ -2867,5 +2867,20 @@
       "keeps_register_consistent": 1,
       "avoids_score_guarantee": 1
     }
+  },
+  {
+    "id": "conjunctive-adverb-comma-splice-boundary",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-UuFtYkeLSHg"
+    ],
+    "input": "Review two synthetic sentences: (1) 'The sample is small, nevertheless the pattern is consistent.' (2) 'The sample is small, but, nevertheless, the pattern is consistent.' Explain the punctuation and the difference between the connectors.",
+    "expected": "Identify sentence 1 as a comma splice: revise it with a semicolon or full stop before 'nevertheless'. Explain that 'but' is a coordinating conjunction and 'nevertheless' is a conjunctive adverb; sentence 2 uses the adverb parenthetically but is stylistically redundant, so prefer one clear connector.",
+    "rubric": {
+      "identifies_comma_splice": 1,
+      "gives_valid_sentence_boundary": 1,
+      "distinguishes_coordinator_from_conjunctive_adverb": 1,
+      "recognizes_redundant_linkers": 1
+    }
   }
 ]
