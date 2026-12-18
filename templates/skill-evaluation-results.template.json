@@ -1198,5 +1198,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "task2-retain-selected-plan-during-drafting",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
