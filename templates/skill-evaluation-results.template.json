@@ -1222,5 +1222,35 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "general-training-formal-letter-signoff-pairs",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "conjunctive-adverb-comma-splice-boundary",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "task2-title-not-required",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "paper-writing-legibility-not-calligraphy",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "attributive-adjective-order-and-economy",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
