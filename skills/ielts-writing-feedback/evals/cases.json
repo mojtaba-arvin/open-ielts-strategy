@@ -2820,5 +2820,21 @@
       "personal_examples_are_optional": 1,
       "prioritizes_reasoning_over_anecdote": 1
     }
+  },
+  {
+    "id": "writing-grammar-range-beyond-complex-sentences",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-mAksn4-ETlQ"
+    ],
+    "input": "A learner believes grammatical range in Task 2 means only complex sentences. They insert several subordinate clauses awkwardly and avoid passive, modal, non-finite, or noun-phrase structures.",
+    "expected": "Explain that grammatical range is broader than sentence type and can include accurate, appropriate use of passives, modals, conditionals, relative clauses, non-finite forms, and complex noun phrases. Recommend choosing structures that fit the intended meaning and evaluating range together with accuracy; do not force complexity. [Source: YT-mAksn4-ETlQ]",
+    "rubric": {
+      "corrects_sentence_only_myth": 1,
+      "identifies_multiple_grammatical_forms": 1,
+      "prioritizes_appropriateness": 1,
+      "prioritizes_accuracy": 1,
+      "avoids_forced_complexity": 1
+    }
   }
 ]
