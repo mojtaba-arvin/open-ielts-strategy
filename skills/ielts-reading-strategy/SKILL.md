@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 1.8.0
+  version: 1.8.1
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169, TR-1444, TR-1614, TR-1620]
+  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169, TR-1444, TR-1614, TR-1620, YT-liFgzx6IjoA]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -189,7 +189,7 @@ When information-location questions are consuming disproportionate time, conside
 
 ## Order-aware sequencing and controlled recovery
 
-When a mixed set includes question types whose answers follow passage order, identify those sets from the actual task format and answer them first. Continue from the location of the previous answer rather than restarting at the beginning, and keep a compact mental map of paragraph topics as you progress. Use that map to orient later non-sequential matching tasks. This is a strategy option, not a universal rule: confirm that the task type supports ordered answers, and never force sequence when the passage does not support it. [Source: TR-1620]
+When a question set has an answer sequence that follows passage order, use the location of the previous answer as a starting point for the next item within that same set. Treat this as a local sequence, not a global cursor across the whole passage. When a new question set or question type begins, re-read its instructions and re-orient for that set; do not assume its answers must appear after the final answer in the previous set. Depending on the format and evidence, searching earlier passage sections again may be necessary. Keep a compact mental map of paragraph topics to support navigation. This is a strategy option, not a universal rule: confirm that the task type supports ordered answers, and never force sequence when the passage does not support it. [Source: TR-1620, YT-liFgzx6IjoA]
 
 For difficult non-sequential items that consume disproportionate time, use a soft time budget calibrated through timed practice. If targeted scanning and context verification do not resolve the item, record a provisional best-supported answer, flag it, and move on; return if time remains or later questions provide useful context. Avoid repeatedly rereading whole paragraphs or comparing every paragraph solely to prove the candidate. [Source: TR-1614]
 

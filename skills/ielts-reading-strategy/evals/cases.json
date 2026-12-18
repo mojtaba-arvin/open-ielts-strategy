@@ -1120,5 +1120,21 @@
       "compares_scope_and_polarity": 1,
       "does_not_force_answer": 1
     }
+  },
+  {
+    "id": "reading-answer-order-is-local-to-question-set",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-liFgzx6IjoA"
+    ],
+    "input": "A learner completes questions 1–5 in an ordered question set, then begins a new question type. They assume the next answer must occur after the last location they found and overlook evidence near the beginning of the passage.",
+    "expected": "Explain that answer order may help within a question set when that format supports it, but it is not a global cursor across separate sets. Re-read the new set's instructions and re-orient for it; search earlier passage sections again when the task and evidence justify it. Verify the complete proposition rather than forcing a sequence. [Source: YT-liFgzx6IjoA]",
+    "rubric": {
+      "identifies_new_question_set": 1,
+      "distinguishes_local_from_global_order": 1,
+      "reorients_for_new_set": 1,
+      "allows_earlier_passage_evidence": 1,
+      "verifies_full_evidence": 1
+    }
   }
 ]
