@@ -2804,5 +2804,21 @@
       "avoids_late_idea_accumulation": 1,
       "allows_revision_for_genuine_mismatch": 1
     }
+  },
+  {
+    "id": "writing-task2-first-person-is-permitted",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-dHu5dBIkSDc"
+    ],
+    "input": "A learner avoids every use of 'I' in Academic Task 2 because they believe first-person pronouns are forbidden, producing awkward passive sentences. They ask whether personal examples are allowed.",
+    "expected": "Explain that first-person pronouns are permitted in Academic and General Training Task 2 when they clarify the writer's position or introduce a relevant personal example. Recommend using them selectively while maintaining a focused, appropriately formal argument. Personal examples can support reasoning but are not mandatory in every essay and should not replace explanation. [Source: YT-dHu5dBIkSDc]",
+    "rubric": {
+      "corrects_first_person_myth": 1,
+      "allows_selective_first_person": 1,
+      "maintains_appropriate_register": 1,
+      "personal_examples_are_optional": 1,
+      "prioritizes_reasoning_over_anecdote": 1
+    }
   }
 ]
