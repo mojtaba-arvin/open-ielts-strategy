@@ -4864,5 +4864,21 @@
       "uses_polite_concise_clarification": 1,
       "respects_text_only_boundary": 1
     }
+  },
+  {
+    "id": "speaking-follow-up-why-neutral-score-inference",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-SOFHBENgaJo"
+    ],
+    "input": "A learner gives a brief Part 1 response. The examiner asks 'Why?' The learner worries this means the examiner is annoyed and their score has already dropped.",
+    "expected": "Explain that the follow-up is an invitation to provide a relevant reason or detail, not reliable evidence of annoyance or an automatic score penalty. Advise answering the specific question directly and proportionately, then stopping when complete. Do not infer tone or score from a text-only transcript and do not pad the answer. [Source: YT-SOFHBENgaJo]",
+    "rubric": {
+      "answers_follow_up_directly": 1,
+      "adds_relevant_reason_or_detail": 1,
+      "keeps_development_proportionate": 1,
+      "avoids_score_inference": 1,
+      "avoids_tone_inference_from_text": 1
+    }
   }
 ]

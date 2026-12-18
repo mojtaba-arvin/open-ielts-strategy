@@ -226,6 +226,7 @@ The sequence labels retained inside individual records are historical identifier
 - [Speaking topic relevance and self-correction](speaking-topic-relevance-and-self-correction.md) — no blanket ban on exam-related content and brief lexical/grammatical repair.
 - [Supplementary listening note-taking](listening-short-segment-notes.md) — a short-segment first-listen, note, transcript-review, and replay loop.
 - [Responding to unfamiliar Part 3 facts](speaking-unfamiliar-topic-reasoning.md) — acknowledge knowledge limits and reason without fabricating facts.
+- [Neutral handling of examiner follow-up prompts](knowledge-curation-batch-105.md) — answer proportionately without inferring examiner emotion or score from a follow-up.
 
 
 - [Listening to the full examiner prompt and clarifying when needed](speaking-examiner-prompt-comprehension.md)
@@ -258,3 +259,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 103 — Pronunciation of English loanwords](knowledge-curation-batch-103.md)
  
 - [Batch 104 — Diagnosing inflectional final -s](knowledge-curation-batch-104.md)
+
+- [Batch 105 — Examiner follow-up prompts and score inference](knowledge-curation-batch-105.md)
