@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 1.8.1
+  version: 1.8.2
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169, TR-1444, TR-1614, TR-1620, YT-liFgzx6IjoA]
+  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169, TR-1444, TR-1614, TR-1620, YT-liFgzx6IjoA, YT-54nua7l-Vuc]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -77,6 +77,15 @@ Use the question cues to locate the relevant passage area, then read the complet
 Evaluate each option against the same evidence standard: supported, contradicted, or not established. Eliminate options that add unsupported details or conflict with the passage; do not select an option simply because it sounds plausible. [Source: TR-114]
 
 If more than one option remains, return to the passage and compare the full proposition, paraphrase, scope, and qualifications. Make a best-supported choice only after this review; an educated choice is not a random guess or a shortcut around missing evidence. [Source: TR-114]
+
+
+## Rehearsing a response to reading-test anxiety
+
+When a learner reports that anxiety disrupts their use of otherwise familiar reading strategies, distinguish that performance barrier from a comprehension or evidence-reasoning gap. Do not infer anxiety from an incorrect answer alone. Help the learner identify the situations in which they tend to lose focus and choose a brief, familiar reset that feels comfortable, such as a natural breath and noticing their feet on the floor. Avoid physiological claims, mandatory breath counts, or promises that a technique will eliminate anxiety. [Source: YT-54nua7l-Vuc]
+
+Rehearse the chosen reset during ordinary reading practice before relying on it in a test. Begin with low-pressure comprehension activities, then return to IELTS-style timed practice and, if useful, vary the practice setting gradually within manageable limits. The goal is to practise noticing the pressure response, using a familiar reset, and returning to the next evidence-based reading step—not to create overwhelming distractions or prescribe noisy environments. [Source: YT-54nua7l-Vuc]
+
+After resetting, resume with one concrete action: restate the question's proposition, locate a likely evidence area, and verify the candidate sentence and context. Keep the routine brief and learner-selected; it complements rather than replaces question-format knowledge, evidence checks, or appropriate support for persistent distress. Do not guarantee score improvement. [Source: YT-54nua7l-Vuc]
 
 ## Limitations
 No official test content, official answer key, certification, official score, examiner equivalence, guaranteed score improvement, or legal permission to reuse third-party material is implied.
