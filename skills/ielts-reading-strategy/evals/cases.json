@@ -1136,5 +1136,22 @@
       "allows_earlier_passage_evidence": 1,
       "verifies_full_evidence": 1
     }
+  },
+  {
+    "id": "reading-anxiety-reset-rehearsed-before-timed-practice",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-54nua7l-Vuc"
+    ],
+    "input": "A learner says they freeze when they reach a dense IELTS-style Reading passage. They know how to locate evidence, but panic makes them abandon the process. They ask whether they should just keep doing full mock tests.",
+    "expected": "Distinguish the learner-reported anxiety barrier from a reading-strategy gap. Help them choose a brief, comfortable reset and rehearse it first in low-pressure reading activities, then in realistic timed practice with only manageable variation in conditions. After resetting, return to one concrete evidence-based step. Do not prescribe a fixed breath count, force distracting environments, make clinical claims, or guarantee a score increase.",
+    "rubric": {
+      "identifies_reported_anxiety_barrier": 1,
+      "offers_learner_selected_brief_reset": 1,
+      "rehearses_before_test_conditions": 1,
+      "keeps_conditions_manageable": 1,
+      "returns_to_evidence_based_step": 1,
+      "avoids_clinical_claims_and_score_guarantees": 1
+    }
   }
 ]
