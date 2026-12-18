@@ -5055,5 +5055,20 @@
       "accounts_for_register": 1,
       "avoids_forced_linkers": 1
     }
+  },
+  {
+    "id": "stance-markers-not-generic-fillers",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-WTOdX0BiUsg"
+    ],
+    "input": "In response to 'What's your favourite colour?', a learner says 'Honestly, my favourite colour is blue' and asks for a more impressive replacement. They also propose using 'frankly' in every Part 1 answer.",
+    "expected": "Explain that 'honestly' and 'frankly' are stance markers, not generic transitions. They are unnecessary before a simple preference; use one only when candour or a potentially contentious opinion is genuinely relevant. Account for the more formal/direct tone of 'frankly' and avoid mechanical repetition.",
+    "rubric": {
+      "identifies_stance_marker_function": 1,
+      "recognizes_unnecessary_context": 1,
+      "accounts_for_register": 1,
+      "avoids_mechanical_replacement": 1
+    }
   }
 ]
