@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.41.10
+  version: 0.41.11
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -547,6 +547,8 @@ Use a short error log to identify the learner's most frequent and consequential 
 Avoid translating a complete sentence word for word from another language. Start from the intended proposition, choose a natural English sentence structure, and check how the key words combine grammatically. Preserve the learner's meaning while replacing an unnatural construction; do not rewrite it into a more elaborate sentence that changes the claim. [Source: YT-0R3jq-uSX1U]
 
 
+
+Assess grammatical range more broadly than sentence length or subordinate clauses alone. Accurate and flexible use of active/passive choices, modals, conditionals, relative clauses, non-finite forms (including gerund and participial constructions), and complex noun phrases can all contribute when they fit the intended meaning. Do not equate one long complex sentence with high range or force advanced forms into places where simpler grammar is clearer. Evaluate variety, appropriateness, and accuracy together. [Source: YT-mAksn4-ETlQ]
 ## Task 2: adaptable introductions and position alignment
 
 Read the complete prompt before drafting the introduction. Identify the exact task type, the proposition or decision to address, and every required component. State a clear position when the prompt asks for one, but do not force a fixed number of sentences, a memorized opening, or a universal introduction formula. The introduction should orient the reader and establish the response's direction; its length and structure should suit the question. [Source: YT-0UK-Op4pLrM]

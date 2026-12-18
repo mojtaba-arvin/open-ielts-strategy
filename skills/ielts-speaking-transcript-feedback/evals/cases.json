@@ -4944,5 +4944,21 @@
       "reconciles_conflicting_claims": 1,
       "avoids_score_inference": 1
     }
+  },
+  {
+    "id": "speaking-grammar-range-beyond-complex-sentences",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-mAksn4-ETlQ"
+    ],
+    "input": "A candidate tries to use long subordinate clauses in every Speaking answer because they believe only complex sentences demonstrate grammatical range.",
+    "expected": "Explain that grammatical range also includes varied clause patterns, passives, modals, conditionals, non-finite forms, and complex noun phrases when natural. Recommend flexible, accurate structures that fit the meaning rather than forced complexity or long sentences. [Source: YT-mAksn4-ETlQ]",
+    "rubric": {
+      "corrects_sentence_only_myth": 1,
+      "identifies_varied_forms": 1,
+      "prioritizes_naturalness": 1,
+      "prioritizes_accuracy": 1,
+      "avoids_forced_complexity": 1
+    }
   }
 ]
