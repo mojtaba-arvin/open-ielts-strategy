@@ -279,3 +279,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 113 — Cue-card bullets as planning prompts](knowledge-curation-batch-113.md)
 
 - [Batch 114 — Recovering from unfamiliar Part 3 questions](knowledge-curation-batch-114.md)
+
+- [Batch 115 — Expressing preferences with both options](knowledge-curation-batch-115.md)
