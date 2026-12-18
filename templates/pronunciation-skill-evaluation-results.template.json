@@ -202,5 +202,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "pronunciation-paraphrase-when-nonessential-word-is-uncertain",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
