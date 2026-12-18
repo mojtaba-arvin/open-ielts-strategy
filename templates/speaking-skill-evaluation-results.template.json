@@ -2200,5 +2200,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-part2-person-in-news-requires-real-news-coverage",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
