@@ -4848,5 +4848,21 @@
       "answers_actual_question": 1,
       "does_not_infer_audio_from_text": 1
     }
+  },
+  {
+    "id": "speaking-clarify-specific-unfamiliar-question-word",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-G6G7U_Fgz8Q"
+    ],
+    "input": "A learner says they understand an examiner's question except for one unfamiliar word. They ask whether they should guess its meaning and continue answering.",
+    "expected": "Recommend a brief, polite request for the meaning of that specific word, or ask for a synonym/example or rephrasing. Do not pretend to understand or guess from context if that could change the question. If the entire question was missed, request repetition. Do not promise the examiner will define the word or claim a score effect; text-only review cannot verify audio. [Source: YT-G6G7U_Fgz8Q]",
+    "rubric": {
+      "identifies_specific_unclear_term": 1,
+      "requests_definition_or_example": 1,
+      "avoids_guessing": 1,
+      "uses_polite_concise_clarification": 1,
+      "respects_text_only_boundary": 1
+    }
   }
 ]
