@@ -32,7 +32,7 @@ python3 scripts/evaluate.py \
   --with-skill /path/to/with-skill-results.json
 ```
 
-The evaluator's output is descriptive only for the selected cases, model, prompts, settings, Skill revision, and judging process.
+The evaluator reports descriptive resolution rates, paired improved/regressed/unchanged case counts, and mean score delta by case ID. These fixed-suite transitions can reveal regressions but do not establish actual pronunciation, learner benefit, or causal effectiveness. Output remains descriptive only for the selected cases, model, prompts, settings, Skill revision, and judging process.
 
 ## B. Private pronunciation practice
 
