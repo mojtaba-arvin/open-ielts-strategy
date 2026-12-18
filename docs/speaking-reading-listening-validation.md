@@ -39,7 +39,7 @@ python3 scripts/evaluate.py \
   --with-skill /path/to/with-skill-results.json
 ```
 
-Use `ielts-reading-strategy` or `ielts-listening-strategy` for the other Skills. The output is descriptive for the selected cases, model, prompts, settings, and judging process only. Do not interpret it as proof of learning gains or official band accuracy.
+Use `ielts-reading-strategy` or `ielts-listening-strategy` for the other Skills. The output includes descriptive resolution rates, paired improved/regressed/unchanged case counts, and mean score delta. Cases are paired by ID, not row order, so regressions remain visible even when the aggregate rate rises. It is descriptive for the selected cases, model, prompts, settings, and judging process only; do not interpret it as proof of learning gains or official band accuracy.
 
 ## B. Module-specific private practice
 
