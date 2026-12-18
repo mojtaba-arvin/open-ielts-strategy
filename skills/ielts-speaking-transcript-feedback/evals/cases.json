@@ -4880,5 +4880,21 @@
       "avoids_score_inference": 1,
       "avoids_tone_inference_from_text": 1
     }
+  },
+  {
+    "id": "speaking-part3-connect-linked-domains",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-UQvU9mcZb6c"
+    ],
+    "input": "A Part 3 question asks how technology influences the art world. The learner responds with separate lists of technology devices and types of art but never explains how the two are connected.",
+    "expected": "Coach the learner to identify the relationship the question asks about and make that connection explicit—for example, how technology changes the creation, distribution, access, or evaluation of art. Develop one clear point with a relevant explanation and illustration rather than disconnected mini-answers or a generic list. Do not impose a fixed number of examples or claim a guaranteed band effect. [Source: YT-UQvU9mcZb6c]",
+    "rubric": {
+      "addresses_both_domains": 1,
+      "explains_the_relationship": 1,
+      "uses_relevant_support": 1,
+      "avoids_disconnected_lists": 1,
+      "avoids_fixed_script": 1
+    }
   }
 ]
