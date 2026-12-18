@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.25.0
+  version: 0.25.1
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1203, TR-1480, TR-1519, TR-1526, TR-967, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9Ge70q3IgFE, YT-9ei5uyDjEKc, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621, TR-1615, YT-1pN62xwqVSU, TR-1068]
+  source_ids: [TR-1163, TR-1203, TR-1480, TR-1519, TR-1526, TR-967, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9Ge70q3IgFE, YT-9ei5uyDjEKc, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621, TR-1615, YT-1pN62xwqVSU, TR-1068, YT-VFz_efwctpg]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -85,6 +85,15 @@ When reviewing learner-created notes, distinguish the initial mention, the corre
 
 ## Safety and rights
 Use original explanations, synthetic examples, learner-authored notes, and learner-supplied material the learner is authorized to use for private analysis. Such material is ephemeral input: never commit it to fixtures, logs, or repository artifacts. Do not fetch, scrape, ingest, transcribe, transform, quote, reproduce, store, or redistribute official IELTS audio, recordings, transcripts, questions, answer keys, candidate responses, paid-preparation materials, or other third-party test content. Do not add learner submissions to repository fixtures or training corpora. A public URL, attribution, or availability is not permission.
+
+
+## Distinguishing similar spoken numbers
+
+When learners confuse number pairs such as 13/30, 14/40, or 15/50, practise perception and production together rather than memorizing written digits alone. Use short minimal-pair drills: listen, write the number, say it aloud, then listen again and check. [Source: YT-VFz_efwctpg]
+
+In many accents, -teen forms tend to carry stronger stress toward the end, while -ty forms tend to stress the first syllable. Treat this as a useful cue, not a universal rule: accent, speaking rate, emphasis, and connected speech can change how a number sounds. Never decide from stress alone. [Source: YT-VFz_efwctpg]
+
+Move from isolated pairs to mixed numbers in natural phrases and varied audio. Use the question and surrounding context to verify the magnitude, unit, and quantity requested; context supports listening but must not replace what the speaker actually said. [Source: YT-VFz_efwctpg]
 
 ## Limitations
 No audio processing, speech recognition, transcription, official test content, answer-key verification, official score, examiner equivalence, guaranteed score improvement, or legal permission to reuse third-party material is provided or implied.

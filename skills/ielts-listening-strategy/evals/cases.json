@@ -1346,5 +1346,22 @@
       "replays_without_reading": 1,
       "distinguishes_supplementary_practice_from_test_strategy": 1
     }
+  },
+  {
+    "id": "listening-teen-ty-number-contrast-perception-and-production",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-VFz_efwctpg"
+    ],
+    "input": "A learner repeatedly confuses 15 and 50 in IELTS Listening recordings. They ask whether memorizing a written list of numbers is enough.",
+    "expected": "Recommend paired perception-and-production practice: listen to contrasting numbers, write what was heard, say each number, and check again. Explain the common -teen/-ty stress tendency as a cue that varies by accent and rate, not a guarantee. Then practise mixed numbers in natural phrases and verify magnitude and units using both the audio and question context.",
+    "rubric": {
+      "uses_listen_write_say_check_cycle": 1,
+      "explains_teen_ty_stress_cautiously": 1,
+      "acknowledges_accent_and_rate_variation": 1,
+      "progresses_to_natural_mixed_audio": 1,
+      "verifies_magnitude_and_units_in_context": 1,
+      "avoids_stress_only_guessing": 1
+    }
   }
 ]
