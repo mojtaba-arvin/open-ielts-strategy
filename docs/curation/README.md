@@ -277,3 +277,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 112 — Grammatical range beyond complex sentences](knowledge-curation-batch-112.md)
 
 - [Batch 113 — Cue-card bullets as planning prompts](knowledge-curation-batch-113.md)
+
+- [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
