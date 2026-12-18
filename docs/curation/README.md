@@ -228,6 +228,8 @@ The sequence labels retained inside individual records are historical identifier
 - [Responding to unfamiliar Part 3 facts](speaking-unfamiliar-topic-reasoning.md) — acknowledge knowledge limits and reason without fabricating facts.
 
 
+- [Listening to the full examiner prompt and clarifying when needed](speaking-examiner-prompt-comprehension.md)
+
 ## Batch 92 — Focused Speaking answers and precise topic vocabulary
 
 - [Batch 92 — Focused Speaking answers and precise topic vocabulary](knowledge-curation-batch-92.md)
