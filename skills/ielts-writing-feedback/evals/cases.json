@@ -2925,5 +2925,35 @@
       "prioritizes_precision_over_stacking": 1,
       "avoids_score_guarantee": 1
     }
+  },
+  {
+    "id": "plural-looking-singular-nouns-subject-verb-agreement",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-_twgTyXRQt0"
+    ],
+    "input": "Choose the correct verbs and explain the pattern: 'The news is/are encouraging'; 'Mathematics is/are useful'; 'The two series is/are different.'",
+    "expected": "Use singular agreement with 'news' and 'mathematics' in these senses, but plural agreement with 'the two series'. A final -s does not determine grammatical number; check the noun's meaning and referent.",
+    "rubric": {
+      "matches_news_and_mathematics_with_singular_verbs": 1,
+      "recognizes_plural_two_series": 1,
+      "explains_number_depends_on_meaning": 1,
+      "avoids_blanket_rule": 1
+    }
+  },
+  {
+    "id": "causal-connectors-match-syntax-and-register",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-aIBmNDBon8k"
+    ],
+    "input": "Explain the grammar in these sentences: (1) 'I stayed home because it was raining.' (2) 'I stayed home due to the rain.' (3) 'I stayed home due to it was raining.'",
+    "expected": "Sentence 1 is correct because 'because' introduces a finite clause. Sentence 2 is correct because 'due to' takes a noun phrase. Sentence 3 is incorrect; use 'due to the rain' or 'because it was raining'. 'Since' and 'as' can introduce causal clauses but may be ambiguous. Do not choose longer connectors merely to sound advanced.",
+    "rubric": {
+      "identifies_because_clause_pattern": 1,
+      "identifies_due_to_phrase_pattern": 1,
+      "corrects_malformed_due_to_clause": 1,
+      "accounts_for_ambiguity_and_register": 1
+    }
   }
 ]

@@ -2224,5 +2224,17 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "examiner-note-taking-not-a-score-signal",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "test-day-arousal-reappraisal-is-optional",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
