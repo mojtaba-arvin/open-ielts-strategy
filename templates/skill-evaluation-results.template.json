@@ -1210,11 +1210,5 @@
     "passed": false,
     "score": 0,
     "notes": ""
-  },
-  {
-    "case_id": "reading-answer-order-is-local-to-question-set",
-    "passed": false,
-    "score": 0,
-    "notes": ""
   }
 ]
