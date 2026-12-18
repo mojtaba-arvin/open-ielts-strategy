@@ -2182,5 +2182,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-part2-bullets-guide-not-checklist",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
