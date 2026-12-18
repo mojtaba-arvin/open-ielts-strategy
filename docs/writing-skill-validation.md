@@ -34,7 +34,7 @@ python3 scripts/evaluate.py \
   --with-skill /path/to/with-skill-results.json
 ```
 
-The evaluator reports descriptive resolution rates and their difference. The result is valid only for the selected cases, model, prompts, settings, Skill revision, and judging process. A positive difference is not proof that the Skill caused better learning or predicts an IELTS score.
+The evaluator reports descriptive resolution rates and their difference, plus paired improved/regressed/unchanged case counts and the mean score delta. Pairing is by case ID, not row order. These transitions help expose regressions that an aggregate rate can hide; they remain descriptive only. The result is valid only for the selected cases, model, prompts, settings, Skill revision, and judging process. A positive difference is not proof that the Skill caused better learning or predicts an IELTS score.
 
 ## B. Run one private learner practice session
 
