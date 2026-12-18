@@ -1204,5 +1204,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "writing-task2-first-person-is-permitted",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
