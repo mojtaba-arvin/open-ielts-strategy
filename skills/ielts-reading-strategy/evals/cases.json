@@ -1170,5 +1170,20 @@
       "avoids_order_and_position_assumptions": 1,
       "uses_adaptive_time_budget": 1
     }
+  },
+  {
+    "id": "matching-headings-can-cover-a-multi-paragraph-section",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Xo8ooD31arw"
+    ],
+    "input": "In a matching-headings task, the instructions say one heading applies to a section made up of paragraphs C and D. Should the learner choose a separate heading for each paragraph?",
+    "expected": "Follow the stated mapping: treat C and D as one section, identify their shared main idea or purpose, and choose one heading that accurately covers both paragraphs. Do not force a one-to-one mapping or select a heading that matches only one detail.",
+    "rubric": {
+      "follows_task_mapping": 1,
+      "synthesizes_shared_main_idea": 1,
+      "checks_heading_against_both_paragraphs": 1,
+      "rejects_detail_only_match": 1
+    }
   }
 ]

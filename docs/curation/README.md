@@ -296,4 +296,20 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 120 — Grounded map orientation in Academic Task 1](knowledge-curation-batch-120.md)
 
+- [Batch 121 — Formal General Training letter sign-offs](knowledge-curation-batch-121.md)
+
+- [Batch 122 — Conjunctive adverbs and sentence boundaries](knowledge-curation-batch-122.md)
+
+- [Batch 123 — Writing titles and paper-response legibility](knowledge-curation-batch-123.md)
+
+- [Batch 124 — Optional spoken answer closure](knowledge-curation-batch-124.md)
+
+- [Batch 125 — Spoken linkers by discourse function](knowledge-curation-batch-125.md)
+
+- [Batch 126 — Stance markers and honest opinion framing](knowledge-curation-batch-126.md)
+
+- [Batch 127 — Attributive adjective order](knowledge-curation-batch-127.md)
+
+- [Batch 128 — Multi-paragraph matching headings](knowledge-curation-batch-128.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

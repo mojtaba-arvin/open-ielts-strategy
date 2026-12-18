@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.41.12
+  version: 0.41.16
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -49,9 +49,19 @@ Do not trigger for speaking practice, general grammar questions without a draft,
 - General Training Task 1: assess whether the letter fulfils its purpose, addresses every requested point, uses an appropriate tone for its audience, and is organized clearly. Do not demand a chart overview, visual-data comparisons, or data accuracy checks for a letter.
 - Ambiguous Task 1: do not assume Academic or General Training. Ask whether the task is a visual report or a letter; until clarified, limit feedback to aspects that do not depend on the task subtype.
 
+## Task 2 presentation
+
+A separate title is not required for IELTS Writing Task 2 unless the task instructions explicitly request one. Do not spend planning or writing time on a decorative title; use the opening paragraph to introduce the topic and state a clear position or response. A title cannot substitute for a relevant introduction or thesis. [Source: YT-V8JwE9qBzJA]
+
+## Paper-based response legibility
+
+For paper-based responses, prioritize legibility over decorative neatness. Letters, word boundaries, and punctuation must be readable enough for the response to be assessed; handwriting need not be calligraphic. Do not equate untidy-but-readable script with a language error or infer handwriting quality from typed text. This text-only Skill cannot inspect a handwriting sample. [Source: YT-V8JwE9qBzJA]
+
 ### General Training Task 1: letters
 
 Identify the letter's purpose, intended reader, and relationship before evaluating tone. The register may be informal, semi-formal, or formal; judge it against the actual audience and communicative purpose rather than assuming every letter should sound formal. Keep the chosen register consistent throughout the letter, including vocabulary, phrasing, and transitions. [Source: TR-1515]
+
+For a formal General Training letter, match the complimentary close to the salutation. In conventional British-style correspondence, use "Yours faithfully" after "Dear Sir or Madam" when the recipient is not named, and "Yours sincerely" after a named salutation such as "Dear Ms Patel". Keep the close appropriate to the recipient and the letter's register. Treat these as conventions, not a band-score shortcut; follow explicit task context if it indicates another convention. [Source: YT-Uonzo4Jltok]
 
 Check that every bullet point or requested element in the prompt is addressed sufficiently. Do not treat one brief mention as automatically adequate, and do not impose a universal requirement for exactly two ideas under every bullet point; evaluate whether the point is relevantly and adequately developed for the task. [Source: TR-1515]
 
@@ -484,6 +494,14 @@ For General Training letters, identify the audience, relationship, and purpose b
 Use a relative clause to identify a person or thing or to add a relevant supplementary detail. Choose the pronoun from both the antecedent and the clause type: **who** normally refers to people; **which** refers to things and animals; **that** can refer to people, animals, or things in defining clauses. Both **who** and **which** can introduce defining or non-defining clauses. Do not repeat the overgeneralization that **which** is restricted to non-defining clauses. [Source: TR-1299] [Reference: Cambridge Grammar](https://dictionary.cambridge.org/grammar/british-grammar/pronouns-relative)
 
 A defining relative clause identifies which person or thing is meant and is not separated by commas. A non-defining relative clause adds supplementary information and is separated by commas in writing. Decide which meaning the sentence needs: if the clause narrows the reference, it is defining; if it simply adds an aside about an already identified referent, it is non-defining. Do not insert commas merely because a clause begins with **who** or **which**. [Source: TR-1299] [Reference: Cambridge Grammar](https://dictionary.cambridge.org/grammar/british-grammar/defining-and-non-defining)
+
+## Attributive adjective order
+
+When several adjectives precede a noun, use the conventional sequence as a guide: opinion → size → age → shape → colour → origin → material → purpose, with quantity before the adjectives. Material and purpose typically sit close to the noun. Treat this as a tendency rather than a rigid formula: common collocations, intended meaning, and natural usage matter. Prefer the one or two precise modifiers the sentence needs instead of stacking adjectives to appear advanced. [Source: YT-XdPYzfnsFIA]
+
+## Conjunctive adverbs and sentence boundaries
+
+Distinguish coordinating conjunctions such as *but* and *yet* from conjunctive adverbs such as *however* and *nevertheless*. A conjunctive adverb cannot join two independent clauses with a comma alone: use a semicolon or a full stop before it, then punctuate the following clause appropriately. A coordinating conjunction can join independent clauses with a comma before the conjunction. If a conjunctive adverb is inserted parenthetically after a coordinator, set it off with commas when that interruption is intended; do not mechanically add commas around every adverb or stack redundant connectors. [Source: YT-UuFtYkeLSHg]
 
 Use **that** only in defining clauses; do not use it to introduce a non-defining clause. In some defining clauses, the relative pronoun may be omitted when it is the object of the relative clause. Do not omit it when it is the subject, and do not omit the pronoun from a non-defining clause. Check the grammatical role before deleting a pronoun. [Reference: Cambridge Grammar](https://dictionary.cambridge.org/grammar/british-grammar/relative-pronouns)
 

@@ -2206,5 +2206,23 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "optional-spoken-conclusion-not-required",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "linking-phrases-match-discourse-function",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "stance-markers-not-generic-fillers",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
