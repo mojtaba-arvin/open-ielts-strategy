@@ -306,4 +306,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 125 — Spoken linkers by discourse function](knowledge-curation-batch-125.md)
 
+- [Batch 126 — Stance markers and honest opinion framing](knowledge-curation-batch-126.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
