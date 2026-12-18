@@ -5025,5 +5025,20 @@
       "rejects_invented_news_or_biography": 1,
       "keeps_answer_relevant_to_cue_card": 1
     }
+  },
+  {
+    "id": "optional-spoken-conclusion-not-required",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-VaHUg5NfPFQ"
+    ],
+    "input": "A learner has answered a Part 1 or Part 3 question with a direct position and two relevant details, but notices they are beginning to repeat themselves. They ask whether every answer needs a conclusion phrase such as 'all in all'.",
+    "expected": "Explain that a concise summative phrase can be used if it genuinely closes a developed answer, but a conclusion is not required every time. Choose a phrase that fits the register, and stop rather than adding a formulaic ending or filler.",
+    "rubric": {
+      "states_conclusion_is_optional": 1,
+      "uses_closure_only_if_summative": 1,
+      "avoids_formulaic_padding": 1,
+      "maintains_register": 1
+    }
   }
 ]
