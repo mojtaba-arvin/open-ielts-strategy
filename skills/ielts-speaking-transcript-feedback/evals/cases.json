@@ -4896,5 +4896,21 @@
       "avoids_disconnected_lists": 1,
       "avoids_fixed_script": 1
     }
+  },
+  {
+    "id": "speaking-part1-work-study-opener-concise",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-XMbuci7iBEI"
+    ],
+    "input": "The examiner asks, 'Do you work or are you a student?' The learner responds with a long description of their job before the examiner has asked a substantive work-related question.",
+    "expected": "Explain that this opening prompt identifies which topic may follow. Recommend a short factual answer, usually one sentence, then wait for the examiner's substantive follow-up. Do not apply a fixed sentence-count rule to all Part 1 answers or claim a score effect. [Source: YT-XMbuci7iBEI]",
+    "rubric": {
+      "identifies_classification_prompt": 1,
+      "answers_status_directly": 1,
+      "keeps_opener_brief": 1,
+      "waits_for_substantive_follow_up": 1,
+      "avoids_fixed_length_generalization": 1
+    }
   }
 ]
