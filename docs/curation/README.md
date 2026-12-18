@@ -310,4 +310,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 127 — Attributive adjective order](knowledge-curation-batch-127.md)
 
+- [Batch 128 — Multi-paragraph matching headings](knowledge-curation-batch-128.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
