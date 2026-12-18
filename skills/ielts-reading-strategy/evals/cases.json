@@ -1153,5 +1153,22 @@
       "returns_to_evidence_based_step": 1,
       "avoids_clinical_claims_and_score_guarantees": 1
     }
+  },
+  {
+    "id": "reading-matching-information-paragraphs-not-headings",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-StokKrfNBIk"
+    ],
+    "input": "A learner is answering a matching-information-to-paragraphs item. Two paragraphs both discuss education, so they choose the first one with that keyword. The statement actually asks which paragraph explains the specific method a researcher used. What should they do?",
+    "expected": "Explain that matching information seeks the requested detail, not the paragraph's main idea. Search for paraphrases of the method throughout candidate paragraphs, including body and later sentences. Compare the exact detail and its context; do not rely on topic overlap, paragraph position, or assumed answer order. Use a soft time budget and flag the item if a focused search does not resolve it.",
+    "rubric": {
+      "distinguishes_detail_from_main_idea": 1,
+      "searches_for_paraphrase": 1,
+      "checks_entire_paragraph": 1,
+      "rejects_topic_overlap_as_proof": 1,
+      "avoids_order_and_position_assumptions": 1,
+      "uses_adaptive_time_budget": 1
+    }
   }
 ]
