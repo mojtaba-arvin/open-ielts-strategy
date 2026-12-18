@@ -4976,5 +4976,22 @@
       "develops_coherent_response": 1,
       "avoids_mechanical_checklist": 1
     }
+  },
+  {
+    "id": "speaking-part3-recover-from-unfamiliar-question",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-tlYcR9Hgso8"
+    ],
+    "input": "In Part 3, a candidate receives an unfamiliar abstract question, pauses for a long time trying to recall a prepared answer, and considers inventing a statistic or pretending to know facts.",
+    "expected": "Advise against bluffing or waiting silently for a memorized answer. Use a brief natural thinking phrase if useful, identify an aspect that can be addressed, and reason from a relevant general principle, cause, consequence, or familiar comparison. Qualify uncertainty and stay on the actual question. If the question itself was not understood, ask for repetition or clarification. Avoid a fixed script or padding. [Source: YT-tlYcR9Hgso8]",
+    "rubric": {
+      "avoids_bluffing": 1,
+      "avoids_long_silent_search": 1,
+      "uses_relevant_reasoning": 1,
+      "qualifies_uncertainty": 1,
+      "maintains_prompt_relevance": 1,
+      "requests_clarification_when_needed": 1
+    }
   }
 ]
