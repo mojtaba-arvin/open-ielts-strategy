@@ -261,3 +261,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 104 — Diagnosing inflectional final -s](knowledge-curation-batch-104.md)
 
 - [Batch 105 — Examiner follow-up prompts and score inference](knowledge-curation-batch-105.md)
+
+- [Batch 106 — Connecting domains in Part 3 prompts](knowledge-curation-batch-106.md)
