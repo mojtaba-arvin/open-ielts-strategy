@@ -302,4 +302,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 123 — Writing titles and paper-response legibility](knowledge-curation-batch-123.md)
 
+- [Batch 124 — Optional spoken answer closure](knowledge-curation-batch-124.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
