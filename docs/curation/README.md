@@ -285,3 +285,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 114 — Recovering from unfamiliar Part 3 questions](knowledge-curation-batch-114.md)
 
 - [Batch 115 — Expressing preferences with both options](knowledge-curation-batch-115.md)
+
+- [Batch 116 — Matching information to paragraphs](knowledge-curation-batch-116.md)

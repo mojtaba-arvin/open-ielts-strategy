@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 1.8.2
+  version: 1.8.3
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169, TR-1444, TR-1614, TR-1620, YT-liFgzx6IjoA, YT-54nua7l-Vuc]
+  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169, TR-1444, TR-1614, TR-1620, YT-liFgzx6IjoA, YT-54nua7l-Vuc, YT-StokKrfNBIk]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -86,6 +86,15 @@ When a learner reports that anxiety disrupts their use of otherwise familiar rea
 Rehearse the chosen reset during ordinary reading practice before relying on it in a test. Begin with low-pressure comprehension activities, then return to IELTS-style timed practice and, if useful, vary the practice setting gradually within manageable limits. The goal is to practise noticing the pressure response, using a familiar reset, and returning to the next evidence-based reading step—not to create overwhelming distractions or prescribe noisy environments. [Source: YT-54nua7l-Vuc]
 
 After resetting, resume with one concrete action: restate the question's proposition, locate a likely evidence area, and verify the candidate sentence and context. Keep the routine brief and learner-selected; it complements rather than replaces question-format knowledge, evidence checks, or appropriate support for persistent distress. Do not guarantee score improvement. [Source: YT-54nua7l-Vuc]
+
+
+## Matching information to paragraphs
+
+Treat matching-information items as a search for a particular detail, event, reason, example, or relationship inside a paragraph—not as a search for the paragraph's overall heading. The requested detail may appear in the middle or end of a paragraph, and the wording is commonly paraphrased. [Source: YT-StokKrfNBIk]
+
+For each statement, mark the exact information requested and its qualifiers. Scan for likely paraphrases, then verify the complete detail in context. If several paragraphs share the broad topic, choose only the paragraph that supports the specific detail; topic overlap alone is not enough. Do not assume answers follow passage order or that the first/last sentence contains the evidence. [Source: YT-StokKrfNBIk]
+
+Keep a compact map of paragraph topics to guide navigation, but do not treat it as proof. If a focused search of likely paragraphs does not resolve an item, flag it and move on; return if time remains. Use a soft time budget calibrated through practice, not a fixed one-minute rule. [Source: YT-StokKrfNBIk]
 
 ## Limitations
 No official test content, official answer key, certification, official score, examiner equivalence, guaranteed score improvement, or legal permission to reuse third-party material is implied.
