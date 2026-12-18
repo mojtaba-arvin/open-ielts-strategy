@@ -2194,5 +2194,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-preference-like-both-vs-prefer",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
