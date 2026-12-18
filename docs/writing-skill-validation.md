@@ -17,6 +17,8 @@ Never combine these levels into one “accuracy” or “quality” score.
 
 The repository case suite is the stable test set. It currently lives at `skills/ielts-writing-feedback/evals/cases.json`.
 
+Current repository baseline (2026-12-18): Writing Feedback v0.41.12, 66 registered source IDs, 204 unique cases, and a matching 204-row blank result template. Resolve the exact commit SHA from `skills.lock` for every experiment; this protocol is not a substitute for recording the tested commit.
+
 1. Choose a fixed model/version and record its identifier, date, and relevant settings in a private experiment note. If the interface does not expose a stable model version, record that limitation.
 2. Use a fresh conversation for each case and condition. Do not reuse hidden conversation context.
 3. Resolve the Writing Skill version from the `ielts-writing-feedback` entry in `skills.lock`. Supply the exact `SKILL.md` contents from the commit being evaluated; record the Skill version and 40-character commit SHA in the private experiment note. Do not use an older version copied from this protocol or a floating branch URL. Run the exact case input once without the Writing Skill and once with that exact Skill text. Keep all other instructions identical.

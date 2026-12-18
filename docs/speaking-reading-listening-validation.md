@@ -15,11 +15,13 @@ Never combine these levels into a single accuracy or quality score.
 
 ## A. Synthetic regression comparison
 
+Current locked baselines (2026-12-18) are recorded below. Resolve the exact tested commit from `skills.lock` for each experiment; do not rely on a floating branch or an older protocol snapshot.
+
 The checked-in evaluation case files are the stable case inventories:
 
-- Speaking: `skills/ielts-speaking-transcript-feedback/evals/cases.json` (356 cases); blank output template: [speaking results](../templates/speaking-skill-evaluation-results.template.json).
-- Reading: `skills/ielts-reading-strategy/evals/cases.json` (85 cases); blank output template: [reading results](../templates/reading-skill-evaluation-results.template.json).
-- Listening: `skills/ielts-listening-strategy/evals/cases.json` (100 cases); blank output template: [listening results](../templates/listening-skill-evaluation-results.template.json).
+- Speaking: `skills/ielts-speaking-transcript-feedback/evals/cases.json` (v1.68.21; 137 registered source IDs; 368 cases); blank output template: [speaking results](../templates/speaking-skill-evaluation-results.template.json) (368 rows).
+- Reading: `skills/ielts-reading-strategy/evals/cases.json` (v1.8.3; 19 registered source IDs; 88 cases); blank output template: [reading results](../templates/reading-skill-evaluation-results.template.json) (88 rows).
+- Listening: `skills/ielts-listening-strategy/evals/cases.json` (v0.25.1; 28 registered source IDs; 102 cases); blank output template: [listening results](../templates/listening-skill-evaluation-results.template.json) (102 rows).
 
 For each Skill independently:
 
