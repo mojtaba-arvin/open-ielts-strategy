@@ -4993,5 +4993,21 @@
       "maintains_prompt_relevance": 1,
       "requests_clarification_when_needed": 1
     }
+  },
+  {
+    "id": "speaking-preference-like-both-vs-prefer",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-u6iqVarBPYE"
+    ],
+    "input": "The examiner asks, 'Do you prefer chocolate or strawberry ice cream?' The learner likes both and says, 'I prefer both.'",
+    "expected": "Explain that the learner does not need to invent a choice. For two equally liked options, say 'I like both chocolate and strawberry' and briefly explain why. 'Prefer' is comparative: use 'I prefer chocolate to strawberry' when choosing one, or specify the comparison group if both are preferred over a third option. [Source: YT-u6iqVarBPYE]",
+    "rubric": {
+      "preserves_honest_preference": 1,
+      "corrects_prefer_both_standalone": 1,
+      "offers_natural_like_both_alternative": 1,
+      "explains_prefer_comparison_pattern": 1,
+      "avoids_forced_choice": 1
+    }
   }
 ]
