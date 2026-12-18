@@ -5009,5 +5009,21 @@
       "explains_prefer_comparison_pattern": 1,
       "avoids_forced_choice": 1
     }
+  },
+  {
+    "id": "speaking-part2-person-in-news-requires-real-news-coverage",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-6jICwppxxxo"
+    ],
+    "input": "A cue card asks the learner to describe a person in the news they would like to meet. The learner proposes an admired social-media creator who has not appeared in news coverage and suggests inventing a news story to make the answer fit.",
+    "expected": "Explain that 'in the news' is a factual constraint, not simply 'famous'. Suggest choosing a real identifiable person who has appeared in a news report, briefly mention a known report or event accurately, and explain why the learner would like to meet them. Do not invent coverage, biography, achievements, or quotations; if uncertain, choose a better-supported candidate.",
+    "rubric": {
+      "recognizes_news_coverage_constraint": 1,
+      "selects_real_identifiable_person": 1,
+      "uses_only_accurate_known_details": 1,
+      "rejects_invented_news_or_biography": 1,
+      "keeps_answer_relevant_to_cue_card": 1
+    }
   }
 ]
