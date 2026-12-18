@@ -298,4 +298,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 121 — Formal General Training letter sign-offs](knowledge-curation-batch-121.md)
 
+- [Batch 122 — Conjunctive adverbs and sentence boundaries](knowledge-curation-batch-122.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
