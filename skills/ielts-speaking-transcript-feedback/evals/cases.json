@@ -5040,5 +5040,20 @@
       "avoids_formulaic_padding": 1,
       "maintains_register": 1
     }
+  },
+  {
+    "id": "linking-phrases-match-discourse-function",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Wm0av-67WYQ"
+    ],
+    "input": "A learner proposes using 'on the other hand' to add another supporting reason, 'nevertheless' to introduce a result, and 'for example' before a contrast. They want to use these phrases in every Part 3 answer.",
+    "expected": "Explain the function of each connector: 'on the other hand' signals a contrast or alternative, 'nevertheless' signals concession or contrast, and 'for example' introduces an illustration. Suggest a result connector only when a consequence is intended, and advise against forcing a linker into every answer.",
+    "rubric": {
+      "matches_connector_to_relation": 1,
+      "corrects_misused_connectors": 1,
+      "accounts_for_register": 1,
+      "avoids_forced_linkers": 1
+    }
   }
 ]
