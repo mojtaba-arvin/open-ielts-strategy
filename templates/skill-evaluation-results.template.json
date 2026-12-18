@@ -1264,5 +1264,17 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "cause-effect-task2-prompt-coverage",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "comparative-superlative-forms-and-intensifiers",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

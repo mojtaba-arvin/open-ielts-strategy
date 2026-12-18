@@ -5100,5 +5100,20 @@
       "avoids_guarantee": 1,
       "offers_alternative_if_unhelpful": 1
     }
+  },
+  {
+    "id": "speaking-band-reflects-performance-across-all-parts",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-bisZWwZtZ3E"
+    ],
+    "input": "A learner says they answered Part 1 well but struggled in Part 2. They ask whether their Speaking band is automatically capped and whether Parts 2 and 3 are weighted more heavily.",
+    "expected": "Explain that the Speaking result reflects performance across the test against the assessment criteria. Do not assign separate part scores, claim a fixed part-specific weighting, or infer an automatic cap from one answer. Use each part for diagnostic feedback and recommend balanced practice.",
+    "rubric": {
+      "explains_overall_assessment": 1,
+      "rejects_unsupported_part_weighting": 1,
+      "rejects_automatic_cap": 1,
+      "recommends_balanced_practice": 1
+    }
   }
 ]

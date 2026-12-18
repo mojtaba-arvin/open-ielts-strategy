@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.41.18
+  version: 0.41.20
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA, YT-_twgTyXRQt0, YT-aIBmNDBon8k]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA, YT-_twgTyXRQt0, YT-aIBmNDBon8k, YT-bMu5uALBPLU, YT-bmkKNP1WxTk]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -263,6 +263,8 @@ Distinguish the comparison word "than" from the time/order word "then". They are
 
 When correcting a comparison, preserve the intended relationship and compare like with like. Do not mechanically replace every "than" with "from", because "than" remains necessary in comparative structures such as comparisons of degree. [Source: TR-1349]
 
+Use comparative forms to compare items and superlatives to identify an extreme within a defined set. Short adjectives often take *-er/-est*, while many longer adjectives use *more/most*; irregular forms include *good/better/best* and *bad/worse/worst*. Intensifiers such as *much*, *far*, *slightly*, and *a little* can modify a comparative (*much higher*, *slightly lower*). Avoid double marking (*more better*, *most easiest*) and make the comparison set clear. Treat these patterns as guidance for accurate meaning, not a reason to add unnecessary comparisons. [Source: YT-bmkKNP1WxTk]
+
 
 ### Task 2: prompt paraphrase and introduction alignment
 
@@ -282,6 +284,8 @@ When paraphrasing, preserve qualifiers, comparisons, conditions, and the strengt
 For a problem-solution prompt, map each requested part before drafting: identify the cause or causes the task asks about, then plan a remedy that directly addresses the selected cause. Keep each paragraph focused on its assigned question and make the connection between the proposed remedy and the cause explicit. Do not list many loosely related causes or solutions when a smaller, well-supported line of reasoning answers the prompt; equally, do not omit plural requirements or other elements the prompt explicitly requests. [Source: TR-1433]
 
 If an initial solution is unrealistic or unlikely to be implemented, state that limitation accurately and develop a more feasible alternative that still addresses the identified cause. Do not present an impractical proposal as if it were readily achievable, and do not use an unrelated example merely to add detail. [Source: TR-1433]
+
+Classify a Task 2 prompt by the operations it explicitly requests, not only by a familiar essay label. If it asks for reasons or causes and consequences or effects, develop those causes and resulting effects; do not add solutions unless the prompt asks for them. If it asks for problems and solutions, or causes and solutions, cover those requested parts instead. Translate each clause of the prompt into a response requirement before choosing paragraph organization; do not impose a fixed paragraph count. [Source: YT-bMu5uALBPLU]
 
 ### Task 2: develop and support ideas before drafting
 

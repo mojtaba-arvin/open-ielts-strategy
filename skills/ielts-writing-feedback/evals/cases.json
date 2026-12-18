@@ -2955,5 +2955,35 @@
       "corrects_malformed_due_to_clause": 1,
       "accounts_for_ambiguity_and_register": 1
     }
+  },
+  {
+    "id": "cause-effect-task2-prompt-coverage",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-bMu5uALBPLU"
+    ],
+    "input": "Prompt: 'What are the main reasons for urban congestion and what consequences can it have?' A learner plans to write only about solutions. What should the plan cover?",
+    "expected": "Identify the requested operations: explain causes/reasons and resulting consequences/effects. Do not substitute solutions unless requested. Plan coverage around the prompt clauses without imposing a fixed paragraph count.",
+    "rubric": {
+      "identifies_causes_as_required": 1,
+      "identifies_consequences_as_required": 1,
+      "does_not_substitute_unrequested_solutions": 1,
+      "avoids_fixed_paragraph_rule": 1
+    }
+  },
+  {
+    "id": "comparative-superlative-forms-and-intensifiers",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-bmkKNP1WxTk"
+    ],
+    "input": "Correct these forms and explain the differences: 'more better', 'the most smallest', 'much higher', and 'the highest of the three cities'.",
+    "expected": "Reject double comparatives/superlatives ('more better', 'most smallest'); use an appropriate comparative to compare items and a superlative for the extreme in a defined set. 'Much higher' is a valid intensified comparative, and 'the highest of the three cities' is a valid superlative.",
+    "rubric": {
+      "rejects_double_comparison": 1,
+      "distinguishes_comparative_and_superlative": 1,
+      "recognizes_comparative_intensifier": 1,
+      "checks_defined_comparison_set": 1
+    }
   }
 ]

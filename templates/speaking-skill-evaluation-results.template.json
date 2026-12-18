@@ -2236,5 +2236,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-band-reflects-performance-across-all-parts",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

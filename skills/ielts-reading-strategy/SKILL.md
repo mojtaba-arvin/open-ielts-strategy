@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 1.8.4
+  version: 1.8.5
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169, TR-1444, TR-1614, TR-1620, YT-liFgzx6IjoA, YT-54nua7l-Vuc, YT-StokKrfNBIk, YT-Xo8ooD31arw]
+  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169, TR-1444, TR-1614, TR-1620, YT-liFgzx6IjoA, YT-54nua7l-Vuc, YT-StokKrfNBIk, YT-Xo8ooD31arw, YT-axA-kWJAokk]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -93,6 +93,8 @@ After resetting, resume with one concrete action: restate the question's proposi
 Treat matching-information items as a search for a particular detail, event, reason, example, or relationship inside a paragraph—not as a search for the paragraph's overall heading. The requested detail may appear in the middle or end of a paragraph, and the wording is commonly paraphrased. [Source: YT-StokKrfNBIk]
 
 For each statement, mark the exact information requested and its qualifiers. Scan for likely paraphrases, then verify the complete detail in context. If several paragraphs share the broad topic, choose only the paragraph that supports the specific detail; topic overlap alone is not enough. Do not assume answers follow passage order or that the first/last sentence contains the evidence. [Source: YT-StokKrfNBIk]
+
+Do not require the question and passage to use the same grammatical voice. A passive question can match an active statement, or vice versa: map the agent, action, and affected item, then compare the underlying proposition. For example, *How can money be saved while travelling?* may match *Travellers can reduce costs by booking early*. Verify that time, polarity, scope, and the actual relationship are preserved; a change of voice alone does not make the statements different. [Source: YT-axA-kWJAokk]
 
 Keep a compact map of paragraph topics to guide navigation, but do not treat it as proof. If a focused search of likely paragraphs does not resolve an item, flag it and move on; return if time remains. Use a soft time budget calibrated through practice, not a fixed one-minute rule. [Source: YT-StokKrfNBIk]
 
