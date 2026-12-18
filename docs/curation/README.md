@@ -296,4 +296,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 120 — Grounded map orientation in Academic Task 1](knowledge-curation-batch-120.md)
 
+- [Batch 121 — Formal General Training letter sign-offs](knowledge-curation-batch-121.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
