@@ -265,3 +265,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 106 — Connecting domains in Part 3 prompts](knowledge-curation-batch-106.md)
 
 - [Batch 107 — Brief response to the work/study opener](knowledge-curation-batch-107.md)
+
+- [Batch 108 — First-person pronouns in Task 2](knowledge-curation-batch-108.md)
