@@ -4912,5 +4912,21 @@
       "waits_for_substantive_follow_up": 1,
       "avoids_fixed_length_generalization": 1
     }
+  },
+  {
+    "id": "speaking-cultural-term-english-equivalent-or-gloss",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-hFzOnl0rZXg"
+    ],
+    "input": "A learner wants to use a local-language word for a traditional item in a Speaking answer. An accurate English equivalent exists for one item, but another has no concise English equivalent.",
+    "expected": "Advise using the established English term where it accurately names the item. Where no concise equivalent exists, keep the familiar local name and immediately explain its broad category and one or two distinguishing features in English. Do not leave it unexplained, invent a misleading translation, or assume the examiner knows it. Keep personal names authentic and use established English place names where available. [Source: YT-hFzOnl0rZXg]",
+    "rubric": {
+      "uses_accurate_english_equivalent_when_available": 1,
+      "retains_local_term_when_no_equivalent": 1,
+      "provides_immediate_english_gloss": 1,
+      "avoids_unexplained_code_switching": 1,
+      "handles_person_and_place_names_appropriately": 1
+    }
   }
 ]
