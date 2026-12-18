@@ -2882,5 +2882,33 @@
       "distinguishes_coordinator_from_conjunctive_adverb": 1,
       "recognizes_redundant_linkers": 1
     }
+  },
+  {
+    "id": "task2-title-not-required",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-V8JwE9qBzJA"
+    ],
+    "input": "A learner asks whether they should spend time inventing a catchy title for an IELTS Writing Task 2 essay.",
+    "expected": "Explain that a separate title is not required unless the task instructions request one. Prioritize a prompt-responsive introduction and clear position instead; do not claim that a title is a scoring shortcut.",
+    "rubric": {
+      "states_title_not_required": 1,
+      "prioritizes_direct_response": 1,
+      "avoids_score_shortcut_claim": 1
+    }
+  },
+  {
+    "id": "paper-writing-legibility-not-calligraphy",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-V8JwE9qBzJA"
+    ],
+    "input": "A learner says their paper-based IELTS handwriting is untidy but readable and asks whether it must be beautiful. They provide typed text only.",
+    "expected": "Distinguish legibility from decorative neatness: writing must be readable, but it need not be calligraphic. Do not infer the handwriting quality from typed text or make unsupported score claims.",
+    "rubric": {
+      "distinguishes_legibility_from_neatness": 1,
+      "does_not_infer_handwriting_from_typed_text": 1,
+      "avoids_unsupported_score_claim": 1
+    }
   }
 ]
