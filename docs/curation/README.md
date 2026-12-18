@@ -13,6 +13,10 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Lexical precision and language variety](lexical-precision-and-language-variety.md)
 - [Integrated study habits and descriptive vocabulary](integrated-study-habits-and-descriptive-vocabulary.md)
 
+## Reading
+
+- [Reading-test anxiety reset and rehearsal](reading-test-anxiety-reset-and-rehearsal.md)
+
 ## Writing
 
 - [Focused grammar control](writing-focused-grammar-control.md)
