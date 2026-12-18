@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 1.8.3
+  version: 1.8.4
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169, TR-1444, TR-1614, TR-1620, YT-liFgzx6IjoA, YT-54nua7l-Vuc, YT-StokKrfNBIk]
+  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169, TR-1444, TR-1614, TR-1620, YT-liFgzx6IjoA, YT-54nua7l-Vuc, YT-StokKrfNBIk, YT-Xo8ooD31arw]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -177,6 +177,8 @@ Practise the sequence without a timer until the evidence checks are consistent. 
 ## Matching paragraph headings vs locating specific information
 
 Treat matching headings as a main-idea task. Read for the paragraph's overall purpose and central point, not for one attractive detail or repeated keyword. A heading should represent the paragraph as a whole; reject an option that describes only a minor example or one supporting fact. [Source: TR-644]
+
+Follow the exact mapping in the task instructions: some matching-headings tasks assign one heading to each paragraph, while others ask for a heading for a section containing multiple paragraphs. When a section is grouped, read it as a unit and select a heading that captures the shared main idea across all included paragraphs. Do not force a one-heading-per-paragraph mapping or choose an option that fits only one detail in the section. [Source: YT-Xo8ooD31arw]
 
 Treat finding specific information as a detail-location task. The requested fact, example, reason, or reference may appear anywhere in the relevant paragraph, not only in its opening or closing sentence. Scan for distinctive concepts and paraphrases, then read the candidate sentence and surrounding context to confirm the exact statement. [Source: TR-644]
 
