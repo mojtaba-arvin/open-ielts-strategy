@@ -2836,5 +2836,21 @@
       "prioritizes_accuracy": 1,
       "avoids_forced_complexity": 1
     }
+  },
+  {
+    "id": "writing-task1-map-directions-without-compass",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Tin4CYvFcC4"
+    ],
+    "input": "A learner describes an Academic Task 1 map that has no compass or north arrow. They confidently claim that a new building is east of the entrance, although the map's orientation is not clear.",
+    "expected": "Explain that cardinal directions should be used only when orientation is shown or can be safely inferred from a clear north-up layout. If orientation is ambiguous, use relative descriptions such as next to, opposite, above/below, or left/right of a visible landmark. Do not invent a compass direction unsupported by the map. [Source: YT-Tin4CYvFcC4]",
+    "rubric": {
+      "checks_orientation_evidence": 1,
+      "uses_cardinal_directions_conditionally": 1,
+      "offers_relative_position_alternatives": 1,
+      "anchors_to_visible_landmarks": 1,
+      "avoids_unsupported_direction": 1
+    }
   }
 ]

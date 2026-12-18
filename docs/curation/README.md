@@ -293,3 +293,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 118 — Person-in-the-news cue cards](knowledge-curation-batch-118.md)
 
 - [Batch 119 — Paraphrasing around uncertain pronunciation](knowledge-curation-batch-119.md)
+
+- [Batch 120 — Grounded map orientation in Academic Task 1](knowledge-curation-batch-120.md)
