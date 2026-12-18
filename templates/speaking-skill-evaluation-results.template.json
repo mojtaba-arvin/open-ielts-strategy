@@ -2134,5 +2134,17 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-hear-full-examiner-question-clarify-if-needed",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-clarify-specific-unfamiliar-question-word",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
