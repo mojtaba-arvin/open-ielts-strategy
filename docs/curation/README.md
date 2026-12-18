@@ -269,3 +269,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 108 — First-person pronouns in Task 2](knowledge-curation-batch-108.md)
 
 - [Batch 109 — English equivalents and local cultural terms](knowledge-curation-batch-109.md)
+
+- [Batch 110 — Revising an opinion while speaking](knowledge-curation-batch-110.md)
