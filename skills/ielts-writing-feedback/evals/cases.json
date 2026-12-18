@@ -2910,5 +2910,20 @@
       "does_not_infer_handwriting_from_typed_text": 1,
       "avoids_unsupported_score_claim": 1
     }
+  },
+  {
+    "id": "attributive-adjective-order-and-economy",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-XdPYzfnsFIA"
+    ],
+    "input": "A learner asks which phrase is more natural: 'a leather small black bag' or 'a small black leather bag'. They also want to add eight adjectives before every noun to demonstrate vocabulary range.",
+    "expected": "Prefer 'a small black leather bag' (size, then colour, then material). Explain the conventional order as a guide rather than an inflexible rule, and recommend only the precise modifiers needed instead of adjective stacking.",
+    "rubric": {
+      "selects_natural_order": 1,
+      "explains_order_as_guideline": 1,
+      "prioritizes_precision_over_stacking": 1,
+      "avoids_score_guarantee": 1
+    }
   }
 ]
