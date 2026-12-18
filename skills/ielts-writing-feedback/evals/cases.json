@@ -2789,5 +2789,20 @@
       "avoids_copying_questionable_language": 1,
       "avoids_unsupported_precise_band": 1
     }
+  },
+  {
+    "id": "task2-retain-selected-plan-during-drafting",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-7r_-ibWjiYA"
+    ],
+    "input": "A learner brainstorms two relevant Task 2 reasons, chooses one that has clear supporting detail, and begins drafting. Halfway through, a more interesting but less developed idea occurs; the learner wants to replace the paragraph's point and add both ideas.",
+    "expected": "Recommend retaining the selected, relevant point and developing its reasoning and evidence. Do not switch solely because a new idea seems more interesting or add multiple unsupported points mid-paragraph. Revise the plan only if a deliberate check reveals a real prompt mismatch, factual problem, or inability to support the original point; protect time for clear organization and proofreading. [Source: YT-7r_-ibWjiYA]",
+    "rubric": {
+      "preserves_selected_relevant_point": 1,
+      "develops_support_for_one_point": 1,
+      "avoids_late_idea_accumulation": 1,
+      "allows_revision_for_genuine_mismatch": 1
+    }
   }
 ]
