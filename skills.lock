@@ -91,7 +91,7 @@
     },
     {
       "name": "ielts-reading-strategy",
-      "version": "1.8.1",
+      "version": "1.8.2",
       "path": "skills/ielts-reading-strategy/SKILL.md",
       "evals": "skills/ielts-reading-strategy/evals/cases.json",
       "content_origin": "original",
@@ -112,7 +112,8 @@
         "YT-xrnuE09BYtE",
         "TR-1614",
         "TR-1620",
-        "YT-liFgzx6IjoA"
+        "YT-liFgzx6IjoA",
+        "YT-54nua7l-Vuc"
       ],
       "dependencies": [],
       "environment_contracts": [
