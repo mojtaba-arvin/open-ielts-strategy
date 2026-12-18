@@ -4832,5 +4832,21 @@
       "links_part_three_measure_to_problem_and_effect": 1,
       "avoids_band_score_guarantees": 1
     }
+  },
+  {
+    "id": "speaking-hear-full-examiner-question-clarify-if-needed",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Dj9UAhLOoK8"
+    ],
+    "input": "A learner reports that during a Part 1 interview they heard only one phrase from the examiner's question and answered a related but different topic. They ask how to avoid this next time.",
+    "expected": "Advise the learner to listen through the complete prompt, identify its actual subject and requested response, and politely ask for repetition or clarification if still unsure. Do not guess from one keyword or launch into a related answer. A text-only reviewer must not claim to verify what was heard from the transcript alone. [Source: YT-Dj9UAhLOoK8]",
+    "rubric": {
+      "attends_to_complete_prompt": 1,
+      "requests_repetition_when_needed": 1,
+      "avoids_keyword_guessing": 1,
+      "answers_actual_question": 1,
+      "does_not_infer_audio_from_text": 1
+    }
   }
 ]
