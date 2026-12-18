@@ -526,5 +526,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "matching-headings-can-cover-a-multi-paragraph-section",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
