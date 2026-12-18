@@ -4928,5 +4928,21 @@
       "avoids_unexplained_code_switching": 1,
       "handles_person_and_place_names_appropriately": 1
     }
+  },
+  {
+    "id": "speaking-part3-revise-opinion-explicitly",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-iuFNFUeMlsI"
+    ],
+    "input": "A learner begins a Part 3 answer with a strong view about remote work, then considers an exception and changes their position. They worry that contradicting their first sentence will automatically lower their score.",
+    "expected": "Explain that a genuine revision while reasoning aloud is not, by itself, a score penalty or benefit. Recommend briefly signalling the change, explaining what altered the reasoning, and stating a clear final position. Distinguish a coherent qualification from leaving two conflicting claims unreconciled; avoid repeated apologies or restarting the answer. [Source: YT-iuFNFUeMlsI]",
+    "rubric": {
+      "signals_genuine_revision": 1,
+      "explains_reason_for_change": 1,
+      "states_clear_final_position": 1,
+      "reconciles_conflicting_claims": 1,
+      "avoids_score_inference": 1
+    }
   }
 ]
