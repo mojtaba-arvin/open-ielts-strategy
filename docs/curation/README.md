@@ -275,3 +275,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 111 — Answer order within and between Reading sets](knowledge-curation-batch-111.md)
 
 - [Batch 112 — Grammatical range beyond complex sentences](knowledge-curation-batch-112.md)
+
+- [Batch 113 — Cue-card bullets as planning prompts](knowledge-curation-batch-113.md)

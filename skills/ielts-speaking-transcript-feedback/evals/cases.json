@@ -4960,5 +4960,21 @@
       "prioritizes_accuracy": 1,
       "avoids_forced_complexity": 1
     }
+  },
+  {
+    "id": "speaking-part2-bullets-guide-not-checklist",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-o7likrSJDpg"
+    ],
+    "input": "A candidate tries to give one short sentence for each Part 2 cue-card bullet, runs out of time, and worries that every bullet must receive equal coverage.",
+    "expected": "Explain that cue-card bullets are planning prompts rather than separate equal-weight mini-questions. Keep the main task and essential constraints central, select relevant details, and weave them into a coherent response. Do not mechanically tick every bullet, but do use the prompts to develop the topic rather than ignoring the card. [Source: YT-o7likrSJDpg]",
+    "rubric": {
+      "identifies_bullets_as_prompts": 1,
+      "keeps_main_task_central": 1,
+      "uses_relevant_details": 1,
+      "develops_coherent_response": 1,
+      "avoids_mechanical_checklist": 1
+    }
   }
 ]
