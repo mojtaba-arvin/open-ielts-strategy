@@ -2146,5 +2146,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-follow-up-why-neutral-score-inference",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
