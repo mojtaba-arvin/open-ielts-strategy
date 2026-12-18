@@ -9,7 +9,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 MAX_RESULT_NOTES_CHARS = 4096
 sys.path.insert(0, str(ROOT))
-from open_ielts_strategy.evaluation import CaseResult, resolution_rate, skill_lift, validate_case
+from open_ielts_strategy.evaluation import CaseResult, paired_outcome_summary, resolution_rate, skill_lift, validate_case
 
 
 def load_results(path):
@@ -100,6 +100,17 @@ def main():
             f"({sum(result.passed for result in enabled)}/{len(enabled)})"
         )
         print(f"skill_lift: {skill_lift(enabled, baseline):+.3f}")
+        paired = paired_outcome_summary(enabled, baseline)
+        print(
+            "paired outcomes: "
+            f"improved={paired['improved']}, "
+            f"regressed={paired['regressed']}, "
+            f"unchanged={paired['unchanged']}"
+        )
+        print(
+            "mean score delta (with-skill minus baseline): "
+            f"{paired['mean_score_delta']:+.3f}"
+        )
     else:
         print(
             "NOTE: case integrity only; pass --with-skill and --without-skill "
