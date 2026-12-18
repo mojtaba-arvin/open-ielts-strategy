@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.41.16
+  version: 0.41.18
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA, YT-_twgTyXRQt0, YT-aIBmNDBon8k]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -241,6 +241,8 @@ During review, check a small set of error-prone features systematically, includi
 Add a targeted grammar pass for **tense consistency, noun number, and subject–verb agreement**. Locate the subject, decide whether it is singular or plural, and check that the verb matches; then verify that the tense fits the intended time frame. Treat noun form and agreement as linked checks rather than isolated corrections. Do not prescribe a fixed proofreading duration. [Source: YT-2vd0I_7kR_4]
 
 For collective nouns, identify whether the sentence presents the group as one unit or emphasizes its individual members, and account for the English variety and register. If agreement becomes awkward or disputed, make the intended subject explicit—for example, refer to “members of the committee” when emphasizing individuals—rather than applying one universal singular/plural rule to every collective expression. [Source: YT-5b10hLXBf7Y]
+
+Do not infer grammatical number from the final *-s* alone. Some nouns and names are singular in common uses despite ending in *-s*, including *news*, *mathematics*, *economics*, *measles*, *billiards*, and *the United States*. Match a singular verb when these refer to their usual singular subject or name. Other nouns such as *series* and *species* can be singular or plural depending on the referent; identify the intended meaning and grammatical head instead of applying a blanket rule. [Source: YT-_twgTyXRQt0]
 
 Maintain a private error log of recurring grammar patterns across the learner's own drafts. Use the log to prioritize the next practice target and to make proofreading more specific; do not treat a single automated correction as proof that the learner has mastered or misunderstood a rule. [Source: TR-1507]
 
@@ -502,6 +504,8 @@ When several adjectives precede a noun, use the conventional sequence as a guide
 ## Conjunctive adverbs and sentence boundaries
 
 Distinguish coordinating conjunctions such as *but* and *yet* from conjunctive adverbs such as *however* and *nevertheless*. A conjunctive adverb cannot join two independent clauses with a comma alone: use a semicolon or a full stop before it, then punctuate the following clause appropriately. A coordinating conjunction can join independent clauses with a comma before the conjunction. If a conjunctive adverb is inserted parenthetically after a coordinator, set it off with commas when that interruption is intended; do not mechanically add commas around every adverb or stack redundant connectors. [Source: YT-UuFtYkeLSHg]
+
+Use *because* with a finite clause (*because costs increased*). Use *because of*, *due to*, or *owing to* with a noun phrase or gerund phrase (*because of the increase*; *due to rising costs*). *Since* and *as* can introduce causal clauses, but check for possible time-related ambiguity with *since* and choose the clearer form. *Due to the fact that* is grammatical but often unnecessarily wordy. Choose by syntax, meaning, and register; do not replace every *because* with a longer expression to sound advanced. [Source: YT-aIBmNDBon8k]
 
 Use **that** only in defining clauses; do not use it to introduce a non-defining clause. In some defining clauses, the relative pronoun may be omitted when it is the object of the relative clause. Do not omit it when it is the subject, and do not omit the pronoun from a non-defining clause. Check the grammatical role before deleting a pronoun. [Reference: Cambridge Grammar](https://dictionary.cambridge.org/grammar/british-grammar/relative-pronouns)
 

@@ -1252,5 +1252,17 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "plural-looking-singular-nouns-subject-verb-agreement",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "causal-connectors-match-syntax-and-register",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

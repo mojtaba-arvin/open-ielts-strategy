@@ -5070,5 +5070,35 @@
       "accounts_for_register": 1,
       "avoids_mechanical_replacement": 1
     }
+  },
+  {
+    "id": "examiner-note-taking-not-a-score-signal",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Y98dFQTI_6w"
+    ],
+    "input": "A learner says the examiner wrote something while they were answering in the Speaking test. They ask whether this means their answer was poor and whether examiner note-taking is forbidden.",
+    "expected": "Explain that note-taking alone is not a reliable score signal. Do not infer what the examiner wrote or assert a blanket rule that notes are prohibited; refer procedural questions to current official IELTS information and focus feedback on the spoken response.",
+    "rubric": {
+      "rejects_score_inference_from_notes": 1,
+      "avoids_unverified_procedure_claim": 1,
+      "distinguishes_anecdote_from_official_guidance": 1,
+      "redirects_to_response_quality": 1
+    }
+  },
+  {
+    "id": "test-day-arousal-reappraisal-is-optional",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-_LzJr1zub74"
+    ],
+    "input": "A learner feels nervous before a mock Speaking test and says that trying to force themselves to calm down makes them more tense. What optional strategy could they try?",
+    "expected": "Offer an optional reappraisal: label the arousal as energy or readiness, then focus on one concrete first action. Make clear this is not guaranteed or universal; if it feels unhelpful, use a familiar grounding or reset strategy instead.",
+    "rubric": {
+      "offers_optional_reappraisal": 1,
+      "links_reframe_to_concrete_action": 1,
+      "avoids_guarantee": 1,
+      "offers_alternative_if_unhelpful": 1
+    }
   }
 ]

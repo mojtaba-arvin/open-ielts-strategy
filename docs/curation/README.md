@@ -312,4 +312,12 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 128 — Multi-paragraph matching headings](knowledge-curation-batch-128.md)
 
+- [Batch 129 — Examiner note-taking is not a score signal](knowledge-curation-batch-129.md)
+
+- [Batch 130 — Optional test-day arousal reappraisal](knowledge-curation-batch-130.md)
+
+- [Batch 131 — Plural-looking singular nouns](knowledge-curation-batch-131.md)
+
+- [Batch 132 — Causal connectors: syntax and register](knowledge-curation-batch-132.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
