@@ -320,4 +320,12 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 132 — Causal connectors: syntax and register](knowledge-curation-batch-132.md)
 
+- [Batch 133 — Active and passive voice as reading paraphrase](knowledge-curation-batch-133.md)
+
+- [Batch 134 — Cause-and-effect Task 2 prompts](knowledge-curation-batch-134.md)
+
+- [Batch 135 — Comparative and superlative accuracy](knowledge-curation-batch-135.md)
+
+- [Batch 136 — Speaking score across all parts](knowledge-curation-batch-136.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

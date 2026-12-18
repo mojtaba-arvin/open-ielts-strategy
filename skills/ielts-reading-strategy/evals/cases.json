@@ -1185,5 +1185,20 @@
       "checks_heading_against_both_paragraphs": 1,
       "rejects_detail_only_match": 1
     }
+  },
+  {
+    "id": "passive-active-voice-paraphrase-in-reading",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-axA-kWJAokk"
+    ],
+    "input": "Question: 'How can money be saved while travelling?' Passage: 'Travellers can reduce costs by booking early and travelling in the off-season.' Does the passage support the question's proposition?",
+    "expected": "Yes. Map the passive question to the active statement: travellers are the agents, reducing costs is the action, and money/costs are the affected item. Confirm the same meaning and scope rather than requiring identical grammatical voice.",
+    "rubric": {
+      "maps_agent_action_and_patient": 1,
+      "recognizes_voice_alternation": 1,
+      "checks_same_proposition": 1,
+      "avoids_keyword_only_matching": 1
+    }
   }
 ]
