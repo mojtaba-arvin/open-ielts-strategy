@@ -34,6 +34,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Task 1 data and unfamiliar topics](speaking-unfamiliar-topics-and-writing-task1-data.md)
 - [Counterarguments and examples](writing-task2-counterarguments-and-speaking-examples.md)
 - [Prompt scope and idea selection](writing-task2-prompt-scope-and-idea-selection.md)
+- [Task 2 plan commitment and controlled revision](writing-task2-plan-commitment.md)
 - [Problem-solution alignment](writing-task2-problem-solution-alignment.md)
 - [Map comparison and change](writing-task1-map-comparison-and-change.md)
 - [Process diagrams and voice](writing-process-diagrams-and-voice-selection.md)
