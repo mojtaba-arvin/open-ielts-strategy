@@ -434,5 +434,21 @@
       "checks_realization_in_connected_speech": 1,
       "avoids_unsupported_score_claims": 1
     }
+  },
+  {
+    "id": "pronunciation-paraphrase-when-nonessential-word-is-uncertain",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-gJu3RcJiRg8"
+    ],
+    "input": "A learner wants to use an advanced word in a speaking answer but is unsure how to pronounce it. The word is not essential to the message. What should the coach recommend?",
+    "expected": "Recommend using a familiar accurate synonym or concise paraphrase that preserves meaning and register instead of forcing an uncertain word. If the word is essential, practise it with a reliable pronunciation model in a short phrase, then return to natural speed. Do not diagnose pronunciation from text alone or promise a score increase.",
+    "rubric": {
+      "recommends_meaning_preserving_substitution": 1,
+      "preserves_register_and_specificity": 1,
+      "distinguishes_nonessential_from_essential_terms": 1,
+      "gives_controlled_practice_for_essential_word": 1,
+      "avoids_unsupported_score_claim": 1
+    }
   }
 ]

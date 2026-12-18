@@ -9,11 +9,11 @@ compatibility: >-
   Text-first coaching with learner-side audio practice; no external tools,
   audio storage, or automatic pronunciation scoring required.
 metadata:
-  version: 0.6.3
+  version: 0.6.4
   output_type: pronunciation-practice
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [TR-1158, YT-hV0mjc23PLY, TR-1415, TR-1428, YT-BFmcx1wya5c, TR-1184, YT--6dKRVTiECk, YT-1qqq9YrkSIw, YT-I-BGzRZtKoY, YT-L4hZVByJvvs]
+  source_ids: [TR-1158, YT-hV0mjc23PLY, TR-1415, TR-1428, YT-BFmcx1wya5c, TR-1184, YT--6dKRVTiECk, YT-1qqq9YrkSIw, YT-I-BGzRZtKoY, YT-L4hZVByJvvs, YT-gJu3RcJiRg8]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -130,6 +130,11 @@ Provide:
 
 Keep practice material short and relevant. Do not reproduce protected test
 content or source examples.
+
+
+## Repairing around a difficult-to-pronounce word
+
+When a word is not essential and the learner cannot yet produce it clearly, prefer a familiar accurate synonym or a short paraphrase over forcing an uncertain pronunciation. Preserve the intended meaning and register; do not replace an essential technical term with a vague substitute. If the word is essential, practise it in a short phrase with a reliable pronunciation model, using controlled repetitions before returning to natural speed. This is a communication strategy, not a diagnosis of the learner's pronunciation and not a guaranteed score improvement. [Source: YT-gJu3RcJiRg8]
 
 ## Audio and assessment boundary
 
