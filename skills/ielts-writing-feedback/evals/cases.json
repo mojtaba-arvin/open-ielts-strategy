@@ -2852,5 +2852,20 @@
       "anchors_to_visible_landmarks": 1,
       "avoids_unsupported_direction": 1
     }
+  },
+  {
+    "id": "general-training-formal-letter-signoff-pairs",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Uonzo4Jltok"
+    ],
+    "input": "Synthetic prompt: A General Training formal letter begins 'Dear Sir or Madam'. Which complimentary close should follow? How does the convention change if the recipient is addressed by name, for example 'Dear Ms Patel'?",
+    "expected": "Use the conventional formal pairings: 'Dear Sir or Madam' with 'Yours faithfully'; a named salutation such as 'Dear Ms Patel' with 'Yours sincerely'. Keep the close consistent with the chosen register and do not claim either phrase is a score shortcut.",
+    "rubric": {
+      "pairs_unknown_recipient_with_faithfully": 1,
+      "pairs_named_recipient_with_sincerely": 1,
+      "keeps_register_consistent": 1,
+      "avoids_score_guarantee": 1
+    }
   }
 ]
