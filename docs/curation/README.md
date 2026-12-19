@@ -442,4 +442,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 193 — “Be like” in conversational storytelling](knowledge-curation-batch-193.md)
 
+- [Batch 194 — Preposition patterns and word class](knowledge-curation-batch-194.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

@@ -2440,5 +2440,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-preposition-pattern-changes-with-word-class",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

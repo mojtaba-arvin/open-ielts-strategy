@@ -3160,5 +3160,21 @@
       "avoids_planning_from_partial_prompt": 1,
       "qualifies_interface_as_variable": 1
     }
+  },
+  {
+    "id": "writing-preposition-patterns-follow-word-class-and-complement",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-NNOfpAimHAU"
+    ],
+    "input": "A learner's essay contains 'a lack affordable housing', 'many cities have a lack of public transport' where they mean 'many cities lack public transport', and 'workers are capable to adapt'. Give a correction strategy.",
+    "expected": "Explain that the verb 'lack' takes a direct noun object ('cities lack public transport'), while the noun phrase 'a lack of' takes 'of' ('a lack of affordable housing'). 'Capable of' takes a noun or -ing form ('capable of adapting'); 'able to' takes the base verb ('able to adapt'). Correct the learner's sentences and recommend practising complete grammatical frames rather than memorizing isolated prepositions.",
+    "rubric": {
+      "distinguishes_verb_and_noun_lack_frames": 1,
+      "corrects_a_lack_of_noun_phrase": 1,
+      "corrects_capable_of_adapting": 1,
+      "distinguishes_able_to_adapt": 1,
+      "recommends_contextual_frame_practice": 1
+    }
   }
 ]
