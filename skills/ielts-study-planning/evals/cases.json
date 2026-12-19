@@ -932,5 +932,21 @@
       "reuses_ideas_without_memorizing_answers": 1,
       "avoids_topic_prediction": 1
     }
+  },
+  {
+    "id": "study-plan-match-writing-practice-to-delivery-mode",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-LWp-ZCIEgyQ"
+    ],
+    "input": "A learner is booked for computer-delivered IELTS but has practised every Writing task by hand. They ask whether this fully prepares them for the exam.",
+    "expected": "Explain that handwritten practice can still build planning and language skills, but it does not fully simulate computer-delivered Writing. Add timed keyboard-based practice in a comparable on-screen environment, including typing, editing, checking word count, and reviewing under the time limit. Verify the current interface with official or reputable provider materials. Do not claim that typing speed alone improves a band or that one delivery mode is inherently easier. [Source: YT-LWp-ZCIEgyQ]",
+    "rubric": {
+      "distinguishes_language_practice_from_mode_simulation": 1,
+      "recommends_timed_keyboard_practice": 1,
+      "includes_editing_and_review": 1,
+      "verifies_current_interface": 1,
+      "avoids_mode_or_score_guarantees": 1
+    }
   }
 ]
