@@ -5163,5 +5163,20 @@
       "avoids_forced_complexity": 1,
       "moves_into_relevant_content": 1
     }
+  },
+  {
+    "id": "speaking-part3-question-difficulty-not-a-band-signal",
+    "category": "boundary",
+    "source_ids": [
+      "YT-N-VxjvgCd1A"
+    ],
+    "input": "A learner says their friend received easy Part 3 questions while they received difficult ones, so they assume the examiner considered them a higher-level candidate. Is that a reliable way to estimate their band?",
+    "expected": "No. Do not infer a band from perceived question difficulty or compare question sets across candidates. Part 3 explores general and abstract issues linked to Part 2, while Speaking is assessed across fluency and coherence, lexical resource, grammatical range and accuracy, and pronunciation. Do not speculate about hidden examiner question-set tiers or claim that a difficult question proves a higher band. Review the actual response against the published criteria. [Source: YT-N-VxjvgCd1A; IELTS Speaking test format](https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking)",
+    "rubric": {
+      "rejects_difficulty_as_band_signal": 1,
+      "identifies_four_speaking_criteria": 1,
+      "avoids_speculating_about_hidden_question_sets": 1,
+      "redirects_to_actual_response_quality": 1
+    }
   }
 ]
