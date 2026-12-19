@@ -9,7 +9,7 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.25.1
+  version: 0.25.2
   output_type: feedback
   legal_status: original
   source_type: original
@@ -94,6 +94,14 @@ When learners confuse number pairs such as 13/30, 14/40, or 15/50, practise perc
 In many accents, -teen forms tend to carry stronger stress toward the end, while -ty forms tend to stress the first syllable. Treat this as a useful cue, not a universal rule: accent, speaking rate, emphasis, and connected speech can change how a number sounds. Never decide from stress alone. [Source: YT-VFz_efwctpg]
 
 Move from isolated pairs to mixed numbers in natural phrases and varied audio. Use the question and surrounding context to verify the magnitude, unit, and quantity requested; context supports listening but must not replace what the speaker actually said. [Source: YT-VFz_efwctpg]
+
+## Active practice with authentic audio
+
+For supplementary listening outside IELTS-format exercises, choose an engaging, level-appropriate podcast or other authentic recording. If a brief episode description or summary is available, optionally read it before listening to establish the broad topic and activate relevant background knowledge; do not read a full transcript or answer material in advance. [Source: YT-661ZQ0f63Vo]
+
+Listen once without reading a transcript. Note the main point and a few supporting details, then write a small set of original comprehension questions—for example, about the central claim, a specific detail, a speaker's viewpoint, or a cause-and-effect relationship. Answer from what you heard and your notes. If an authorized transcript is available, consult it only after the first attempt to locate missed information or misunderstood language, then replay the segment without reading. [Source: YT-661ZQ0f63Vo]
+
+Treat this as active exposure and comprehension practice, not as a substitute for IELTS question-type practice or a simulation of the official test. Do not copy questions from protected materials, infer official question formats from a podcast, or treat a pre-listening summary as evidence that the details were understood. [Source: YT-661ZQ0f63Vo]
 
 ## Limitations
 No audio processing, speech recognition, transcription, official test content, answer-key verification, official score, examiner equivalence, guaranteed score improvement, or legal permission to reuse third-party material is provided or implied.
