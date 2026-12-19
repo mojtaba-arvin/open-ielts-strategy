@@ -9,11 +9,11 @@ compatibility: >-
   Text-first coaching with learner-side audio practice; no external tools,
   audio storage, or automatic pronunciation scoring required.
 metadata:
-  version: 0.6.4
+  version: 0.6.5
   output_type: pronunciation-practice
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [TR-1158, YT-hV0mjc23PLY, TR-1415, TR-1428, YT-BFmcx1wya5c, TR-1184, YT--6dKRVTiECk, YT-1qqq9YrkSIw, YT-I-BGzRZtKoY, YT-L4hZVByJvvs, YT-gJu3RcJiRg8]
+  source_ids: [TR-1158, YT-hV0mjc23PLY, TR-1415, TR-1428, YT-BFmcx1wya5c, TR-1184, YT--6dKRVTiECk, YT-1qqq9YrkSIw, YT-I-BGzRZtKoY, YT-L4hZVByJvvs, YT-gJu3RcJiRg8, YT-6-CcOmoe2EU]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -209,3 +209,8 @@ For a foreign-origin word that is established in English, use a recognized Engli
 ## Diagnosing missing inflectional final -s in speech
 
 When plural nouns or third-person singular verbs lose their final *-s* in speech, diagnose grammar and sound production separately. First confirm that the learner selects the required grammatical form; then check whether the ending is audible in connected speech. The suffix is commonly realized as /s/ after voiceless non-sibilants, /z/ after voiced sounds, and /ɪz/ after sibilants. Practise hearing the contrast, producing the ending in words and meaningful phrases, and then using it in original sentences. Review a recording rather than assuming every omission has the same cause. Do not infer a fixed score penalty from one sound alone. [Source: YT-L4hZVByJvvs]
+
+
+## Speed-scaffolded listening and shadowing
+
+For a learner who struggles to decode natural-speed speech, use playback speed as a temporary scaffold rather than the final practice target. First listen at natural speed for the overall message and identify one short phrase to work on. Replay it at a moderately slower speed to notice word boundaries, stress, or a difficult sound; then return to natural speed, listen again, and shadow the short segment. Record an original attempt if available and transfer the feature into a new sentence or response. Do not spend the whole practice session listening only to slowed audio, treat slowed playback as a substitute for real-speed comprehension, or ask the learner to imitate the reference speaker's accent or identity. [Source: YT-6-CcOmoe2EU]

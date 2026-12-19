@@ -450,5 +450,21 @@
       "gives_controlled_practice_for_essential_word": 1,
       "avoids_unsupported_score_claim": 1
     }
+  },
+  {
+    "id": "pronunciation-shadowing-speed-scaffold-returns-to-natural",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-6-CcOmoe2EU"
+    ],
+    "input": "A learner says they can understand a short English clip when it is slowed down but lose the words at natural speed. They want to use the clip to improve pronunciation and listening.",
+    "expected": "Recommend a scaffolded cycle: listen at natural speed first for the overall message and choose one short phrase; replay it at a moderately slower speed to notice word boundaries, stress, or a target sound; return to natural speed and shadow the phrase; then record an original attempt if available and transfer the feature into a new sentence or response. Explain that slowed playback is temporary support, not a replacement for natural-speed listening, and do not encourage copying the speaker's accent or identity.",
+    "rubric": {
+      "starts_with_natural_speed_for_gist": 1,
+      "uses_slower_playback_as_temporary_scaffold": 1,
+      "returns_to_natural_speed": 1,
+      "includes_shadowing_or_original_transfer": 1,
+      "avoids_accent_imitation_and_score_claims": 1
+    }
   }
 ]
