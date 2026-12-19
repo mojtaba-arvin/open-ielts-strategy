@@ -362,7 +362,7 @@
     },
     {
       "name": "ielts-writing-feedback",
-      "version": "0.41.21",
+      "version": "0.41.22",
       "path": "skills/ielts-writing-feedback/SKILL.md",
       "evals": "skills/ielts-writing-feedback/evals/cases.json",
       "content_origin": "original",

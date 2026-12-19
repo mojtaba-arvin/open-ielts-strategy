@@ -372,4 +372,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 158 — Activate topic knowledge before listening](knowledge-curation-batch-158.md)
 
+- [Batch 159 — Commit to a plan while drafting](knowledge-curation-batch-159.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
