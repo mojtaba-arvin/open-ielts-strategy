@@ -412,4 +412,20 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 178 — Task 1: quantitative comparisons, not inflated synonyms](knowledge-curation-batch-178.md)
 
+- [Batch 179 — Speaking clarification: part-specific procedure](knowledge-curation-batch-179.md)
+
+- [Batch 180 — Negative-emotion vocabulary precision](knowledge-curation-batch-180.md)
+
+- [Batch 181 — Teamwork idioms: contribution versus responsibility](knowledge-curation-batch-181.md)
+
+- [Batch 182 — Verb–activity collocations](knowledge-curation-batch-182.md)
+
+- [Batch 183 — “Convenient” and precise alternatives](knowledge-curation-batch-183.md)
+
+- [Batch 184 — Overall Writing score versus criterion diagnosis](knowledge-curation-batch-184.md)
+
+- [Batch 185 — “More” with an implicit comparison; because versus because of](knowledge-curation-batch-185.md)
+
+- [Batch 186 — Fixed idiom forms and sound-alike errors](knowledge-curation-batch-186.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

@@ -3065,5 +3065,36 @@
       "recommends_accurate_quantitative_phrasing": 1,
       "rejects_rare_word_score_shortcut": 1
     }
+  },
+  {
+    "id": "writing-overall-band-alone-cannot-diagnose-criterion",
+    "category": "boundary",
+    "source_ids": [
+      "YT-EBjRhpS3uig"
+    ],
+    "input": "A learner receives an overall IELTS Writing band of 5.5 and asks whether this proves their Task Response and Coherence are both 5 while Grammar and Vocabulary are both 6.",
+    "expected": "Explain that an overall Writing result alone does not reveal the individual criterion scores. Review Task Response/Task Achievement, Coherence and Cohesion, Lexical Resource, and Grammatical Range and Accuracy separately, using criterion-level feedback or the actual script. Do not infer a fixed distribution or prescribe a single repair from the overall band alone.",
+    "rubric": {
+      "rejects_inferred_criterion_distribution": 1,
+      "names_four_writing_criteria": 1,
+      "requests_criterion_level_evidence": 1,
+      "avoids_single_cause_diagnosis": 1
+    }
+  },
+  {
+    "id": "writing-more-comparative-can-have-implicit-reference",
+    "category": "boundary",
+    "source_ids": [
+      "YT-FgQsqH0uDBg"
+    ],
+    "input": "A learner writes 'I have more homework this week' and a tutor marks it wrong because there is no explicit 'than' phrase. The learner also writes 'because that my English is not good'. Correct both points.",
+    "expected": "Explain that 'more' is comparative but the comparison can be implicit from context; 'I have more homework this week' is grammatical when compared with another week or expected amount. If no comparison is intended, 'I have a lot of homework' is more direct. Correct the causal pattern to 'because my English is not good' (because + clause) or 'because of that' (because of + noun phrase/pronoun). Do not ban 'more' without an explicit 'than'.",
+    "rubric": {
+      "accepts_implicit_comparison_with_more": 1,
+      "offers_noncomparative_quantity_alternative": 1,
+      "corrects_because_plus_clause": 1,
+      "corrects_because_of_plus_noun_phrase": 1,
+      "avoids_overgeneralization": 1
+    }
   }
 ]
