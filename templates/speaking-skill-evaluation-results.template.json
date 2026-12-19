@@ -2284,5 +2284,23 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-spontaneous-action-idioms-not-interchangeable",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-social-conventions-cultural-scope-and-vocabulary",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-self-generated-questions-preserve-part-structure",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
