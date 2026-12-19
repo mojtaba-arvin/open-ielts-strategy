@@ -336,4 +336,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 140 — Correlative conjunctions and parallel grammar](knowledge-curation-batch-140.md)
 
+- [Batch 141 — Matching writing practice to test delivery mode](knowledge-curation-batch-141.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
