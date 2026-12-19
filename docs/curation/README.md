@@ -396,4 +396,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 170 — Linking and stative verbs: function versus meaning](knowledge-curation-batch-170.md)
 
+- [Batch 171 — Repeated options are not automatic Listening answers](knowledge-curation-batch-171.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

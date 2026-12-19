@@ -628,5 +628,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "listening-repeated-option-is-not-automatic-answer",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
