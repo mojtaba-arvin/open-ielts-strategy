@@ -5147,5 +5147,21 @@
       "rejects_forced_or_unrelated_reuse": 1,
       "discourages_memorized_script": 1
     }
+  },
+  {
+    "id": "speaking-part2-opening-direct-not-meta-announcement",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-LqS4OYnefi4"
+    ],
+    "input": "A learner plans to begin an IELTS Speaking Part 2 answer with “In this answer I am going to talk about a person I admire” and asks whether adding a complex conditional phrase would make the opening sound more advanced.",
+    "expected": "Recommend one natural opening that directly identifies the person or experience and leads into the account. A brief, meaning-preserving paraphrase of the cue card is optional when it clarifies the connection. Avoid meta-announcements and forced conditional or ornate wording; move promptly into relevant details. Do not claim that a particular opener raises a band score. [Source: YT-LqS4OYnefi4]",
+    "rubric": {
+      "avoids_meta_announcement": 1,
+      "uses_direct_natural_opening": 1,
+      "paraphrases_meaning_if_useful": 1,
+      "avoids_forced_complexity": 1,
+      "moves_into_relevant_content": 1
+    }
   }
 ]
