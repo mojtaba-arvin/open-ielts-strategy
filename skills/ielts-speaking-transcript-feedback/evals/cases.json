@@ -5209,5 +5209,21 @@
       "distinguishes_fluency_practice_from_mock_test": 1,
       "avoids_fixed_duration_and_memorization": 1
     }
+  },
+  {
+    "id": "speaking-app-function-vocabulary-precise-and-contextual",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-56LVx4Nh9dY"
+    ],
+    "input": "A learner is asked to describe a useful phone app. They say it 'puts things on the screen' and want more precise vocabulary for alerts, activity tracking, streaming, banking, and voice control.",
+    "expected": "Offer only terms that fit the app being described: push notifications are app-sent alerts that can be enabled or disabled; a fitness-tracking app may record steps or distance; a streaming service delivers audio or video online; a banking app may support transfers, deposits, and withdrawals; voice-activated features respond to spoken commands. Ask the learner to select details that match their real use. Do not turn the list into a mandatory checklist, claim that every service has the same features, or promise a band increase.",
+    "rubric": {
+      "defines_push_notifications_and_toggle_verbs": 1,
+      "uses_function_specific_app_terms": 1,
+      "distinguishes_banking_transactions": 1,
+      "qualifies_variable_app_features": 1,
+      "avoids_forced_vocabulary_and_score_claims": 1
+    }
   }
 ]
