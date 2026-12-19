@@ -1200,5 +1200,21 @@
       "checks_same_proposition": 1,
       "avoids_keyword_only_matching": 1
     }
+  },
+  {
+    "id": "reading-cross-module-practice-is-supplement-not-substitute",
+    "category": "boundary",
+    "source_ids": [
+      "YT-D46EbVf1rkE"
+    ],
+    "input": "A learner is preparing for IELTS General Training Reading and hears that Academic Reading is harder, so they plan to practise only Academic passages instead of General Training materials. Is that a complete substitute?",
+    "expected": "Explain that both modules share transferable skills such as locating information, recognizing paraphrase, and inference, but their text types, task mix, and demands differ. General Training candidates should make General Training sections and question formats the core of preparation. Academic passages may supplement vocabulary or reading stamina, but do not replace module-specific practice. Do not assume one module's practice transfers completely or prescribe a module without knowing which test the learner will take.",
+    "rubric": {
+      "identifies_shared_transferable_skills": 1,
+      "identifies_module_specific_differences": 1,
+      "prioritizes_registered_module_format": 1,
+      "frames_other_module_as_supplement_not_substitute": 1,
+      "avoids_assuming_target_module_or_full_transfer": 1
+    }
   }
 ]

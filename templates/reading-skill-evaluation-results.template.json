@@ -538,5 +538,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "reading-cross-module-practice-is-supplement-not-substitute",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
