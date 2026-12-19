@@ -334,4 +334,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 139 — Nonverbal habits and IELTS Speaking assessment boundaries](knowledge-curation-batch-139.md)
 
+- [Batch 140 — Correlative conjunctions and parallel grammar](knowledge-curation-batch-140.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
