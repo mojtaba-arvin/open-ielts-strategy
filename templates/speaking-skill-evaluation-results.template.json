@@ -2242,5 +2242,17 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-feedback-gestures-are-not-band-criteria",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-part2-reuse-genuine-story-only-when-prompt-fits",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
