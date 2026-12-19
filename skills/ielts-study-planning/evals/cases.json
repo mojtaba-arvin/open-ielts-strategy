@@ -916,5 +916,21 @@
       "supports_reasoning_practice": 1,
       "avoids_topic_prediction": 1
     }
+  },
+  {
+    "id": "study-plan-cross-skill-topic-cluster-practice",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-IpWsSJHCXI8"
+    ],
+    "input": "A learner is preparing for both Writing Task 2 and Speaking Part 3 and wants to study the theme of adult education without memorizing answers. How can one focused practice session support both skills?",
+    "expected": "Narrow the theme to one concrete aspect, brainstorm a small set of relevant reasons and examples in the learner's own words, and practise one Task 2 response plus a related Part 3 answer. Reuse the underlying ideas and vocabulary but adapt structure, depth, register, and the exact response to each prompt. A relevant short reading or listening input may expand the idea pool; do not memorize a single answer or predict the exam topic. [Source: YT-IpWsSJHCXI8]",
+    "rubric": {
+      "narrows_the_theme": 1,
+      "brainstorms_reasons_and_examples": 1,
+      "adapts_to_both_task_formats": 1,
+      "reuses_ideas_without_memorizing_answers": 1,
+      "avoids_topic_prediction": 1
+    }
   }
 ]
