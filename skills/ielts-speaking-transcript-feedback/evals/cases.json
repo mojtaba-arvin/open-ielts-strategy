@@ -5465,5 +5465,21 @@
       "defines_behind_the_times_as_critical": 1,
       "selects_word_by_intended_judgment_and_register": 1
     }
+  },
+  {
+    "id": "speaking-make-time-kill-time-waste-time-distinction",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-DHPTrR_kbME"
+    ],
+    "input": "A learner says, 'I kill time for English every evening because it is my priority,' and asks whether 'make time for', 'kill time', and 'waste time' are interchangeable.",
+    "expected": "Explain that 'make time for' means deliberately allocate time to an activity or priority; 'kill time' means occupy an interval while waiting for something else; 'waste time' means use time unproductively or unnecessarily. For a regular English-study priority, 'I make time for English every evening' is the natural choice. Use 'I read while waiting for the bus to kill time' for an interval spent waiting.",
+    "rubric": {
+      "defines_make_time_for_as_allocate_priority": 1,
+      "defines_kill_time_as_fill_wait": 1,
+      "defines_waste_time_as_unproductive_use": 1,
+      "selects_correct_phrase_for_study_priority": 1,
+      "provides_waiting_context_for_kill_time": 1
+    }
   }
 ]

@@ -406,4 +406,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 175 — Decision collocations: preserve dialect and meaning](knowledge-curation-batch-175.md)
 
+- [Batch 176 — Time idioms: allocating time versus filling a wait](knowledge-curation-batch-176.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
