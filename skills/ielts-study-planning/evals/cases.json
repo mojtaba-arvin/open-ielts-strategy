@@ -980,5 +980,21 @@
       "compares_relevant_dimensions": 1,
       "avoids_copying_or_score_guarantee": 1
     }
+  },
+  {
+    "id": "study-plan-one-listening-error-does-not-change-speaking-band",
+    "category": "boundary",
+    "source_ids": [
+      "YT-5KsPUou9tJE"
+    ],
+    "input": "A learner believes they missed one IELTS Listening answer and asks whether this lowers their Speaking band or ruins their overall result.",
+    "expected": "Explain that IELTS reports separate Listening, Reading, Writing, and Speaking component bands, while the overall band is the average of the four rounded to the nearest half band. A missed Listening item can affect the Listening component but does not directly change the Speaking, Reading, or Writing component scores. One answer does not determine the overall result; review full-section performance and recurring patterns rather than predicting a precise band from one item. [Source: YT-5KsPUou9tJE; official scoring details](https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail)",
+    "rubric": {
+      "distinguishes_four_component_scores": 1,
+      "explains_overall_average_and_rounding": 1,
+      "limits_direct_error_effect_to_listening": 1,
+      "avoids_catastrophic_inference": 1,
+      "avoids_single_item_band_prediction": 1
+    }
   }
 ]
