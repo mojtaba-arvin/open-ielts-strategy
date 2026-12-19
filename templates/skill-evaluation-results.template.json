@@ -1288,5 +1288,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "writing-reuse-example-only-if-relevant-and-developed",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

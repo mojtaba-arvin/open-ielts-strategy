@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.41.22
+  version: 0.41.23
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA, YT-_twgTyXRQt0, YT-aIBmNDBon8k, YT-bMu5uALBPLU, YT-bmkKNP1WxTk, YT-Jas71wwiMJ0]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA, YT-_twgTyXRQt0, YT-aIBmNDBon8k, YT-bMu5uALBPLU, YT-bmkKNP1WxTk, YT-Jas71wwiMJ0, YT-AHNJCIiq4ZM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -629,3 +629,8 @@ Do not memorize or adopt language from a sample simply because it is labelled hi
 ## Commit to a plan while drafting
 
 Before drafting, select a position and a small number of relevant reasons with enough support to develop them. Treat the plan as a working outline that protects task focus, coherence, and time. When a new idea appears during writing, do not automatically abandon the planned argument: first check whether it answers the exact prompt more directly, corrects a genuine misreading, or materially improves the reasoning. Revise deliberately if it does; otherwise keep the original line and leave the new idea out. Avoid repeatedly switching reasons or examples, and preserve time to complete and review the response. This is a flexible drafting discipline, not a rule that a sound plan can never change. [Source: YT-7r_-ibWjiYA]
+
+
+## Reusing examples from sample essays: relevance before novelty
+
+A familiar or previously encountered example is not automatically unsuitable merely because other learners may know it. It can be used when it genuinely answers the exact prompt, is accurate, and is developed to support the learner's reasoning. Adapt the explanation and connection to the current question rather than reproducing a complete sample essay or forcing a prepared example into an unrelated task. The assessment concern is relevance, task response, development, and language control—not whether an example is unprecedented. Do not invent novelty or claim that a familiar example is automatically penalized. [Source: YT-AHNJCIiq4ZM]

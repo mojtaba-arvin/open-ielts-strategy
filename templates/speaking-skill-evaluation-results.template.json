@@ -2320,5 +2320,17 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-hold-idioms-semantic-and-grammatical-fit",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-discourse-markers-distinct-meanings-not-synonyms",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

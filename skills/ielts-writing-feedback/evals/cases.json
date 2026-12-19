@@ -3017,5 +3017,21 @@
       "avoids_repeated_switching": 1,
       "preserves_completion_and_review_time": 1
     }
+  },
+  {
+    "id": "writing-reuse-example-only-if-relevant-and-developed",
+    "category": "boundary",
+    "source_ids": [
+      "YT-AHNJCIiq4ZM"
+    ],
+    "input": "A learner has studied a sample IELTS Task 2 essay that uses a familiar public example. They ask whether using the same real-world example in their own essay will automatically lower their score because other candidates might know it.",
+    "expected": "Explain that familiarity alone does not make an example unsuitable. It can be used if it genuinely answers the exact prompt, is accurate, and is developed to support the learner's reasoning. Adapt the explanation and connection to the current task; do not reproduce the complete sample essay or force the example into an unrelated prompt. The relevant concerns are task response, relevance, development, and language control, not novelty for its own sake.",
+    "rubric": {
+      "rejects_automatic_penalty_for_familiarity": 1,
+      "checks_exact_prompt_relevance": 1,
+      "requires_accurate_support_and_development": 1,
+      "discourages_copying_complete_sample": 1,
+      "avoids_forced_novelty_and_score_claims": 1
+    }
   }
 ]
