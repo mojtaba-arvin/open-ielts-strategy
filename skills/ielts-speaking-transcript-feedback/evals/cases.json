@@ -5433,5 +5433,21 @@
       "distinguishes_two_uses_of_feel": 1,
       "avoids_fixed_verb_list_or_adjective_only_rule": 1
     }
+  },
+  {
+    "id": "speaking-present-perfect-continuing-state-and-participle-forms",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-CpDakiyk-_o"
+    ],
+    "input": "A learner says, 'I have wrote three essays' and 'I have ate many unusual foods.' They also believe the present perfect cannot describe a situation that began in the past and continues now, and ask whether 'I have lived here for six years' is wrong.",
+    "expected": "Correct the participles: 'I have written' and 'I have eaten'; the past perfect likewise uses had + past participle ('I had written'). Explain that present perfect simple can describe continuing states or situations ('I have known her for years'; 'I have lived here for six years'). Present perfect continuous ('I have been working here for six years') often emphasizes an ongoing activity or duration. The choice depends on verb meaning and intended emphasis; do not claim that the simple form is generally avoided for continuing situations.",
+    "rubric": {
+      "corrects_written_and_eaten_participles": 1,
+      "states_have_or_has_plus_past_participle": 1,
+      "accepts_present_perfect_for_continuing_situation": 1,
+      "distinguishes_simple_from_continuous_emphasis": 1,
+      "avoids_universal_native_usage_claim": 1
+    }
   }
 ]

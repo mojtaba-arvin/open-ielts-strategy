@@ -398,4 +398,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 171 — Repeated options are not automatic Listening answers](knowledge-curation-batch-171.md)
 
+- [Batch 172 — Present perfect: continuing states and participle forms](knowledge-curation-batch-172.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
