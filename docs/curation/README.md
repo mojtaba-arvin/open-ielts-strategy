@@ -378,4 +378,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 161 — Vocabulary for socializing and going out](knowledge-curation-batch-161.md)
 
+- [Batch 162 — Reduce resource overload and strategy switching](knowledge-curation-batch-162.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
