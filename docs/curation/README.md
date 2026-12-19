@@ -376,4 +376,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 160 — Part 2 object prompts: significance before adjective lists](knowledge-curation-batch-160.md)
 
+- [Batch 161 — Vocabulary for socializing and going out](knowledge-curation-batch-161.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

@@ -5305,5 +5305,21 @@
       "explains_personal_significance": 1,
       "avoids_adjective_listing": 1
     }
+  },
+  {
+    "id": "speaking-socializing-vocabulary-meaning-and-register",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-8TT0Pg8_xms"
+    ],
+    "input": "A learner describes a weekend and asks whether 'party animal', 'life of the party', 'social butterfly', 'gregarious', 'paint the town red', 'kick up my heels', and 'blow off steam' are interchangeable. They also ask which phrases are allowed in Speaking Part 1 versus Part 3.",
+    "expected": "Explain that a party animal frequently enjoys parties; the life of the party energizes a gathering; a social butterfly enjoys interacting with many people; gregarious means sociable/outgoing. 'Paint the town red' means go out for lively entertainment; 'kick up one's heels' means relax or celebrate; 'blow off steam' means release stress or frustration, not necessarily party. Explain that register depends on context and audience, not a rigid part-by-part rule. Recommend using only expressions that fit the real situation, without promising a band increase.",
+    "rubric": {
+      "distinguishes_party_animal_life_of_party_social_butterfly": 1,
+      "defines_gregarious_accurately": 1,
+      "distinguishes_three_action_idioms": 1,
+      "rejects_rigid_part_register_rule": 1,
+      "avoids_forced_idioms_and_score_claims": 1
+    }
   }
 ]
