@@ -3001,5 +3001,21 @@
       "preserves_intended_meaning": 1,
       "avoids_band_guarantee": 1
     }
+  },
+  {
+    "id": "writing-drafting-commit-to-plan-with-conditional-revision",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-7r_-ibWjiYA"
+    ],
+    "input": "A learner plans two relevant reasons for an IELTS Writing Task 2 essay. Halfway through the first body paragraph, a new idea occurs to them and they repeatedly abandon their plan to replace examples and reasons. They ask whether they should always use the newest idea.",
+    "expected": "Recommend treating the plan as a working outline that protects prompt focus, coherence, and time. Evaluate a new idea before changing course: revise only if it answers the exact prompt more directly, corrects a genuine misreading, or materially improves the reasoning and can be integrated coherently. Otherwise retain the planned line and leave the new idea out. Avoid repeated switching and preserve time to complete and review the essay. Do not make the plan unchangeable or prescribe a universal planning duration.",
+    "rubric": {
+      "uses_plan_as_working_outline": 1,
+      "checks_new_idea_against_exact_prompt": 1,
+      "allows_deliberate_revision_when_materially_better": 1,
+      "avoids_repeated_switching": 1,
+      "preserves_completion_and_review_time": 1
+    }
   }
 ]

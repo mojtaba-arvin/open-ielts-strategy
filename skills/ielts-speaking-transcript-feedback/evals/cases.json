@@ -5273,5 +5273,21 @@
       "distinguishes_part3_abstract_discussion": 1,
       "clarifies_nonofficial_practice_status": 1
     }
+  },
+  {
+    "id": "speaking-prediction-phrases-pragmatic-force",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-6R58w1uIMVM"
+    ],
+    "input": "A learner wants to describe a surprising result and asks whether 'I saw that coming from a mile away', 'I knew that would happen', and 'I can't say I'm surprised' are interchangeable and safe to use in every context.",
+    "expected": "Explain that 'I saw that coming' describes an outcome that seemed predictable, with 'from a mile away' intensifying obviousness; 'I knew that would happen' expresses confident prior expectation and may sound self-congratulatory; 'I can't say I'm surprised' indicates the outcome was not unexpected and may sound judgmental depending on tone. Recommend choosing based on evidence, audience, and context; avoid spoiling a story or using idioms as a grammar or band-score shortcut.",
+    "rubric": {
+      "distinguishes_predictability_from_confident_expectation": 1,
+      "explains_pragmatic_force_of_surprise_phrase": 1,
+      "considers_audience_and_tone": 1,
+      "avoids_overgeneralizing_interchangeability": 1,
+      "rejects_score_shortcut": 1
+    }
   }
 ]

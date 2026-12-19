@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.41.21
+  version: 0.41.22
   output_type: feedback
   legal_status: cleared
   source_type: original
@@ -624,3 +624,8 @@ Before adopting an idea, test it against the exact task wording and the relation
 Treat a sample's advertised band level as a claim to examine, not proof of quality. Before using it as a model, check who produced it, whether its task response is relevant and developed, whether its organization is coherent, and whether its grammar and vocabulary are accurate and appropriate in context. Where possible, compare the analysis with current official public assessment criteria or feedback from a qualified teacher. [Source: YT--WkLzgxXo4c]
 
 Do not memorize or adopt language from a sample simply because it is labelled high-scoring. If it contains unsupported ideas, inaccurate usage, or repeated wording that weakens clarity, identify the problem and create an original alternative. Avoid assigning a precise band score from an isolated sentence or without sufficient evidence. [Source: YT--WkLzgxXo4c]
+
+
+## Commit to a plan while drafting
+
+Before drafting, select a position and a small number of relevant reasons with enough support to develop them. Treat the plan as a working outline that protects task focus, coherence, and time. When a new idea appears during writing, do not automatically abandon the planned argument: first check whether it answers the exact prompt more directly, corrects a genuine misreading, or materially improves the reasoning. Revise deliberately if it does; otherwise keep the original line and leave the new idea out. Avoid repeatedly switching reasons or examples, and preserve time to complete and review the response. This is a flexible drafting discipline, not a rule that a sound plan can never change. [Source: YT-7r_-ibWjiYA]

@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.25.3
+  version: 0.25.4
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1203, TR-1480, TR-1519, TR-1526, TR-967, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9Ge70q3IgFE, YT-9ei5uyDjEKc, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621, TR-1615, YT-1pN62xwqVSU, TR-1068, YT-VFz_efwctpg, YT-661ZQ0f63Vo, YT-Nc0gL4XHOX8]
+  source_ids: [TR-1163, TR-1203, TR-1480, TR-1519, TR-1526, TR-967, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9Ge70q3IgFE, YT-9ei5uyDjEKc, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621, TR-1615, YT-1pN62xwqVSU, TR-1068, YT-VFz_efwctpg, YT-661ZQ0f63Vo, YT-Nc0gL4XHOX8, YT-6Tjjr8xzROE]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -311,3 +311,8 @@ On review, compare the speaker map with a second listen or transcript when avail
 ## Short-segment note-taking for supplementary listening
 
 For supplementary authentic audio, choose a manageable short segment and listen once without reading a transcript. Take brief notes on the main point and a small number of supporting details. After the first attempt, compare the notes with a transcript the learner is permitted to use, identify whether gaps came from unfamiliar vocabulary, missed paraphrase, sound recognition, or lost attention, then replay the segment without reading. Keep this as a deliberate practice exercise; it is not a requirement to take notes during the IELTS Listening test, and transcript review must not replace a first listening attempt in test-like practice. [Source: TR-1068]
+
+
+## Activate topic knowledge before listening
+
+When the task preview or recording introduction makes the broad situation clear, briefly activate a small amount of relevant topic knowledge before the audio begins: likely participants, setting, relationships, and a few useful topic words. This can make the context easier to follow, but treat the preview as a hypothesis, not a script. Listen for the information actually stated, revise expectations when the recording differs, and do not spend the preparation time generating exhaustive word lists or guessing exact answers. Topic activation supplements question-type analysis and answer prediction; it does not replace them. [Source: YT-6Tjjr8xzROE]
