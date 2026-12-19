@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.41.20
+  version: 0.41.21
   output_type: feedback
   legal_status: cleared
   source_type: original
@@ -572,13 +572,15 @@ For a chart with several lines or categories, organize the report by meaningful 
 
 For expressions with recognized variation across English varieties or constructions, distinguish a broadly accepted formal default from an absolute claim that every alternative is wrong. For example, explain the common use of a particular preposition after a descriptive adjective in formal edited prose, while noting that other constructions occur in established usage. Recommend consistency with the learner's target variety and the task's register; do not make unsupported claims about how an examiner will penalize a dialect choice. Keep spelling distinctions between homophones explicit in writing, since spoken pronunciation may not reveal which written form is intended. [Source: YT-0GmeoCNA--A]
 
-Use a short error log to identify the learner's most frequent and consequential grammar patterns. For each pattern, record a learner-authored example, the intended meaning, a corrected form, and one concise explanation. Prioritize a small number of recurring errors and review them in later drafts instead of trying to study every grammar rule at once. Feedback from a teacher or a checking tool can help locate patterns, but the learner should understand and verify the correction rather than accept every automated suggestion uncritically. [Source: YT-0R3jq-uSX1U]
+Use a short error log to identify the learner's most frequent and consequential grammar patterns. For each pattern, record a learner-authored example, the intended meaning, a corrected form, and one concise explanation. Prioritize a small number of recurring errors and review them in later drafts instead of trying to study every grammar rule at once. Feedback from a teacher or a checking tool can help locate patterns, but the learner should understand and verify the correction rather than accept every automated suggestion uncritically. [Source: YT-0R3jq-uSX1U, YT-Jas71wwiMJ0]
 
 Avoid translating a complete sentence word for word from another language. Start from the intended proposition, choose a natural English sentence structure, and check how the key words combine grammatically. Preserve the learner's meaning while replacing an unnatural construction; do not rewrite it into a more elaborate sentence that changes the claim. [Source: YT-0R3jq-uSX1U]
 
 
 
 Assess grammatical range more broadly than sentence length or subordinate clauses alone. Accurate and flexible use of active/passive choices, modals, conditionals, relative clauses, non-finite forms (including gerund and participial constructions), and complex noun phrases can all contribute when they fit the intended meaning. Do not equate one long complex sentence with high range or force advanced forms into places where simpler grammar is clearer. Evaluate variety, appropriateness, and accuracy together. [Source: YT-mAksn4-ETlQ]
+
+With correlative conjunctions such as *not only ... but also ...*, keep the linked elements grammatically parallel. If *Not only* fronts a full clause, use subject–auxiliary inversion in that clause (*Not only should governments invest ...*); the second clause normally keeps ordinary word order (*but they should also ...*). If *not only* appears after the subject, do not invert (*Governments should not only invest ... but also improve ...*). Choose the pattern that preserves the intended meaning, and do not present this construction as a required marker of advanced writing. [Source: YT-Jas71wwiMJ0]
 ## Task 2: adaptable introductions and position alignment
 
 Read the complete prompt before drafting the introduction. Identify the exact task type, the proposition or decision to address, and every required component. State a clear position when the prompt asks for one, but do not force a fixed number of sentences, a memorized opening, or a universal introduction formula. The introduction should orient the reader and establish the response's direction; its length and structure should suit the question. [Source: YT-0UK-Op4pLrM]
