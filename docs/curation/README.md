@@ -352,4 +352,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 148 — Diagnose listening gaps across timed and untimed conditions](knowledge-curation-batch-148.md)
 
+- [Batch 149 — Choose future forms by intended meaning](knowledge-curation-batch-149.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
