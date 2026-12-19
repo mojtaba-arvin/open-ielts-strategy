@@ -2386,5 +2386,41 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-clarification-procedure-varies-by-test-part",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-negative-emotion-vocabulary-precision",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-teamwork-idioms-contribution-vs-responsibility",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-activity-and-event-verb-collocations",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-convenient-and-precise-alternatives",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-fixed-expression-forms-and-sound-alike-errors",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

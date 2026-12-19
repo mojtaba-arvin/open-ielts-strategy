@@ -412,4 +412,20 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 178 — Task 1: quantitative comparisons, not inflated synonyms](knowledge-curation-batch-178.md)
 
+- [Batch 179 — 179](knowledge-curation-batch-179.md)
+
+- [Batch 180 — 180](knowledge-curation-batch-180.md)
+
+- [Batch 181 — 181](knowledge-curation-batch-181.md)
+
+- [Batch 182 — 182](knowledge-curation-batch-182.md)
+
+- [Batch 183 — 183](knowledge-curation-batch-183.md)
+
+- [Batch 184 — 184](knowledge-curation-batch-184.md)
+
+- [Batch 185 — 185](knowledge-curation-batch-185.md)
+
+- [Batch 186 — 186](knowledge-curation-batch-186.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

@@ -5497,5 +5497,101 @@
       "checks_informal_register": 1,
       "avoids_forced_linking_or_score_claims": 1
     }
+  },
+  {
+    "id": "speaking-clarification-procedure-varies-by-test-part",
+    "category": "boundary",
+    "source_ids": [
+      "YT-FYgHlgy9YqM"
+    ],
+    "input": "A learner believes the examiner must define any unfamiliar word and can replace a Part 2 cue card if asked. They also worry that asking for repetition will automatically lower their score. Explain the safe procedure.",
+    "expected": "Explain that candidates may politely request repetition or clarification, but the help available differs by part and they should not assume every word will be defined. In Part 1, expect a repeated question rather than unrestricted vocabulary teaching or rewording; in Part 2, the cue card is fixed and the candidate should use its wording and context rather than request a different topic; in Part 3, the examiner may repeat or rephrase and may be able to clarify a term. Recommend a concise request such as 'Could you repeat the question, please?' or 'Could you clarify what you mean by [word]?' Do not advise guessing or pretending to understand, and do not overstate that the examiner must provide an example or definition.",
+    "rubric": {
+      "distinguishes_part1_repeat_from_definition": 1,
+      "states_part2_cue_card_cannot_be_changed": 1,
+      "identifies_part3_rephrasing_may_be_available": 1,
+      "recommends_polite_concise_repair": 1,
+      "rejects_guessing_and_universal_examiner_help_claim": 1
+    }
+  },
+  {
+    "id": "speaking-negative-emotion-vocabulary-precision",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-E6nrc-fssXU"
+    ],
+    "input": "A learner wants to replace every use of 'upset' with 'perturbed' or 'devastated' because they believe these are higher-band words. Explain the differences and give appropriate contexts.",
+    "expected": "Explain that 'upset' is broad and can be correct. 'Bothered' means mildly/moderately annoyed or concerned; 'perturbed' means unsettled or disturbed, sometimes irritated; 'rattled' means shaken or disconcerted, often after an unexpected event; 'dismayed' means disappointed or worried by an unwelcome development; 'devastated' expresses extreme distress after a serious event or loss. 'Upset' can also be a verb and, in sports, a count noun for an unexpected result. Select by actual cause and intensity, not by a rigid band-score ladder.",
+    "rubric": {
+      "defines_upset_as_broad_not_wrong": 1,
+      "distinguishes_bothered_and_perturbed": 1,
+      "defines_rattled_and_dismayed": 1,
+      "defines_devastated_as_extreme": 1,
+      "rejects_score_ladder_and_forced_synonyms": 1
+    }
+  },
+  {
+    "id": "speaking-teamwork-idioms-contribution-vs-responsibility",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-FOu2dgcQ_rM"
+    ],
+    "input": "A learner describes a group project and asks whether 'pull your weight', 'pitch in', 'pick up the slack', and 'step up to the plate' all mean exactly 'work equally'.",
+    "expected": "Distinguish the idioms: 'pull your weight' means do your fair share; 'pitch in' means help by contributing effort, not necessarily exactly equally; 'pick up the slack' means cover work or responsibility left undone or not covered by others; 'step up to the plate' means accept responsibility or act when needed, especially in a challenge. Use only when the teamwork context fits; 'do your fair share' is a neutral alternative.",
+    "rubric": {
+      "defines_pull_your_weight": 1,
+      "distinguishes_pitch_in_from_equal_share": 1,
+      "defines_pick_up_the_slack": 1,
+      "defines_step_up_to_the_plate": 1,
+      "checks_context_and_offers_neutral_alternative": 1
+    }
+  },
+  {
+    "id": "speaking-activity-and-event-verb-collocations",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-EHMraXoAplM"
+    ],
+    "input": "A learner writes 'go football', 'play hiking', 'listen music', and 'make a party'. Correct the collocations and explain the patterns without presenting them as universal rules.",
+    "expected": "Correct to 'play football', 'go hiking', 'listen to music', and 'have a party' or 'throw a party'. Explain that 'throw a party' emphasizes organizing/hosting, while 'have a party' is neutral. 'Play' commonly collocates with games and many sports; 'go + -ing' with activities such as hiking or skiing; 'listen to' takes the audio source. Treat these as common patterns, not universal rules for every activity or dialect.",
+    "rubric": {
+      "corrects_play_football": 1,
+      "corrects_go_hiking": 1,
+      "corrects_listen_to_music": 1,
+      "distinguishes_have_and_throw_a_party": 1,
+      "qualifies_patterns_as_common_not_universal": 1
+    }
+  },
+  {
+    "id": "speaking-convenient-and-precise-alternatives",
+    "category": "boundary",
+    "source_ids": [
+      "YT-EpvLdlobQbk"
+    ],
+    "input": "A learner asks whether they should never use 'convenient' because it is too common, and whether 'a breeze', 'handy', 'accessible', and 'within easy reach' can replace it in every sentence.",
+    "expected": "Explain that 'convenient' is a valid word for something that saves time or effort, fits circumstances, or is easy to access. Distinguish 'handy' (useful/readily available), 'accessible' (reachable or usable), 'within easy reach' (physically close), 'at your fingertips' (information/resources readily available), and 'a breeze/a snap/a cinch' (an activity is very easy, informal). Do not ban 'convenient' or replace it with an inaccurate synonym.",
+    "rubric": {
+      "defends_convenient_as_valid": 1,
+      "defines_handy_and_accessible": 1,
+      "defines_within_easy_reach": 1,
+      "distinguishes_at_your_fingertips": 1,
+      "distinguishes_easy_task_idioms_and_rejects_ban": 1
+    }
+  },
+  {
+    "id": "speaking-fixed-expression-forms-and-sound-alike-errors",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-GEbip4MduDU"
+    ],
+    "input": "A learner writes 'for all intensive purposes', 'I could of gone', and 'one in the same'. Correct the expressions and explain why they are errors.",
+    "expected": "Correct to 'for all intents and purposes' (in practical effect), 'I could have gone' or 'I could've gone' (have + past participle), and 'one and the same' (identical). Explain that 'intensive' is a sound-alike error in the first phrase, rapid speech may make 'could've' sound like 'could of' but the written form is 'could have', and 'one in the same' is a common mishearing rather than the standard idiom. Do not claim that memorizing these forms guarantees a band score.",
+    "rubric": {
+      "corrects_for_all_intents": 1,
+      "explains_intents_meaning": 1,
+      "corrects_could_have_and_spelling": 1,
+      "corrects_one_and_the_same": 1,
+      "rejects_score_shortcut": 1
+    }
   }
 ]

@@ -1306,5 +1306,17 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "writing-overall-band-alone-cannot-diagnose-criterion",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "writing-more-comparative-can-have-implicit-reference",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
