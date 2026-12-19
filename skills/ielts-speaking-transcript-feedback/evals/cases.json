@@ -5131,5 +5131,21 @@
       "avoids_suppressing_natural_gestures": 1,
       "keeps_feedback_on_verbal_evidence": 1
     }
+  },
+  {
+    "id": "speaking-part2-reuse-genuine-story-only-when-prompt-fits",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-MFUeCFDVyWI"
+    ],
+    "input": "A learner has one genuine story about making a difficult decision and asks whether they can adapt it for cue cards about an important decision, solving a problem, and feeling proud.",
+    "expected": "Explain that one genuine episode can support more than one cue card when it naturally fits each exact prompt. For each card, re-check the task wording, select the relevant angle and details, and make the connection clear. Do not force the story into an unrelated prompt, omit requested elements, or memorize one fixed script; choose another genuine example when the fit is weak. [Source: YT-MFUeCFDVyWI]",
+    "rubric": {
+      "permits_reuse_when_genuinely_relevant": 1,
+      "rechecks_exact_prompt": 1,
+      "adapts_angle_and_details": 1,
+      "rejects_forced_or_unrelated_reuse": 1,
+      "discourages_memorized_script": 1
+    }
   }
 ]
