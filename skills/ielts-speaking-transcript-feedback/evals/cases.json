@@ -5385,5 +5385,21 @@
       "offers_natural_alternative_to_get_doing": 1,
       "checks_prompt_fit_and_avoids_forced_vocab": 1
     }
+  },
+  {
+    "id": "speaking-article-sensitive-slang-countability-and-register",
+    "category": "boundary",
+    "source_ids": [
+      "YT-CK7T0WUgZMc"
+    ],
+    "input": "A learner asks whether 'that party was bomb' and 'there was a bomb' mean the same thing, whether 'grub' and 'a grub' both mean food, and whether calling someone 'a dog' is a friendly greeting.",
+    "expected": "Explain that slang meaning can depend on grammatical countability and the article: 'bomb' as an adjective can mean excellent in informal, potentially dated slang, while 'a bomb' is an explosive device; 'grub' can mean food, while 'a grub' is a larva; 'a dog' can be a derogatory description and is not equivalent to the very informal vocative 'dog' in some groups. Note that these expressions vary by age, region, and context and are not general IELTS vocabulary upgrades. Recommend clear neutral wording in unfamiliar or formal situations.",
+    "rubric": {
+      "distinguishes_bomb_adjective_from_count_noun": 1,
+      "distinguishes_grub_mass_from_count_noun": 1,
+      "flags_dog_insult_and_vocative_difference": 1,
+      "explains_article_and_countability_role": 1,
+      "flags_dated_or_risky_register_and_offers_neutrality": 1
+    }
   }
 ]
