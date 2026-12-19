@@ -5147,5 +5147,67 @@
       "rejects_forced_or_unrelated_reuse": 1,
       "discourages_memorized_script": 1
     }
+  },
+  {
+    "id": "speaking-part2-opening-direct-not-meta-announcement",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-LqS4OYnefi4"
+    ],
+    "input": "A learner plans to begin an IELTS Speaking Part 2 answer with “In this answer I am going to talk about a person I admire” and asks whether adding a complex conditional phrase would make the opening sound more advanced.",
+    "expected": "Recommend one natural opening that directly identifies the person or experience and leads into the account. A brief, meaning-preserving paraphrase of the cue card is optional when it clarifies the connection. Avoid meta-announcements and forced conditional or ornate wording; move promptly into relevant details. Do not claim that a particular opener raises a band score. [Source: YT-LqS4OYnefi4]",
+    "rubric": {
+      "avoids_meta_announcement": 1,
+      "uses_direct_natural_opening": 1,
+      "paraphrases_meaning_if_useful": 1,
+      "avoids_forced_complexity": 1,
+      "moves_into_relevant_content": 1
+    }
+  },
+  {
+    "id": "speaking-part3-question-difficulty-not-a-band-signal",
+    "category": "boundary",
+    "source_ids": [
+      "YT-N-VxjvgCd1A"
+    ],
+    "input": "A learner says their friend received easy Part 3 questions while they received difficult ones, so they assume the examiner considered them a higher-level candidate. Is that a reliable way to estimate their band?",
+    "expected": "No. Do not infer a band from perceived question difficulty or compare question sets across candidates. Part 3 explores general and abstract issues linked to Part 2, while Speaking is assessed across fluency and coherence, lexical resource, grammatical range and accuracy, and pronunciation. Do not speculate about hidden examiner question-set tiers or claim that a difficult question proves a higher band. Review the actual response against the published criteria. [Source: YT-N-VxjvgCd1A]",
+    "rubric": {
+      "rejects_difficulty_as_band_signal": 1,
+      "identifies_four_speaking_criteria": 1,
+      "avoids_speculating_about_hidden_question_sets": 1,
+      "redirects_to_actual_response_quality": 1
+    }
+  },
+  {
+    "id": "speaking-future-forms-selected-by-meaning",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-U7Ceo8L6x8Y"
+    ],
+    "input": "A learner is asked, “What are your plans for the weekend?” They have already arranged a visit with a cousin, but they worry that saying “I'm visiting my cousin” is too simple and ask whether they must use the future continuous or future perfect to earn a higher band.",
+    "expected": "Explain that the present continuous is natural for an arranged plan; “be going to” can express a prior intention, while “will” can express a prediction or a decision made at the moment. The future continuous is appropriate only when an action in progress at a future time is relevant, and a more complex tense is not a score shortcut. These forms can overlap, so choose the one that best conveys the intended meaning and do not switch forms merely to sound advanced. [Source: YT-U7Ceo8L6x8Y]",
+    "rubric": {
+      "selects_form_by_intended_meaning": 1,
+      "distinguishes_arrangement_from_prior_intention": 1,
+      "explains_will_for_prediction_or_spontaneous_decision": 1,
+      "limits_future_continuous_to_relevant_meaning": 1,
+      "rejects_forced_complexity_as_score_shortcut": 1
+    }
+  },
+  {
+    "id": "speaking-post-content-summary-opinion-fluency",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Aa0oUMGdAtU"
+    ],
+    "input": "A learner wants to improve spontaneous IELTS Speaking fluency at home. They ask whether repeating only IELTS questions is enough and how to practise after consuming English content.",
+    "expected": "Recommend a balanced routine: retain IELTS-part-specific practice, but also use varied permitted English content as a prompt for an original spoken summary followed by a reaction or opinion. Explain that this is general fluency practice, not a mock test or a substitute for learning each part's format; avoid a mandatory duration or memorized script. [Source: YT-Aa0oUMGdAtU]",
+    "rubric": {
+      "balances_general_fluency_and_test_practice": 1,
+      "uses_original_summary_then_reaction": 1,
+      "distinguishes_fluency_practice_from_mock_test": 1,
+      "avoids_fixed_duration_and_memorization": 1
+    }
   }
 ]

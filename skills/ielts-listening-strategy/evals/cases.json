@@ -1380,5 +1380,22 @@
       "uses_transcript_only_for_post_attempt_review": 1,
       "separates_supplementary_practice_from_ielts_simulation": 1
     }
+  },
+  {
+    "id": "listening-distinguish-comprehension-gap-from-test-pressure",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Nc0gL4XHOX8"
+    ],
+    "input": "A learner says they can follow English podcasts at home but miss many answers in timed IELTS Listening practice. They ask whether their listening ability is weak or whether anxiety is the cause.",
+    "expected": "Do not diagnose anxiety from this report. Recommend comparing similarly challenging listening material in relaxed, untimed conditions and in timed IELTS-style tasks. If comprehension is stronger outside timed conditions, practise preview routines, answer-entry demands, pacing, and gradual timed familiarization. If comprehension is weak in both settings, target vocabulary in context, accent variation, paraphrase recognition, speaker tracking, and sustained listening. Keep enjoyable authentic audio as supplementary exposure, not a substitute for exam-format practice. Do not predict a band or make a clinical anxiety assessment. [Source: YT-Nc0gL4XHOX8]",
+    "rubric": {
+      "avoids_premature_anxiety_diagnosis": 1,
+      "compares_relaxed_and_timed_conditions": 1,
+      "distinguishes_condition_pressure_from_comprehension_gap": 1,
+      "gives_targeted_actions_for_each_pattern": 1,
+      "keeps_general_audio_supplementary": 1,
+      "avoids_score_or_clinical_claims": 1
+    }
   }
 ]

@@ -348,4 +348,14 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 146 — Active practice with authentic listening material](knowledge-curation-batch-146.md)
 
+- [Batch 147 — Natural, direct openings for Part 2 long turns](knowledge-curation-batch-147.md)
+
+- [Batch 148 — Do not infer Speaking bands from question difficulty](knowledge-curation-batch-148.md)
+
+- [Batch 149 — Diagnose listening gaps across timed and untimed conditions](knowledge-curation-batch-149.md)
+
+- [Batch 150 — Choose future forms by intended meaning](knowledge-curation-batch-150.md)
+
+- [Batch 151 — Spontaneous speaking fluency from everyday content](knowledge-curation-batch-151.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

@@ -2254,5 +2254,29 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-part2-opening-direct-not-meta-announcement",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-part3-question-difficulty-not-a-band-signal",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-future-forms-selected-by-meaning",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-post-content-summary-opinion-fluency",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

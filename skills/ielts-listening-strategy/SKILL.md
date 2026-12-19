@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.25.2
+  version: 0.25.3
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1203, TR-1480, TR-1519, TR-1526, TR-967, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9Ge70q3IgFE, YT-9ei5uyDjEKc, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621, TR-1615, YT-1pN62xwqVSU, TR-1068, YT-VFz_efwctpg, YT-661ZQ0f63Vo]
+  source_ids: [TR-1163, TR-1203, TR-1480, TR-1519, TR-1526, TR-967, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9Ge70q3IgFE, YT-9ei5uyDjEKc, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621, TR-1615, YT-1pN62xwqVSU, TR-1068, YT-VFz_efwctpg, YT-661ZQ0f63Vo, YT-Nc0gL4XHOX8]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -102,6 +102,10 @@ For supplementary listening outside IELTS-format exercises, choose an engaging, 
 Listen once without reading a transcript. Note the main point and a few supporting details, then write a small set of original comprehension questions—for example, about the central claim, a specific detail, a speaker's viewpoint, or a cause-and-effect relationship. Answer from what you heard and your notes. If an authorized transcript is available, consult it only after the first attempt to locate missed information or misunderstood language, then replay the segment without reading. [Source: YT-661ZQ0f63Vo]
 
 Treat this as active exposure and comprehension practice, not as a substitute for IELTS question-type practice or a simulation of the official test. Do not copy questions from protected materials, infer official question formats from a podcast, or treat a pre-listening summary as evidence that the details were understood. [Source: YT-661ZQ0f63Vo]
+
+## Distinguishing comprehension gaps from test-condition pressure
+
+When a learner reports understanding everyday English audio but performing poorly on IELTS Listening tasks, do not assume the cause is either weak comprehension or test anxiety. Compare performance on similarly challenging listening material in a relaxed, untimed setting and in a timed IELTS-style task. If comprehension is substantially stronger outside timed conditions, target preview routines, answer-entry demands, pacing, and gradual familiarity with timed task conditions. If comprehension is weak in both settings, target vocabulary in context, accent variation, paraphrase recognition, speaker tracking, and sustained listening. Enjoyable authentic audio can maintain regular exposure, but it does not replace IELTS-format practice. Treat this as a study-planning diagnostic, not a clinical anxiety assessment or a score prediction. [Source: YT-Nc0gL4XHOX8]
 
 ## Limitations
 No audio processing, speech recognition, transcription, official test content, answer-key verification, official score, examiner equivalence, guaranteed score improvement, or legal permission to reuse third-party material is provided or implied.
