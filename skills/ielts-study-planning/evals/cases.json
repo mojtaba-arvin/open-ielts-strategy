@@ -948,5 +948,21 @@
       "verifies_current_interface": 1,
       "avoids_mode_or_score_guarantees": 1
     }
+  },
+  {
+    "id": "study-plan-listening-input-does-not-replace-speaking-output",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-NBnE7Zh8LJI"
+    ],
+    "input": "A learner spends 90 minutes each day listening to IELTS podcasts and counts all of it as speaking practice. They want to improve their spoken performance. What should they change?",
+    "expected": "Explain that listening can support comprehension and vocabulary, but it is receptive input rather than spoken production. Keep listening, but add dedicated output practice: answer IELTS prompts aloud, summarize or retell without reading, practise with a partner, or record timed responses and review them. Do not count passive listening alone as speaking practice or imply that listening is useless. [Source: YT-NBnE7Zh8LJI]",
+    "rubric": {
+      "distinguishes_receptive_input_from_spoken_output": 1,
+      "preserves_value_of_listening": 1,
+      "recommends_actual_spoken_production": 1,
+      "includes_exam_style_practice_and_review": 1,
+      "avoids_equating_passive_listening_with_speaking": 1
+    }
   }
 ]
