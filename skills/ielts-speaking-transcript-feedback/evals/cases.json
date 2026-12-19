@@ -5369,5 +5369,21 @@
       "rejects_neutral_opinion_synonym": 1,
       "checks_context_and_avoids_score_claim": 1
     }
+  },
+  {
+    "id": "speaking-get-around-to-delayed-action-phrasal-verbs",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Bwwuov5iFY8"
+    ],
+    "input": "A learner wants to describe a purchase they postponed in Speaking Part 2. They write: 'I put off to buy it for years, then I got doing it.' They also ask whether 'get going' and 'get going on it' mean the same thing.",
+    "expected": "Correct the patterns: 'put off buying it' uses a gerund; 'get around to buying it' means finally doing a postponed action; 'get going on it' means begin making progress, while 'get going' can mean leave or set off. In this context, prefer 'get started on it' or 'get going on it' to 'get doing it.' A delayed-action sequence can organize a Part 2 story only if it genuinely matches the cue card; do not force it into unrelated prompts or use phrasal verbs as decoration.",
+    "rubric": {
+      "corrects_put_off_gerund": 1,
+      "defines_get_around_to_and_pattern": 1,
+      "distinguishes_get_going_from_get_going_on": 1,
+      "offers_natural_alternative_to_get_doing": 1,
+      "checks_prompt_fit_and_avoids_forced_vocab": 1
+    }
   }
 ]

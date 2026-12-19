@@ -388,4 +388,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 166 — “Far be it from me”: fixed form and pragmatic fit](knowledge-curation-batch-166.md)
 
+- [Batch 167 — Phrasal verbs for describing a delayed action](knowledge-curation-batch-167.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
