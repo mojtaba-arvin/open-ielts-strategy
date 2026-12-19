@@ -3096,5 +3096,69 @@
       "corrects_because_of_plus_noun_phrase": 1,
       "avoids_overgeneralization": 1
     }
+  },
+  {
+    "id": "writing-task1-multiple-visuals-group-by-data-relationship",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-K3qU8qYd0yg"
+    ],
+    "input": "A Task 1 prompt contains a line graph showing visitor numbers over time and a table showing visitor spending by age group. A tutor says each visual must always have its own body paragraph and that the two visuals must be correlated. Evaluate the advice.",
+    "expected": "Explain that paragraph grouping should follow meaningful relationships in the data, not a fixed one-paragraph-per-visual rule. Compare the visuals where categories, time periods, or measures can be meaningfully related; keep independent information separate when that is clearer. Do not invent a correlation or relationship that the data does not show. The overview should synthesize the main patterns across the complete prompt.",
+    "rubric": {
+      "rejects_fixed_one_paragraph_per_visual_rule": 1,
+      "checks_shared_categories_or_time_periods": 1,
+      "integrates_only_meaningful_comparisons": 1,
+      "rejects_invented_correlation": 1,
+      "overview_covers_full_visual_set": 1
+    }
+  },
+  {
+    "id": "writing-task2-conclusion-does-not-introduce-new-argument",
+    "category": "boundary",
+    "source_ids": [
+      "YT-IDBf8Abhgg0"
+    ],
+    "input": "A learner's Task 2 conclusion restates the position, then adds a new reason and predicts that a policy will solve the problem in ten years, although neither point appeared in the essay. What should the conclusion do instead?",
+    "expected": "Explain that the conclusion should restate the response/position in fresh concise wording and synthesize the main reasons already developed. It should not introduce a new argument, unsupported prediction, new example, or generic hope for the future. The conclusion closes the existing line of reasoning rather than opening a new one.",
+    "rubric": {
+      "restates_position_or_response": 1,
+      "synthesizes_existing_reasons": 1,
+      "rejects_new_argument": 1,
+      "rejects_unsupported_prediction_or_example": 1,
+      "closes_rather_than_opens_argument": 1
+    }
+  },
+  {
+    "id": "writing-general-training-formal-letter-you-is-not-informal-by-itself",
+    "category": "boundary",
+    "source_ids": [
+      "YT-J254mwQ4-EY"
+    ],
+    "input": "A tutor tells a learner never to use 'you' in a formal General Training letter because the pronoun is informal, and rewrites 'Could you please confirm the date?' as an awkward passive. Is that rule correct?",
+    "expected": "Explain that 'you' is not inherently informal; formal and semi-formal letters often address the recipient directly when appropriate ('Could you please confirm…?'). Tone depends on relationship, purpose, politeness, modal choices, and the whole message, not a ban on second-person pronouns. Keep the direct request if it is clear and polite; do not force passive constructions solely to avoid 'you'.",
+    "rubric": {
+      "rejects_blanket_ban_on_you": 1,
+      "recognizes_direct_address_in_formal_letters": 1,
+      "explains_tone_depends_on_relationship_and_purpose": 1,
+      "retains_polite_direct_request": 1,
+      "avoids_forced_passive": 1
+    }
+  },
+  {
+    "id": "writing-computer-task1-scroll-to-inspect-all-visuals-and-notes",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-LWp-ZCIEgyQ"
+    ],
+    "input": "In a computer-delivered Academic Task 1, the first chart is visible but a second chart and its legend are below the fold. The learner begins writing without scrolling. What should the preparation/checking process include?",
+    "expected": "Advise the learner to inspect the entire on-screen prompt and scroll where needed before planning. Confirm every visual, legend, unit, label, and footnote is visible and understood; do not assume the initial screen shows all the data. Practise with the current official interface because layout can vary.",
+    "rubric": {
+      "requires_full_screen_inspection": 1,
+      "requires_scroll_when_needed": 1,
+      "checks_all_visuals_and_labels": 1,
+      "avoids_planning_from_partial_prompt": 1,
+      "qualifies_interface_as_variable": 1
+    }
   }
 ]

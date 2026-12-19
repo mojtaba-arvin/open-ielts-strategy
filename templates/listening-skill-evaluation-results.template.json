@@ -634,5 +634,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "listening-capitalization-hyphenation-and-word-limit",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

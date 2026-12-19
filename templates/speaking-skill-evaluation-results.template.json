@@ -2422,5 +2422,23 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-part3-unfamiliar-topic-no-specialist-knowledge",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-infrastructure-facilities-equipment-distinction",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-be-like-as-quote-or-reaction-not-universal-said-replacement",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

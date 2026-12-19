@@ -1429,5 +1429,22 @@
       "requires_complete_statement_and_context": 1,
       "explains_repetition_as_attention_cue_not_proof": 1
     }
+  },
+  {
+    "id": "listening-capitalization-hyphenation-and-word-limit",
+    "category": "boundary",
+    "source_ids": [
+      "YT-HrYxgpNfWqc",
+      "YT-L4hZVByJvvs"
+    ],
+    "input": "A learner writes a correct Listening answer in lowercase and worries it will be marked wrong because it is a proper noun. They also ask whether a hyphenated compound counts as two words and whether they should put an optional hyphen into every compound.",
+    "expected": "Explain that capitalization does not determine correctness: uppercase and lowercase forms are accepted, and ALL CAPS is an option. Spelling still matters. Use the standard spelling of the compound; do not assume every compound needs a hyphen. A hyphenated compound counts as one word for the word limit. Do not put singular/plural alternatives in parentheses; choose the form supported by the audio and sentence grammar.",
+    "rubric": {
+      "states_capitalization_is_not_scored": 1,
+      "states_spelling_still_matters": 1,
+      "states_hyphenated_compound_counts_as_one_word": 1,
+      "rejects_universal_hyphen_rule": 1,
+      "rejects_parenthetical_alternatives": 1
+    }
   }
 ]
