@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.18.5
+  version: 0.18.6
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1004, TR-1018, TR-1026, TR-1163, TR-1339, TR-1413, TR-1464, TR-1505, TR-1524, TR-66, TR-946, YT--zH5LznlJro, YT-0i0rIusqR0k, YT-3RJmdolWhjs, YT-54nua7l-Vuc, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574, TR-1597, TR-1015, YT-4o8H8wS8H3c, YT-0-gKwwf5sE8, YT-00cqR5TSPqk, YT-03u9yz0sylI, YT-0R3jq-uSX1U, YT-IfvNGImQLKU, YT-IpWsSJHCXI8, YT-LWp-ZCIEgyQ, YT-NBnE7Zh8LJI, YT-55k8dl8Z10Q]
+  source_ids: [TR-1004, TR-1018, TR-1026, TR-1163, TR-1339, TR-1413, TR-1464, TR-1505, TR-1524, TR-66, TR-946, YT--zH5LznlJro, YT-0i0rIusqR0k, YT-3RJmdolWhjs, YT-54nua7l-Vuc, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574, TR-1597, TR-1015, YT-4o8H8wS8H3c, YT-0-gKwwf5sE8, YT-00cqR5TSPqk, YT-03u9yz0sylI, YT-0R3jq-uSX1U, YT-IfvNGImQLKU, YT-IpWsSJHCXI8, YT-LWp-ZCIEgyQ, YT-NBnE7Zh8LJI, YT-55k8dl8Z10Q, YT-5KsPUou9tJE]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -179,6 +179,9 @@ Select vocabulary for relevance and usefulness across likely communication tasks
 Choose a manageable theme and narrow it to one concrete aspect rather than trying to cover an entire subject area. Brainstorm a small set of relevant reasons, consequences, and examples in the learner's own words. Reuse the underlying ideas and useful vocabulary for a Writing Task 2 prompt and a related Speaking Part 3 question, but adapt the response structure, depth, register, and exact answer to each task. A short, relevant reading or listening input can expand the idea pool; do not memorize one response or assume the topic will appear on the exam. [Source: YT-IpWsSJHCXI8]
 
 Treat receptive exposure and spoken production as different activities. Listening to podcasts or videos can support comprehension and vocabulary, but it does not by itself practise speaking. Pair input with output: answer a related IELTS question aloud, summarize or retell without reading, discuss the idea with a partner, or record a timed response and review it. Keep this output practice distinct in the study plan; do not count passive listening time as speaking practice. [Source: YT-NBnE7Zh8LJI] With audio-based sample practice, pause before a model answer, respond aloud under realistic task timing, and only then listen to the sample. Compare relevance, development, organization, and language choices; treat the sample as one possible response, not a script or a scoring guarantee. Identify one change to test in the next attempt. [Source: YT-55k8dl8Z10Q]
+
+Interpret errors in proportion to the scoring structure. IELTS reports separate band scores for Listening, Reading, Writing, and Speaking; the overall band is the average of those four component bands, rounded to the nearest half band. A missed Listening item can affect the Listening component, but it does not directly change the Speaking, Reading, or Writing component scores. Do not infer an overall result from one answer; review full-section performance and recurring error patterns instead. [Source: YT-5KsPUou9tJE; official scoring details](https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail)
+
 
 Activate new items soon after recording them: summarize a short reading or listening input, then use suitable items in a new Speaking response or Writing draft without looking at the notebook. Review whether the wording fits the new context and revise any inaccurate use. Mark items as mastered when they can be used independently, then recycle them periodically so they remain accessible. [Source: TR-1505]
 
