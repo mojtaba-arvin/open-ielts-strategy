@@ -5321,5 +5321,21 @@
       "rejects_rigid_part_register_rule": 1,
       "avoids_forced_idioms_and_score_claims": 1
     }
+  },
+  {
+    "id": "speaking-hold-idioms-semantic-and-grammatical-fit",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-ADWxtSk1gFo"
+    ],
+    "input": "A learner says, 'If you held my feet to the fire, I would choose the city,' intending 'if you made me choose.' They also want to say that one film 'doesn't hold a candle to' another as a neutral comparison, and ask what 'hold one's own' means.",
+    "expected": "Correct the meanings and usage: 'hold someone's feet to the fire' means pressure them to answer for something or meet an obligation, not simply force a choice; use 'if pressed' or 'if I had to choose' for that meaning. 'Doesn't hold a candle to' means is much less good or impressive and is a strongly negative comparison. 'Hold one's own' means perform competently or maintain one's position in a difficult or competitive situation. Use idioms only when their meaning, grammar, and pragmatic force fit; do not recommend them as fillers or score shortcuts.",
+    "rubric": {
+      "corrects_feet_to_fire_meaning": 1,
+      "offers_natural_if_pressed_alternative": 1,
+      "defines_not_hold_a_candle_to": 1,
+      "defines_hold_ones_own": 1,
+      "checks_register_and_rejects_score_shortcut": 1
+    }
   }
 ]
