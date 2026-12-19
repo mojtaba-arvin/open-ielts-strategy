@@ -964,5 +964,21 @@
       "includes_exam_style_practice_and_review": 1,
       "avoids_equating_passive_listening_with_speaking": 1
     }
+  },
+  {
+    "id": "study-plan-pause-and-answer-before-model-response",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-55k8dl8Z10Q"
+    ],
+    "input": "A learner uses podcast episodes that include IELTS speaking questions followed by sample answers. They usually listen straight through. How can they turn this resource into active speaking practice?",
+    "expected": "Recommend pausing before the sample answer, producing their own spoken response under realistic task timing, and then listening to the model. Compare relevance, development, organization, and language choices; treat the model as one possible response rather than a script or score guarantee. Choose one improvement and apply it to the next attempt. [Source: YT-55k8dl8Z10Q]",
+    "rubric": {
+      "pauses_before_model_answer": 1,
+      "produces_own_spoken_response": 1,
+      "compares_after_attempt": 1,
+      "compares_relevant_dimensions": 1,
+      "avoids_copying_or_score_guarantee": 1
+    }
   }
 ]
