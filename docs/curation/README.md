@@ -386,4 +386,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 165 — Discourse markers: distinguish their communicative function](knowledge-curation-batch-165.md)
 
+- [Batch 166 — “Far be it from me”: fixed form and pragmatic fit](knowledge-curation-batch-166.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

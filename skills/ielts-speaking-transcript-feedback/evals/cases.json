@@ -5353,5 +5353,21 @@
       "distinguishes_unfortunately_and_more_and_more": 1,
       "selects_by_logical_relation_not_frequency": 1
     }
+  },
+  {
+    "id": "speaking-far-be-it-from-me-fixed-form-and-pragmatic-fit",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Bqpmd5lOj5Y"
+    ],
+    "input": "A learner wants to begin a Part 3 opinion with 'Far be it for me to tell people what to do' and asks whether the phrase is a natural substitute for 'in my opinion.'",
+    "expected": "Correct the conventional fixed form to 'Far be it from me to + base verb' (for example, 'Far be it from me to tell people what to do'). Explain that it is a formal, often ironic or self-effacing disclaimer suggesting the speaker may not be the right person to judge, advise, or intervene before offering a view. It is not a neutral synonym for 'in my opinion' or a generic opening. Recommend it only when that stance and tone genuinely fit; otherwise use a direct natural opinion phrase. Do not claim that the expression itself improves a band score.",
+    "rubric": {
+      "corrects_for_me_to_to_from_me_to": 1,
+      "uses_base_verb_construction": 1,
+      "explains_self_effacing_or_ironic_disclaimer": 1,
+      "rejects_neutral_opinion_synonym": 1,
+      "checks_context_and_avoids_score_claim": 1
+    }
   }
 ]
