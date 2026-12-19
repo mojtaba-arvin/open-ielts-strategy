@@ -885,5 +885,52 @@
       "practises_in_new_contexts": 1,
       "reviews_progress": 1
     }
+  },
+  {
+    "id": "study-plan-validate-practice-prompt-before-timed-use",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-IfvNGImQLKU"
+    ],
+    "input": "A learner finds a free Task 2 prompt on an unattributed website. It combines several unrelated instructions, repeats one requirement, and appears internally inconsistent. They ask whether to use it for a timed IELTS simulation and log the score.",
+    "expected": "Recommend checking the source and comparing the complete prompt with the current IELTS Task 2 format. If its requirements are incoherent or unverified, do not treat it as an authentic exam simulation or use the result to judge readiness; choose official or reputable current practice material. It may still be used as a general writing exercise if clearly labelled. Do not invent a universal number of Task 2 sub-questions. [Source: YT-IfvNGImQLKU]",
+    "rubric": {
+      "checks_source_and_task_alignment": 1,
+      "identifies_incoherent_or_unverified_requirements": 1,
+      "avoids_readiness_inference_from_invalid_practice": 1,
+      "offers_credible_alternative_or_general_exercise_label": 1,
+      "avoids_fixed_subquestion_count": 1
+    }
+  },
+  {
+    "id": "study-plan-difficult-topic-is-not-invalid-by-itself",
+    "category": "boundary",
+    "source_ids": [
+      "YT-IfvNGImQLKU"
+    ],
+    "input": "A learner finds an unfamiliar, challenging Task 2 prompt in a current practice book from a reputable IELTS publisher. The task instruction is clear and coherent. They ask whether they should avoid it because the topic is difficult.",
+    "expected": "Do not classify a prompt as invalid merely because its topic is unfamiliar or challenging. Check source credibility and task-format alignment; if those are sound, use it as reasoning and writing practice without predicting that the topic will appear on the exam. [Source: YT-IfvNGImQLKU]",
+    "rubric": {
+      "does_not_equate_difficulty_with_invalidity": 1,
+      "checks_provenance_and_format": 1,
+      "supports_reasoning_practice": 1,
+      "avoids_topic_prediction": 1
+    }
+  },
+  {
+    "id": "study-plan-cross-skill-topic-cluster-practice",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-IpWsSJHCXI8"
+    ],
+    "input": "A learner is preparing for both Writing Task 2 and Speaking Part 3 and wants to study the theme of adult education without memorizing answers. How can one focused practice session support both skills?",
+    "expected": "Narrow the theme to one concrete aspect, brainstorm a small set of relevant reasons and examples in the learner's own words, and practise one Task 2 response plus a related Part 3 answer. Reuse the underlying ideas and vocabulary but adapt structure, depth, register, and the exact response to each prompt. A relevant short reading or listening input may expand the idea pool; do not memorize a single answer or predict the exam topic. [Source: YT-IpWsSJHCXI8]",
+    "rubric": {
+      "narrows_the_theme": 1,
+      "brainstorms_reasons_and_examples": 1,
+      "adapts_to_both_task_formats": 1,
+      "reuses_ideas_without_memorizing_answers": 1,
+      "avoids_topic_prediction": 1
+    }
   }
 ]
