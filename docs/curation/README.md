@@ -350,4 +350,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 147 — Do not infer Speaking bands from question difficulty](knowledge-curation-batch-147.md)
 
+- [Batch 148 — Diagnose listening gaps across timed and untimed conditions](knowledge-curation-batch-148.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
