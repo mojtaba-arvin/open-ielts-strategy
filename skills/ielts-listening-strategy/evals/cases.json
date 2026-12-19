@@ -1363,5 +1363,22 @@
       "verifies_magnitude_and_units_in_context": 1,
       "avoids_stress_only_guessing": 1
     }
+  },
+  {
+    "id": "listening-authentic-audio-context-preview-and-question-generation",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-661ZQ0f63Vo"
+    ],
+    "input": "A learner listens passively to an engaging podcast and wants a more deliberate way to build comprehension. A short episode description and an authorized transcript are available. Suggest a supplementary practice routine without presenting it as an IELTS test simulation.",
+    "expected": "Optionally read only the brief episode description before listening to establish the broad topic. Listen once without the transcript, note the main point and a few supporting details, then create a small set of original comprehension questions about gist, details, viewpoint, or relationships and answer from memory and notes. Consult the authorized transcript only after the first attempt to diagnose gaps, then replay without reading. Keep this separate from timed IELTS-format practice and do not claim it reproduces official questions. [Source: YT-661ZQ0f63Vo]",
+    "rubric": {
+      "uses_brief_context_preview_only": 1,
+      "listens_without_transcript_first": 1,
+      "captures_gist_and_supporting_details": 1,
+      "generates_original_comprehension_questions": 1,
+      "uses_transcript_only_for_post_attempt_review": 1,
+      "separates_supplementary_practice_from_ielts_simulation": 1
+    }
   }
 ]
