@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.68.27
+  version: 1.68.28
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
@@ -986,4 +986,8 @@ Learners may create original speaking prompts from topics they genuinely want to
 
 ## Traffic and road-condition vocabulary
 
-Use precise terms when a learner discusses transport and road conditions. *Traffic congestion* describes a general condition of heavy traffic; *a traffic jam* usually refers to a particular queue or standstill. A *pothole* is a hole or depression in the road surface; *roadworks* or *road construction* describes work that may restrict traffic. *Collision* is neutral, while *fender-bender* is informal and usually suggests a minor vehicle collision. *Carpool lane* or *HOV lane* is appropriate only where the local road system uses a lane reserved for vehicles meeting occupancy rules. Prefer the terms that accurately describe the learner's own location; do not assume US-specific road layouts or terminology. In Part 3 improvement answers, connect a measure—such as better public transport, road maintenance, enforcement, or safer school zones—to a specific traffic problem and explain its likely effect rather than listing vocabulary without a clear point. [Sources: YT-6eHAkGgNgNA, YT-FyiJEFFgXik]
+Use precise terms when a learner discusses transport and road conditions. *Traffic congestion* describes a general condition of heavy traffic; *a traffic jam* usually refers to a particular queue or standstill. A *pothole* is a hole or depression in the road surface; *roadworks* or *road construction* describes work that may restrict traffic. *Collision* is neutral, while *fender-bender* is informal and usually suggests a minor vehicle collision. *Carpool lane* or *HOV lane* is appropriate only where the local road system uses a lane reserved for vehicles meeting occupancy rules. Prefer the terms that accurately describe the learner's own location; do not assume US-specific road layouts or terminology. In Part 3 improvement answers, connect a measure—such as better public transport, road maintenance, enforcement, or safer school zones—to a specific traffic problem and explain its likely effect rather than listing vocabulary without a clear point. [Sources: YT-6eHAkGgNgNA, YT-FyiJEFFgXik, YT-Aa0oUMGdAtU]
+
+## Spontaneous fluency from everyday content
+
+Balance IELTS-format rehearsal with broader English communication practice. After reading, watching, or listening to material the learner is permitted to use, invite them to speak for a short, self-chosen interval: first summarize the main point in their own words, then add a personal reaction or reasoned opinion. Use a fresh topic or item on later attempts so the learner practises generating language rather than memorizing a prepared response. This is supplementary fluency practice, not an IELTS mock test, a prediction of test topics, or a substitute for learning the response expectations of Parts 1, 2, and 3. Do not prescribe a mandatory five-minute duration; adapt the interval to the learner's level and available time. [Source: YT-Aa0oUMGdAtU]
