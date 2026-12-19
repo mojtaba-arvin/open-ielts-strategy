@@ -5417,5 +5417,21 @@
       "rejects_speed_as_fluency_shortcut": 1,
       "checks_register_and_interpersonal_tone": 1
     }
+  },
+  {
+    "id": "speaking-linking-vs-stative-verbs-function-and-meaning",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-CSDchyS4RYE"
+    ],
+    "input": "A learner believes linking verbs and stative verbs are mutually exclusive, and that linking verbs are always followed by adjectives while stative verbs are followed by nouns. They ask about 'I feel tired', 'I felt the fabric', 'I love English', and 'She became a doctor.'",
+    "expected": "Explain that linking describes grammatical function: a linking verb connects the subject to a subject complement, which can be an adjective ('tired') or noun phrase ('a doctor'). Stative describes meaning: a state such as love, belief, or need; a stative verb can take an object ('I love English') and is not necessarily linking. The same verb can change function by construction: 'feel' is linking in 'I feel tired' but an action verb in 'I felt the fabric.' Classify each sentence by its structure and meaning rather than by a fixed verb list.",
+    "rubric": {
+      "distinguishes_syntactic_linking_from_stative_meaning": 1,
+      "identifies_adjective_and_noun_phrase_complements": 1,
+      "identifies_love_english_as_stative_transitive_not_linking": 1,
+      "distinguishes_two_uses_of_feel": 1,
+      "avoids_fixed_verb_list_or_adjective_only_rule": 1
+    }
   }
 ]
