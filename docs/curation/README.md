@@ -366,4 +366,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 155 — Self-generated Speaking prompts that preserve IELTS task demands](knowledge-curation-batch-155.md)
 
+- [Batch 156 — Speed-scaffolded listening and shadowing](knowledge-curation-batch-156.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
