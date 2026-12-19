@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.18.1
+  version: 0.18.2
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1004, TR-1018, TR-1026, TR-1163, TR-1339, TR-1413, TR-1464, TR-1505, TR-1524, TR-66, TR-946, YT--zH5LznlJro, YT-0i0rIusqR0k, YT-3RJmdolWhjs, YT-54nua7l-Vuc, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574, TR-1597, TR-1015, YT-4o8H8wS8H3c, YT-0-gKwwf5sE8, YT-00cqR5TSPqk, YT-03u9yz0sylI, YT-0R3jq-uSX1U]
+  source_ids: [TR-1004, TR-1018, TR-1026, TR-1163, TR-1339, TR-1413, TR-1464, TR-1505, TR-1524, TR-66, TR-946, YT--zH5LznlJro, YT-0i0rIusqR0k, YT-3RJmdolWhjs, YT-54nua7l-Vuc, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574, TR-1597, TR-1015, YT-4o8H8wS8H3c, YT-0-gKwwf5sE8, YT-00cqR5TSPqk, YT-03u9yz0sylI, YT-0R3jq-uSX1U, YT-IfvNGImQLKU, YT-IpWsSJHCXI8]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -173,6 +173,11 @@ Use a manageable vocabulary record organized by topic. For each selected word or
 
 Select vocabulary for relevance and usefulness across likely communication tasks rather than collecting every unfamiliar item. Keep the active learning set small enough to practise meaningfully, but do not impose a universal number of words per session or a fixed quota per input source. Prioritize accurate, retrievable language over rarity. [Source: TR-1505]
 
+
+## Cross-skill topic clusters
+
+Choose a manageable theme and narrow it to one concrete aspect rather than trying to cover an entire subject area. Brainstorm a small set of relevant reasons, consequences, and examples in the learner's own words. Reuse the underlying ideas and useful vocabulary for a Writing Task 2 prompt and a related Speaking Part 3 question, but adapt the response structure, depth, register, and exact answer to each task. A short, relevant reading or listening input can expand the idea pool; do not memorize one response or assume the topic will appear on the exam. [Source: YT-IpWsSJHCXI8]
+
 Activate new items soon after recording them: summarize a short reading or listening input, then use suitable items in a new Speaking response or Writing draft without looking at the notebook. Review whether the wording fits the new context and revise any inaccurate use. Mark items as mastered when they can be used independently, then recycle them periodically so they remain accessible. [Source: TR-1505]
 
 
@@ -238,6 +243,9 @@ On the day before the exam, avoid intensive new test practice or cramming. Prepa
 ## Choosing resources and keeping a reviewable practice log
 
 When the learner is overwhelmed by the amount of available IELTS advice or material, reduce the number of active resources. Choose a coherent sequence that addresses the learner's current needs, define the next concrete task, and complete a practice-and-review cycle before adding more resources. A plan should reduce decision overhead, not create another collection of competing recommendations. [Source: TR-1015]
+
+
+Before scheduling a timed practice task, check that its source is identifiable and reputable and that the prompt matches the current IELTS module and task format. Read all instructions together: required elements should be clear, logically compatible, and feasible within one response. Be cautious with unattributed, recycled, contradictory, or overloaded prompts that combine unrelated demands. Do not treat such material as a faithful exam simulation or use its result to estimate readiness; choose official or reputable current practice material instead. If the prompt is useful for general writing practice, label it as such rather than presenting it as an authentic IELTS task. An unfamiliar or difficult topic alone does not make a prompt invalid. [Source: YT-IfvNGImQLKU]
 
 Use a lightweight practice log when it helps the learner see patterns over time. Record the task or question type, the result or observation, a recurring error, and the next review action. Treat scores as diagnostic evidence about that attempt; do not convert a short streak, one mock result, or another learner's outcome into a prediction of the official exam result. [Source: TR-1015]
 
