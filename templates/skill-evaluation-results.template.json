@@ -1276,5 +1276,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "writing-correlative-not-only-but-also-inversion-and-parallelism",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
