@@ -5289,5 +5289,21 @@
       "avoids_overgeneralizing_interchangeability": 1,
       "rejects_score_shortcut": 1
     }
+  },
+  {
+    "id": "speaking-part2-object-cue-card-significance-over-frequency",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-8D4l-A9ncDs"
+    ],
+    "input": "A learner receives a Part 2 cue card asking them to describe a favourite object. They think they cannot choose an item they rarely use and plan to list as many adjectives as possible.",
+    "expected": "Explain that a favourite object need not be used daily. Recommend a coherent account: identify it, explain how or when it was acquired, select one or two distinctive physical features, describe how it is used or kept, and explain its personal significance. Use sensory adjectives only when they add concrete detail. Use the one-minute planning period to note the object, one relevant event or memory, and why it matters; do not turn the answer into an adjective list.",
+    "rubric": {
+      "rejects_daily_use_requirement": 1,
+      "builds_coherent_object_account": 1,
+      "selects_salient_physical_details": 1,
+      "explains_personal_significance": 1,
+      "avoids_adjective_listing": 1
+    }
   }
 ]
