@@ -344,4 +344,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 144 — Active speaking practice with pause-before-model review](knowledge-curation-batch-144.md)
 
+- [Batch 145 — Interpreting IELTS component scores proportionately](knowledge-curation-batch-145.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
