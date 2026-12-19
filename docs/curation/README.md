@@ -392,4 +392,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 168 — Article-sensitive slang: countability and register](knowledge-curation-batch-168.md)
 
+- [Batch 169 — Pace idioms: distinguish speed from effective fluency](knowledge-curation-batch-169.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

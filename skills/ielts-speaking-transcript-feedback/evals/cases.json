@@ -5401,5 +5401,21 @@
       "explains_article_and_countability_role": 1,
       "flags_dated_or_risky_register_and_offers_neutrality": 1
     }
+  },
+  {
+    "id": "speaking-pace-idioms-and-natural-speaking-rate",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-CKwO-B_wgLw"
+    ],
+    "input": "A learner says, 'I talk for a mile a minute' and asks whether speaking faster will improve their IELTS fluency. They also want to call a careful new driver a 'speed demon' and a slow classmate a 'slowpoke' in a formal answer.",
+    "expected": "Correct the idiom to 'talk a mile a minute' without 'for'; explain that it means speaking extremely quickly and may imply that the speech is hard to follow. Explain that 'speed demon' can suggest very fast or reckless driving, while 'slowpoke' is informal and mildly teasing, potentially impatient or patronizing. Do not equate faster speech with better fluency; prioritize natural, intelligible pace and coherent development. Recommend these idioms only when the tone fits.",
+    "rubric": {
+      "corrects_talk_a_mile_a_minute_form": 1,
+      "explains_rapid_speech_connotation": 1,
+      "distinguishes_speed_demon_and_slowpoke": 1,
+      "rejects_speed_as_fluency_shortcut": 1,
+      "checks_register_and_interpersonal_tone": 1
+    }
   }
 ]
