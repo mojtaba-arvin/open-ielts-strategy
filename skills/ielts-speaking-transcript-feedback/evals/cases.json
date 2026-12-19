@@ -5115,5 +5115,20 @@
       "rejects_automatic_cap": 1,
       "recommends_balanced_practice": 1
     }
+  },
+  {
+    "id": "speaking-post-content-summary-opinion-fluency",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Aa0oUMGdAtU"
+    ],
+    "input": "A learner wants to improve spontaneous IELTS Speaking fluency at home. They ask whether repeating only IELTS questions is enough and how to practise after consuming English content.",
+    "expected": "Recommend a balanced routine: retain IELTS-part-specific practice, but also use varied permitted English content as a prompt for an original spoken summary followed by a reaction or opinion. Explain that this is general fluency practice, not a mock test or a substitute for learning each part's format; avoid a mandatory duration or memorized script.",
+    "rubric": {
+      "balances_general_fluency_and_test_practice": 1,
+      "uses_original_summary_then_reaction": 1,
+      "distinguishes_fluency_practice_from_mock_test": 1,
+      "avoids_fixed_duration_and_memorization": 1
+    }
   }
 ]
