@@ -342,4 +342,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 143 — Separating listening input from speaking output practice](knowledge-curation-batch-143.md)
 
+- [Batch 144 — Active speaking practice with pause-before-model review](knowledge-curation-batch-144.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
