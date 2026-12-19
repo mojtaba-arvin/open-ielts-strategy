@@ -616,5 +616,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "listening-distinguish-comprehension-gap-from-test-pressure",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
