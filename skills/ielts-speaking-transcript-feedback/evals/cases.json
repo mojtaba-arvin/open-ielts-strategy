@@ -5115,5 +5115,21 @@
       "rejects_automatic_cap": 1,
       "recommends_balanced_practice": 1
     }
+  },
+  {
+    "id": "speaking-feedback-gestures-are-not-band-criteria",
+    "category": "boundary",
+    "source_ids": [
+      "YT-JNvsvsOGVQI"
+    ],
+    "input": "A learner provides only a text transcript and asks whether they will lose IELTS Speaking marks because they move their hands frequently while talking.",
+    "expected": "Explain that a text transcript cannot show or establish gesture frequency, and hand gestures or eye contact are not IELTS Speaking band criteria. Do not infer the learner's body language, predict a band effect, or tell them to suppress natural gestures. Keep feedback focused on the verbal evidence in the transcript; separate any optional presentation coaching from IELTS scoring. [Source: YT-JNvsvsOGVQI]",
+    "rubric": {
+      "states_transcript_limitation": 1,
+      "distinguishes_nonverbal_habits_from_band_criteria": 1,
+      "avoids_inference_or_score_claim": 1,
+      "avoids_suppressing_natural_gestures": 1,
+      "keeps_feedback_on_verbal_evidence": 1
+    }
   }
 ]
