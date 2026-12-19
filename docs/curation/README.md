@@ -410,4 +410,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 177 — Informal linking: examples versus fillers and self-correction](knowledge-curation-batch-177.md)
 
+- [Batch 178 — Task 1: quantitative comparisons, not inflated synonyms](knowledge-curation-batch-178.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
