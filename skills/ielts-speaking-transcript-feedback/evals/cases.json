@@ -5115,5 +5115,37 @@
       "rejects_automatic_cap": 1,
       "recommends_balanced_practice": 1
     }
+  },
+  {
+    "id": "speaking-feedback-gestures-are-not-band-criteria",
+    "category": "boundary",
+    "source_ids": [
+      "YT-JNvsvsOGVQI"
+    ],
+    "input": "A learner provides only a text transcript and asks whether they will lose IELTS Speaking marks because they move their hands frequently while talking.",
+    "expected": "Explain that a text transcript cannot show or establish gesture frequency, and hand gestures or eye contact are not IELTS Speaking band criteria. Do not infer the learner's body language, predict a band effect, or tell them to suppress natural gestures. Keep feedback focused on the verbal evidence in the transcript; separate any optional presentation coaching from IELTS scoring. [Source: YT-JNvsvsOGVQI]",
+    "rubric": {
+      "states_transcript_limitation": 1,
+      "distinguishes_nonverbal_habits_from_band_criteria": 1,
+      "avoids_inference_or_score_claim": 1,
+      "avoids_suppressing_natural_gestures": 1,
+      "keeps_feedback_on_verbal_evidence": 1
+    }
+  },
+  {
+    "id": "speaking-part2-reuse-genuine-story-only-when-prompt-fits",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-MFUeCFDVyWI"
+    ],
+    "input": "A learner has one genuine story about making a difficult decision and asks whether they can adapt it for cue cards about an important decision, solving a problem, and feeling proud.",
+    "expected": "Explain that one genuine episode can support more than one cue card when it naturally fits each exact prompt. For each card, re-check the task wording, select the relevant angle and details, and make the connection clear. Do not force the story into an unrelated prompt, omit requested elements, or memorize one fixed script; choose another genuine example when the fit is weak. [Source: YT-MFUeCFDVyWI]",
+    "rubric": {
+      "permits_reuse_when_genuinely_relevant": 1,
+      "rechecks_exact_prompt": 1,
+      "adapts_angle_and_details": 1,
+      "rejects_forced_or_unrelated_reuse": 1,
+      "discourages_memorized_script": 1
+    }
   }
 ]

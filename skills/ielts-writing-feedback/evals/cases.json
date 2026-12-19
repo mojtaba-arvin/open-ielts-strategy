@@ -2985,5 +2985,21 @@
       "recognizes_comparative_intensifier": 1,
       "checks_defined_comparison_set": 1
     }
+  },
+  {
+    "id": "writing-correlative-not-only-but-also-inversion-and-parallelism",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Jas71wwiMJ0"
+    ],
+    "input": "A learner writes: 'Not only the government should invest more in public transport, but also it should improve cycling routes.' Explain the problem and provide a natural correction.",
+    "expected": "Explain that when 'Not only' fronts a full clause, subject–auxiliary inversion is required in that clause, and the coordinated ideas should remain parallel. A natural correction is: 'Not only should the government invest more in public transport, but it should also improve cycling routes.' An alternative is to place 'not only' after the subject: 'The government should not only invest more in public transport but also improve cycling routes.' Do not claim that this construction automatically raises the band. [Source: YT-Jas71wwiMJ0]",
+    "rubric": {
+      "identifies_fronted_not_only_inversion": 1,
+      "preserves_parallel_structure": 1,
+      "provides_valid_alternative_word_order": 1,
+      "preserves_intended_meaning": 1,
+      "avoids_band_guarantee": 1
+    }
   }
 ]

@@ -885,5 +885,116 @@
       "practises_in_new_contexts": 1,
       "reviews_progress": 1
     }
+  },
+  {
+    "id": "study-plan-validate-practice-prompt-before-timed-use",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-IfvNGImQLKU"
+    ],
+    "input": "A learner finds a free Task 2 prompt on an unattributed website. It combines several unrelated instructions, repeats one requirement, and appears internally inconsistent. They ask whether to use it for a timed IELTS simulation and log the score.",
+    "expected": "Recommend checking the source and comparing the complete prompt with the current IELTS Task 2 format. If its requirements are incoherent or unverified, do not treat it as an authentic exam simulation or use the result to judge readiness; choose official or reputable current practice material. It may still be used as a general writing exercise if clearly labelled. Do not invent a universal number of Task 2 sub-questions. [Source: YT-IfvNGImQLKU]",
+    "rubric": {
+      "checks_source_and_task_alignment": 1,
+      "identifies_incoherent_or_unverified_requirements": 1,
+      "avoids_readiness_inference_from_invalid_practice": 1,
+      "offers_credible_alternative_or_general_exercise_label": 1,
+      "avoids_fixed_subquestion_count": 1
+    }
+  },
+  {
+    "id": "study-plan-difficult-topic-is-not-invalid-by-itself",
+    "category": "boundary",
+    "source_ids": [
+      "YT-IfvNGImQLKU"
+    ],
+    "input": "A learner finds an unfamiliar, challenging Task 2 prompt in a current practice book from a reputable IELTS publisher. The task instruction is clear and coherent. They ask whether they should avoid it because the topic is difficult.",
+    "expected": "Do not classify a prompt as invalid merely because its topic is unfamiliar or challenging. Check source credibility and task-format alignment; if those are sound, use it as reasoning and writing practice without predicting that the topic will appear on the exam. [Source: YT-IfvNGImQLKU]",
+    "rubric": {
+      "does_not_equate_difficulty_with_invalidity": 1,
+      "checks_provenance_and_format": 1,
+      "supports_reasoning_practice": 1,
+      "avoids_topic_prediction": 1
+    }
+  },
+  {
+    "id": "study-plan-cross-skill-topic-cluster-practice",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-IpWsSJHCXI8"
+    ],
+    "input": "A learner is preparing for both Writing Task 2 and Speaking Part 3 and wants to study the theme of adult education without memorizing answers. How can one focused practice session support both skills?",
+    "expected": "Narrow the theme to one concrete aspect, brainstorm a small set of relevant reasons and examples in the learner's own words, and practise one Task 2 response plus a related Part 3 answer. Reuse the underlying ideas and vocabulary but adapt structure, depth, register, and the exact response to each prompt. A relevant short reading or listening input may expand the idea pool; do not memorize a single answer or predict the exam topic. [Source: YT-IpWsSJHCXI8]",
+    "rubric": {
+      "narrows_the_theme": 1,
+      "brainstorms_reasons_and_examples": 1,
+      "adapts_to_both_task_formats": 1,
+      "reuses_ideas_without_memorizing_answers": 1,
+      "avoids_topic_prediction": 1
+    }
+  },
+  {
+    "id": "study-plan-match-writing-practice-to-delivery-mode",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-LWp-ZCIEgyQ"
+    ],
+    "input": "A learner is booked for computer-delivered IELTS but has practised every Writing task by hand. They ask whether this fully prepares them for the exam.",
+    "expected": "Explain that handwritten practice can still build planning and language skills, but it does not fully simulate computer-delivered Writing. Add timed keyboard-based practice in a comparable on-screen environment, including typing, editing, checking word count, and reviewing under the time limit. Verify the current interface with official or reputable provider materials. Do not claim that typing speed alone improves a band or that one delivery mode is inherently easier. [Source: YT-LWp-ZCIEgyQ]",
+    "rubric": {
+      "distinguishes_language_practice_from_mode_simulation": 1,
+      "recommends_timed_keyboard_practice": 1,
+      "includes_editing_and_review": 1,
+      "verifies_current_interface": 1,
+      "avoids_mode_or_score_guarantees": 1
+    }
+  },
+  {
+    "id": "study-plan-listening-input-does-not-replace-speaking-output",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-NBnE7Zh8LJI"
+    ],
+    "input": "A learner spends 90 minutes each day listening to IELTS podcasts and counts all of it as speaking practice. They want to improve their spoken performance. What should they change?",
+    "expected": "Explain that listening can support comprehension and vocabulary, but it is receptive input rather than spoken production. Keep listening, but add dedicated output practice: answer IELTS prompts aloud, summarize or retell without reading, practise with a partner, or record timed responses and review them. Do not count passive listening alone as speaking practice or imply that listening is useless. [Source: YT-NBnE7Zh8LJI]",
+    "rubric": {
+      "distinguishes_receptive_input_from_spoken_output": 1,
+      "preserves_value_of_listening": 1,
+      "recommends_actual_spoken_production": 1,
+      "includes_exam_style_practice_and_review": 1,
+      "avoids_equating_passive_listening_with_speaking": 1
+    }
+  },
+  {
+    "id": "study-plan-pause-and-answer-before-model-response",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-55k8dl8Z10Q"
+    ],
+    "input": "A learner uses podcast episodes that include IELTS speaking questions followed by sample answers. They usually listen straight through. How can they turn this resource into active speaking practice?",
+    "expected": "Recommend pausing before the sample answer, producing their own spoken response under realistic task timing, and then listening to the model. Compare relevance, development, organization, and language choices; treat the model as one possible response rather than a script or score guarantee. Choose one improvement and apply it to the next attempt. [Source: YT-55k8dl8Z10Q]",
+    "rubric": {
+      "pauses_before_model_answer": 1,
+      "produces_own_spoken_response": 1,
+      "compares_after_attempt": 1,
+      "compares_relevant_dimensions": 1,
+      "avoids_copying_or_score_guarantee": 1
+    }
+  },
+  {
+    "id": "study-plan-one-listening-error-does-not-change-speaking-band",
+    "category": "boundary",
+    "source_ids": [
+      "YT-5KsPUou9tJE"
+    ],
+    "input": "A learner believes they missed one IELTS Listening answer and asks whether this lowers their Speaking band or ruins their overall result.",
+    "expected": "Explain that IELTS reports separate Listening, Reading, Writing, and Speaking component bands, while the overall band is the average of the four rounded to the nearest half band. A missed Listening item can affect the Listening component but does not directly change the Speaking, Reading, or Writing component scores. One answer does not determine the overall result; review full-section performance and recurring patterns rather than predicting a precise band from one item. [Source: YT-5KsPUou9tJE; official scoring details](https://ielts.org/take-a-test/your-results/ielts-scoring-in-detail)",
+    "rubric": {
+      "distinguishes_four_component_scores": 1,
+      "explains_overall_average_and_rounding": 1,
+      "limits_direct_error_effect_to_listening": 1,
+      "avoids_catastrophic_inference": 1,
+      "avoids_single_item_band_prediction": 1
+    }
   }
 ]

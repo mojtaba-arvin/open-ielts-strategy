@@ -328,4 +328,22 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 136 — Speaking score across all parts](knowledge-curation-batch-136.md)
 
+- [Batch 137 — Validating IELTS practice prompt quality](knowledge-curation-batch-137.md)
+
+- [Batch 138 — Cross-skill topic-cluster practice](knowledge-curation-batch-138.md)
+
+- [Batch 139 — Nonverbal habits and IELTS Speaking assessment boundaries](knowledge-curation-batch-139.md)
+
+- [Batch 140 — Correlative conjunctions and parallel grammar](knowledge-curation-batch-140.md)
+
+- [Batch 141 — Matching writing practice to test delivery mode](knowledge-curation-batch-141.md)
+
+- [Batch 142 — Reusing genuine stories across compatible Part 2 cue cards](knowledge-curation-batch-142.md)
+
+- [Batch 143 — Separating listening input from speaking output practice](knowledge-curation-batch-143.md)
+
+- [Batch 144 — Active speaking practice with pause-before-model review](knowledge-curation-batch-144.md)
+
+- [Batch 145 — Interpreting IELTS component scores proportionately](knowledge-curation-batch-145.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
