@@ -348,4 +348,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 146 — Natural, direct openings for Part 2 long turns](knowledge-curation-batch-146.md)
 
+- [Batch 147 — Do not infer Speaking bands from question difficulty](knowledge-curation-batch-147.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
