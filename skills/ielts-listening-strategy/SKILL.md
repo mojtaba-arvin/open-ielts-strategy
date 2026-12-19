@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.25.6
+  version: 0.25.7
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1203, TR-1480, TR-1519, TR-1526, TR-967, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9Ge70q3IgFE, YT-9ei5uyDjEKc, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621, TR-1615, YT-1pN62xwqVSU, TR-1068, YT-VFz_efwctpg, YT-661ZQ0f63Vo, YT-Nc0gL4XHOX8, YT-6Tjjr8xzROE, YT-CfOLQd7VeuY, YT-HrYxgpNfWqc, YT-L4hZVByJvvs]
+  source_ids: [TR-1163, TR-1203, TR-1480, TR-1519, TR-1526, TR-967, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9Ge70q3IgFE, YT-9ei5uyDjEKc, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621, TR-1615, YT-1pN62xwqVSU, TR-1068, YT-VFz_efwctpg, YT-661ZQ0f63Vo, YT-Nc0gL4XHOX8, YT-6Tjjr8xzROE, YT-CfOLQd7VeuY, YT-HrYxgpNfWqc, YT-L4hZVByJvvs, YT-OTFgmuTnQpE]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -225,6 +225,12 @@ During an available review period, read each answer in its complete sentence or 
 Do not generalize claims about paper versus computer controls, whether audio can be paused or restarted, preview timing, early navigation, keyboard settings, capitalization, date formats, or punctuation from a podcast or a single learner report. These details may depend on the current test delivery, provider, centre, and task instructions. Verify them against current authoritative instructions for the learner's specific test; if that evidence is unavailable, state that the rule is unverified rather than inventing a universal answer. [Source: TR-1526]
 
 When the learner is booked for computer-delivered Listening, include timed practice that uses an authorized computer-based practice interface and requires entering answers by keyboard. Rehearse only the navigation and answer-entry actions that the current interface actually provides. For a paper-based test, practise writing answers on paper. In either case, verify current provider instructions rather than assuming controls, review opportunities, or transfer procedures. [Source: TR-1203]
+
+
+
+## Audio setup and reporting technical problems
+
+Before test day, confirm the booked delivery mode and the test provider's current instructions for the Listening audio setup. Do not assume that every venue uses the same speakers, headphones, room layout, sound check, or remedy for an equipment problem. If the audio is unclear during a permitted sound check or becomes inaudible/muffled during the test, alert the invigilator or test staff promptly and follow the centre's procedure; do not silently continue on the assumption that the problem will resolve itself. Any request for a replay, adjustment, incident record, or other remedy must follow the provider's rules and cannot be guaranteed by this skill. Practise with the same delivery mode where possible, but do not attempt to alter shared equipment or disrupt other candidates. [Source: YT-OTFgmuTnQpE]
 
 ## Singular/plural and answer-form accuracy
 
