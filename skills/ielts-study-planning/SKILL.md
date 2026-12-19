@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.18.6
+  version: 0.18.7
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1004, TR-1018, TR-1026, TR-1163, TR-1339, TR-1413, TR-1464, TR-1505, TR-1524, TR-66, TR-946, YT--zH5LznlJro, YT-0i0rIusqR0k, YT-3RJmdolWhjs, YT-54nua7l-Vuc, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574, TR-1597, TR-1015, YT-4o8H8wS8H3c, YT-0-gKwwf5sE8, YT-00cqR5TSPqk, YT-03u9yz0sylI, YT-0R3jq-uSX1U, YT-IfvNGImQLKU, YT-IpWsSJHCXI8, YT-LWp-ZCIEgyQ, YT-NBnE7Zh8LJI, YT-55k8dl8Z10Q, YT-5KsPUou9tJE]
+  source_ids: [TR-1004, TR-1018, TR-1026, TR-1163, TR-1339, TR-1413, TR-1464, TR-1505, TR-1524, TR-66, TR-946, YT--zH5LznlJro, YT-0i0rIusqR0k, YT-3RJmdolWhjs, YT-54nua7l-Vuc, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574, TR-1597, TR-1015, YT-4o8H8wS8H3c, YT-0-gKwwf5sE8, YT-00cqR5TSPqk, YT-03u9yz0sylI, YT-0R3jq-uSX1U, YT-IfvNGImQLKU, YT-IpWsSJHCXI8, YT-LWp-ZCIEgyQ, YT-NBnE7Zh8LJI, YT-55k8dl8Z10Q, YT-5KsPUou9tJE, YT-9bS3xXgBkUM]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -278,3 +278,8 @@ Treat individual learner stories, reported study hours, course participation, an
 ## Feedback-led grammar practice
 
 Build grammar practice around a short list of recurring, observable errors from the learner's own writing or speaking practice. Use reliable feedback to locate patterns, explain why the correction fits the intended meaning, then practise the same construction in fresh sentences and a later task. Revisit the error log periodically and remove items that are consistently resolved; add new priorities only when evidence shows they recur. Avoid unbounded grammar study, and do not assume that a single automated correction establishes a learner's general ability. [Source: YT-0R3jq-uSX1U]
+
+
+## Reduce resource overload and strategy switching
+
+Build a coherent study plan around the official IELTS task formats and public assessment criteria instead of collecting disconnected tips from many competing sources. Select a manageable set of trustworthy materials that covers the skills and task types the learner needs; use additional resources only to address a diagnosed gap or clarify a specific point. Before adopting a new strategy, check whether it is compatible with the task and the learner's current plan, and test it against actual practice evidence rather than switching after every low score or online recommendation. Keep study sessions focused by reducing avoidable distractions, but do not imply that one paid course, teacher, or provider is necessary. [Source: YT-9bS3xXgBkUM]

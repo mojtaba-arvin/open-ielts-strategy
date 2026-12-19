@@ -996,5 +996,21 @@
       "avoids_catastrophic_inference": 1,
       "avoids_single_item_band_prediction": 1
     }
+  },
+  {
+    "id": "study-planning-resource-overload-and-strategy-switching",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-9bS3xXgBkUM"
+    ],
+    "input": "A learner with a stable IELTS study plan keeps switching between online strategies, teachers, and practice materials after each disappointing score. They ask whether they should buy another course or try a completely different method.",
+    "expected": "Recommend anchoring the plan to official IELTS task formats and public assessment criteria, selecting a manageable set of trustworthy materials that covers the learner's needs, and adding resources only for a diagnosed gap. Evaluate new strategies against actual practice evidence and compatibility with the current plan rather than changing direction after every low score or online tip. Suggest reducing avoidable distractions during focused sessions, but do not recommend a particular paid course or provider as necessary.",
+    "rubric": {
+      "anchors_plan_to_official_task_and_criteria": 1,
+      "limits_resources_to_manageable_trustworthy_set": 1,
+      "adds_resources_for_diagnosed_gaps": 1,
+      "tests_strategies_against_practice_evidence": 1,
+      "avoids_paid_provider_dependency": 1
+    }
   }
 ]
