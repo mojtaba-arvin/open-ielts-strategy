@@ -360,4 +360,10 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 152 — Precise vocabulary for apps and digital services](knowledge-curation-batch-152.md)
 
+- [Batch 153 — Idioms for spontaneous action and timing](knowledge-curation-batch-153.md)
+
+- [Batch 154 — Social conventions and culturally scoped vocabulary](knowledge-curation-batch-154.md)
+
+- [Batch 155 — Self-generated Speaking prompts that preserve IELTS task demands](knowledge-curation-batch-155.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

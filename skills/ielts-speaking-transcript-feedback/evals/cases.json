@@ -5225,5 +5225,53 @@
       "qualifies_variable_app_features": 1,
       "avoids_forced_vocabulary_and_score_claims": 1
     }
+  },
+  {
+    "id": "speaking-spontaneous-action-idioms-not-interchangeable",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-5RYzhGCCsVw"
+    ],
+    "input": "A learner wants to describe four situations: being ready for an unplanned trip, accepting a friend's request immediately, how quickly a year passed, and making a decision without reconsidering. They ask whether 'at the drop of a hat', 'in a heartbeat', 'in the blink of an eye', and 'without a second thought' mean exactly the same thing.",
+    "expected": "Explain the distinctions: 'at the drop of a hat' means readily with little advance planning; 'in a heartbeat' expresses immediate willingness; 'in the blink of an eye' describes very rapid change or the passage of time; 'without a second thought' means without hesitation or reconsideration and can imply limited deliberation. Match each phrase to the intended situation, and note that idioms are optional and should not be forced into every answer or presented as a band-score shortcut.",
+    "rubric": {
+      "distinguishes_readiness_without_planning": 1,
+      "distinguishes_immediate_willingness": 1,
+      "uses_blink_of_an_eye_for_speed_or_time": 1,
+      "explains_without_second_thought_and_possible_implication": 1,
+      "rejects_interchangeability_and_score_shortcut": 1
+    }
+  },
+  {
+    "id": "speaking-social-conventions-cultural-scope-and-vocabulary",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-5ULHy5shAjM"
+    ],
+    "input": "A learner answers a Part 2 question about a social convention. They want to say that everyone in a country greets strangers in the same way, and they ask how to use 'personal space', 'breathing room', 'conundrum', and 'quandary'.",
+    "expected": "Explain that social conventions or norms are shared expectations that vary by community and situation; scope claims to the learner's experience rather than generalizing about a whole culture. Define personal space as preferred physical distance and 'give me some breathing room' as an informal request for more space. Explain that a conundrum is a difficult or puzzling problem, while a quandary emphasizes uncertainty about what to do. Use examples only when they fit the intended meaning and register.",
+    "rubric": {
+      "defines_social_conventions_without_universalizing": 1,
+      "scopes_cultural_claims": 1,
+      "explains_personal_space_and_breathing_room": 1,
+      "distinguishes_conundrum_from_quandary": 1,
+      "checks_register_and_relevance": 1
+    }
+  },
+  {
+    "id": "speaking-self-generated-questions-preserve-part-structure",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-5ZHxHHkmQqY"
+    ],
+    "input": "A learner is bored with random IELTS Speaking questions and wants to create prompts about topics they enjoy. They ask whether they can use the same free-form conversation for all three parts.",
+    "expected": "Encourage learner-generated topics for motivation, but shape each prompt to the relevant IELTS part: familiar personal questions for Part 1, one coherent cue-card task with supporting prompts for Part 2, and broader abstract discussion linked thematically to Part 2 for Part 3. Practise answers using the response expectations and development appropriate to each part. Clarify that self-generated questions are practice material, not official questions or exam predictions.",
+    "rubric": {
+      "supports_interest_based_prompt_creation": 1,
+      "distinguishes_part1_format": 1,
+      "distinguishes_part2_cue_card": 1,
+      "distinguishes_part3_abstract_discussion": 1,
+      "clarifies_nonofficial_practice_status": 1
+    }
   }
 ]
