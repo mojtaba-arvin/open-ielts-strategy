@@ -610,5 +610,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "listening-authentic-audio-context-preview-and-question-generation",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
