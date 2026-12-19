@@ -400,4 +400,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 172 — Present perfect: continuing states and participle forms](knowledge-curation-batch-172.md)
 
+- [Batch 173 — Outdated, old-fashioned, and related age descriptors](knowledge-curation-batch-173.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

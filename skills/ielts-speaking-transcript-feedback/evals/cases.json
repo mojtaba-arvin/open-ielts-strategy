@@ -5449,5 +5449,21 @@
       "distinguishes_simple_from_continuous_emphasis": 1,
       "avoids_universal_native_usage_claim": 1
     }
+  },
+  {
+    "id": "speaking-outdated-old-fashioned-behind-the-times-connotation",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Cxz7Bsv0gMU"
+    ],
+    "input": "A learner describes a paper-and-pencil hobby as 'outdated' because it is not the newest trend. They ask whether 'old-fashioned', 'old-timey', 'antiquated', and 'behind the times' mean exactly the same thing.",
+    "expected": "Distinguish the connotations: 'outdated' means no longer current, useful, or suitable and is usually negative; 'old-fashioned' describes a traditional or earlier style and can be neutral, affectionate, or critical; 'old-timey' is playful and colloquial; 'antiquated' is formal and usually implies an obsolete method/system or an appearance made to look antique; 'behind the times' criticizes someone or something for not keeping up. For a personally preferred paper-and-pencil hobby, 'old-fashioned' is more fitting than 'outdated' if the speaker does not mean it is useless. Do not force rare words or claim a score benefit.",
+    "rubric": {
+      "distinguishes_outdated_from_old_fashioned": 1,
+      "identifies_old_timey_as_colloquial": 1,
+      "defines_antiquated_with_scope": 1,
+      "defines_behind_the_times_as_critical": 1,
+      "selects_word_by_intended_judgment_and_register": 1
+    }
   }
 ]
