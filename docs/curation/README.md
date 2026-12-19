@@ -408,4 +408,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 176 — Time idioms: allocating time versus filling a wait](knowledge-curation-batch-176.md)
 
+- [Batch 177 — Informal linking: examples versus fillers and self-correction](knowledge-curation-batch-177.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

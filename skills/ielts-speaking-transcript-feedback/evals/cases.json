@@ -5481,5 +5481,21 @@
       "selects_correct_phrase_for_study_priority": 1,
       "provides_waiting_context_for_kill_time": 1
     }
+  },
+  {
+    "id": "speaking-like-example-marker-vs-filler-and-scratch-that",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-DSVoZLIn8o8"
+    ],
+    "input": "A learner says, 'I enjoy outdoor activities, like hiking,' and asks whether 'like' is always a filler. They also say, 'I go out every weekend—scratch that, I usually stay home now,' and ask what the phrase does.",
+    "expected": "Explain that 'like + noun phrase' can introduce a concrete example in informal spoken English, as in 'like hiking'; it is not functioning as a hesitation filler in that sentence. Repeated, semantically unnecessary 'like' can still be a filler. 'Scratch that' is an informal self-correction that withdraws or replaces the immediately preceding statement. Use each expression only when its function and register fit; do not treat informal linking phrases as mandatory or score boosters.",
+    "rubric": {
+      "identifies_like_as_example_marker": 1,
+      "distinguishes_like_example_from_filler": 1,
+      "defines_scratch_that_as_withdrawal_or_replacement": 1,
+      "checks_informal_register": 1,
+      "avoids_forced_linking_or_score_claims": 1
+    }
   }
 ]
