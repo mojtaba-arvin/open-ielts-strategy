@@ -358,4 +358,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 151 — Spontaneous speaking fluency from everyday content](knowledge-curation-batch-151.md)
 
+- [Batch 152 — Precise vocabulary for apps and digital services](knowledge-curation-batch-152.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
