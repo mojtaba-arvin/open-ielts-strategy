@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.68.29
+  version: 1.68.30
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
@@ -922,6 +922,8 @@ If a Part 3 question asks about a subject the learner does not know well, acknow
 Plan a Part 2 response around the task's required content rather than a long inventory of possible details. Choose one clear personal anchor, explain why it is relevant, and develop a small number of concrete details that make the account understandable. If an additional anecdote does not fit the cue-card focus or the available response window, leave it out rather than rushing through several unfinished points. Rehearse with the actual task instructions and a timer; transcript-only feedback can review coverage and organization but cannot establish spoken pace or duration. [Source: YT-1BiNgS_WBVY]
 
 When reviewing a sample answer, distinguish its useful structure from its topic-specific content. Do not copy the sample, its personal story, or its distinctive wording. Ask whether the answer addresses each cue-card element, develops rather than merely lists details, and uses the speaker's own experience truthfully. [Source: YT-1BiNgS_WBVY]
+
+For a Part 2 long turn, begin with one natural sentence that identifies the experience or chosen interpretation and leads into the account. A brief, meaning-preserving paraphrase of the cue card can help establish the connection, but avoid meta-introductions such as “In this answer I will talk about…”. Do not force a conditional or ornate opening merely to display range; move promptly into the relevant event and details. [Source: YT-LqS4OYnefi4]
 
 ## Part 3: qualify broad social claims
 
