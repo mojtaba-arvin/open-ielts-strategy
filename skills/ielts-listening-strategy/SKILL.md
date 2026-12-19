@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.25.4
+  version: 0.25.5
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1203, TR-1480, TR-1519, TR-1526, TR-967, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9Ge70q3IgFE, YT-9ei5uyDjEKc, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621, TR-1615, YT-1pN62xwqVSU, TR-1068, YT-VFz_efwctpg, YT-661ZQ0f63Vo, YT-Nc0gL4XHOX8, YT-6Tjjr8xzROE]
+  source_ids: [TR-1163, TR-1203, TR-1480, TR-1519, TR-1526, TR-967, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9Ge70q3IgFE, YT-9ei5uyDjEKc, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621, TR-1615, YT-1pN62xwqVSU, TR-1068, YT-VFz_efwctpg, YT-661ZQ0f63Vo, YT-Nc0gL4XHOX8, YT-6Tjjr8xzROE, YT-CfOLQd7VeuY]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -316,3 +316,8 @@ For supplementary authentic audio, choose a manageable short segment and listen 
 ## Activate topic knowledge before listening
 
 When the task preview or recording introduction makes the broad situation clear, briefly activate a small amount of relevant topic knowledge before the audio begins: likely participants, setting, relationships, and a few useful topic words. This can make the context easier to follow, but treat the preview as a hypothesis, not a script. Listen for the information actually stated, revise expectations when the recording differs, and do not spend the preparation time generating exhaustive word lists or guessing exact answers. Topic activation supplements question-type analysis and answer prediction; it does not replace them. [Source: YT-6Tjjr8xzROE]
+
+
+## Do not use repetition as an answer shortcut
+
+A repeated name, place, or keyword is not automatically the answer. Speakers may repeat an option while comparing it with alternatives, emphasizing a topic, or explaining why it is not selected. Track the complete statement: note the options, listen for contrast or correction, and identify the final choice or relationship that actually answers the question. Repetition can help you notice a relevant item, but it is not proof of selection. [Source: YT-CfOLQd7VeuY]

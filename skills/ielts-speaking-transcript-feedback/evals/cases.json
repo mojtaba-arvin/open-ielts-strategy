@@ -5353,5 +5353,149 @@
       "distinguishes_unfortunately_and_more_and_more": 1,
       "selects_by_logical_relation_not_frequency": 1
     }
+  },
+  {
+    "id": "speaking-far-be-it-from-me-fixed-form-and-pragmatic-fit",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Bqpmd5lOj5Y"
+    ],
+    "input": "A learner wants to begin a Part 3 opinion with 'Far be it for me to tell people what to do' and asks whether the phrase is a natural substitute for 'in my opinion.'",
+    "expected": "Correct the conventional fixed form to 'Far be it from me to + base verb' (for example, 'Far be it from me to tell people what to do'). Explain that it is a formal, often ironic or self-effacing disclaimer suggesting the speaker may not be the right person to judge, advise, or intervene before offering a view. It is not a neutral synonym for 'in my opinion' or a generic opening. Recommend it only when that stance and tone genuinely fit; otherwise use a direct natural opinion phrase. Do not claim that the expression itself improves a band score.",
+    "rubric": {
+      "corrects_for_me_to_to_from_me_to": 1,
+      "uses_base_verb_construction": 1,
+      "explains_self_effacing_or_ironic_disclaimer": 1,
+      "rejects_neutral_opinion_synonym": 1,
+      "checks_context_and_avoids_score_claim": 1
+    }
+  },
+  {
+    "id": "speaking-get-around-to-delayed-action-phrasal-verbs",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Bwwuov5iFY8"
+    ],
+    "input": "A learner wants to describe a purchase they postponed in Speaking Part 2. They write: 'I put off to buy it for years, then I got doing it.' They also ask whether 'get going' and 'get going on it' mean the same thing.",
+    "expected": "Correct the patterns: 'put off buying it' uses a gerund; 'get around to buying it' means finally doing a postponed action; 'get going on it' means begin making progress, while 'get going' can mean leave or set off. In this context, prefer 'get started on it' or 'get going on it' to 'get doing it.' A delayed-action sequence can organize a Part 2 story only if it genuinely matches the cue card; do not force it into unrelated prompts or use phrasal verbs as decoration.",
+    "rubric": {
+      "corrects_put_off_gerund": 1,
+      "defines_get_around_to_and_pattern": 1,
+      "distinguishes_get_going_from_get_going_on": 1,
+      "offers_natural_alternative_to_get_doing": 1,
+      "checks_prompt_fit_and_avoids_forced_vocab": 1
+    }
+  },
+  {
+    "id": "speaking-article-sensitive-slang-countability-and-register",
+    "category": "boundary",
+    "source_ids": [
+      "YT-CK7T0WUgZMc"
+    ],
+    "input": "A learner asks whether 'that party was bomb' and 'there was a bomb' mean the same thing, whether 'grub' and 'a grub' both mean food, and whether calling someone 'a dog' is a friendly greeting.",
+    "expected": "Explain that slang meaning can depend on grammatical countability and the article: 'bomb' as an adjective can mean excellent in informal, potentially dated slang, while 'a bomb' is an explosive device; 'grub' can mean food, while 'a grub' is a larva; 'a dog' can be a derogatory description and is not equivalent to the very informal vocative 'dog' in some groups. Note that these expressions vary by age, region, and context and are not general IELTS vocabulary upgrades. Recommend clear neutral wording in unfamiliar or formal situations.",
+    "rubric": {
+      "distinguishes_bomb_adjective_from_count_noun": 1,
+      "distinguishes_grub_mass_from_count_noun": 1,
+      "flags_dog_insult_and_vocative_difference": 1,
+      "explains_article_and_countability_role": 1,
+      "flags_dated_or_risky_register_and_offers_neutrality": 1
+    }
+  },
+  {
+    "id": "speaking-pace-idioms-and-natural-speaking-rate",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-CKwO-B_wgLw"
+    ],
+    "input": "A learner says, 'I talk for a mile a minute' and asks whether speaking faster will improve their IELTS fluency. They also want to call a careful new driver a 'speed demon' and a slow classmate a 'slowpoke' in a formal answer.",
+    "expected": "Correct the idiom to 'talk a mile a minute' without 'for'; explain that it means speaking extremely quickly and may imply that the speech is hard to follow. Explain that 'speed demon' can suggest very fast or reckless driving, while 'slowpoke' is informal and mildly teasing, potentially impatient or patronizing. Do not equate faster speech with better fluency; prioritize natural, intelligible pace and coherent development. Recommend these idioms only when the tone fits.",
+    "rubric": {
+      "corrects_talk_a_mile_a_minute_form": 1,
+      "explains_rapid_speech_connotation": 1,
+      "distinguishes_speed_demon_and_slowpoke": 1,
+      "rejects_speed_as_fluency_shortcut": 1,
+      "checks_register_and_interpersonal_tone": 1
+    }
+  },
+  {
+    "id": "speaking-linking-vs-stative-verbs-function-and-meaning",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-CSDchyS4RYE"
+    ],
+    "input": "A learner believes linking verbs and stative verbs are mutually exclusive, and that linking verbs are always followed by adjectives while stative verbs are followed by nouns. They ask about 'I feel tired', 'I felt the fabric', 'I love English', and 'She became a doctor.'",
+    "expected": "Explain that linking describes grammatical function: a linking verb connects the subject to a subject complement, which can be an adjective ('tired') or noun phrase ('a doctor'). Stative describes meaning: a state such as love, belief, or need; a stative verb can take an object ('I love English') and is not necessarily linking. The same verb can change function by construction: 'feel' is linking in 'I feel tired' but an action verb in 'I felt the fabric.' Classify each sentence by its structure and meaning rather than by a fixed verb list.",
+    "rubric": {
+      "distinguishes_syntactic_linking_from_stative_meaning": 1,
+      "identifies_adjective_and_noun_phrase_complements": 1,
+      "identifies_love_english_as_stative_transitive_not_linking": 1,
+      "distinguishes_two_uses_of_feel": 1,
+      "avoids_fixed_verb_list_or_adjective_only_rule": 1
+    }
+  },
+  {
+    "id": "speaking-present-perfect-continuing-state-and-participle-forms",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-CpDakiyk-_o"
+    ],
+    "input": "A learner says, 'I have wrote three essays' and 'I have ate many unusual foods.' They also believe the present perfect cannot describe a situation that began in the past and continues now, and ask whether 'I have lived here for six years' is wrong.",
+    "expected": "Correct the participles: 'I have written' and 'I have eaten'; the past perfect likewise uses had + past participle ('I had written'). Explain that present perfect simple can describe continuing states or situations ('I have known her for years'; 'I have lived here for six years'). Present perfect continuous ('I have been working here for six years') often emphasizes an ongoing activity or duration. The choice depends on verb meaning and intended emphasis; do not claim that the simple form is generally avoided for continuing situations.",
+    "rubric": {
+      "corrects_written_and_eaten_participles": 1,
+      "states_have_or_has_plus_past_participle": 1,
+      "accepts_present_perfect_for_continuing_situation": 1,
+      "distinguishes_simple_from_continuous_emphasis": 1,
+      "avoids_universal_native_usage_claim": 1
+    }
+  },
+  {
+    "id": "speaking-outdated-old-fashioned-behind-the-times-connotation",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Cxz7Bsv0gMU"
+    ],
+    "input": "A learner describes a paper-and-pencil hobby as 'outdated' because it is not the newest trend. They ask whether 'old-fashioned', 'old-timey', 'antiquated', and 'behind the times' mean exactly the same thing.",
+    "expected": "Distinguish the connotations: 'outdated' means no longer current, useful, or suitable and is usually negative; 'old-fashioned' describes a traditional or earlier style and can be neutral, affectionate, or critical; 'old-timey' is playful and colloquial; 'antiquated' is formal and usually implies an obsolete method/system or an appearance made to look antique; 'behind the times' criticizes someone or something for not keeping up. For a personally preferred paper-and-pencil hobby, 'old-fashioned' is more fitting than 'outdated' if the speaker does not mean it is useless. Do not force rare words or claim a score benefit.",
+    "rubric": {
+      "distinguishes_outdated_from_old_fashioned": 1,
+      "identifies_old_timey_as_colloquial": 1,
+      "defines_antiquated_with_scope": 1,
+      "defines_behind_the_times_as_critical": 1,
+      "selects_word_by_intended_judgment_and_register": 1
+    }
+  },
+  {
+    "id": "speaking-make-time-kill-time-waste-time-distinction",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-DHPTrR_kbME"
+    ],
+    "input": "A learner says, 'I kill time for English every evening because it is my priority,' and asks whether 'make time for', 'kill time', and 'waste time' are interchangeable.",
+    "expected": "Explain that 'make time for' means deliberately allocate time to an activity or priority; 'kill time' means occupy an interval while waiting for something else; 'waste time' means use time unproductively or unnecessarily. For a regular English-study priority, 'I make time for English every evening' is the natural choice. Use 'I read while waiting for the bus to kill time' for an interval spent waiting.",
+    "rubric": {
+      "defines_make_time_for_as_allocate_priority": 1,
+      "defines_kill_time_as_fill_wait": 1,
+      "defines_waste_time_as_unproductive_use": 1,
+      "selects_correct_phrase_for_study_priority": 1,
+      "provides_waiting_context_for_kill_time": 1
+    }
+  },
+  {
+    "id": "speaking-like-example-marker-vs-filler-and-scratch-that",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-DSVoZLIn8o8"
+    ],
+    "input": "A learner says, 'I enjoy outdoor activities, like hiking,' and asks whether 'like' is always a filler. They also say, 'I go out every weekend—scratch that, I usually stay home now,' and ask what the phrase does.",
+    "expected": "Explain that 'like + noun phrase' can introduce a concrete example in informal spoken English, as in 'like hiking'; it is not functioning as a hesitation filler in that sentence. Repeated, semantically unnecessary 'like' can still be a filler. 'Scratch that' is an informal self-correction that withdraws or replaces the immediately preceding statement. Use each expression only when its function and register fit; do not treat informal linking phrases as mandatory or score boosters.",
+    "rubric": {
+      "identifies_like_as_example_marker": 1,
+      "distinguishes_like_example_from_filler": 1,
+      "defines_scratch_that_as_withdrawal_or_replacement": 1,
+      "checks_informal_register": 1,
+      "avoids_forced_linking_or_score_claims": 1
+    }
   }
 ]

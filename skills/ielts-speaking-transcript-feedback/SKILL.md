@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.68.42
+  version: 1.68.51
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1153, TR-1163, TR-1176, TR-1186, TR-1261, TR-1278, TR-1285, TR-1299, TR-1312, TR-1314, TR-1315, TR-1318, TR-1349, TR-1383, TR-1384, TR-1461, TR-1463, TR-1472, TR-1507, TR-1514, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1603, TR-1609, TR-1629, TR-1630, TR-1632, TR-1636, TR-1647, TR-1649, TR-875, TR-885, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, YT-0JVx1Eqem6s, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-2VQY5eP41UE, YT-2_KXCPOWR7E, YT-2sWSjbmErow, YT-2vKbwAuVzw4, YT-3LmnJ8JnG5k, YT-3MLkIGzuz1E, YT-43xi-9m-wX0, YT-4xdktuh6B3U, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1638, TR-1616, TR-1624, TR-1634, TR-1584, TR-1576, TR-1567, TR-1562, TR-1592, TR-1555, TR-1559, TR-1643, TR-1641, TR-1637, TR-1625, TR-1613, TR-1610, TR-1606, TR-1601, TR-1600, TR-1594, TR-1593, TR-1591, TR-1581, TR-1588, TR-1573, TR-1575, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY, YT-2R9cXNltf1c, YT-2cSkrbEshHI, YT-2rPO1Sjou1w, YT-3PXssT4MpMM, TR-1398, TR-961, TR-1532, TR-1351, YT-1BiNgS_WBVY, YT-1JPX6a0-SXU, YT-0-gKwwf5sE8, YT--31OhAHRWLE, YT--6dKRVTiECk, YT--MDosPDXY1o, YT--g5oTQb1jHM, YT--pm_ed9f9mI, YT-0R3jq-uSX1U, YT-10KtwfTX6Sc, YT-18IufAd3OyI, YT-2RI-a_6eVbc, YT-5ZHxHHkmQqY, YT-6eHAkGgNgNA, YT-FyiJEFFgXik, YT-Dj9UAhLOoK8, YT-G6G7U_Fgz8Q, YT-SOFHBENgaJo, YT-UQvU9mcZb6c, YT-XMbuci7iBEI, YT-hFzOnl0rZXg, YT-iuFNFUeMlsI, YT-mAksn4-ETlQ, YT-o7likrSJDpg, YT-tlYcR9Hgso8, YT-u6iqVarBPYE, YT-6jICwppxxxo, YT-VaHUg5NfPFQ, YT-Wm0av-67WYQ, YT-WTOdX0BiUsg, YT-Y98dFQTI_6w, YT-_LzJr1zub74, YT-bisZWwZtZ3E, YT-JNvsvsOGVQI, YT-MFUeCFDVyWI, YT-LqS4OYnefi4, YT-N-VxjvgCd1A, YT-U7Ceo8L6x8Y, YT-Aa0oUMGdAtU, YT-56LVx4Nh9dY, YT-5RYzhGCCsVw, YT-5ULHy5shAjM, YT-6R58w1uIMVM, YT-8D4l-A9ncDs, YT-8TT0Pg8_xms, YT-ADWxtSk1gFo, YT-B8lGURDmG2Q]
+  source_ids: [TR-1153, TR-1163, TR-1176, TR-1186, TR-1261, TR-1278, TR-1285, TR-1299, TR-1312, TR-1314, TR-1315, TR-1318, TR-1349, TR-1383, TR-1384, TR-1461, TR-1463, TR-1472, TR-1507, TR-1514, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1603, TR-1609, TR-1629, TR-1630, TR-1632, TR-1636, TR-1647, TR-1649, TR-875, TR-885, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, YT-0JVx1Eqem6s, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-2VQY5eP41UE, YT-2_KXCPOWR7E, YT-2sWSjbmErow, YT-2vKbwAuVzw4, YT-3LmnJ8JnG5k, YT-3MLkIGzuz1E, YT-43xi-9m-wX0, YT-4xdktuh6B3U, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1638, TR-1616, TR-1624, TR-1634, TR-1584, TR-1576, TR-1567, TR-1562, TR-1592, TR-1555, TR-1559, TR-1643, TR-1641, TR-1637, TR-1625, TR-1613, TR-1610, TR-1606, TR-1601, TR-1600, TR-1594, TR-1593, TR-1591, TR-1581, TR-1588, TR-1573, TR-1575, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY, YT-2R9cXNltf1c, YT-2cSkrbEshHI, YT-2rPO1Sjou1w, YT-3PXssT4MpMM, TR-1398, TR-961, TR-1532, TR-1351, YT-1BiNgS_WBVY, YT-1JPX6a0-SXU, YT-0-gKwwf5sE8, YT--31OhAHRWLE, YT--6dKRVTiECk, YT--MDosPDXY1o, YT--g5oTQb1jHM, YT--pm_ed9f9mI, YT-0R3jq-uSX1U, YT-10KtwfTX6Sc, YT-18IufAd3OyI, YT-2RI-a_6eVbc, YT-5ZHxHHkmQqY, YT-6eHAkGgNgNA, YT-FyiJEFFgXik, YT-Dj9UAhLOoK8, YT-G6G7U_Fgz8Q, YT-SOFHBENgaJo, YT-UQvU9mcZb6c, YT-XMbuci7iBEI, YT-hFzOnl0rZXg, YT-iuFNFUeMlsI, YT-mAksn4-ETlQ, YT-o7likrSJDpg, YT-tlYcR9Hgso8, YT-u6iqVarBPYE, YT-6jICwppxxxo, YT-VaHUg5NfPFQ, YT-Wm0av-67WYQ, YT-WTOdX0BiUsg, YT-Y98dFQTI_6w, YT-_LzJr1zub74, YT-bisZWwZtZ3E, YT-JNvsvsOGVQI, YT-MFUeCFDVyWI, YT-LqS4OYnefi4, YT-N-VxjvgCd1A, YT-U7Ceo8L6x8Y, YT-Aa0oUMGdAtU, YT-56LVx4Nh9dY, YT-5RYzhGCCsVw, YT-5ULHy5shAjM, YT-6R58w1uIMVM, YT-8D4l-A9ncDs, YT-8TT0Pg8_xms, YT-ADWxtSk1gFo, YT-B8lGURDmG2Q, YT-Bqpmd5lOj5Y, YT-Bwwuov5iFY8, YT-CK7T0WUgZMc, YT-CKwO-B_wgLw, YT-CSDchyS4RYE, YT-CpDakiyk-_o, YT-Cxz7Bsv0gMU, YT-DHPTrR_kbME, YT-DSVoZLIn8o8]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -76,7 +76,7 @@ Treat this as one available structure, not a score shortcut or a required featur
 
 Some informal or figurative noun uses depend on countability. Adding or removing an article can change the grammatical role and the intended referent, sometimes shifting from a general or mass meaning to a specific countable object. When reviewing an expression, check the intended meaning, whether the noun is countable in that sense, and whether the article changes the interpretation. [Source: TR-1092]
 
-Use a fresh contrast to explain the distinction when helpful: *We had chicken for dinner* refers to the food, while *we saw a chicken in the garden* refers to an animal. Likewise, *I usually drink coffee* describes the drink generally, while *I ordered a coffee* can mean one serving. These are contextual contrasts, not blanket rules that a noun can never be countable. If a slang expression feels ambiguous or unnatural, prefer a clear neutral alternative rather than adding an article mechanically. [Source: TR-1092]
+Use a fresh contrast to explain the distinction when helpful: *We had chicken for dinner* refers to the food, while *we saw a chicken in the garden* refers to an animal. Likewise, *I usually drink coffee* describes the drink generally, while *I ordered a coffee* can mean one serving. These are contextual contrasts, not blanket rules that a noun can never be countable. Similar shifts occur in slang: **grub** can mean food, while **a grub** is a larva; **coin** can mean money, while **a coin** is an individual piece of currency; **chill** can describe a relaxed mood or act of relaxing, while **a chill / the chills** refers to a cold sensation or shivering. Some article-sensitive slang is dated or socially risky: **bomb** as an adjective meaning excellent is informal and may sound dated, while **a bomb** means an explosive device; **a dog** can be an insult, unlike the familiar but highly informal vocative *dog*. Do not teach these as interchangeable vocabulary upgrades or recommend them for an unfamiliar/formal context. If a slang expression feels ambiguous, dated, or potentially offensive, prefer a clear neutral alternative rather than adding an article mechanically. [Source: TR-1092] [Source: YT-CK7T0WUgZMc]
 
 ## Idiomatic language and lexical naturalness
 
@@ -697,7 +697,9 @@ For a cue card specifically about a building, an outside-to-inside sequence can 
 
 Do not use `ancient` as a general synonym for `old`. It usually signals a very remote historical age or a connection with antiquity; for an ordinary object that is simply not new, use `old`, `older`, or a more precise description of its condition. Avoid treating a specific number of years as a universal threshold. [Source: YT-9PbzCpvKxBA]
 
-Use `antiquated` when the point is that a method, system, practice, or idea is outdated or no longer suitable, not merely because it has existed for a long time. Use `old-school` as an informal, often nostalgic or approving description of a traditional style or approach; it is not automatically equivalent to obsolete or antiquated. [Source: YT-9PbzCpvKxBA]
+Use **outdated** when something is no longer current, useful, or suitable; it normally carries a negative judgment. **Old-fashioned** describes a traditional or earlier style, habit, or preference and can be neutral, affectionate, or critical depending on context—it does not automatically mean useless. **Old-school** is informal and often nostalgic or approving. **Old-timey** is even more colloquial and playful; avoid it in formal writing. **Behind the times** criticizes a person, organization, or practice for failing to keep up with current developments. [Source: YT-Cxz7Bsv0gMU]
+
+Use **antiquated** for a method, system, practice, or idea that is outdated or no longer suitable, not merely because it has existed for a long time. It can also describe an appearance deliberately made to look antique or belonging to an earlier period. Do not treat it as a synonym for **ancient**, which usually signals a very remote historical age. [Source: YT-9PbzCpvKxBA]
 
 When reviewing these choices, check the referent, intended time depth, connotation, and register. Do not recommend a less-common age descriptor just to sound advanced, and do not claim that any one word guarantees a higher band. [Source: YT-9PbzCpvKxBA]
 
@@ -1095,3 +1097,53 @@ Do not treat linking expressions as interchangeable synonyms:
 - **More and more** describes an increasing trend; it is not a contrast marker.
 
 Choose a marker because its logical relationship matches the next clause. A response does not need a fixed number of linking words or a fixed duration; coherence comes from the relationship between ideas, not from inserting transitions. [Source: YT-B8lGURDmG2Q]
+
+
+## Fixed expression: "far be it from me to"
+
+The conventional construction is **"Far be it from me to + base verb"**, as in "Far be it from me to tell others what to do." Do not teach **"far be it for me to"** as an equivalent standard form. The expression is a formal, often ironic or self-effacing disclaimer: the speaker signals that they may not be the right person to judge, advise, or intervene, then proceeds to offer a view. It is not a neutral synonym for "in my opinion" or a general-purpose opening. Recommend it only when the speaker genuinely intends that stance and the tone suits the conversation; otherwise, use a direct, natural opinion phrase. [Source: YT-Bqpmd5lOj5Y]
+
+
+## Phrasal verbs for describing a delayed action
+
+Use **get around to + noun or -ing form** when someone finally does something they had postponed: "I finally got around to replacing it." **Put off + noun or -ing form** describes the postponement itself. **Get going on + noun or -ing form** means begin making progress, while **get going** on its own can also mean leave or set off. In this context, prefer **get started on** or **get going on** over the less idiomatic **get doing**.
+
+These expressions can help organize a Part 2 account around a real sequence—why an action was delayed, what prompted it, and what happened after it was completed. Use that sequence only when it genuinely fits the cue card; do not force a procrastination story into an unrelated prompt or use a phrasal verb merely to display vocabulary. [Source: YT-Bwwuov5iFY8]
+
+
+## Pace idioms: distinguish speed from effective fluency
+
+- **Slowpoke** is an informal, mildly teasing label for someone who moves or acts slowly; it can sound impatient or patronizing when directed at a person.
+- **Speed demon** describes someone who moves or drives very fast and can imply reckless speed in a driving context; use it carefully when describing a person.
+- **Talk a mile a minute** means speak extremely quickly. The idiom is normally used without **for** (*I talk a mile a minute*), and it can suggest speech that is hard to follow rather than effective fluency.
+
+Do not encourage a learner to speak faster to improve IELTS fluency. Prioritize a natural, intelligible pace, clear phrasing, and coherent development; use these expressions only when their informal tone and meaning fit the context. [Source: YT-CKwO-B_wgLw]
+
+
+## Linking verbs and stative verbs are different kinds of classification
+
+Do not teach **linking verbs** and **stative verbs** as mutually exclusive categories:
+
+- **Linking** describes a verb's grammatical function: it connects the subject to a subject complement, which may be an adjective (*She feels tired*) or a noun phrase (*She became a doctor*).
+- **Stative** describes the kind of meaning a verb expresses: a state, possession, opinion, feeling, or relationship rather than a deliberate action. A stative verb can take an object without being a linking verb (*I love English*).
+
+Some verbs change function with their construction. **Feel** is linking in *I feel cold* but describes a physical action in *I felt the fabric*. Similarly, *the soup tastes salty* uses **taste** as a linking verb, while *she tasted the soup* uses it as an action verb. Identify the sentence structure and intended meaning before choosing an adjective, adverb, or verb form; do not decide from the verb's dictionary label alone. [Source: YT-CSDchyS4RYE]
+
+
+## Present perfect and past participles: choose by time meaning
+
+Form the present perfect with **have/has + past participle**, not the simple-past form: *I have written* (not *I have wrote*) and *I have eaten* (not *I have ate*). The same participle pattern follows **had** in the past perfect (*I had written*).
+
+Do not restrict the present perfect to unspecified past experiences. It can also describe a state or situation that began in the past and continues now (*I have known her for years*; *I have lived here for six years*). The present perfect continuous (*I have been working here for six years*) is often useful when emphasizing an ongoing activity or its duration, but the simple and continuous forms are not interchangeable in every context and can both be natural with some verbs. Choose the form according to the verb's meaning, whether the situation is a state or activity, and what the speaker wants to emphasize; do not claim that speakers generally avoid the present perfect simple for continuing situations. [Source: YT-CpDakiyk-_o]
+
+
+## Time idioms: allocating time versus filling a wait
+
+**Make time for something** means deliberately allocate time to an activity or priority, even when the schedule is busy (*I make time for reading every evening*). **Kill time** means occupy an interval while waiting for something else (*I read at the station to kill time before my train*); it does not mean deliberately prioritize the activity. **Waste time** means use time unproductively or unnecessarily. Choose the phrase according to whether the person is prioritizing an activity, filling a wait, or using time ineffectively. [Source: YT-DHPTrR_kbME]
+
+
+## Informal linking expressions: distinguish example markers from fillers
+
+In a relaxed spoken answer, **like + noun phrase** can introduce a concrete example (*I enjoy outdoor activities, like hiking*). In this use, **like** has a clear example function; it is different from repeatedly inserting *like* as a hesitation filler. It is informal, so use it when it sounds natural rather than as a compulsory transition.
+
+**Scratch that** is an informal self-correction that withdraws or replaces what the speaker just said (*I go out every weekend—scratch that, I usually stay home now*). It signals a genuine revision, not merely an extra reason or example. Choose linking expressions by their logical job and register; do not memorize a list or use informal markers as automatic score boosters. [Source: YT-DSVoZLIn8o8]

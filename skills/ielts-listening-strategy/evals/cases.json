@@ -1413,5 +1413,21 @@
       "prioritizes_actual_audio_evidence": 1,
       "avoids_exhaustive_word_lists": 1
     }
+  },
+  {
+    "id": "listening-repeated-option-is-not-automatic-answer",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-CfOLQd7VeuY"
+    ],
+    "input": "In a listening multiple-choice scenario, a speaker says Clinic A is closest, Clinic B is cheapest, and then chooses Clinic B. A learner assumes Clinic A must be the answer because the name was repeated several times. Explain how to decide.",
+    "expected": "Explain that repetition alone is not proof that an option is selected. Track the full comparison and the relationship between details: Clinic A is closest, Clinic B is cheapest, and the speaker's final choice is Clinic B. Keep listening for contrast, reasons, corrections, and the final decision rather than choosing the most repeated name. Repetition is a cue to attend, not an answer shortcut.",
+    "rubric": {
+      "rejects_repetition_as_answer_rule": 1,
+      "tracks_contrasting_attributes": 1,
+      "identifies_final_choice": 1,
+      "requires_complete_statement_and_context": 1,
+      "explains_repetition_as_attention_cue_not_proof": 1
+    }
   }
 ]

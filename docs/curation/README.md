@@ -386,4 +386,30 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 165 — Discourse markers: distinguish their communicative function](knowledge-curation-batch-165.md)
 
+- [Batch 166 — “Far be it from me”: fixed form and pragmatic fit](knowledge-curation-batch-166.md)
+
+- [Batch 167 — Phrasal verbs for describing a delayed action](knowledge-curation-batch-167.md)
+
+- [Batch 168 — Article-sensitive slang: countability and register](knowledge-curation-batch-168.md)
+
+- [Batch 169 — Pace idioms: distinguish speed from effective fluency](knowledge-curation-batch-169.md)
+
+- [Batch 170 — Linking and stative verbs: function versus meaning](knowledge-curation-batch-170.md)
+
+- [Batch 171 — Repeated options are not automatic Listening answers](knowledge-curation-batch-171.md)
+
+- [Batch 172 — Present perfect: continuing states and participle forms](knowledge-curation-batch-172.md)
+
+- [Batch 173 — Outdated, old-fashioned, and related age descriptors](knowledge-curation-batch-173.md)
+
+- [Batch 174 — Prepare for the registered Reading module](knowledge-curation-batch-174.md)
+
+- [Batch 175 — Decision collocations: preserve dialect and meaning](knowledge-curation-batch-175.md)
+
+- [Batch 176 — Time idioms: allocating time versus filling a wait](knowledge-curation-batch-176.md)
+
+- [Batch 177 — Informal linking: examples versus fillers and self-correction](knowledge-curation-batch-177.md)
+
+- [Batch 178 — Task 1: quantitative comparisons, not inflated synonyms](knowledge-curation-batch-178.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

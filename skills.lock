@@ -23,7 +23,7 @@
     },
     {
       "name": "ielts-listening-strategy",
-      "version": "0.25.4",
+      "version": "0.25.5",
       "path": "skills/ielts-listening-strategy/SKILL.md",
       "evals": "skills/ielts-listening-strategy/evals/cases.json",
       "content_origin": "original",
@@ -58,7 +58,8 @@
         "YT-VFz_efwctpg",
         "YT-661ZQ0f63Vo",
         "YT-Nc0gL4XHOX8",
-        "YT-6Tjjr8xzROE"
+        "YT-6Tjjr8xzROE",
+        "YT-CfOLQd7VeuY"
       ],
       "dependencies": [],
       "environment_contracts": [
@@ -97,7 +98,7 @@
     },
     {
       "name": "ielts-reading-strategy",
-      "version": "1.8.5",
+      "version": "1.8.6",
       "path": "skills/ielts-reading-strategy/SKILL.md",
       "evals": "skills/ielts-reading-strategy/evals/cases.json",
       "content_origin": "original",
@@ -122,7 +123,8 @@
         "YT-54nua7l-Vuc",
         "YT-StokKrfNBIk",
         "YT-Xo8ooD31arw",
-        "YT-axA-kWJAokk"
+        "YT-axA-kWJAokk",
+        "YT-D46EbVf1rkE"
       ],
       "dependencies": [],
       "environment_contracts": [
@@ -147,7 +149,7 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "1.68.42",
+      "version": "1.68.51",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
@@ -308,7 +310,16 @@
         "YT-8D4l-A9ncDs",
         "YT-8TT0Pg8_xms",
         "YT-ADWxtSk1gFo",
-        "YT-B8lGURDmG2Q"
+        "YT-B8lGURDmG2Q",
+        "YT-Bqpmd5lOj5Y",
+        "YT-Bwwuov5iFY8",
+        "YT-CK7T0WUgZMc",
+        "YT-CKwO-B_wgLw",
+        "YT-CSDchyS4RYE",
+        "YT-CpDakiyk-_o",
+        "YT-Cxz7Bsv0gMU",
+        "YT-DHPTrR_kbME",
+        "YT-DSVoZLIn8o8"
       ],
       "dependencies": [],
       "environment_contracts": [
@@ -367,7 +378,7 @@
     },
     {
       "name": "ielts-writing-feedback",
-      "version": "0.41.23",
+      "version": "0.41.25",
       "path": "skills/ielts-writing-feedback/SKILL.md",
       "evals": "skills/ielts-writing-feedback/evals/cases.json",
       "content_origin": "original",
@@ -447,7 +458,9 @@
         "YT-bMu5uALBPLU",
         "YT-bmkKNP1WxTk",
         "YT-Jas71wwiMJ0",
-        "YT-AHNJCIiq4ZM"
+        "YT-AHNJCIiq4ZM",
+        "YT-DBxU3GvCvSk",
+        "YT-DqOXJGEexw"
       ],
       "dependencies": [],
       "environment_contracts": [

@@ -8,11 +8,11 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 1.8.5
+  version: 1.8.6
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169, TR-1444, TR-1614, TR-1620, YT-liFgzx6IjoA, YT-54nua7l-Vuc, YT-StokKrfNBIk, YT-Xo8ooD31arw, YT-axA-kWJAokk]
+  source_ids: [YT--Ac_uWFRQgc, YT-0tVDoert3lk, TR-70, TR-312, YT-m3cXVJRhMOM, YT-QE6QqGkQl8Q, TR-644, YT-xrnuE09BYtE, TR-114, YT-n3KbAnl28bw, TR-1535, TR-1271, TR-1169, TR-1444, TR-1614, TR-1620, YT-liFgzx6IjoA, YT-54nua7l-Vuc, YT-StokKrfNBIk, YT-Xo8ooD31arw, YT-axA-kWJAokk, YT-D46EbVf1rkE]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -270,3 +270,8 @@ Combine local linguistic evidence—syntax, nearby definitions, examples, contra
 Do not let vocabulary analysis displace the reading task. If an unfamiliar word is not necessary to locate or verify an answer, mark it mentally as unresolved and continue. If it is decisive and the passage provides insufficient clues, preserve uncertainty rather than inventing a definition. [Source: TR-1169] [Source: TR-1271]
 
 For longer-term vocabulary growth, encourage regular reading and listening across varied subjects, noting useful words in meaningful contexts. This broad exposure complements IELTS question-type practice; it does not mean the learner must understand every unfamiliar word in a test passage or memorize isolated lists. [Source: TR-1169]
+
+
+## Prepare for the registered Reading module
+
+Academic and General Training Reading share transferable skills such as locating information, recognizing paraphrase, following reference, and drawing supported inferences. However, their text types, task mix, and demands are not identical. If preparing for General Training, practise the General Training sections and question formats as the core of preparation; Academic passages may be useful supplementary reading for vocabulary or stamina, but they are not a replacement for module-specific practice. Apply the same principle in reverse: supplementary material from the other module should not displace practice in the format the learner will actually take. Do not infer a candidate's target module or promise that one module's practice alone will transfer completely. [Source: YT-D46EbVf1rkE]

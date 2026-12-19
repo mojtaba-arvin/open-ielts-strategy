@@ -1294,5 +1294,17 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "writing-decision-collocations-dialect-and-semantic-fit",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "writing-task1-quantitative-ranking-vocabulary-not-inflated-synonyms",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
