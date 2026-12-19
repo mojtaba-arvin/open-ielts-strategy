@@ -374,4 +374,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 159 — Commit to a plan while drafting](knowledge-curation-batch-159.md)
 
+- [Batch 160 — Part 2 object prompts: significance before adjective lists](knowledge-curation-batch-160.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

@@ -2308,5 +2308,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-part2-object-cue-card-significance-over-frequency",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
