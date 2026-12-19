@@ -1397,5 +1397,21 @@
       "keeps_general_audio_supplementary": 1,
       "avoids_score_or_clinical_claims": 1
     }
+  },
+  {
+    "id": "listening-topic-activation-before-audio",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-6Tjjr8xzROE"
+    ],
+    "input": "Before an IELTS Listening recording about a community event begins, the task preview identifies a venue and several participants. A learner asks how to use the preparation time without trying to guess every answer.",
+    "expected": "Recommend briefly activating the broad context: identify the likely setting, participants and relationships, and a few relevant topic words. Explain that these are provisional expectations, not predicted answers. During the recording, follow the actual information, revise assumptions when needed, and keep question-type analysis and answer prediction as the primary task-preview activities. Do not generate an exhaustive vocabulary list.",
+    "rubric": {
+      "uses_preview_to_activate_broad_context": 1,
+      "identifies_participants_or_setting": 1,
+      "keeps_expectations_provisional": 1,
+      "prioritizes_actual_audio_evidence": 1,
+      "avoids_exhaustive_word_lists": 1
+    }
   }
 ]
