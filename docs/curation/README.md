@@ -384,4 +384,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 164 — Familiar examples from sample essays: relevance before novelty](knowledge-curation-batch-164.md)
 
+- [Batch 165 — Discourse markers: distinguish their communicative function](knowledge-curation-batch-165.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

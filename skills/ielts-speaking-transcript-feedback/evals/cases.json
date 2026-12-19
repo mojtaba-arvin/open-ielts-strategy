@@ -5337,5 +5337,21 @@
       "defines_hold_ones_own": 1,
       "checks_register_and_rejects_score_shortcut": 1
     }
+  },
+  {
+    "id": "speaking-discourse-markers-distinct-meanings-not-synonyms",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-B8lGURDmG2Q"
+    ],
+    "input": "A learner asks whether 'admittedly' can replace 'however' in any sentence, and whether 'frankly', 'unfortunately', and 'more and more' are all general-purpose linking words.",
+    "expected": "Explain the functions: 'frankly/honestly/to be honest' signal candour; 'however/nevertheless/nonetheless' mark contrast; 'admittedly' acknowledges a point or limitation, often before qualification, and is not a synonym for however; 'unfortunately' expresses a negative evaluation; 'more and more' describes an increasing trend. Choose a marker based on the logical relation between clauses. Do not prescribe a fixed number of linking words or a fixed Part 3 answer duration.",
+    "rubric": {
+      "distinguishes_candour_markers": 1,
+      "distinguishes_contrast_markers": 1,
+      "defines_admittedly_as_concession": 1,
+      "distinguishes_unfortunately_and_more_and_more": 1,
+      "selects_by_logical_relation_not_frequency": 1
+    }
   }
 ]
