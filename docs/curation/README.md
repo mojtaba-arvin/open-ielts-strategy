@@ -328,4 +328,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 136 — Speaking score across all parts](knowledge-curation-batch-136.md)
 
+- [Batch 137 — Validating IELTS practice prompt quality](knowledge-curation-batch-137.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
