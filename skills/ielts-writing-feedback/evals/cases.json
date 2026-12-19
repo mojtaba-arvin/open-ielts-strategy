@@ -3033,5 +3033,21 @@
       "discourages_copying_complete_sample": 1,
       "avoids_forced_novelty_and_score_claims": 1
     }
+  },
+  {
+    "id": "writing-decision-collocations-dialect-and-semantic-fit",
+    "category": "boundary",
+    "source_ids": [
+      "YT-DBxU3GvCvSk"
+    ],
+    "input": "A learner writes, 'The government should take a decision about public transport.' A tutor marks 'take a decision' as always wrong and suggests replacing it with 'elect', 'judge', or 'arrive at a conclusion' in every context. Evaluate the advice.",
+    "expected": "Explain that 'make a decision' is widely used and neutral, while 'take a decision' is established, particularly in British English, and is not universally incorrect. 'Decide' is a direct alternative; 'reach/come to a decision' means arrive at a choice; 'arrive at a conclusion' emphasizes a reasoned judgment or inference. 'Elect' usually means choose someone by voting, and 'judge' means assess or form an opinion, so neither is an automatic synonym. Choose by intended meaning and target variety; do not replace a correct collocation just to vary wording.",
+    "rubric": {
+      "recognizes_take_a_decision_as_established_variant": 1,
+      "identifies_make_a_decision_as_neutral_common_form": 1,
+      "distinguishes_decision_from_conclusion": 1,
+      "distinguishes_elect_and_judge_meanings": 1,
+      "avoids_forced_synonym_replacement_and_checks_variety": 1
+    }
   }
 ]

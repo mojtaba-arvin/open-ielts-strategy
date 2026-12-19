@@ -404,4 +404,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 174 — Prepare for the registered Reading module](knowledge-curation-batch-174.md)
 
+- [Batch 175 — Decision collocations: preserve dialect and meaning](knowledge-curation-batch-175.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
