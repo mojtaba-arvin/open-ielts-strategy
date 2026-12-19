@@ -5593,5 +5593,53 @@
       "corrects_one_and_the_same": 1,
       "rejects_score_shortcut": 1
     }
+  },
+  {
+    "id": "speaking-part3-unfamiliar-topic-no-specialist-knowledge",
+    "category": "boundary",
+    "source_ids": [
+      "YT-HcFi-HyDN8I"
+    ],
+    "input": "A learner receives an unfamiliar Part 3 question about a public-health or environmental issue and says they cannot answer because they are not an expert. Should they invent statistics or stop at 'I don't know'?",
+    "expected": "Explain that specialist knowledge is not required. The candidate can acknowledge limited familiarity briefly, then reason from general knowledge, an everyday example, or a clearly framed possibility. They can discuss causes, consequences, trade-offs, or stakeholder perspectives. Do not invent statistics or pretend to cite research; do not stop at 'I don't know' without making a relevant attempt.",
+    "rubric": {
+      "states_specialist_knowledge_not_required": 1,
+      "offers_general_reasoning_or_example": 1,
+      "allows_qualified_uncertainty": 1,
+      "rejects_fabricated_statistics_or_research": 1,
+      "avoids_stopping_at_i_dont_know": 1
+    }
+  },
+  {
+    "id": "speaking-infrastructure-facilities-equipment-distinction",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-LZ39B6niI7w"
+    ],
+    "input": "A learner says a neighbourhood needs more equipment and gives libraries, clinics, and better roads as examples. Clarify the terms infrastructure, facilities, and equipment.",
+    "expected": "Explain that infrastructure is the foundational network of systems such as roads, public transport, water, drainage, and utilities; facilities are places or services for public/community use such as libraries, clinics, childcare centres, parks, and sports centres; equipment is the tools or devices used within them, such as computers or medical devices. A library is a facility, computers inside it are equipment, and roads/utilities are infrastructure.",
+    "rubric": {
+      "defines_infrastructure_as_systems_and_networks": 1,
+      "defines_facilities_as_places_or_services": 1,
+      "defines_equipment_as_tools_or_devices": 1,
+      "correctly_classifies_library_computers_and_roads": 1,
+      "selects_term_by_referent": 1
+    }
+  },
+  {
+    "id": "speaking-be-like-as-quote-or-reaction-not-universal-said-replacement",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-LL-WRnStazI"
+    ],
+    "input": "A learner tells a story and asks whether they should always replace 'they said' with 'they were like' because the latter is more natural.",
+    "expected": "Explain that 'be like' can introduce direct speech, a reaction, or a thought in conversational storytelling ('I was like, “Really?”'). It is informal and natural in some contexts, but 'say' remains neutral and widely natural; 'be all' is even more colloquial. Do not claim 'said' is too formal or that 'be like' is required. Choose according to the story and register.",
+    "rubric": {
+      "defines_be_like_reporting_function": 1,
+      "identifies_reaction_or_thought_use": 1,
+      "states_said_remains_neutral": 1,
+      "flags_be_all_as_more_colloquial": 1,
+      "rejects_mandatory_replacement": 1
+    }
   }
 ]

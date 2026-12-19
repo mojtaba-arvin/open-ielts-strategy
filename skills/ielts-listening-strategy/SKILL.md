@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.25.5
+  version: 0.25.6
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1203, TR-1480, TR-1519, TR-1526, TR-967, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9Ge70q3IgFE, YT-9ei5uyDjEKc, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621, TR-1615, YT-1pN62xwqVSU, TR-1068, YT-VFz_efwctpg, YT-661ZQ0f63Vo, YT-Nc0gL4XHOX8, YT-6Tjjr8xzROE, YT-CfOLQd7VeuY]
+  source_ids: [TR-1163, TR-1203, TR-1480, TR-1519, TR-1526, TR-967, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9Ge70q3IgFE, YT-9ei5uyDjEKc, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621, TR-1615, YT-1pN62xwqVSU, TR-1068, YT-VFz_efwctpg, YT-661ZQ0f63Vo, YT-Nc0gL4XHOX8, YT-6Tjjr8xzROE, YT-CfOLQd7VeuY, YT-HrYxgpNfWqc, YT-L4hZVByJvvs]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -321,3 +321,10 @@ When the task preview or recording introduction makes the broad situation clear,
 ## Do not use repetition as an answer shortcut
 
 A repeated name, place, or keyword is not automatically the answer. Speakers may repeat an option while comparing it with alternatives, emphasizing a topic, or explaining why it is not selected. Track the complete statement: note the options, listen for contrast or correction, and identify the final choice or relationship that actually answers the question. Repetition can help you notice a relevant item, but it is not proof of selection. [Source: YT-CfOLQd7VeuY]
+
+
+## Capitalization and hyphenation in Listening answers
+
+Capitalization is not what makes a Listening answer correct: uppercase and lowercase forms are accepted, so writing answers in ALL CAPS is an option if it helps avoid missed capital letters. Spelling still matters. For a compound that is conventionally hyphenated, use its standard spelling; do not assume every compound needs a hyphen or that capitalization itself is a scoring requirement. A hyphenated compound counts as one word for the word limit. Never use parentheses to offer singular and plural alternatives—choose the answer supported by the audio and the grammar of the question. [Source: YT-HrYxgpNfWqc] [Source: YT-L4hZVByJvvs]
+
+Public guidance: [IDP IELTS — Capital letters in IELTS Listening](https://ielts.idp.com/about/news-and-articles/article-ielts-listening-capital-letters).

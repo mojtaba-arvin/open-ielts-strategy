@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.41.26
+  version: 0.41.27
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA, YT-_twgTyXRQt0, YT-aIBmNDBon8k, YT-bMu5uALBPLU, YT-bmkKNP1WxTk, YT-Jas71wwiMJ0, YT-AHNJCIiq4ZM, YT-DBxU3GvCvSk, YT-DqOXJGEexw, YT-EBjRhpS3uig, YT-FgQsqH0uDBg]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA, YT-_twgTyXRQt0, YT-aIBmNDBon8k, YT-bMu5uALBPLU, YT-bmkKNP1WxTk, YT-Jas71wwiMJ0, YT-AHNJCIiq4ZM, YT-DBxU3GvCvSk, YT-DqOXJGEexw, YT-EBjRhpS3uig, YT-FgQsqH0uDBg, YT-K3qU8qYd0yg, YT-IDBf8Abhgg0, YT-J254mwQ4-EY, YT-LWp-ZCIEgyQ]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -657,3 +657,19 @@ Do not infer a candidate's weakness from an overall Writing result alone. Writin
 **More** marks a comparison, but the comparison may be clear from context and does not always need an explicit **than** phrase. **"I have more homework this week"** is grammatical when the implied comparison is with another week or an expected amount. If no comparison is intended and the writer simply means a large quantity, **"I have a lot of homework"** is more direct. Do not mark **more + noun** as automatically incorrect merely because *than* is absent.
 
 Also distinguish causal patterns: use **because + finite clause** (*because I was new to the city*) and **because of + noun phrase/pronoun** (*because of my recent move; because of that*). A sequence such as *because that my English is not good* is not grammatical because **that** is followed by no finite clause in that construction. [Source: YT-FgQsqH0uDBg]
+
+## Task 1 with multiple visuals: group by relationships, not by chart count
+
+When a Task 1 prompt contains two or more visuals, first identify whether they share categories, time periods, units, or another meaningful relationship. If they can be compared directly, integrate the relevant features in the same paragraph or across a coherent comparison; if they present independent information, separate groups may be clearer. Do not automatically write one body paragraph per visual, assume that every pair of charts is correlated, or invent a relationship the data does not show. The overview should synthesize the most important pattern across the full set of visuals. [Source: YT-K3qU8qYd0yg]
+
+## Task 2 conclusion: close the argument without adding a new one
+
+Use the conclusion to restate the response or position in fresh, concise wording and synthesize the main reasons already developed. Do not introduce a new argument, an unsupported prediction, a new example, or a generic hope for the future that the essay has not discussed. A conclusion should resolve the task, not open another line of reasoning. [Source: YT-IDBf8Abhgg0]
+
+## Formal letters: “you” is not inherently informal
+
+The pronoun **you** is not automatically informal. Formal and semi-formal letters often address the recipient directly when the purpose calls for it (*Could you please confirm…?; You may wish to…; Please let me know…*). Choose tone from the relationship, purpose, degree of distance, and politeness of the whole message—not from a blanket ban on second-person pronouns. Use suitable requests, modal verbs, opening and closing conventions, and precise wording; avoid casual slang, but do not replace a clear **you** with an awkward passive construction merely to sound formal. [Source: YT-J254mwQ4-EY]
+
+## Computer-delivered Task 1: inspect the entire on-screen prompt
+
+In computer-delivered Academic Task 1, check the full screen and scroll where necessary before planning. A second chart, part of a combined visual, a legend, a unit, or a footnote may be below the initially visible area. Confirm that you have seen every visual and all relevant labels before selecting an overview or grouping data. Practise with the current official interface, since screen layout can vary; do not assume that everything is visible above the fold. [Source: YT-LWp-ZCIEgyQ]

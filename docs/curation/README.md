@@ -428,4 +428,18 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 186 — Fixed idiom forms and sound-alike errors](knowledge-curation-batch-186.md)
 
+- [Batch 187 — Listening capitalization, spelling, and hyphenated word count](knowledge-curation-batch-187.md)
+
+- [Batch 188 — Task 1 multiple visuals: group by data relationship](knowledge-curation-batch-188.md)
+
+- [Batch 189 — Task 2 conclusions close the argument](knowledge-curation-batch-189.md)
+
+- [Batch 190 — Part 3 does not require specialist knowledge](knowledge-curation-batch-190.md)
+
+- [Batch 191 — Infrastructure, facilities, and equipment](knowledge-curation-batch-191.md)
+
+- [Batch 192 — “You” is not inherently informal in formal letters](knowledge-curation-batch-192.md)
+
+- [Batch 193 — “Be like” in conversational storytelling](knowledge-curation-batch-193.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)

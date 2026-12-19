@@ -1318,5 +1318,29 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "writing-task1-multiple-visuals-group-by-data-relationship",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "writing-task2-conclusion-does-not-introduce-new-argument",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "writing-general-training-formal-letter-you-is-not-informal-by-itself",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "writing-computer-task1-scroll-to-inspect-all-visuals-and-notes",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
