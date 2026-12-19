@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.68.31
+  version: 1.68.32
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
@@ -721,6 +721,10 @@ Do not classify a word as formal or informal solely because it is uncommon or ad
 
 Use a natural, precise word even when it is familiar. Do not instruct learners to insert advanced adjectives throughout every answer or promise that unusual vocabulary will raise a score. [Source: YT-0xspxJr3pHg]
 
+
+## Selecting future forms by meaning
+
+Choose a future construction for the meaning the speaker intends, not simply because a prompt mentions the future. Use `will` commonly for predictions, offers, or decisions made at the moment; `be going to` for prior intentions or predictions supported by present evidence; the present continuous for arranged plans; and the present simple for fixed timetables. The future continuous is useful when an action in progress at a specified future time is relevant, not as a decorative way to sound advanced. These forms can overlap in natural English, so assess the context rather than enforcing rigid one-to-one rules. Do not switch forms mid-answer while searching for a supposedly higher-band tense. [Source: YT-U7Ceo8L6x8Y]
 
 ## Part 3: future-oriented predictions
 
