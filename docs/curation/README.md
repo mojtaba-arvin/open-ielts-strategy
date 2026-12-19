@@ -338,4 +338,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 141 — Matching writing practice to test delivery mode](knowledge-curation-batch-141.md)
 
+- [Batch 142 — Reusing genuine stories across compatible Part 2 cue cards](knowledge-curation-batch-142.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
