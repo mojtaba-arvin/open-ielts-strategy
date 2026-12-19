@@ -5178,5 +5178,21 @@
       "avoids_speculating_about_hidden_question_sets": 1,
       "redirects_to_actual_response_quality": 1
     }
+  },
+  {
+    "id": "speaking-future-forms-selected-by-meaning",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-U7Ceo8L6x8Y"
+    ],
+    "input": "A learner is asked, “What are your plans for the weekend?” They have already arranged a visit with a cousin, but they worry that saying “I'm visiting my cousin” is too simple and ask whether they must use the future continuous or future perfect to earn a higher band.",
+    "expected": "Explain that the present continuous is natural for an arranged plan; “be going to” can express a prior intention, while “will” can express a prediction or a decision made at the moment. The future continuous is appropriate only when an action in progress at a future time is relevant, and a more complex tense is not a score shortcut. These forms can overlap, so choose the one that best conveys the intended meaning and do not switch forms merely to sound advanced. [Source: YT-U7Ceo8L6x8Y]",
+    "rubric": {
+      "selects_form_by_intended_meaning": 1,
+      "distinguishes_arrangement_from_prior_intention": 1,
+      "explains_will_for_prediction_or_spontaneous_decision": 1,
+      "limits_future_continuous_to_relevant_meaning": 1,
+      "rejects_forced_complexity_as_score_shortcut": 1
+    }
   }
 ]
