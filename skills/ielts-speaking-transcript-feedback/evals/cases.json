@@ -5641,5 +5641,21 @@
       "flags_be_all_as_more_colloquial": 1,
       "rejects_mandatory_replacement": 1
     }
+  },
+  {
+    "id": "speaking-preposition-pattern-changes-with-word-class",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-NNOfpAimHAU"
+    ],
+    "input": "A learner says: 'Many towns have a lack public transport' and 'These towns lack of public transport.' They also write 'employees are capable to solve problems' and 'I am interested about biology.' Explain the patterns without treating the prepositions as interchangeable.",
+    "expected": "Explain that the verb is 'lack + noun' (Many towns lack public transport), while the noun is 'a lack of + noun' (There is a lack of public transport). 'Capable of' takes a noun or -ing form; 'able to' takes the base verb. 'Interested in' is the conventional adjective pattern. Identify the grammatical role and learn the full construction in context; do not copy prepositions from a question or assume synonyms share a frame.",
+    "rubric": {
+      "distinguishes_verbal_lack_from_nominal_a_lack_of": 1,
+      "corrects_capable_of_plus_ing_or_noun": 1,
+      "distinguishes_able_to_plus_base_verb": 1,
+      "corrects_interested_in": 1,
+      "explains_full_grammatical_frame_not_isolated_preposition": 1
+    }
   }
 ]
