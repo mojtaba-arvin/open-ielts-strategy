@@ -1446,5 +1446,21 @@
       "rejects_universal_hyphen_rule": 1,
       "rejects_parenthetical_alternatives": 1
     }
+  },
+  {
+    "id": "listening-audio-quality-check-and-reporting",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-OTFgmuTnQpE"
+    ],
+    "input": "A learner is taking IELTS Listening in a test centre. During the permitted sound check, the audio is muffled and difficult to understand. They ask whether they should ignore it, adjust the shared speaker themselves, or wait until the test ends. What preparation and response should the strategy recommend?",
+    "expected": "Advise the learner to confirm the booked delivery mode and current provider instructions before test day. If the audio is unclear during a permitted sound check or becomes inaudible/muffled during the test, alert the invigilator/test staff promptly and follow the centre's procedure. Do not assume all centres use the same equipment or remedies, guarantee a replay or adjustment, silently continue, or alter shared equipment.",
+    "rubric": {
+      "recommends_confirming_delivery_mode_and_provider_instructions": 1,
+      "advises_prompt_reporting_to_test_staff": 1,
+      "qualifies_remedies_as_provider_specific": 1,
+      "rejects_silently_continuing_with_unclear_audio": 1,
+      "rejects_candidate_adjustment_of_shared_equipment": 1
+    }
   }
 ]
