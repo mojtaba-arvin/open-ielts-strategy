@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.68.30
+  version: 1.68.31
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
@@ -924,6 +924,9 @@ Plan a Part 2 response around the task's required content rather than a long inv
 When reviewing a sample answer, distinguish its useful structure from its topic-specific content. Do not copy the sample, its personal story, or its distinctive wording. Ask whether the answer addresses each cue-card element, develops rather than merely lists details, and uses the speaker's own experience truthfully. [Source: YT-1BiNgS_WBVY]
 
 For a Part 2 long turn, begin with one natural sentence that identifies the experience or chosen interpretation and leads into the account. A brief, meaning-preserving paraphrase of the cue card can help establish the connection, but avoid meta-introductions such as “In this answer I will talk about…”. Do not force a conditional or ornate opening merely to display range; move promptly into the relevant event and details. [Source: YT-LqS4OYnefi4]
+
+Do not infer a candidate's band from how hard or easy Part 3 questions felt, or compare perceived question difficulty with another test taker's. Part 3 is designed to explore more general and abstract issues linked to Part 2, but the perceived difficulty of a question is not a reliable score signal. Speaking is assessed across fluency and coherence, lexical resource, grammatical range and accuracy, and pronunciation; do not invent hidden question-set tiers or claim that a difficult question proves a higher band. Review the candidate's actual response against the published criteria instead. [Source: YT-N-VxjvgCd1A; IELTS Speaking test format](https://ielts.org/take-a-test/test-types/ielts-academic-test/ielts-academic-format-speaking)
+
 
 ## Part 3: qualify broad social claims
 
