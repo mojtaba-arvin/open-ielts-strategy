@@ -21,7 +21,7 @@ REQUIRED_CASES = {
 
 
 def validate_report(report, schema):
-    errors = sorted(Draft202012Validator(schema, format_checker=FormatChecker()).iter_errors(report), key=lambda item: list(item.path))
+    errors = sorted(Draft202012Validator(schema, format_checker=FormatChecker()).iter_errors(report), key=lambda item: tuple(str(part) for part in item.path))
     messages = ["/".join(str(part) for part in error.path) + ": " + error.message for error in errors]
     if messages:
         return messages
@@ -34,6 +34,8 @@ def validate_report(report, schema):
         return ["report status cannot be pass unless every required test case passes"]
     if report["status"] == "pass" and (not report["tested_at"] or not report["source_set"]):
         return ["a passing report requires tested_at and a non-empty source_set"]
+    if report["status"] == "pass" and len(report["source_set"]) != report["pack"]["source_count"]:
+        return ["a passing report source_set must match pack.source_count"]
     if report["status"] == "not_run" and any(case["status"] != "not_run" for case in cases):
         return ["not_run report must not contain partially asserted test outcomes"]
     return []
