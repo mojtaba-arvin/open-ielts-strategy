@@ -158,6 +158,16 @@ def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -
         raise PublicationError(f"{source.get('source_id', 'source')}: educational content review is not approved")
     _require_text(content_review.get("reviewer"), "content_review.reviewer")
     _parse_timestamp(content_review.get("reviewed_at"), "content_review.reviewed_at")
+    if content_review.get("content_digest") != digest:
+        raise PublicationError(f"{source.get('source_id', 'source')}: educational review digest does not match source bytes")
+
+    privacy_review = source.get("privacy_review")
+    if not isinstance(privacy_review, dict) or privacy_review.get("status") != "approved":
+        raise PublicationError(f"{source.get('source_id', 'source')}: privacy review is not approved")
+    _require_text(privacy_review.get("reviewer"), "privacy_review.reviewer")
+    _parse_timestamp(privacy_review.get("reviewed_at"), "privacy_review.reviewed_at")
+    if privacy_review.get("content_digest") != digest:
+        raise PublicationError(f"{source.get('source_id', 'source')}: privacy review digest does not match source bytes")
 
     publication = source.get("publication_approval")
     if not isinstance(publication, dict) or publication.get("status") != "approved":
