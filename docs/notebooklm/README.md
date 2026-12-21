@@ -23,6 +23,8 @@ This product is designed to make original, rights-approved IELTS learning materi
 - [Reusable prompt library](prompt-library.md)
 - [Publisher contract](publisher-contract.md)
 - [Release engineering](release-engineering.md)
+- [Personal and enterprise API capability matrix](api-capability-matrix.md)
+- [Optional Google Drive sync architecture](drive-sync-architecture.md)
 - [Publication rights contract](publication-rights.md)
 - [Authoring templates](../../notebooklm/templates/README.md)
 
