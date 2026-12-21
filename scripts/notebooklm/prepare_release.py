@@ -78,6 +78,9 @@ def prepare_release(root: Path, output: Path, source_commit: str) -> dict:
         raise PublicationError("edition_id must be non-empty text")
     if not isinstance(edition_version, str) or not SEMVER.fullmatch(edition_version):
         raise PublicationError("Edition version must be canonical SemVer")
+    edition_release_notes = edition.get("release_notes")
+    if not isinstance(edition_release_notes, str) or not edition_release_notes.strip():
+        raise PublicationError("Edition release_notes must be non-empty text")
     if not isinstance(pack_ids, list) or not pack_ids or any(not isinstance(item, str) for item in pack_ids):
         raise PublicationError("Edition must register at least one Pack")
     if len(set(pack_ids)) != len(pack_ids):
@@ -89,6 +92,10 @@ def prepare_release(root: Path, output: Path, source_commit: str) -> dict:
     release_assets = []
 
     for pack_id in sorted(pack_ids):
+        pack_metadata = read_json(root / "notebooklm" / "packs" / pack_id / "pack.json")
+        pack_release_notes = pack_metadata.get("release_notes")
+        if not isinstance(pack_release_notes, str) or not pack_release_notes.strip():
+            raise PublicationError(f"{pack_id}: pack release_notes must be non-empty text")
         pack_commit = pack_source_commit(root, pack_id, source_commit)
         result = build_pack(root, pack_id, output, pack_commit)
         pack_dir = Path(result["directory"])
@@ -107,6 +114,7 @@ def prepare_release(root: Path, output: Path, source_commit: str) -> dict:
             f"- Pack source commit: {pack_commit}\n"
             f"- Sources: {result['source_count']}\n"
             f"- Words: {result['total_word_count']}\n\n"
+            f"{pack_release_notes.strip()}\n\n"
             "See the attached manifest and checksums for the exact source inventory. "
             "NotebookLM compatibility is claimed only when a separate manual acceptance report passes for this exact Pack version.\n",
             encoding="utf-8",
@@ -171,6 +179,7 @@ def prepare_release(root: Path, output: Path, source_commit: str) -> dict:
         f"- Edition: {edition_id} v{edition_version}\n"
         f"- Source commit: {source_commit}\n"
         f"- Packs: {len(edition_pack_records)}\n\n"
+        f"{edition_release_notes.strip()}\n\n"
         "This is an immutable snapshot of the listed Pack versions. Individual Packs are also released independently. "
         "See edition-manifest.json and release-checksums.sha256 for inventory and integrity. "
         "NotebookLM compatibility is asserted only for Pack versions with a passing manual acceptance report.\n",
