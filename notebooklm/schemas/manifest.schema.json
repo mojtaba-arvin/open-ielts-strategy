@@ -11,10 +11,9 @@
     "edition": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "version"],
+      "required": ["id"],
       "properties": {
-        "id": {"type": "string"},
-        "version": {"type": "string", "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"}
+        "id": {"type": "string"}
       }
     },
     "pack": {
@@ -37,10 +36,12 @@
     "source_budget": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["max_sources", "max_total_words"],
+      "required": ["max_sources", "max_total_words", "max_source_bytes", "max_total_bytes"],
       "properties": {
         "max_sources": {"type": "integer", "minimum": 1},
-        "max_total_words": {"type": "integer", "minimum": 1}
+        "max_total_words": {"type": "integer", "minimum": 1},
+        "max_source_bytes": {"type": "integer", "minimum": 1},
+        "max_total_bytes": {"type": "integer", "minimum": 1}
       }
     },
     "sources": {
@@ -49,7 +50,7 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["source_id", "title", "path", "sha256", "size_bytes", "word_count", "language", "content_origin", "derived_from", "license_expression", "rights_evidence_ref", "rights_status", "rights_scope", "educational_review_status", "publication_approval_status"],
+        "required": ["source_id", "title", "path", "sha256", "size_bytes", "word_count", "language", "content_origin", "derived_from", "related_source_ids", "license_expression", "rights_evidence_ref", "rights_status", "rights_scope", "educational_review_status", "publication_approval_status"],
         "properties": {
           "source_id": {"type": "string"},
           "title": {"type": "string"},
@@ -60,6 +61,7 @@
           "language": {"type": "string"},
           "content_origin": {"type": "string"},
           "derived_from": {"type": "array", "items": {"type": "string"}},
+          "related_source_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
           "license_expression": {"type": "string"},
           "rights_evidence_ref": {"type": "string"},
           "rights_status": {"const": "approved"},
