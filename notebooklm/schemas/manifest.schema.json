@@ -50,7 +50,7 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["source_id", "title", "path", "sha256", "size_bytes", "word_count", "language", "content_origin", "derived_from", "license_expression", "rights_evidence_ref", "rights_status", "rights_scope", "educational_review_status", "publication_approval_status"],
+        "required": ["source_id", "title", "path", "sha256", "size_bytes", "word_count", "language", "content_origin", "derived_from", "related_source_ids", "license_expression", "rights_evidence_ref", "rights_status", "rights_scope", "educational_review_status", "publication_approval_status"],
         "properties": {
           "source_id": {"type": "string"},
           "title": {"type": "string"},
@@ -61,6 +61,7 @@
           "language": {"type": "string"},
           "content_origin": {"type": "string"},
           "derived_from": {"type": "array", "items": {"type": "string"}},
+          "related_source_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
           "license_expression": {"type": "string"},
           "rights_evidence_ref": {"type": "string"},
           "rights_status": {"const": "approved"},
