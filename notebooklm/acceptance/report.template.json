@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "pack": {
+    "id": "writing",
+    "version": "0.0.0",
+    "source_count": 0
+  },
+  "tested_at": null,
+  "surface": "not_run",
+  "account_tier": "not_run",
+  "tester_role": "not_assigned",
+  "source_set": [],
+  "test_cases": [
+    {"id": "source_map", "status": "not_run", "evidence_ref": "", "notes": ""},
+    {"id": "grounded_qa", "status": "not_run", "evidence_ref": "", "notes": ""},
+    {"id": "citation_verification", "status": "not_run", "evidence_ref": "", "notes": ""},
+    {"id": "source_comparison", "status": "not_run", "evidence_ref": "", "notes": ""},
+    {"id": "retrieval_quiz", "status": "not_run", "evidence_ref": "", "notes": ""},
+    {"id": "studio_output", "status": "not_run", "evidence_ref": "", "notes": ""}
+  ],
+  "status": "not_run",
+  "known_limitations": ["Template only; no NotebookLM acceptance run has been performed."],
+  "private_data_included": false
+}
