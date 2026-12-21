@@ -345,7 +345,7 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
     manifest = {
         "format": "notebooklm-learning-pack",
         "schema_version": 1,
-        "edition": {"id": edition_id, "version": edition_version},
+        "edition": {"id": edition_id},
         "pack": {
             "id": pack_id,
             "version": pack_version,
