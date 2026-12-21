@@ -43,6 +43,15 @@ def existing_asset_matches(tag: str, asset_name: str, current_file: Path, tempor
     previous = destination / asset_name
     if not previous.is_file():
         raise ReleaseError(f"existing release {tag} does not contain required asset {asset_name}")
+    if asset_name == "edition-manifest.json":
+        try:
+            previous_data = json.loads(previous.read_text(encoding="utf-8"))
+            current_data = json.loads(current_file.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as exc:
+            raise ReleaseError(f"invalid Edition manifest while checking tag {tag}: {exc}") from exc
+        previous_data.pop("source_commit", None)
+        current_data.pop("source_commit", None)
+        return previous_data == current_data
     return previous.read_bytes() == current_file.read_bytes()
 
 
@@ -89,7 +98,7 @@ def publish_plan(plan_path: Path, root: Path) -> dict:
 
     published = []
     for pack in pending_packs:
-        assets = [output / pack["archive"], output / pack["manifest"], output / pack["checksums"]]
+        assets = [output / pack["archive"], output / pack["archive_checksum"], output / pack["manifest"], output / pack["checksums"]]
         publish_release(pack["tag"], pack["title"], pack["source_commit"], output / pack["notes"], assets, root)
         published.append(pack["tag"])
 
