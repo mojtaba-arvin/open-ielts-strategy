@@ -43,7 +43,7 @@ jobs:
           path: _site
 
   deploy:
-    if: github.event_name != 'pull_request'
+    if: github.event_name != 'pull_request' && github.event.repository.has_pages == true
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 5
