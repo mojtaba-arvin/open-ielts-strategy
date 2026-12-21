@@ -122,7 +122,7 @@ def publish_plan(plan_path: Path, root: Path) -> dict:
 
     published = []
     for pack in pending_packs:
-        assets = [asset_path(output, pack[field]) for field in ("archive", "archive_checksum", "manifest", "checksums", "catalog_entry")]
+        assets = [asset_path(output, pack[field]) for field in ("archive", "archive_checksum", "manifest", "checksums", "catalog_entry", "release_checksums")]
         publish_release(pack["tag"], pack["title"], pack["source_commit"], asset_path(output, pack["notes"]), assets, root)
         published.append(pack["tag"])
 
