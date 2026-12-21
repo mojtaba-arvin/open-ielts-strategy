@@ -293,6 +293,8 @@ class NotebookLMPublisherTests(unittest.TestCase):
             record = json.loads(metadata.read_text(encoding="utf-8"))
             record["rights"]["content_digest"] = digest
             record["rights"]["scope"]["content_digest"] = digest
+            record["content_review"]["content_digest"] = digest
+            record["privacy_review"]["content_digest"] = digest
             record["publication_approval"]["content_digest"] = digest
             write_json(metadata, record)
             pack_file = root / "notebooklm/packs/writing/pack.json"
