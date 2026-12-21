@@ -23,7 +23,7 @@
         "permitted_operations": {"type": "array", "uniqueItems": true, "items": {"enum": ["read_for_internal_review", "quote", "transform_or_adapt", "redistribute_source", "redistribute_derived_content", "commercial_redistribution"]}},
         "rights_holder": {"type": "string", "minLength": 1},
         "license_expression": {"type": "string", "minLength": 1},
-        "evidence_ref": {"type": "string", "minLength": 1},
+        "evidence_ref": {"oneOf": [{"type": "string", "pattern": "^rights-record:[A-Za-z0-9][A-Za-z0-9._:-]*$"}, {"type": "string", "format": "uri", "pattern": "^https://[^/?#@]+(?:/[^?#]*)?$"}]},
         "reviewer": {"type": "string", "minLength": 1},
         "reviewed_at": {"type": "string", "format": "date-time"},
         "content_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
