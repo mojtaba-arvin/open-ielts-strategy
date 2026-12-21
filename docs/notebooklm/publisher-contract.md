@@ -28,11 +28,13 @@ For every source, the publisher requires:
 - educational review status approved;
 - separate publication approval status approved and matching content digest;
 - no detected private-key or common credential pattern;
-- source and total Pack budgets not exceeded.
+- source and total Pack budgets not exceeded: defaults are 40 sources, 100,000 total words, 10 MiB per source, and 50 MiB total; hard per-source ceilings are 500,000 words and 200 MiB.
 
 Unknown or pending state blocks the build. No override flag is provided.
 
 ## Output contract
+
+The publisher rejects unmanifested files, symlinks, duplicate metadata paths, duplicate source IDs, and unresolved related-source IDs. The metadata and source directories must exactly match the declared inventory.
 
 The publisher writes a versioned directory and deterministic ZIP containing:
 - selected Markdown sources;
@@ -49,4 +51,4 @@ Given identical source bytes, metadata, source commit, and publisher version, th
 
 ## Limitations
 
-The initial publisher supports Markdown sources only. It does not create PDFs, call NotebookLM, upload to Drive, call Google APIs, scrape URLs, invoke an LLM, or claim educational correctness. Credential scanning is heuristic and is not a security or legal guarantee. JSON schema validation and broader manifest compatibility checks remain part of the issue's follow-up implementation.
+The initial publisher supports Markdown sources only. It does not create PDFs, call NotebookLM, upload to Drive, call Google APIs, scrape URLs, invoke an LLM, or claim educational correctness. Credential scanning is heuristic and is not a security or legal guarantee. JSON Schema definitions are meta-validated, actual Edition/Pack/source records are validated in CI, and CI runs the same fail-closed Pack build gate. Edition and catalog-entry manifests are validated against their schemas in tests.
