@@ -246,8 +246,8 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
         raise PublicationError("source_budget.max_sources must be an integer from 1 to 100")
     if type(max_words) is not int or max_words < 1:
         raise PublicationError("source_budget.max_total_words must be a positive integer")
-    if type(max_source_bytes) is not int or max_source_bytes < 1:
-        raise PublicationError("source_budget.max_source_bytes must be a positive integer")
+    if type(max_source_bytes) is not int or not 1 <= max_source_bytes <= 200 * 1024 * 1024:
+        raise PublicationError("source_budget.max_source_bytes must be from 1 byte to 200 MiB")
     if type(max_total_bytes) is not int or max_total_bytes < 1:
         raise PublicationError("source_budget.max_total_bytes must be a positive integer")
     if len(metadata_paths) > max_sources:
