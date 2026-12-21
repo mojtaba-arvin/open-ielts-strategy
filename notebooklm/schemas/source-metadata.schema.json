@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mojtaba-arvin.github.io/open-ielts-strategy/schemas/notebooklm-source-metadata.schema.json",
+  "title": "NotebookLM source metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "source_id", "title", "path", "language", "content_origin", "rights", "content_review", "publication_approval"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "source_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$"},
+    "title": {"type": "string", "minLength": 1},
+    "path": {"type": "string", "pattern": "^sources/[a-z0-9][a-z0-9.-]*\\.md$"},
+    "language": {"type": "string", "minLength": 2},
+    "content_origin": {"enum": ["original", "third_party", "public_domain", "user_supplied"]},
+    "rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["publication_status", "permitted_operations", "rights_holder", "license_expression", "evidence_ref", "reviewer", "reviewed_at", "content_digest"],
+      "properties": {
+        "publication_status": {"enum": ["pending", "approved", "denied", "restricted", "expired"]},
+        "permitted_operations": {"type": "array", "uniqueItems": true, "items": {"enum": ["read_for_internal_review", "quote", "transform_or_adapt", "redistribute_source", "redistribute_derived_content", "commercial_redistribution"]}},
+        "rights_holder": {"type": "string", "minLength": 1},
+        "license_expression": {"type": "string", "minLength": 1},
+        "evidence_ref": {"type": "string", "minLength": 1},
+        "reviewer": {"type": "string", "minLength": 1},
+        "reviewed_at": {"type": "string", "format": "date-time"},
+        "content_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "content_review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "reviewer", "reviewed_at"],
+      "properties": {
+        "status": {"enum": ["pending", "approved", "rejected"]},
+        "reviewer": {"type": "string", "minLength": 1},
+        "reviewed_at": {"type": "string", "format": "date-time"}
+      }
+    },
+    "publication_approval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "reviewer", "reviewed_at", "content_digest"],
+      "properties": {
+        "status": {"enum": ["pending", "approved", "revoked"]},
+        "reviewer": {"type": "string", "minLength": 1},
+        "reviewed_at": {"type": "string", "format": "date-time"},
+        "content_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    }
+  }
+}
