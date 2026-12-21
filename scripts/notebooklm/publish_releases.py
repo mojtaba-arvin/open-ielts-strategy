@@ -69,10 +69,31 @@ def publish_release(tag: str, title: str, target: str, notes: Path, assets: list
         raise ReleaseError(f"GitHub did not confirm the expected release tag {tag}")
 
 
+def asset_path(output: Path, relative: str) -> Path:
+    if not isinstance(relative, str) or not relative.strip():
+        raise ReleaseError("release asset path must be non-empty text")
+    candidate = Path(relative)
+    if candidate.is_absolute() or ".." in candidate.parts:
+        raise ReleaseError(f"unsafe release asset path: {relative}")
+    path = output / candidate
+    if path.is_symlink():
+        raise ReleaseError(f"release asset must not be a symlink: {relative}")
+    try:
+        resolved = path.resolve(strict=True)
+        resolved.relative_to(output.resolve(strict=True))
+    except (OSError, ValueError) as exc:
+        raise ReleaseError(f"release asset is missing or escapes output directory: {relative}") from exc
+    if not resolved.is_file():
+        raise ReleaseError(f"release asset is not a regular file: {relative}")
+    return resolved
+
+
 def publish_plan(plan_path: Path, root: Path) -> dict:
     plan = json.loads(plan_path.read_text(encoding="utf-8"))
     if not isinstance(plan, dict) or plan.get("schema_version") != 1:
         raise ReleaseError("release plan has an unsupported schema")
+    if not isinstance(plan.get("packs"), list) or not isinstance(plan.get("edition"), dict):
+        raise ReleaseError("release plan must include Edition and Pack objects")
     output = plan_path.resolve().parent
     pending_packs = []
     pending_edition = False
@@ -82,7 +103,7 @@ def publish_plan(plan_path: Path, root: Path) -> dict:
         for pack in plan.get("packs", []):
             tag = pack["tag"]
             if remote_tag_exists(tag, root):
-                manifest = output / pack["manifest"]
+                manifest = asset_path(output, pack["manifest"])
                 if not existing_asset_matches(tag, Path(pack["manifest"]).name, manifest, temporary_root):
                     raise ReleaseError(f"Pack tag {tag} already exists with different content; increment the Pack version")
             else:
@@ -90,7 +111,7 @@ def publish_plan(plan_path: Path, root: Path) -> dict:
 
         edition = plan["edition"]
         if remote_tag_exists(edition["tag"], root):
-            current_manifest = output / edition["manifest"]
+            current_manifest = asset_path(output, edition["manifest"])
             if not existing_asset_matches(edition["tag"], edition["manifest"], current_manifest, temporary_root):
                 raise ReleaseError(f"Edition tag {edition['tag']} already exists with different composition; increment the Edition version")
         else:
@@ -98,14 +119,14 @@ def publish_plan(plan_path: Path, root: Path) -> dict:
 
     published = []
     for pack in pending_packs:
-        assets = [output / pack["archive"], output / pack["archive_checksum"], output / pack["manifest"], output / pack["checksums"]]
-        publish_release(pack["tag"], pack["title"], pack["source_commit"], output / pack["notes"], assets, root)
+        assets = [asset_path(output, pack[field]) for field in ("archive", "archive_checksum", "manifest", "checksums")]
+        publish_release(pack["tag"], pack["title"], pack["source_commit"], asset_path(output, pack["notes"]), assets, root)
         published.append(pack["tag"])
 
     if pending_edition:
         edition = plan["edition"]
-        assets = [output / edition["archive"], output / edition["manifest"], output / edition["checksums"]]
-        publish_release(edition["tag"], edition["title"], plan["source_commit"], output / edition["notes"], assets, root)
+        assets = [asset_path(output, edition[field]) for field in ("archive", "manifest", "checksums")]
+        publish_release(edition["tag"], edition["title"], plan["source_commit"], asset_path(output, edition["notes"]), assets, root)
         published.append(edition["tag"])
 
     return {"published": published, "skipped_existing_identical": len(plan.get("packs", [])) + (0 if pending_edition else 1) - len(pending_packs)}
