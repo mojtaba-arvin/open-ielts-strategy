@@ -51,5 +51,37 @@ class NotebookLMSiteTests(unittest.TestCase):
                 build_site(source, Path(temporary) / "output")
 
 
+    def test_site_build_uses_validated_release_catalog_override(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            source = Path(temporary) / "site"
+            source.mkdir()
+            (source / "index.html").write_text('<html><head><link href="./styles.css"></head><body><a href="./">Home</a><script src="./app.js"></script></body></html>', encoding="utf-8")
+            (source / "styles.css").write_text("body { margin: 0; }", encoding="utf-8")
+            (source / "app.js").write_text("void 0;", encoding="utf-8")
+            (source / "catalog.json").write_text(json.dumps(catalog()), encoding="utf-8")
+            override = Path(temporary) / "release-catalog.json"
+            override_data = {
+                "schema_version": 1,
+                "edition_id": "notebooklm",
+                "status": "released",
+                "packs": [{
+                    "id": "writing",
+                    "title": "Writing",
+                    "description": "Writing learning Pack.",
+                    "language": "en",
+                    "status": "released",
+                    "version": "1.0.0",
+                    "source_count": 12,
+                    "release_url": "https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-v1.0.0",
+                    "asset_url": "https://github.com/mojtaba-arvin/open-ielts-strategy/releases/download/notebooklm-writing-v1.0.0/writing-v1.0.0.zip",
+                    "checksum_url": "https://github.com/mojtaba-arvin/open-ielts-strategy/releases/download/notebooklm-writing-v1.0.0/writing-archive.sha256"
+                }]
+            }
+            override.write_text(json.dumps(override_data), encoding="utf-8")
+            output = build_site(source, Path(temporary) / "output", override)
+            published = json.loads((output / "catalog.json").read_text(encoding="utf-8"))
+            self.assertEqual(published["packs"][0]["version"], "1.0.0")
+
+
 if __name__ == "__main__":
     unittest.main()
