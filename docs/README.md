@@ -10,6 +10,7 @@ This is the single navigation entry point for repository documentation. The curr
 | Author, review, practise, revise | [Chat-first Skill workflow](chat-first-skill-workflow.md) | Current |
 | See a complete synthetic example | [Sample Writing session](sample-writing-session.md) | Current |
 | Understand product direction | [Roadmap](roadmap.md) | Current |
+| Study with NotebookLM | [NotebookLM Learning Edition](notebooklm/README.md) | Planned; no public Pack released |
 
 The supported product path is: start with the quick start, use or author a Skill from permitted material, review it, practise with original or learner-authored content, then save an approved revision. The legacy local platform, Knowledge Pack, retrieval, CLI, MCP, and deployment components are not prerequisites.
 
@@ -42,6 +43,11 @@ Skill files define normative behavior. Evaluation cases live beside each Skill i
 Synthetic evaluations verify observable Skill behavior and repository contracts. They do not establish learning gains, official band accuracy, examiner agreement, or legal permission.
 
 ## Maintainer documentation
+
+### NotebookLM Learning Edition
+
+- [NotebookLM product and technical architecture](notebooklm/architecture.md)
+- [ADR-002: NotebookLM Learning Edition](architecture/adr-002-notebooklm-learning-edition.md)
 
 ### Skill system and authoring
 
