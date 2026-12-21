@@ -272,5 +272,27 @@ class NotebookLMPublisherTests(unittest.TestCase):
                 build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
 
 
+    def test_per_source_word_ceiling_blocks_publication(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            source_path = root / "notebooklm/packs/writing/sources/wrt-001.md"
+            content = "# Large source\n\n" + ("word " * 500001)
+            source_path.write_text(content, encoding="utf-8")
+            digest = hashlib.sha256(content.encode("utf-8")).hexdigest()
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["rights"]["content_digest"] = digest
+            record["rights"]["scope"]["content_digest"] = digest
+            record["publication_approval"]["content_digest"] = digest
+            write_json(metadata, record)
+            pack_file = root / "notebooklm/packs/writing/pack.json"
+            pack = json.loads(pack_file.read_text(encoding="utf-8"))
+            pack["source_budget"]["max_total_words"] = 600000
+            write_json(pack_file, pack)
+            with self.assertRaisesRegex(PublicationError, "500,000-word source ceiling"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+
 if __name__ == "__main__":
     unittest.main()
