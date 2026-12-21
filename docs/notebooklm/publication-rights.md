@@ -55,7 +55,7 @@ Every publishable source unit must have a machine-readable record with these log
 | content_digest | SHA-256 of the reviewed source content |
 | notes_public | Safe, non-confidential explanation; no private correspondence |
 
-The public repository must not contain private contracts, email threads, identity documents, access tokens, confidential legal advice, or raw source copies merely to prove permission. Keep private evidence in an appropriately controlled system and publish only a non-sensitive evidence reference and the decision metadata needed for audit.
+The public repository must not contain private contracts, email threads, identity documents, access tokens, confidential legal advice, local file paths, or raw source copies merely to prove permission. Use an opaque rights-record ID or a public HTTPS license URL without query/fragment credentials. Keep private evidence in an appropriately controlled system and publish only a non-sensitive evidence reference and the decision metadata needed for audit.
 
 ## 5. Separate approvals
 
