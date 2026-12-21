@@ -25,6 +25,7 @@ def fixture(root: Path, *, approved: bool = True) -> str:
         "schema_version": 1,
         "edition_id": "notebooklm",
         "version": "0.1.0",
+        "release_notes": "Initial test Edition release notes.",
         "packs": ["writing"],
     })
     write_json(pack_dir / "pack.json", {
@@ -35,6 +36,7 @@ def fixture(root: Path, *, approved: bool = True) -> str:
         "title": "Writing",
         "description": "Original writing strategy source.",
         "language": "en",
+        "release_notes": "Initial test Pack release notes.",
         "source_budget": {"max_sources": 40, "max_total_words": 1000},
         "sources": ["metadata/wrt-001.json"],
     })
@@ -216,6 +218,29 @@ class NotebookLMPublisherTests(unittest.TestCase):
             manifest = json.loads((Path(result["directory"]) / "manifest.json").read_text(encoding="utf-8"))
             self.assertEqual(manifest["sources"][0]["content_origin"], "derived")
             self.assertEqual(manifest["sources"][0]["derived_from"], ["external-source:abc"])
+
+
+    def test_per_source_byte_budget_blocks_publication(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            pack_file = root / "notebooklm/packs/writing/pack.json"
+            pack = json.loads(pack_file.read_text(encoding="utf-8"))
+            pack["source_budget"]["max_source_bytes"] = 10
+            write_json(pack_file, pack)
+            with self.assertRaisesRegex(PublicationError, "source exceeds its configured byte budget"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_total_byte_budget_blocks_publication(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            pack_file = root / "notebooklm/packs/writing/pack.json"
+            pack = json.loads(pack_file.read_text(encoding="utf-8"))
+            pack["source_budget"]["max_total_bytes"] = 10
+            write_json(pack_file, pack)
+            with self.assertRaisesRegex(PublicationError, "total-byte budget"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
 
 
 if __name__ == "__main__":
