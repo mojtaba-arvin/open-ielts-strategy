@@ -9,7 +9,7 @@ import json
 import re
 import sys
 import zipfile
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path, PurePosixPath
 
 PUBLISHER_VERSION = "0.1.0"
@@ -89,15 +89,15 @@ def _safe_file(base: Path, relative: str, field: str) -> tuple[Path, str]:
     return resolved, pure.as_posix()
 
 
-def _validate_rights(source: dict, digest: str) -> dict:
+def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -> dict:
     rights = source.get("rights")
     if not isinstance(rights, dict):
         raise PublicationError(f"{source.get('source_id', 'source')}: rights record is required")
     if rights.get("publication_status") != "approved":
         raise PublicationError(f"{source.get('source_id', 'source')}: publication status is not approved")
     operations = rights.get("permitted_operations")
-    if not isinstance(operations, list):
-        raise PublicationError(f"{source.get('source_id', 'source')}: permitted_operations must be a list")
+    if not isinstance(operations, list) or any(not isinstance(item, str) for item in operations):
+        raise PublicationError(f"{source.get('source_id', 'source')}: permitted_operations must be a list of strings")
     if source.get("content_origin") == "derived":
         if "transform_or_adapt" not in operations or "redistribute_derived_content" not in operations:
             raise PublicationError(f"{source.get('source_id', 'source')}: derived content requires adaptation and derived-redistribution permission")
@@ -113,6 +113,45 @@ def _validate_rights(source: dict, digest: str) -> dict:
     _parse_timestamp(rights.get("reviewed_at"), "rights.reviewed_at")
     if rights.get("content_digest") != digest:
         raise PublicationError(f"{source.get('source_id', 'source')}: rights content_digest does not match source bytes")
+
+    scope = rights.get("scope")
+    if not isinstance(scope, dict):
+        raise PublicationError(f"{source.get('source_id', 'source')}: explicit rights scope is required")
+    if scope.get("content_digest") != digest:
+        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope digest does not match source bytes")
+    if scope.get("edition_id") != edition_id:
+        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope does not include this Edition")
+    pack_ids = scope.get("pack_ids")
+    if not isinstance(pack_ids, list) or any(not isinstance(item, str) for item in pack_ids) or pack_id not in pack_ids:
+        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope does not include this Pack")
+    formats = scope.get("formats")
+    if not isinstance(formats, list) or any(not isinstance(item, str) for item in formats) or not {"markdown", "zip"}.issubset(set(formats)):
+        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope must permit Markdown and ZIP distribution")
+    territories = scope.get("territories")
+    if not isinstance(territories, list) or any(not isinstance(item, str) for item in territories) or "worldwide" not in territories:
+        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope must permit worldwide distribution")
+    audiences = scope.get("audiences")
+    if not isinstance(audiences, list) or any(not isinstance(item, str) for item in audiences) or "public" not in audiences:
+        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope must permit public distribution")
+    scoped_operations = scope.get("permitted_operations")
+    required_operations = {"transform_or_adapt", "redistribute_derived_content"} if source.get("content_origin") == "derived" else {"redistribute_source"}
+    if not isinstance(scoped_operations, list) or any(not isinstance(item, str) for item in scoped_operations) or not required_operations.issubset(set(scoped_operations)):
+        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope does not cover the required operations")
+    if not set(scoped_operations).issubset(set(operations)):
+        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope exceeds the permitted operations")
+    valid_from = _parse_timestamp(scope.get("valid_from"), "rights.scope.valid_from")
+    valid_from_dt = datetime.fromisoformat(valid_from.replace("Z", "+00:00"))
+    now = datetime.now(timezone.utc)
+    if valid_from_dt > now:
+        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope is not yet effective")
+    if "expires_at" not in scope:
+        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope must explicitly declare expires_at or null")
+    expires_at = scope.get("expires_at")
+    if expires_at is not None:
+        expires_at = _parse_timestamp(expires_at, "rights.scope.expires_at")
+        expires_dt = datetime.fromisoformat(expires_at.replace("Z", "+00:00"))
+        if expires_dt <= now:
+            raise PublicationError(f"{source.get('source_id', 'source')}: rights scope has expired")
 
     content_review = source.get("content_review")
     if not isinstance(content_review, dict) or content_review.get("status") != "approved":
@@ -253,7 +292,7 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
                 raise PublicationError(f"{source_id}: possible credential/private-key material detected")
 
         digest = _sha256(raw)
-        rights = _validate_rights(source, digest)
+        rights = _validate_rights(source, digest, edition_id, pack_id)
         words = _word_count(text)
         if words < 1:
             raise PublicationError(f"{source_id}: source must contain at least one word")
@@ -272,6 +311,17 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
             "license_expression": license_expression,
             "rights_evidence_ref": rights["evidence_ref"],
             "rights_status": rights["publication_status"],
+            "rights_scope": {
+                "content_digest": rights["scope"]["content_digest"],
+                "edition_id": rights["scope"]["edition_id"],
+                "pack_ids": sorted(rights["scope"]["pack_ids"]),
+                "formats": sorted(rights["scope"]["formats"]),
+                "territories": sorted(rights["scope"]["territories"]),
+                "audiences": sorted(rights["scope"]["audiences"]),
+                "permitted_operations": sorted(rights["scope"]["permitted_operations"]),
+                "valid_from": rights["scope"]["valid_from"],
+                "expires_at": rights["scope"]["expires_at"],
+            },
             "educational_review_status": source["content_review"]["status"],
             "publication_approval_status": source["publication_approval"]["status"],
         })

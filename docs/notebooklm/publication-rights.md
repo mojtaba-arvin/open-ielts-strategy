@@ -42,13 +42,13 @@ Every publishable source unit must have a machine-readable record with these log
 | Field | Requirement |
 |---|---|
 | content_id | Stable ID matching exactly one source unit |
-| content_origin | original, third_party, user_supplied, or public_domain |
+| content_origin | original, third_party, user_supplied, public_domain, or derived |
 | rights_holder | Identified owner or authorized licensor; not inferred from uploader |
 | license_expression | SPDX identifier where applicable, or a documented project-specific license reference |
 | permitted_operations | Explicit allowlist from the operation vocabulary |
 | publication_status | pending, approved, denied, restricted, or expired |
 | evidence_ref | Opaque reference to a private permission record or public license text |
-| scope | Exact content, version/hash, format, territory, audience, and duration covered |
+| scope | Exact Edition and Pack IDs, content digest, Markdown/ZIP formats, worldwide territory, public audience, permitted operations, effective time, and explicit expiry/null |
 | reviewer | Human maintainer who verified the evidence |
 | reviewed_at | Timezone-aware ISO 8601 timestamp |
 | expires_at | Explicit expiry or an approved statement that no expiry is specified |
@@ -79,7 +79,9 @@ A source is publishable only if all of the following hold:
 - The permitted operations include both the actual transformation performed and the intended public redistribution.
 - The rights evidence reference resolves to a reviewed record.
 - Reviewer and review timestamp are present.
-- The approval scope covers the target audience, format, territory, and release.
+- The approval scope covers the exact Edition, Pack, content digest, public audience, worldwide territory, Markdown and ZIP formats, and required operations.
+- The scope is already effective and has not expired; an explicit null expiry means no expiry was specified by the rights holder.
+- Derived content explicitly permits both transformation/adaptation and redistribution of derived content.
 - The approval has not expired or been revoked.
 - The source contains no prohibited learner-private or restricted third-party material.
 - Educational review and publication approval are separately recorded.
@@ -122,7 +124,7 @@ The validator must reject at least:
 - missing reviewer or timestamp;
 - digest mismatch;
 - missing redistribution/adaptation operation;
-- scope mismatch;
+- missing or mismatched scope fields, including Edition/Pack, digest, formats, territory, audience, operations, or validity window;
 - duplicate content ID;
 - private learner data marker;
 - attempt to package a source not present in the approved inventory.

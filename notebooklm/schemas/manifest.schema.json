@@ -49,7 +49,7 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["source_id", "title", "path", "sha256", "size_bytes", "word_count", "language", "content_origin", "derived_from", "license_expression", "rights_evidence_ref", "rights_status", "educational_review_status", "publication_approval_status"],
+        "required": ["source_id", "title", "path", "sha256", "size_bytes", "word_count", "language", "content_origin", "derived_from", "license_expression", "rights_evidence_ref", "rights_status", "rights_scope", "educational_review_status", "publication_approval_status"],
         "properties": {
           "source_id": {"type": "string"},
           "title": {"type": "string"},
@@ -63,6 +63,22 @@
           "license_expression": {"type": "string"},
           "rights_evidence_ref": {"type": "string"},
           "rights_status": {"const": "approved"},
+          "rights_scope": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["content_digest", "edition_id", "pack_ids", "formats", "territories", "audiences", "permitted_operations", "valid_from", "expires_at"],
+            "properties": {
+              "content_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+              "edition_id": {"type": "string"},
+              "pack_ids": {"type": "array", "items": {"type": "string"}},
+              "formats": {"type": "array", "items": {"type": "string"}},
+              "territories": {"type": "array", "items": {"type": "string"}},
+              "audiences": {"type": "array", "items": {"type": "string"}},
+              "permitted_operations": {"type": "array", "items": {"type": "string"}},
+              "valid_from": {"type": "string", "format": "date-time"},
+              "expires_at": {"oneOf": [{"type": "string", "format": "date-time"}, {"type": "null"}]}
+            }
+          },
           "educational_review_status": {"const": "approved"},
           "publication_approval_status": {"const": "approved"}
         }

@@ -54,6 +54,17 @@ def fixture(root: Path, *, approved: bool = True) -> str:
             "reviewer": "maintainer",
             "reviewed_at": "2026-12-21T12:00:00Z",
             "content_digest": digest,
+            "scope": {
+                "content_digest": digest,
+                "edition_id": "notebooklm",
+                "pack_ids": ["writing"],
+                "formats": ["markdown", "zip"],
+                "territories": ["worldwide"],
+                "audiences": ["public"],
+                "permitted_operations": ["redistribute_source"],
+                "valid_from": "2026-01-01T00:00:00Z",
+                "expires_at": "2099-01-01T00:00:00Z",
+            },
         },
         "content_review": {
             "status": "approved",
@@ -154,6 +165,57 @@ class NotebookLMPublisherTests(unittest.TestCase):
             fixture(root)
             with self.assertRaisesRegex(PublicationError, "full lowercase Git SHA"):
                 build_pack(root, "writing", Path(temporary) / "out", "not-a-sha")
+
+
+    def test_rights_scope_must_cover_target_pack(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["rights"]["scope"]["pack_ids"] = ["speaking"]
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "does not include this Pack"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_expired_rights_scope_blocks_publication(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["rights"]["scope"]["expires_at"] = "2020-01-01T00:00:00Z"
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "rights scope has expired"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_scope_must_allow_public_worldwide_markdown_and_zip(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["rights"]["scope"]["audiences"] = ["internal"]
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "public distribution"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_derived_content_requires_explicit_adaptation_rights(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["content_origin"] = "derived"
+            record["derived_from"] = ["external-source:abc"]
+            operations = ["transform_or_adapt", "redistribute_derived_content"]
+            record["rights"]["permitted_operations"] = operations
+            record["rights"]["scope"]["permitted_operations"] = operations
+            write_json(metadata, record)
+            result = build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+            manifest = json.loads((Path(result["directory"]) / "manifest.json").read_text(encoding="utf-8"))
+            self.assertEqual(manifest["sources"][0]["content_origin"], "derived")
+            self.assertEqual(manifest["sources"][0]["derived_from"], ["external-source:abc"])
 
 
 if __name__ == "__main__":
