@@ -13,6 +13,7 @@
 | Content digest | SHA-256 hash of the exact source bytes used to bind review and publication approval to a specific content revision. |
 | Rights scope | The exact Edition, Pack, digest, formats, territories, audiences, operations, and validity period a permission covers. |
 | Content review | Human review of educational accuracy, clarity, and usefulness. |
+| Privacy review | Human review of the exact source digest for learner-private data, personal information, credentials, and confidential material. |
 | Publication approval | Separate authorization to distribute the exact reviewed content publicly. |
 | Related source | A source ID referenced by another source; the Publisher requires the reference to resolve within the same Pack. |
 | Learning map | A structured overview of concepts, prerequisites, and dependencies in a Pack. |
