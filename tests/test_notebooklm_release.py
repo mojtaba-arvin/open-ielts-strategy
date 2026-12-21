@@ -6,6 +6,8 @@ import unittest
 import zipfile
 from pathlib import Path
 
+from jsonschema import Draft202012Validator, FormatChecker
+
 from scripts.notebooklm.prepare_release import prepare_release
 from scripts.notebooklm.publisher import PublicationError
 
@@ -107,7 +109,14 @@ class NotebookLMReleasePreparationTests(unittest.TestCase):
             with zipfile.ZipFile(first_edition) as archive:
                 self.assertIn("edition-manifest.json", archive.namelist())
                 self.assertIn("packs/writing-v0.1.0.zip", archive.namelist())
-            manifest = json.loads((Path(temporary) / "dist-a" / first["packs"][0]["manifest"]).read_text(encoding="utf-8"))
+            manifest_path = Path(temporary) / "dist-a" / first["packs"][0]["manifest"]
+            manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+            pack_schema = json.loads((root / "notebooklm/schemas/manifest.schema.json").read_text(encoding="utf-8"))
+            Draft202012Validator(pack_schema, format_checker=FormatChecker()).validate(manifest)
+            edition_manifest_path = Path(temporary) / "dist-a" / first["edition"]["manifest"]
+            edition_manifest = json.loads(edition_manifest_path.read_text(encoding="utf-8"))
+            edition_schema = json.loads((root / "notebooklm/schemas/edition-manifest.schema.json").read_text(encoding="utf-8"))
+            Draft202012Validator(edition_schema, format_checker=FormatChecker()).validate(edition_manifest)
             self.assertEqual(manifest["edition"], {"id": "notebooklm"})
             self.assertNotIn("version", manifest["edition"])
             self.assertTrue((Path(temporary) / "dist-a" / first["packs"][0]["archive_checksum"]).is_file())
