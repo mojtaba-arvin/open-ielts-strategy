@@ -17,6 +17,7 @@ SCHEMA_FILES = (
     "source-metadata.schema.json",
     "manifest.schema.json",
     "edition-manifest.schema.json",
+    "catalog-entry.schema.json",
 )
 
 
