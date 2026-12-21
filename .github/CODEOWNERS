@@ -3,3 +3,11 @@
 /registry/ @mojtaba-arvin
 /skills/ @mojtaba-arvin
 /.github/ @mojtaba-arvin
+
+/notebooklm/ @mojtaba-arvin
+/docs/notebooklm/ @mojtaba-arvin
+/scripts/notebooklm/ @mojtaba-arvin
+/scripts/build_notebooklm_catalog.py @mojtaba-arvin
+/scripts/build_notebooklm_site.py @mojtaba-arvin
+/site/notebooklm/ @mojtaba-arvin
+/.github/workflows/notebooklm-*.yml @mojtaba-arvin
