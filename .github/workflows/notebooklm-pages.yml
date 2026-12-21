@@ -13,7 +13,7 @@ on:
     paths:
       - "site/notebooklm/**"
       - "scripts/build_notebooklm_site.py"
-      - "notebooklm/catalog.json"
+      - "scripts/build_notebooklm_catalog.py"
       - ".github/workflows/notebooklm-pages.yml"
   workflow_dispatch:
 
