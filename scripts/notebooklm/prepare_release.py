@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 import subprocess
 import sys
@@ -60,11 +61,13 @@ def write_deterministic_zip(files: list[tuple[Path, str]], destination: Path) ->
             archive.writestr(info, path.read_bytes(), compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
 
 
-def prepare_release(root: Path, output: Path, source_commit: str) -> dict:
+def prepare_release(root: Path, output: Path, source_commit: str, repository: str = "mojtaba-arvin/open-ielts-strategy") -> dict:
     root = Path(root).resolve()
     output = Path(output).resolve()
     if not re.fullmatch(r"[0-9a-f]{40,64}", source_commit):
         raise PublicationError("source_commit must be a full lowercase Git SHA")
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository):
+        raise PublicationError("repository must be owner/name")
     if output.exists():
         raise PublicationError("refusing to reuse an existing release output directory")
 
@@ -109,8 +112,27 @@ def prepare_release(root: Path, output: Path, source_commit: str) -> dict:
         manifest = pack_dir / "manifest.json"
         checksums = pack_dir / "checksums.sha256"
         pack_tag = f"notebooklm-{pack_id}-v{result['version']}"
+        release_url = f"https://github.com/{repository}/releases/tag/{pack_tag}"
+        download_base = f"https://github.com/{repository}/releases/download/{pack_tag}"
         archive_checksum = output / f"{pack_id}-archive.sha256"
         archive_checksum.write_text(f"{sha256(archive)}  {archive.name}\\n", encoding="utf-8")
+        catalog_entry = {
+            "schema_version": 1,
+            "id": pack_id,
+            "title": pack_metadata["title"],
+            "description": pack_metadata["description"],
+            "language": pack_metadata["language"],
+            "status": "released",
+            "version": result["version"],
+            "source_count": result["source_count"],
+            "release_tag": pack_tag,
+            "release_url": release_url,
+            "asset_url": f"{download_base}/{archive.name}",
+            "checksum_url": f"{download_base}/{archive_checksum.name}",
+            "compatibility_status": "not_tested",
+        }
+        catalog_entry_path = output / f"{pack_id}-catalog-entry.json"
+        catalog_entry_path.write_bytes(canonical_json(catalog_entry))
         pack_title = f"notebooklm: {pack_id} v{result['version']}"
         notes = output / f"release-notes-{pack_id}.md"
         notes.write_text(
@@ -133,6 +155,7 @@ def prepare_release(root: Path, output: Path, source_commit: str) -> dict:
             "source_commit": pack_commit,
             "archive": archive.name,
             "archive_checksum": archive_checksum.name,
+            "catalog_entry": catalog_entry_path.name,
             "manifest": manifest.relative_to(output).as_posix(),
             "checksums": checksums.relative_to(output).as_posix(),
             "notes": notes.name,
@@ -218,9 +241,10 @@ def main(argv=None) -> int:
     parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[2])
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--source-commit", required=True)
+    parser.add_argument("--repository", default=os.environ.get("GITHUB_REPOSITORY", "mojtaba-arvin/open-ielts-strategy"))
     args = parser.parse_args(argv)
     try:
-        plan = prepare_release(args.root, args.output, args.source_commit)
+        plan = prepare_release(args.root, args.output, args.source_commit, args.repository)
     except (PublicationError, OSError, subprocess.SubprocessError) as exc:
         print(f"NOTEBOOKLM RELEASE PREPARATION BLOCKED: {exc}", file=sys.stderr)
         return 1
