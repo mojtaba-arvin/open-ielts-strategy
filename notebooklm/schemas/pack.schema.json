@@ -20,7 +20,9 @@
       "additionalProperties": false,
       "properties": {
         "max_sources": {"type": "integer", "minimum": 1, "maximum": 100},
-        "max_total_words": {"type": "integer", "minimum": 1}
+        "max_total_words": {"type": "integer", "minimum": 1},
+        "max_source_bytes": {"type": "integer", "minimum": 1, "maximum": 209715200},
+        "max_total_bytes": {"type": "integer", "minimum": 1}
       }
     }
   }
