@@ -102,7 +102,10 @@ def validate_site(source):
         parsed = urlparse(link)
         if parsed.scheme or link.startswith("#") or link.startswith("//"):
             continue
-        local = (source / parsed.path).resolve()
+        relative_path = parsed.path
+        if not relative_path or relative_path.endswith("/"):
+            relative_path += "index.html"
+        local = (source / relative_path).resolve()
         try:
             local.relative_to(source.resolve())
         except ValueError:
