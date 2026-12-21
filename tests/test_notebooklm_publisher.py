@@ -1,0 +1,160 @@
+import hashlib
+import json
+import tempfile
+import unittest
+import zipfile
+from pathlib import Path
+
+from scripts.notebooklm.publisher import PublicationError, build_pack
+
+
+def write_json(path: Path, value: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value), encoding="utf-8")
+
+
+def fixture(root: Path, *, approved: bool = True) -> str:
+    pack_dir = root / "notebooklm" / "packs" / "writing"
+    source_path = pack_dir / "sources" / "wrt-001.md"
+    source_path.parent.mkdir(parents=True)
+    content = "# Prompt analysis\n\nIdentify the task, constraints, and required response.\n"
+    source_path.write_text(content, encoding="utf-8")
+    digest = hashlib.sha256(content.encode("utf-8")).hexdigest()
+    status = "approved" if approved else "pending"
+    write_json(root / "notebooklm" / "edition.json", {
+        "schema_version": 1,
+        "edition_id": "notebooklm",
+        "version": "0.1.0",
+        "packs": ["writing"],
+    })
+    write_json(pack_dir / "pack.json", {
+        "schema_version": 1,
+        "edition_id": "notebooklm",
+        "pack_id": "writing",
+        "version": "0.1.0",
+        "title": "Writing",
+        "description": "Original writing strategy source.",
+        "language": "en",
+        "source_budget": {"max_sources": 40, "max_total_words": 1000},
+        "sources": ["metadata/wrt-001.json"],
+    })
+    write_json(pack_dir / "metadata" / "wrt-001.json", {
+        "schema_version": 1,
+        "source_id": "wrt-001",
+        "title": "Prompt analysis",
+        "path": "sources/wrt-001.md",
+        "language": "en",
+        "content_origin": "original",
+        "rights": {
+            "publication_status": status,
+            "permitted_operations": ["redistribute_source"],
+            "rights_holder": "Project author",
+            "license_expression": "CC-BY-4.0",
+            "evidence_ref": "rights-record:WRT-001",
+            "reviewer": "maintainer",
+            "reviewed_at": "2026-12-21T12:00:00Z",
+            "content_digest": digest,
+        },
+        "content_review": {
+            "status": "approved",
+            "reviewer": "editor",
+            "reviewed_at": "2026-12-21T12:00:00Z",
+        },
+        "publication_approval": {
+            "status": status,
+            "reviewer": "maintainer",
+            "reviewed_at": "2026-12-21T12:00:00Z",
+            "content_digest": digest,
+        },
+    })
+    return digest
+
+
+class NotebookLMPublisherTests(unittest.TestCase):
+    def test_build_is_deterministic_and_writes_checksums(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            output = Path(temporary) / "out"
+            fixture(root)
+            commit = "a" * 40
+            first = build_pack(root, "writing", output, commit)
+            first_zip = Path(first["archive"]).read_bytes()
+            with self.assertRaises(PublicationError):
+                build_pack(root, "writing", output, commit)
+            second_output = Path(temporary) / "out-second"
+            second = build_pack(root, "writing", second_output, commit)
+            self.assertEqual(first["manifest_sha256"], second["manifest_sha256"])
+            self.assertEqual(first_zip, Path(second["archive"]).read_bytes())
+            checksums = (Path(first["directory"]) / "checksums.sha256").read_text(encoding="utf-8")
+            self.assertIn("manifest.json", checksums)
+            self.assertIn("sources/wrt-001.md", checksums)
+            with zipfile.ZipFile(first["archive"]) as archive:
+                self.assertEqual(archive.namelist(), [
+                    "checksums.sha256", "manifest.json", "sources/wrt-001.md"
+                ])
+
+    def test_pending_rights_fail_closed(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root, approved=False)
+            with self.assertRaisesRegex(PublicationError, "publication status is not approved"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_digest_mismatch_blocks_publication(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["rights"]["content_digest"] = "0" * 64
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "content_digest does not match"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_missing_publication_approval_blocks_publication(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["publication_approval"]["status"] = "pending"
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "explicit publication approval"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_path_traversal_is_rejected(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["path"] = "../outside.md"
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "unsafe path"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_private_key_material_is_rejected(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            source = root / "notebooklm/packs/writing/sources/wrt-001.md"
+            source.write_text("-----BEGIN PRIVATE KEY-----\nsecret\n", encoding="utf-8")
+            digest = hashlib.sha256(source.read_bytes()).hexdigest()
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["rights"]["content_digest"] = digest
+            record["publication_approval"]["content_digest"] = digest
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "credential/private-key"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_invalid_source_commit_is_rejected(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            with self.assertRaisesRegex(PublicationError, "full lowercase Git SHA"):
+                build_pack(root, "writing", Path(temporary) / "out", "not-a-sha")
+
+
+if __name__ == "__main__":
+    unittest.main()
