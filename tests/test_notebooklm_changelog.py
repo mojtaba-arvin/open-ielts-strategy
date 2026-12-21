@@ -68,7 +68,7 @@ class NotebookLMChangelogTests(unittest.TestCase):
             releases = [{"tagName": "notebooklm-writing-v1.0.0"}]
 
             def downloader(tag, temporary_root):
-                return {"sources": [
+                return {"pack": {"id": "writing", "version": "1.0.0"}, "sources": [
                     {"source_id": "WRT-001", "sha256": "old"},
                     {"source_id": "WRT-002", "sha256": "removed"},
                 ]}
