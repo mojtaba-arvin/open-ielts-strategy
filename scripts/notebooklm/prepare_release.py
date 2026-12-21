@@ -96,6 +96,8 @@ def prepare_release(root: Path, output: Path, source_commit: str) -> dict:
         manifest = pack_dir / "manifest.json"
         checksums = pack_dir / "checksums.sha256"
         pack_tag = f"notebooklm-{pack_id}-v{result['version']}"
+        archive_checksum = output / f"{pack_id}-archive.sha256"
+        archive_checksum.write_text(f"{sha256(archive)}  {archive.name}\\n", encoding="utf-8")
         pack_title = f"notebooklm: {pack_id} v{result['version']}"
         notes = output / f"release-notes-{pack_id}.md"
         notes.write_text(
@@ -116,6 +118,7 @@ def prepare_release(root: Path, output: Path, source_commit: str) -> dict:
             "title": pack_title,
             "source_commit": pack_commit,
             "archive": archive.name,
+            "archive_checksum": archive_checksum.name,
             "manifest": manifest.relative_to(output).as_posix(),
             "checksums": checksums.relative_to(output).as_posix(),
             "notes": notes.name,
@@ -153,12 +156,10 @@ def prepare_release(root: Path, output: Path, source_commit: str) -> dict:
         edition_files.append((output / item["archive"], f"packs/{item['archive']}"))
     write_deterministic_zip(edition_files, edition_archive)
 
-    checksummed = []
-    for path, name in sorted(release_assets + [
-        (edition_manifest_path, "edition-manifest.json"),
-        (edition_archive, edition_archive.name),
-    ], key=lambda item: item[1]):
-        checksummed.append(f"{sha256(path)}  {name}")
+    checksummed = [
+        f"{sha256(edition_manifest_path)}  edition-manifest.json",
+        f"{sha256(edition_archive)}  {edition_archive.name}",
+    ]
     release_checksums = output / "release-checksums.sha256"
     release_checksums.write_text("\n".join(checksummed) + "\n", encoding="utf-8")
 
