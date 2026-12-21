@@ -152,6 +152,7 @@ def prepare_release(root: Path, output: Path, source_commit: str) -> dict:
         "format": "notebooklm-learning-edition",
         "schema_version": 1,
         "edition": {"id": edition_id, "version": edition_version},
+        "release_notes_sha256": hashlib.sha256(edition_release_notes.strip().encode("utf-8")).hexdigest(),
         "source_commit": source_commit,
         "packs": edition_pack_records,
     }
