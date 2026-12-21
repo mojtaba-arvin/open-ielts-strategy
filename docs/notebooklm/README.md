@@ -4,6 +4,11 @@
 
 This product is designed to make original, rights-approved IELTS learning material easy to use in Google NotebookLM. The baseline workflow uses public GitHub Pages and immutable GitHub Release downloads; Drive and official NotebookLM API integrations are optional.
 
+## Product contract
+
+- [Product contract](product-contract.md)
+- [Glossary](glossary.md)
+
 ## Start here
 - [Product and technical architecture](architecture.md)
 - [ADR-002: architecture decision](../architecture/adr-002-notebooklm-learning-edition.md)
@@ -17,6 +22,9 @@ This product is designed to make original, rights-approved IELTS learning materi
 - [Source authoring standard](source-authoring-standard.md)
 - [Reusable prompt library](prompt-library.md)
 - [Publisher contract](publisher-contract.md)
+- [Release engineering](release-engineering.md)
+- [Personal and enterprise API capability matrix](api-capability-matrix.md)
+- [Optional Google Drive sync architecture](drive-sync-architecture.md)
 - [Publication rights contract](publication-rights.md)
 - [Authoring templates](../../notebooklm/templates/README.md)
 
