@@ -3,7 +3,6 @@ description: Submit manual import, citation, Chat, Quiz, Flashcards, or Studio a
 title: "test(notebooklm): "
 labels:
   - notebooklm
-  - compatibility
 body:
   - type: markdown
     attributes:
