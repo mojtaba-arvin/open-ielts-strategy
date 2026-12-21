@@ -115,7 +115,7 @@ def prepare_release(root: Path, output: Path, source_commit: str, repository: st
         release_url = f"https://github.com/{repository}/releases/tag/{pack_tag}"
         download_base = f"https://github.com/{repository}/releases/download/{pack_tag}"
         archive_checksum = output / f"{pack_id}-archive.sha256"
-        archive_checksum.write_text(f"{sha256(archive)}  {archive.name}\\n", encoding="utf-8")
+        archive_checksum.write_text(f"{sha256(archive)}  {archive.name}\n", encoding="utf-8")
         catalog_entry = {
             "schema_version": 1,
             "id": pack_id,
@@ -134,13 +134,13 @@ def prepare_release(root: Path, output: Path, source_commit: str, repository: st
         catalog_entry_path = pack_dir / "catalog-entry.json"
         catalog_entry_path.write_bytes(canonical_json(catalog_entry))
         pack_release_checksums = output / f"{pack_id}-release-checksums.sha256"
-        pack_release_checksums.write_text("\\n".join([
+        pack_release_checksums.write_text("\n".join([
             f"{sha256(archive)}  {archive.name}",
             f"{sha256(archive_checksum)}  {archive_checksum.name}",
             f"{sha256(manifest)}  {manifest.name}",
             f"{sha256(checksums)}  {checksums.name}",
             f"{sha256(catalog_entry_path)}  {catalog_entry_path.name}",
-        ]) + "\\n", encoding="utf-8")
+        ]) + "\n", encoding="utf-8")
         pack_title = f"notebooklm: {pack_id} v{result['version']}"
         notes = output / f"release-notes-{pack_id}.md"
         notes.write_text(
