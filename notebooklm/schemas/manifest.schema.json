@@ -36,10 +36,12 @@
     "source_budget": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["max_sources", "max_total_words"],
+      "required": ["max_sources", "max_total_words", "max_source_bytes", "max_total_bytes"],
       "properties": {
         "max_sources": {"type": "integer", "minimum": 1},
-        "max_total_words": {"type": "integer", "minimum": 1}
+        "max_total_words": {"type": "integer", "minimum": 1},
+        "max_source_bytes": {"type": "integer", "minimum": 1},
+        "max_total_bytes": {"type": "integer", "minimum": 1}
       }
     },
     "sources": {
