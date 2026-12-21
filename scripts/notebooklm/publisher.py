@@ -395,6 +395,7 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
                 "expires_at": rights["scope"]["expires_at"],
             },
             "educational_review_status": source["content_review"]["status"],
+            "privacy_review_status": source["privacy_review"]["status"],
             "publication_approval_status": source["publication_approval"]["status"],
         })
 
