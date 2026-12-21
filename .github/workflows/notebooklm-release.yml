@@ -37,7 +37,7 @@ jobs:
       - name: attest release assets
         uses: actions/attest-build-provenance@9d57eef8c06cd9d6b433effeeb7a6a77b3ff94ad
         with:
-          subject-checksums: dist/release-checksums.sha256
+          subject-path: dist/*
       - name: publish immutable releases
         env:
           GH_TOKEN: ${{ github.token }}
