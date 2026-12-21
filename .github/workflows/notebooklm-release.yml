@@ -1,0 +1,60 @@
+name: notebooklm-release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "notebooklm/edition.json"
+      - "notebooklm/packs/**"
+      - "notebooklm/schemas/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: notebooklm-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: notebooklm-release
+    permissions:
+      contents: write
+      attestations: write
+      id-token: write
+      actions: write
+    steps:
+      - name: checkout
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          fetch-depth: 0
+      - name: prepare deterministic release assets
+        run: python scripts/notebooklm/prepare_release.py --output dist --source-commit "$GITHUB_SHA"
+      - name: enrich source-level release notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/notebooklm/enrich_release_notes.py --plan dist/release-plan.json
+      - name: attest release assets
+        uses: actions/attest-build-provenance@9d57eef8c06cd9d6b433effeeb7a6a77b3ff94ad
+        with:
+          subject-path: |
+            dist/*.zip
+            dist/*.json
+            dist/*.sha256
+            dist/*.md
+            dist/*/manifest.json
+            dist/*/checksums.sha256
+            dist/*/catalog-entry.json
+      - name: publish immutable releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/notebooklm/publish_releases.py --plan dist/release-plan.json
+      - name: refresh public Pages catalog
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run notebooklm-pages.yml --ref main
