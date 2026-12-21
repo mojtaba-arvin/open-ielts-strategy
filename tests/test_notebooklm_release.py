@@ -117,11 +117,17 @@ class NotebookLMReleasePreparationTests(unittest.TestCase):
             Draft202012Validator(pack_schema, format_checker=FormatChecker()).validate(manifest)
             edition_manifest_path = Path(temporary) / "dist-a" / first["edition"]["manifest"]
             edition_manifest = json.loads(edition_manifest_path.read_text(encoding="utf-8"))
+            catalog_entry_path = Path(temporary) / "dist-a" / first["packs"][0]["catalog_entry"]
+            catalog_entry = json.loads(catalog_entry_path.read_text(encoding="utf-8"))
+            catalog_schema = json.loads((root / "notebooklm/schemas/catalog-entry.schema.json").read_text(encoding="utf-8"))
+            Draft202012Validator(catalog_schema, format_checker=FormatChecker()).validate(catalog_entry)
+            self.assertTrue(catalog_entry["asset_url"].endswith(first["packs"][0]["archive"]))
             edition_schema = json.loads((root / "notebooklm/schemas/edition-manifest.schema.json").read_text(encoding="utf-8"))
             Draft202012Validator(edition_schema, format_checker=FormatChecker()).validate(edition_manifest)
             self.assertEqual(manifest["edition"], {"id": "notebooklm"})
             self.assertNotIn("version", manifest["edition"])
             self.assertTrue((Path(temporary) / "dist-a" / first["packs"][0]["archive_checksum"]).is_file())
+            self.assertTrue((Path(temporary) / "dist-a" / first["packs"][0]["release_checksums"]).is_file())
             self.assertTrue((Path(temporary) / "dist-a" / "release-checksums.sha256").is_file())
 
     def test_missing_pack_release_notes_block_preparation(self):
