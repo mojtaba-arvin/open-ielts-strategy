@@ -13,7 +13,7 @@ def release(pack_id, version, *, draft=False, prerelease=False):
         "html_url": f"https://github.com/{REPOSITORY}/releases/tag/{tag}",
         "draft": draft,
         "prerelease": prerelease,
-        "assets": [{"name": "catalog-entry.json"}],
+        "assets": [{"name": "catalog-entry.json"}, {"name": f"{pack_id}-v{version}.zip"}, {"name": f"{pack_id}-archive.sha256"}],
     }
 
 
