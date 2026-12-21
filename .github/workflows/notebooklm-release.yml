@@ -35,6 +35,10 @@ jobs:
           fetch-depth: 0
       - name: prepare deterministic release assets
         run: python scripts/notebooklm/prepare_release.py --output dist --source-commit "$GITHUB_SHA"
+      - name: enrich source-level release notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/notebooklm/enrich_release_notes.py --plan dist/release-plan.json
       - name: attest release assets
         uses: actions/attest-build-provenance@9d57eef8c06cd9d6b433effeeb7a6a77b3ff94ad
         with:
