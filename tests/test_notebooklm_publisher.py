@@ -359,5 +359,28 @@ class NotebookLMPublisherTests(unittest.TestCase):
                 build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
 
 
+    def test_private_rights_evidence_path_is_rejected(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["rights"]["evidence_ref"] = "/Users/maintainer/private/permission.pdf"
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "rights.evidence_ref must be"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_private_query_parameters_in_public_evidence_url_are_rejected(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["rights"]["evidence_ref"] = "https://example.org/license?token=private"
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "rights.evidence_ref must be"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+
 if __name__ == "__main__":
     unittest.main()
