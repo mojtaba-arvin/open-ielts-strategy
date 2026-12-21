@@ -10,7 +10,8 @@ import re
 import sys
 import zipfile
 from datetime import datetime, timezone
-from pathlib import Path, PurePosixPath
+from pathlib import Path
+from urllib.parse import urlsplit, PurePosixPath
 
 PUBLISHER_VERSION = "0.1.0"
 SEMVER = re.compile(r"^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$")
@@ -108,7 +109,7 @@ def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -
         raise PublicationError(f"{source.get('source_id', 'source')}: redistribute_source permission is required")
     _require_text(rights.get("rights_holder"), "rights.rights_holder")
     _require_text(rights.get("license_expression"), "rights.license_expression")
-    _require_text(rights.get("evidence_ref"), "rights.evidence_ref")
+    _validate_evidence_ref(rights.get("evidence_ref"), source.get("source_id", "source"))
     _require_text(rights.get("reviewer"), "rights.reviewer")
     _parse_timestamp(rights.get("reviewed_at"), "rights.reviewed_at")
     if rights.get("content_digest") != digest:
