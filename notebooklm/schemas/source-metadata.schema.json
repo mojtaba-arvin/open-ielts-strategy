@@ -4,7 +4,7 @@
   "title": "NotebookLM source metadata",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schema_version", "source_id", "title", "path", "language", "content_origin", "rights", "content_review", "publication_approval"],
+  "required": ["schema_version", "source_id", "title", "path", "language", "content_origin", "rights", "content_review", "privacy_review", "publication_approval"],
   "properties": {
     "schema_version": {"const": 1},
     "source_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$"},
@@ -48,11 +48,23 @@
     "content_review": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["status", "reviewer", "reviewed_at"],
+      "required": ["status", "reviewer", "reviewed_at", "content_digest"],
       "properties": {
         "status": {"enum": ["pending", "approved", "rejected"]},
         "reviewer": {"type": "string", "minLength": 1},
-        "reviewed_at": {"type": "string", "format": "date-time"}
+        "reviewed_at": {"type": "string", "format": "date-time"},
+        "content_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "privacy_review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "reviewer", "reviewed_at", "content_digest"],
+      "properties": {
+        "status": {"enum": ["pending", "approved", "rejected"]},
+        "reviewer": {"type": "string", "minLength": 1},
+        "reviewed_at": {"type": "string", "format": "date-time"},
+        "content_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
       }
     },
     "publication_approval": {
