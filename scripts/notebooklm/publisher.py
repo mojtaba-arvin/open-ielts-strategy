@@ -96,8 +96,8 @@ def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -
     if rights.get("publication_status") != "approved":
         raise PublicationError(f"{source.get('source_id', 'source')}: publication status is not approved")
     operations = rights.get("permitted_operations")
-    if not isinstance(operations, list):
-        raise PublicationError(f"{source.get('source_id', 'source')}: permitted_operations must be a list")
+    if not isinstance(operations, list) or any(not isinstance(item, str) for item in operations):
+        raise PublicationError(f"{source.get('source_id', 'source')}: permitted_operations must be a list of strings")
     if source.get("content_origin") == "derived":
         if "transform_or_adapt" not in operations or "redistribute_derived_content" not in operations:
             raise PublicationError(f"{source.get('source_id', 'source')}: derived content requires adaptation and derived-redistribution permission")
@@ -122,7 +122,7 @@ def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -
     if scope.get("edition_id") != edition_id:
         raise PublicationError(f"{source.get('source_id', 'source')}: rights scope does not include this Edition")
     pack_ids = scope.get("pack_ids")
-    if not isinstance(pack_ids, list) or pack_id not in pack_ids:
+    if not isinstance(pack_ids, list) or any(not isinstance(item, str) for item in pack_ids) or pack_id not in pack_ids:
         raise PublicationError(f"{source.get('source_id', 'source')}: rights scope does not include this Pack")
     formats = scope.get("formats")
     if not isinstance(formats, list) or any(not isinstance(item, str) for item in formats) or not {"markdown", "zip"}.issubset(set(formats)):
