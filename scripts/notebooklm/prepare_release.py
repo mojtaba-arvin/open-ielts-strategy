@@ -131,8 +131,16 @@ def prepare_release(root: Path, output: Path, source_commit: str, repository: st
             "checksum_url": f"{download_base}/{archive_checksum.name}",
             "compatibility_status": "not_tested",
         }
-        catalog_entry_path = output / f"{pack_id}-catalog-entry.json"
+        catalog_entry_path = pack_dir / "catalog-entry.json"
         catalog_entry_path.write_bytes(canonical_json(catalog_entry))
+        pack_release_checksums = output / f"{pack_id}-release-checksums.sha256"
+        pack_release_checksums.write_text("\\n".join([
+            f"{sha256(archive)}  {archive.name}",
+            f"{sha256(archive_checksum)}  {archive_checksum.name}",
+            f"{sha256(manifest)}  {manifest.name}",
+            f"{sha256(checksums)}  {checksums.name}",
+            f"{sha256(catalog_entry_path)}  {catalog_entry_path.name}",
+        ]) + "\\n", encoding="utf-8")
         pack_title = f"notebooklm: {pack_id} v{result['version']}"
         notes = output / f"release-notes-{pack_id}.md"
         notes.write_text(
@@ -155,7 +163,8 @@ def prepare_release(root: Path, output: Path, source_commit: str, repository: st
             "source_commit": pack_commit,
             "archive": archive.name,
             "archive_checksum": archive_checksum.name,
-            "catalog_entry": catalog_entry_path.name,
+            "catalog_entry": catalog_entry_path.relative_to(output).as_posix(),
+            "release_checksums": pack_release_checksums.name,
             "manifest": manifest.relative_to(output).as_posix(),
             "checksums": checksums.relative_to(output).as_posix(),
             "notes": notes.name,
