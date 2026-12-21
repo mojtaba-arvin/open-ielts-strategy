@@ -27,11 +27,11 @@ def semver_key(version):
 
 def source_changes(current_manifest: dict, previous_manifest: dict | None):
     current = {
-        source["source_id"]: source["sha256"]
+        source["source_id"]: json.dumps(source, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
         for source in current_manifest.get("sources", [])
     }
     previous = {
-        source["source_id"]: source["sha256"]
+        source["source_id"]: json.dumps(source, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
         for source in (previous_manifest or {}).get("sources", [])
     }
     added = sorted(set(current) - set(previous))
