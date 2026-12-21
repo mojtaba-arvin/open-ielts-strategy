@@ -14,6 +14,7 @@ SCHEMA_FILES = (
     "pack.schema.json",
     "source-metadata.schema.json",
     "manifest.schema.json",
+    "edition-manifest.schema.json",
 )
 
 
