@@ -183,6 +183,10 @@ def _canonical_json(value: dict) -> bytes:
     return (json.dumps(value, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode("utf-8")
 
 
+PRIVATE_DATA_MARKERS = (
+    re.compile(r"\\b(?:PRIVATE_LEARNER_DATA|STUDENT_SUBMISSION|PRIVATE_TRANSCRIPT|PRIVATE_CHAT_LOG)\\b", re.IGNORECASE),
+)
+
 def _word_count(text: str) -> int:
     return len(re.findall(r"\b[\w'-]+\b", text, flags=re.UNICODE))
 
@@ -341,6 +345,9 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
         for pattern in SECRET_PATTERNS:
             if pattern.search(text):
                 raise PublicationError(f"{source_id}: possible credential/private-key material detected")
+        for pattern in PRIVATE_DATA_MARKERS:
+            if pattern.search(text):
+                raise PublicationError(f"{source_id}: explicit private learner data marker detected")
 
         digest = _sha256(raw)
         rights = _validate_rights(source, digest, edition_id, pack_id)
