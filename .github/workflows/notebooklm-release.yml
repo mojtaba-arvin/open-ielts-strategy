@@ -45,6 +45,7 @@ jobs:
             dist/*.md
             dist/*/manifest.json
             dist/*/checksums.sha256
+            dist/*/catalog-entry.json
       - name: publish immutable releases
         env:
           GH_TOKEN: ${{ github.token }}
