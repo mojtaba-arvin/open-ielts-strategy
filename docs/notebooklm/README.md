@@ -17,6 +17,7 @@ This product is designed to make original, rights-approved IELTS learning materi
 - [Source authoring standard](source-authoring-standard.md)
 - [Reusable prompt library](prompt-library.md)
 - [Publisher contract](publisher-contract.md)
+- [Release engineering](release-engineering.md)
 - [Publication rights contract](publication-rights.md)
 - [Authoring templates](../../notebooklm/templates/README.md)
 
