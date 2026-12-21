@@ -117,7 +117,7 @@ def build_catalog(releases: list[dict], download_entry, repository: str) -> dict
 
 def gh_json_lines(repository: str) -> list[dict]:
     result = subprocess.run(
-        ["gh", "api", "--paginate", "--jq", ".[]", f"repos/{repository}/releases?per_page=100"],
+        ["gh", "api", "--paginate", "--slurp", f"repos/{repository}/releases?per_page=100"],
         check=False,
         capture_output=True,
         text=True,
@@ -126,9 +126,16 @@ def gh_json_lines(repository: str) -> list[dict]:
         detail = result.stderr.strip() or result.stdout.strip()
         raise CatalogError(f"unable to list GitHub Releases: {detail}")
     try:
-        return [json.loads(line) for line in result.stdout.splitlines() if line.strip()]
+        payload = json.loads(result.stdout)
     except json.JSONDecodeError as exc:
         raise CatalogError(f"GitHub Release API returned invalid JSON: {exc}") from exc
+    if not isinstance(payload, list):
+        raise CatalogError("GitHub Release API response must be an array")
+    if payload and all(isinstance(page, list) for page in payload):
+        return [release for page in payload for release in page]
+    if all(isinstance(release, dict) for release in payload):
+        return payload
+    raise CatalogError("GitHub Release API response has an unsupported pagination shape")
 
 
 def main(argv=None) -> int:
