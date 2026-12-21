@@ -21,8 +21,9 @@ For every source, the publisher requires:
 - canonical stable source ID and unique source path;
 - Markdown under the Pack sources directory;
 - non-empty valid UTF-8 content;
-- content digest equal to the exact source bytes;
-- rights status approved and redistribute_source permission;
+- content digest equal to the exact source bytes and scope digest;
+- rights status approved and explicit scope for Edition, Pack, exact content digest, Markdown/ZIP formats, worldwide territory, public audience, permitted operations, and validity period;
+- redistribute_source permission for source content, or transform_or_adapt plus redistribute_derived_content for derived content;
 - identified rights holder, license expression, reviewer, timestamp, and evidence reference;
 - educational review status approved;
 - separate publication approval status approved and matching content digest;
