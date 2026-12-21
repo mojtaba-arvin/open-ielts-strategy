@@ -13,6 +13,7 @@
     "language": {"type": "string", "minLength": 2},
     "content_origin": {"enum": ["original", "third_party", "public_domain", "user_supplied", "derived"]},
     "derived_from": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "related_sources": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
     "rights": {
       "type": "object",
       "additionalProperties": false,
