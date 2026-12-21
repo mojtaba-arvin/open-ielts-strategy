@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mojtaba-arvin.github.io/open-ielts-strategy/schemas/notebooklm-acceptance-report.schema.json",
+  "title": "NotebookLM manual acceptance report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "pack", "tested_at", "surface", "account_tier", "tester_role", "source_set", "test_cases", "status", "known_limitations", "private_data_included"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "pack": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "version", "source_count"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "version": {"type": "string", "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"},
+        "source_count": {"type": "integer", "minimum": 0}
+      }
+    },
+    "tested_at": {"oneOf": [{"type": "string", "format": "date-time"}, {"type": "null"}]},
+    "surface": {"enum": ["web_desktop", "android", "ios", "not_run"]},
+    "account_tier": {"enum": ["free", "plus", "pro", "ultra", "workspace", "enterprise", "unknown", "not_run"]},
+    "tester_role": {"enum": ["maintainer", "reviewer", "not_assigned"]},
+    "source_set": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "test_cases": {
+      "type": "array",
+      "minItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "status", "evidence_ref", "notes"],
+        "properties": {
+          "id": {"enum": ["source_map", "grounded_qa", "citation_verification", "source_comparison", "retrieval_quiz", "studio_output"]},
+          "status": {"enum": ["pass", "fail", "not_run"]},
+          "evidence_ref": {"type": "string"},
+          "notes": {"type": "string"}
+        }
+      }
+    },
+    "status": {"enum": ["not_run", "pass", "fail"]},
+    "known_limitations": {"type": "array", "items": {"type": "string"}},
+    "private_data_included": {"const": false}
+  }
+}
