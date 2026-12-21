@@ -244,5 +244,33 @@ class NotebookLMPublisherTests(unittest.TestCase):
                 build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
 
 
+    def test_unmanifested_source_file_blocks_publication(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            (root / "notebooklm/packs/writing/sources/unlisted.md").write_text("Unlisted source.", encoding="utf-8")
+            with self.assertRaisesRegex(PublicationError, "source inventory contains unmanifested"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_unmanifested_metadata_file_blocks_publication(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            write_json(root / "notebooklm/packs/writing/metadata/unlisted.json", {"source_id": "unlisted"})
+            with self.assertRaisesRegex(PublicationError, "metadata inventory contains unmanifested"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_missing_related_source_reference_blocks_publication(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["related_sources"] = ["missing-source"]
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "missing related source references"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+
 if __name__ == "__main__":
     unittest.main()
