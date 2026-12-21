@@ -6,7 +6,7 @@
 
 ## Input layout
 
-The publisher consumes a checked-out repository and one Pack definition:
+The publisher consumes a checked-out repository and one Pack definition. Edition and Pack metadata must include human-reviewed release notes; the release workflow never invents change summaries.
 
 - notebooklm/edition.json registers the Edition ID, SemVer, and Pack IDs.
 - notebooklm/packs/<pack-id>/pack.json defines Pack identity, version, locale, source inventory, and source budgets.
