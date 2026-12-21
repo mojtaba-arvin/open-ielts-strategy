@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def sample_report():
     return {
         "schema_version": 1,
-        "pack": {"id": "writing", "version": "1.0.0", "source_count": 12},
+        "pack": {"id": "writing", "version": "1.0.0", "source_count": 2},
         "tested_at": "2026-12-21T12:00:00Z",
         "surface": "web_desktop",
         "account_tier": "free",
