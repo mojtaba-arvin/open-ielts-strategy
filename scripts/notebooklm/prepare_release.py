@@ -85,6 +85,12 @@ def prepare_release(root: Path, output: Path, source_commit: str) -> dict:
         raise PublicationError("Edition must register at least one Pack")
     if len(set(pack_ids)) != len(pack_ids):
         raise PublicationError("Edition Pack IDs must be unique")
+    pack_root = root / "notebooklm" / "packs"
+    if pack_root.is_symlink() or not pack_root.is_dir():
+        raise PublicationError("notebooklm/packs must be a regular directory")
+    discovered = {item.name for item in pack_root.iterdir() if item.is_dir() and (item / "pack.json").is_file()}
+    if discovered != set(pack_ids):
+        raise PublicationError("Edition Pack registry must exactly match directories containing pack.json")
 
     output.mkdir(parents=True)
     pack_plans = []
