@@ -78,6 +78,8 @@ jobs:
         run: docker compose -f compose.published-mcp.yml config --quiet
       - name: Validate Kubernetes deployment security structure
         run: python scripts/validate_kubernetes_manifest.py
+      - name: Validate NotebookLM Edition JSON Schemas
+        run: python scripts/validate_notebooklm_schemas.py
       - name: Validate Knowledge Pack JSON Schemas
         run: python scripts/validate_knowledge_schemas.py
       - name: Validate Agent System routes, eval coverage, and schemas
