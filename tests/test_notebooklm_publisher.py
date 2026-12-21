@@ -305,5 +305,39 @@ class NotebookLMPublisherTests(unittest.TestCase):
                 build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
 
 
+    def test_privacy_review_must_be_approved(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["privacy_review"]["status"] = "pending"
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "privacy review is not approved"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_privacy_review_is_bound_to_exact_source_digest(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["privacy_review"]["content_digest"] = "0" * 64
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "privacy review digest does not match"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_educational_review_is_bound_to_exact_source_digest(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["content_review"]["content_digest"] = "0" * 64
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "educational review digest does not match"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+
 if __name__ == "__main__":
     unittest.main()
