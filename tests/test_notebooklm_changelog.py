@@ -1,9 +1,12 @@
+import hashlib
 import json
 import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import patch
 
-from scripts.notebooklm.enrich_release_notes import enrich_plan, previous_pack_tag, source_changes
+from scripts.notebooklm.enrich_release_notes import ChangelogError, download_manifest, enrich_plan, previous_pack_tag, source_changes
 
 
 class NotebookLMChangelogTests(unittest.TestCase):
@@ -80,6 +83,37 @@ class NotebookLMChangelogTests(unittest.TestCase):
             self.assertIn("Removed source IDs: WRT-002", notes)
             edition_notes = (output / "edition-notes.md").read_text(encoding="utf-8")
             self.assertIn("writing: 1.1.0", edition_notes)
+
+
+    def test_previous_manifest_checksum_is_verified(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            manifest_bytes = json.dumps({"sources": []}).encode("utf-8")
+            digest = hashlib.sha256(manifest_bytes).hexdigest()
+
+            def fake_run(command, **kwargs):
+                destination = Path(command[command.index("--dir") + 1])
+                (destination / "manifest.json").write_bytes(manifest_bytes)
+                (destination / "checksums.sha256").write_text(f"{digest}  manifest.json\n", encoding="utf-8")
+                return SimpleNamespace(returncode=0, stdout="", stderr="")
+
+            with patch("scripts.notebooklm.enrich_release_notes.subprocess.run", side_effect=fake_run):
+                self.assertEqual(download_manifest("notebooklm-writing-v1.0.0", root), {"sources": []})
+
+    def test_previous_manifest_checksum_mismatch_blocks_changelog(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            manifest_bytes = json.dumps({"sources": []}).encode("utf-8")
+
+            def fake_run(command, **kwargs):
+                destination = Path(command[command.index("--dir") + 1])
+                (destination / "manifest.json").write_bytes(manifest_bytes)
+                (destination / "checksums.sha256").write_text(f"{'0' * 64}  manifest.json\n", encoding="utf-8")
+                return SimpleNamespace(returncode=0, stdout="", stderr="")
+
+            with patch("scripts.notebooklm.enrich_release_notes.subprocess.run", side_effect=fake_run):
+                with self.assertRaisesRegex(ChangelogError, "checksum is missing or invalid"):
+                    download_manifest("notebooklm-writing-v1.0.0", root)
 
 
 if __name__ == "__main__":
