@@ -2,6 +2,7 @@ import hashlib
 import json
 import subprocess
 import tempfile
+import shutil
 import unittest
 import zipfile
 from pathlib import Path
@@ -10,6 +11,7 @@ from jsonschema import Draft202012Validator, FormatChecker
 
 from scripts.notebooklm.prepare_release import prepare_release
 from scripts.notebooklm.publisher import PublicationError
+from scripts.validate_notebooklm_schemas import validate_repository
 
 
 def write_json(path, value):
@@ -129,6 +131,15 @@ class NotebookLMReleasePreparationTests(unittest.TestCase):
             commit = release_fixture(root, include_notes=False)
             with self.assertRaisesRegex(PublicationError, "pack release_notes"):
                 prepare_release(root, Path(temporary) / "dist", commit)
+
+
+    def test_repository_validator_checks_schema_rights_and_build(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            root.mkdir()
+            release_fixture(root)
+            shutil.copytree(Path(__file__).resolve().parents[1] / "notebooklm" / "schemas", root / "notebooklm" / "schemas")
+            self.assertEqual(validate_repository(root), [])
 
 
 if __name__ == "__main__":
