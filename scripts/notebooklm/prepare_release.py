@@ -98,7 +98,6 @@ def prepare_release(root: Path, output: Path, source_commit: str, repository: st
     output.mkdir(parents=True)
     pack_plans = []
     edition_pack_records = []
-    release_assets = []
 
     for pack_id in sorted(pack_ids):
         pack_metadata = read_json(root / "notebooklm" / "packs" / pack_id / "pack.json")
@@ -180,12 +179,6 @@ def prepare_release(root: Path, output: Path, source_commit: str, repository: st
             "archive": archive.name,
             "archive_sha256": sha256(archive),
         })
-        release_assets.extend([
-            (archive, archive.name),
-            (manifest, f"{pack_id}-manifest.json"),
-            (checksums, f"{pack_id}-checksums.sha256"),
-        ])
-
     edition_manifest = {
         "format": "notebooklm-learning-edition",
         "schema_version": 1,
