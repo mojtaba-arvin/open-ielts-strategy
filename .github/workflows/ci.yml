@@ -80,6 +80,8 @@ jobs:
         run: python scripts/validate_kubernetes_manifest.py
       - name: Validate NotebookLM Edition JSON Schemas
         run: python scripts/validate_notebooklm_schemas.py
+      - name: Validate NotebookLM manual acceptance report
+        run: python scripts/validate_notebooklm_acceptance.py
       - name: Validate Knowledge Pack JSON Schemas
         run: python scripts/validate_knowledge_schemas.py
       - name: Validate Agent System routes, eval coverage, and schemas
