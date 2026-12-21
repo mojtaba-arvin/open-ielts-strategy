@@ -1,0 +1,352 @@
+#!/usr/bin/env python3
+"""Build a deterministic NotebookLM Pack from explicitly approved Markdown sources."""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import re
+import sys
+import zipfile
+from datetime import datetime
+from pathlib import Path, PurePosixPath
+
+PUBLISHER_VERSION = "0.1.0"
+SEMVER = re.compile(r"^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$")
+PACK_ID = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+SOURCE_ID = re.compile(r"^[a-z0-9][a-z0-9.-]*$")
+SECRET_PATTERNS = (
+    re.compile(r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----"),
+    re.compile(r"\bgh[pousr]_[A-Za-z0-9]{20,}\b"),
+    re.compile(r"\bgithub_pat_[A-Za-z0-9_]{20,}\b"),
+    re.compile(r"\bAIza[0-9A-Za-z_-]{20,}\b"),
+    re.compile(r"\bsk-[A-Za-z0-9]{20,}\b"),
+)
+
+
+class PublicationError(ValueError):
+    """Raised when a Pack cannot be safely and reproducibly published."""
+
+
+def _load_json(path: Path) -> dict:
+    try:
+        value = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, UnicodeError, json.JSONDecodeError) as exc:
+        raise PublicationError(f"unable to read JSON file {path}: {exc}") from exc
+    if not isinstance(value, dict):
+        raise PublicationError(f"{path} must contain a JSON object")
+    return value
+
+
+def _require_text(value, field: str) -> str:
+    if not isinstance(value, str) or not value.strip():
+        raise PublicationError(f"{field} must be non-empty text")
+    return value.strip()
+
+
+def _validate_semver(value, field: str) -> str:
+    value = _require_text(value, field)
+    if not SEMVER.fullmatch(value):
+        raise PublicationError(f"{field} must be canonical SemVer MAJOR.MINOR.PATCH")
+    return value
+
+
+def _parse_timestamp(value, field: str) -> str:
+    value = _require_text(value, field)
+    try:
+        parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    except ValueError as exc:
+        raise PublicationError(f"{field} must be an ISO 8601 timestamp") from exc
+    if parsed.tzinfo is None or parsed.utcoffset() is None:
+        raise PublicationError(f"{field} must include a timezone")
+    return value
+
+
+def _sha256(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
+
+
+def _safe_file(base: Path, relative: str, field: str) -> tuple[Path, str]:
+    relative = _require_text(relative, field)
+    if "\\" in relative:
+        raise PublicationError(f"{field} must use POSIX relative paths")
+    pure = PurePosixPath(relative)
+    if pure.is_absolute() or not pure.parts or any(part in {"", ".", ".."} for part in pure.parts):
+        raise PublicationError(f"{field} contains an unsafe path")
+    candidate = base
+    for part in pure.parts:
+        candidate = candidate / part
+        if candidate.is_symlink():
+            raise PublicationError(f"{field} must not traverse symlinks")
+    try:
+        resolved = candidate.resolve(strict=True)
+        resolved.relative_to(base.resolve(strict=True))
+    except (OSError, ValueError) as exc:
+        raise PublicationError(f"{field} is missing or escapes its allowed directory") from exc
+    if not resolved.is_file():
+        raise PublicationError(f"{field} must reference a regular file")
+    return resolved, pure.as_posix()
+
+
+def _validate_rights(source: dict, digest: str) -> dict:
+    rights = source.get("rights")
+    if not isinstance(rights, dict):
+        raise PublicationError(f"{source.get('source_id', 'source')}: rights record is required")
+    if rights.get("publication_status") != "approved":
+        raise PublicationError(f"{source.get('source_id', 'source')}: publication status is not approved")
+    operations = rights.get("permitted_operations")
+    if not isinstance(operations, list):
+        raise PublicationError(f"{source.get('source_id', 'source')}: permitted_operations must be a list")
+    if source.get("content_origin") == "derived":
+        if "transform_or_adapt" not in operations or "redistribute_derived_content" not in operations:
+            raise PublicationError(f"{source.get('source_id', 'source')}: derived content requires adaptation and derived-redistribution permission")
+        derived_from = source.get("derived_from")
+        if not isinstance(derived_from, list) or not derived_from or any(not isinstance(item, str) or not item.strip() for item in derived_from):
+            raise PublicationError(f"{source.get('source_id', 'source')}: derived_from must list source references")
+    elif "redistribute_source" not in operations:
+        raise PublicationError(f"{source.get('source_id', 'source')}: redistribute_source permission is required")
+    _require_text(rights.get("rights_holder"), "rights.rights_holder")
+    _require_text(rights.get("license_expression"), "rights.license_expression")
+    _require_text(rights.get("evidence_ref"), "rights.evidence_ref")
+    _require_text(rights.get("reviewer"), "rights.reviewer")
+    _parse_timestamp(rights.get("reviewed_at"), "rights.reviewed_at")
+    if rights.get("content_digest") != digest:
+        raise PublicationError(f"{source.get('source_id', 'source')}: rights content_digest does not match source bytes")
+
+    content_review = source.get("content_review")
+    if not isinstance(content_review, dict) or content_review.get("status") != "approved":
+        raise PublicationError(f"{source.get('source_id', 'source')}: educational content review is not approved")
+    _require_text(content_review.get("reviewer"), "content_review.reviewer")
+    _parse_timestamp(content_review.get("reviewed_at"), "content_review.reviewed_at")
+
+    publication = source.get("publication_approval")
+    if not isinstance(publication, dict) or publication.get("status") != "approved":
+        raise PublicationError(f"{source.get('source_id', 'source')}: explicit publication approval is required")
+    _require_text(publication.get("reviewer"), "publication_approval.reviewer")
+    _parse_timestamp(publication.get("reviewed_at"), "publication_approval.reviewed_at")
+    if publication.get("content_digest") != digest:
+        raise PublicationError(f"{source.get('source_id', 'source')}: publication approval digest does not match source bytes")
+    return rights
+
+
+def _canonical_json(value: dict) -> bytes:
+    return (json.dumps(value, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode("utf-8")
+
+
+def _word_count(text: str) -> int:
+    return len(re.findall(r"\b[\w'-]+\b", text, flags=re.UNICODE))
+
+
+def _zip_tree(source_dir: Path, zip_path: Path) -> None:
+    with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
+        for path in sorted(item for item in source_dir.rglob("*") if item.is_file()):
+            relative = path.relative_to(source_dir).as_posix()
+            info = zipfile.ZipInfo(relative, date_time=(1980, 1, 1, 0, 0, 0))
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.create_system = 3
+            info.external_attr = 0o100644 << 16
+            info.flag_bits = 0
+            archive.writestr(info, path.read_bytes(), compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
+
+
+def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) -> dict:
+    """Validate and build one Pack. Existing output paths are never overwritten."""
+    root = Path(root).resolve()
+    output_root = Path(output_root).resolve()
+    if not PACK_ID.fullmatch(pack_id):
+        raise PublicationError("pack_id must be lowercase kebab-case")
+    if not re.fullmatch(r"[0-9a-f]{40,64}", source_commit):
+        raise PublicationError("source_commit must be a full lowercase Git SHA")
+
+    edition_path = root / "notebooklm" / "edition.json"
+    pack_root = root / "notebooklm" / "packs"
+    pack_dir = pack_root / pack_id
+    if edition_path.is_symlink() or pack_root.is_symlink() or pack_dir.is_symlink():
+        raise PublicationError("Edition and Pack roots must not be symlinks")
+    try:
+        pack_dir.resolve(strict=True).relative_to(pack_root.resolve(strict=True))
+    except (OSError, ValueError) as exc:
+        raise PublicationError("Pack directory is missing or escapes the Pack root") from exc
+    pack_file = pack_dir / "pack.json"
+    if pack_file.is_symlink():
+        raise PublicationError("Pack definition must not be a symlink")
+    edition = _load_json(edition_path)
+    pack = _load_json(pack_file)
+
+    if edition.get("schema_version") != 1:
+        raise PublicationError("unsupported Edition schema_version")
+    edition_id = _require_text(edition.get("edition_id"), "edition_id")
+    edition_version = _validate_semver(edition.get("version"), "edition.version")
+    edition_packs = edition.get("packs")
+    if not isinstance(edition_packs, list) or pack_id not in edition_packs:
+        raise PublicationError(f"Pack {pack_id} is not registered in the Edition")
+
+    if pack.get("schema_version") != 1:
+        raise PublicationError("unsupported Pack schema_version")
+    if pack.get("edition_id") != edition_id or pack.get("pack_id") != pack_id:
+        raise PublicationError("Pack identity does not match the Edition and requested Pack")
+    pack_version = _validate_semver(pack.get("version"), "pack.version")
+    title = _require_text(pack.get("title"), "pack.title")
+    description = _require_text(pack.get("description"), "pack.description")
+    language = _require_text(pack.get("language"), "pack.language")
+    metadata_paths = pack.get("sources")
+    if not isinstance(metadata_paths, list) or not metadata_paths:
+        raise PublicationError("Pack sources must be a non-empty list")
+
+    budget = pack.get("source_budget", {})
+    if not isinstance(budget, dict):
+        raise PublicationError("source_budget must be an object")
+    max_sources = budget.get("max_sources", 40)
+    max_words = budget.get("max_total_words", 100000)
+    if type(max_sources) is not int or max_sources < 1:
+        raise PublicationError("source_budget.max_sources must be a positive integer")
+    if type(max_words) is not int or max_words < 1:
+        raise PublicationError("source_budget.max_total_words must be a positive integer")
+    if len(metadata_paths) > max_sources:
+        raise PublicationError("Pack exceeds its declared source-count budget")
+
+    records = []
+    seen_ids = set()
+    seen_paths = set()
+    total_words = 0
+    total_bytes = 0
+
+    for index, metadata_path in enumerate(metadata_paths):
+        if not isinstance(metadata_path, str) or not metadata_path.startswith("metadata/") or not metadata_path.endswith(".json"):
+            raise PublicationError(f"sources[{index}] must reference a JSON file under metadata/")
+        metadata_file, metadata_relative = _safe_file(pack_dir, metadata_path, f"sources[{index}] metadata path")
+        source = _load_json(metadata_file)
+        if source.get("schema_version") != 1:
+            raise PublicationError(f"{metadata_relative}: unsupported source metadata schema")
+        source_id = _require_text(source.get("source_id"), f"{metadata_relative}.source_id")
+        if not SOURCE_ID.fullmatch(source_id):
+            raise PublicationError(f"{metadata_relative}: source_id is not canonical")
+        if source_id in seen_ids:
+            raise PublicationError(f"duplicate source_id: {source_id}")
+        seen_ids.add(source_id)
+        source_title = _require_text(source.get("title"), f"{source_id}.title")
+        source_language = _require_text(source.get("language", language), f"{source_id}.language")
+        origin = _require_text(source.get("content_origin"), f"{source_id}.content_origin")
+        if origin not in {"original", "third_party", "public_domain", "user_supplied", "derived"}:
+            raise PublicationError(f"{source_id}: invalid content_origin")
+        rights = source.get("rights")
+        if not isinstance(rights, dict):
+            raise PublicationError(f"{source_id}: rights record is required")
+        license_expression = _require_text(rights.get("license_expression"), f"{source_id}.license_expression")
+
+        content_file, content_relative = _safe_file(pack_dir, source.get("path"), f"{source_id}.path")
+        if not content_relative.startswith("sources/") or not content_relative.lower().endswith(".md"):
+            raise PublicationError(f"{source_id}: source path must be a Markdown file under sources/")
+        if content_relative in seen_paths:
+            raise PublicationError(f"duplicate source path: {content_relative}")
+        seen_paths.add(content_relative)
+        raw = content_file.read_bytes()
+        try:
+            text = raw.decode("utf-8")
+        except UnicodeDecodeError as exc:
+            raise PublicationError(f"{source_id}: source must be valid UTF-8") from exc
+        if not text.strip():
+            raise PublicationError(f"{source_id}: source content is empty")
+        for pattern in SECRET_PATTERNS:
+            if pattern.search(text):
+                raise PublicationError(f"{source_id}: possible credential/private-key material detected")
+
+        digest = _sha256(raw)
+        rights = _validate_rights(source, digest)
+        words = _word_count(text)
+        if words < 1:
+            raise PublicationError(f"{source_id}: source must contain at least one word")
+        total_words += words
+        total_bytes += len(raw)
+        records.append({
+            "source_id": source_id,
+            "title": source_title,
+            "path": content_relative,
+            "sha256": digest,
+            "size_bytes": len(raw),
+            "word_count": words,
+            "language": source_language,
+            "content_origin": origin,
+            "derived_from": sorted(source.get("derived_from", [])) if isinstance(source.get("derived_from", []), list) else [],
+            "license_expression": license_expression,
+            "rights_evidence_ref": rights["evidence_ref"],
+            "rights_status": rights["publication_status"],
+            "educational_review_status": source["content_review"]["status"],
+            "publication_approval_status": source["publication_approval"]["status"],
+        })
+
+    if total_words > max_words:
+        raise PublicationError("Pack exceeds its declared total-word budget")
+
+    destination = output_root / f"{pack_id}-v{pack_version}"
+    archive_path = output_root / f"{pack_id}-v{pack_version}.zip"
+    if destination.exists() or archive_path.exists():
+        raise PublicationError("refusing to overwrite an existing Pack build or ZIP")
+    output_root.mkdir(parents=True, exist_ok=True)
+    destination.mkdir(parents=False, exist_ok=False)
+
+    for record in records:
+        source_path = pack_dir / record["path"]
+        target = destination / record["path"]
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(source_path.read_bytes())
+
+    manifest = {
+        "format": "notebooklm-learning-pack",
+        "schema_version": 1,
+        "edition": {"id": edition_id, "version": edition_version},
+        "pack": {
+            "id": pack_id,
+            "version": pack_version,
+            "title": title,
+            "description": description,
+            "language": language,
+        },
+        "source_commit": source_commit,
+        "publisher_version": PUBLISHER_VERSION,
+        "source_count": len(records),
+        "total_size_bytes": total_bytes,
+        "total_word_count": total_words,
+        "source_budget": {"max_sources": max_sources, "max_total_words": max_words},
+        "sources": sorted(records, key=lambda item: item["source_id"]),
+    }
+    manifest_bytes = _canonical_json(manifest)
+    (destination / "manifest.json").write_bytes(manifest_bytes)
+
+    checksummed = []
+    for path in sorted(item for item in destination.rglob("*") if item.is_file()):
+        relative = path.relative_to(destination).as_posix()
+        checksummed.append(f"{_sha256(path.read_bytes())}  {relative}")
+    (destination / "checksums.sha256").write_text("\n".join(checksummed) + "\n", encoding="utf-8")
+
+    _zip_tree(destination, archive_path)
+    return {
+        "pack_id": pack_id,
+        "version": pack_version,
+        "directory": str(destination),
+        "archive": str(archive_path),
+        "source_count": len(records),
+        "total_word_count": total_words,
+        "manifest_sha256": _sha256(manifest_bytes),
+    }
+
+
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=Path(__file__).resolve().parents[2])
+    parser.add_argument("--pack", required=True)
+    parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--source-commit", required=True)
+    args = parser.parse_args(argv)
+    try:
+        result = build_pack(args.root, args.pack, args.output, args.source_commit)
+    except PublicationError as exc:
+        print(f"NOTEBOOKLM BUILD BLOCKED: {exc}", file=sys.stderr)
+        return 1
+    print(json.dumps(result, sort_keys=True))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
