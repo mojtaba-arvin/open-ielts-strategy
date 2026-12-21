@@ -59,6 +59,7 @@
           "word_count": {"type": "integer", "minimum": 1},
           "language": {"type": "string"},
           "content_origin": {"type": "string"},
+          "derived_from": {"type": "array", "items": {"type": "string"}},
           "license_expression": {"type": "string"},
           "rights_evidence_ref": {"type": "string"},
           "rights_status": {"const": "approved"},
