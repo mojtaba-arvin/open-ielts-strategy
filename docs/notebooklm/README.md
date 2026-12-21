@@ -11,6 +11,15 @@ This product is designed to make original, rights-approved IELTS learning materi
 - [Issue #592: NotebookLM source and learning standards](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/592)
 - [Issue #594: rights and publication gates](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/594)
 
+## Authoring and learning standards
+
+- [NotebookLM learning methods](learning-methods.md)
+- [Source authoring standard](source-authoring-standard.md)
+- [Reusable prompt library](prompt-library.md)
+- [Publisher contract](publisher-contract.md)
+- [Publication rights contract](publication-rights.md)
+- [Authoring templates](../../notebooklm/templates/README.md)
+
 ## Planned Packs
 Writing, Speaking, Reading, Listening, Vocabulary, and Study Planning will be independently versioned. Pack availability must be shown from actual Releases, not inferred from directory presence.
 
