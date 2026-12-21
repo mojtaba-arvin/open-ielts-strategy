@@ -34,6 +34,8 @@ For each Pack:
 - Pack ZIP containing Markdown sources, manifest, and source checksums.
 - Standalone manifest and checksums as Release assets.
 - Separate SHA-256 file for the Pack ZIP.
+- catalog-entry.json with validated metadata and predictable Release asset URLs.
+- Per-Pack release-checksums.sha256 covering every Pack Release asset.
 - Release notes and immutable Pack tag.
 
 For the Edition:
@@ -62,13 +64,18 @@ The workflow:
 - grants contents:write only to the release job;
 - generates GitHub build provenance attestations for the checksum-listed release artifacts;
 - uses GitHub CLI with the workflow token and no PAT;
+- dispatches the Pages workflow after successful publication so the public catalog is rebuilt from the newest immutable Pack Releases;
 - pins checkout and attestation actions to immutable commit SHAs;
 - does not push commits or modify main;
 - requires explicit source-level publication approval before asset generation.
 
 Configure the notebooklm-release Environment with main-branch deployment restrictions and required reviewers where the repository's plan and settings permit. GitHub Releases and their assets are public.
 
-## 6. Versioning rules
+## 6. Public catalog
+
+The Pages build queries GitHub Releases, selects the highest stable SemVer per Pack, downloads that Release's catalog-entry.json, validates its tag and asset URLs, and renders the catalog. It never infers publication from repository folders. The catalog displays the Pack ZIP, Release notes, archive checksum, and whether manual NotebookLM verification has passed. A Pack without a catalog entry is not shown as a downloadable Pack.
+
+## 7. Versioning rules
 
 - Patch: typo, clarification, metadata correction, or non-semantic repair.
 - Minor: new compatible learning source, practice set, or material teaching improvement.
@@ -76,7 +83,7 @@ Configure the notebooklm-release Environment with main-branch deployment restric
 
 A Pack-only change bumps only that Pack. The Edition version changes when its aggregate snapshot changes, including when a Pack version is added, removed, or upgraded. The workflow rejects same-tag content changes.
 
-## 7. Recovery
+## 8. Recovery
 
 If a workflow fails:
 1. Inspect the failed job and the exact tag.
