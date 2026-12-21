@@ -81,7 +81,8 @@ def release_fixture(root, *, include_notes=True):
                 "expires_at": "2099-01-01T00:00:00Z",
             },
         },
-        "content_review": {"status": "approved", "reviewer": "editor", "reviewed_at": "2026-01-01T00:00:00Z"},
+        "content_review": {"status": "approved", "reviewer": "editor", "reviewed_at": "2026-01-01T00:00:00Z", "content_digest": digest},
+        "privacy_review": {"status": "approved", "reviewer": "privacy-reviewer", "reviewed_at": "2026-01-01T00:00:00Z", "content_digest": digest},
         "publication_approval": {"status": "approved", "reviewer": "maintainer", "reviewed_at": "2026-01-01T00:00:00Z", "content_digest": digest},
     })
     git(root, "init")
