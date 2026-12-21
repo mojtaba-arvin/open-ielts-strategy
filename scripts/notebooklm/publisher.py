@@ -46,6 +46,18 @@ def _require_text(value, field: str) -> str:
     return value.strip()
 
 
+def _validate_evidence_ref(value, source_id: str) -> str:
+    reference = _require_text(value, "rights.evidence_ref")
+    if re.fullmatch(r"rights-record:[A-Za-z0-9][A-Za-z0-9._:-]*", reference):
+        return reference
+    parsed = urlsplit(reference)
+    if parsed.scheme == "https" and parsed.netloc and not parsed.username and not parsed.password and not parsed.query and not parsed.fragment:
+        return reference
+    raise PublicationError(
+        f"{source_id}: rights.evidence_ref must be an opaque rights-record ID or a public HTTPS URL without query/fragment data"
+    )
+
+
 def _validate_semver(value, field: str) -> str:
     value = _require_text(value, field)
     if not SEMVER.fullmatch(value):
