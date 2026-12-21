@@ -8,9 +8,11 @@ import tempfile
 
 from jsonschema import Draft202012Validator, FormatChecker
 
-from scripts.notebooklm.publisher import PublicationError, build_pack
-
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from scripts.notebooklm.publisher import PublicationError, build_pack
 SCHEMA_FILES = (
     "edition.schema.json",
     "pack.schema.json",
