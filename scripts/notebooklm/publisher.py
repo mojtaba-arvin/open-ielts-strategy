@@ -96,14 +96,16 @@ def _validate_rights(source: dict, digest: str) -> dict:
     if rights.get("publication_status") != "approved":
         raise PublicationError(f"{source.get('source_id', 'source')}: publication status is not approved")
     operations = rights.get("permitted_operations")
-    if not isinstance(operations, list) or "redistribute_source" not in operations:
-        raise PublicationError(f"{source.get('source_id', 'source')}: redistribute_source permission is required")
+    if not isinstance(operations, list):
+        raise PublicationError(f"{source.get('source_id', 'source')}: permitted_operations must be a list")
     if source.get("content_origin") == "derived":
         if "transform_or_adapt" not in operations or "redistribute_derived_content" not in operations:
             raise PublicationError(f"{source.get('source_id', 'source')}: derived content requires adaptation and derived-redistribution permission")
         derived_from = source.get("derived_from")
         if not isinstance(derived_from, list) or not derived_from or any(not isinstance(item, str) or not item.strip() for item in derived_from):
             raise PublicationError(f"{source.get('source_id', 'source')}: derived_from must list source references")
+    elif "redistribute_source" not in operations:
+        raise PublicationError(f"{source.get('source_id', 'source')}: redistribute_source permission is required")
     _require_text(rights.get("rights_holder"), "rights.rights_holder")
     _require_text(rights.get("license_expression"), "rights.license_expression")
     _require_text(rights.get("evidence_ref"), "rights.evidence_ref")
@@ -266,7 +268,7 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
             "word_count": words,
             "language": source_language,
             "content_origin": origin,
-            "derived_from": sorted(source.get("derived_from", [])),
+            "derived_from": sorted(source.get("derived_from", [])) if isinstance(source.get("derived_from", []), list) else [],
             "license_expression": license_expression,
             "rights_evidence_ref": rights["evidence_ref"],
             "rights_status": rights["publication_status"],
