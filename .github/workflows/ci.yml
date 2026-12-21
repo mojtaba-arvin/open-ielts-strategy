@@ -104,6 +104,8 @@ jobs:
           python scripts/compose_skills.py --select ielts-pronunciation-practice
           python scripts/compose_skills.py --select ielts-skill-authoring
           python scripts/compose_skills.py --select ielts-knowledge-curator
+      - name: Build and validate NotebookLM Pages site
+        run: python scripts/build_notebooklm_site.py --output /tmp/notebooklm-pages-site
       - name: Run unit tests
         run: python -m unittest discover -s tests -v
       - name: Record main branch protection and rulesets (read-only)
