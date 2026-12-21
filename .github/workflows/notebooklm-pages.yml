@@ -6,7 +6,7 @@ on:
     paths:
       - "site/notebooklm/**"
       - "scripts/build_notebooklm_site.py"
-      - "notebooklm/catalog.json"
+      - "site/notebooklm/catalog.json"
       - ".github/workflows/notebooklm-pages.yml"
   pull_request:
     paths:
