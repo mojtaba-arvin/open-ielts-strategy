@@ -11,6 +11,7 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+from urllib.parse import urlparse
 
 TAG_PATTERN = re.compile(
     r"^notebooklm-(?P<pack_id>[a-z0-9]+(?:-[a-z0-9]+)*)-v"
@@ -93,6 +94,10 @@ def build_catalog(releases: list[dict], download_entry, repository: str) -> dict
             raise CatalogError(f"{tag}: required catalog-entry.json Release asset is missing")
         entry = download_entry(tag)
         validate_entry(entry, pack_id, selected["version"], tag, release_url, repository)
+        archive_name = Path(urlparse(entry["asset_url"]).path).name
+        checksum_name = Path(urlparse(entry["checksum_url"]).path).name
+        if archive_name not in asset_names or checksum_name not in asset_names:
+            raise CatalogError(f"{tag}: Pack ZIP or checksum asset is missing from the Release")
         packs.append({
             "id": entry["id"],
             "title": entry["title"],
