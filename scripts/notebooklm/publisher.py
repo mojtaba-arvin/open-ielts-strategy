@@ -217,6 +217,7 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
         raise PublicationError("unsupported Edition schema_version")
     edition_id = _require_text(edition.get("edition_id"), "edition_id")
     edition_version = _validate_semver(edition.get("version"), "edition.version")
+    _require_text(edition.get("release_notes"), "edition.release_notes")
     edition_packs = edition.get("packs")
     if not isinstance(edition_packs, list) or pack_id not in edition_packs:
         raise PublicationError(f"Pack {pack_id} is not registered in the Edition")
@@ -229,6 +230,7 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
     title = _require_text(pack.get("title"), "pack.title")
     description = _require_text(pack.get("description"), "pack.description")
     language = _require_text(pack.get("language"), "pack.language")
+    _require_text(pack.get("release_notes"), "pack.release_notes")
     metadata_paths = pack.get("sources")
     if not isinstance(metadata_paths, list) or not metadata_paths:
         raise PublicationError("Pack sources must be a non-empty list")
@@ -238,10 +240,16 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
         raise PublicationError("source_budget must be an object")
     max_sources = budget.get("max_sources", 40)
     max_words = budget.get("max_total_words", 100000)
-    if type(max_sources) is not int or max_sources < 1:
-        raise PublicationError("source_budget.max_sources must be a positive integer")
+    max_source_bytes = budget.get("max_source_bytes", 10 * 1024 * 1024)
+    max_total_bytes = budget.get("max_total_bytes", 50 * 1024 * 1024)
+    if type(max_sources) is not int or not 1 <= max_sources <= 100:
+        raise PublicationError("source_budget.max_sources must be an integer from 1 to 100")
     if type(max_words) is not int or max_words < 1:
         raise PublicationError("source_budget.max_total_words must be a positive integer")
+    if type(max_source_bytes) is not int or max_source_bytes < 1:
+        raise PublicationError("source_budget.max_source_bytes must be a positive integer")
+    if type(max_total_bytes) is not int or max_total_bytes < 1:
+        raise PublicationError("source_budget.max_total_bytes must be a positive integer")
     if len(metadata_paths) > max_sources:
         raise PublicationError("Pack exceeds its declared source-count budget")
 
@@ -281,6 +289,8 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
             raise PublicationError(f"duplicate source path: {content_relative}")
         seen_paths.add(content_relative)
         raw = content_file.read_bytes()
+        if len(raw) > max_source_bytes:
+            raise PublicationError(f"{source_id}: source exceeds its configured byte budget")
         try:
             text = raw.decode("utf-8")
         except UnicodeDecodeError as exc:
@@ -328,6 +338,8 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
 
     if total_words > max_words:
         raise PublicationError("Pack exceeds its declared total-word budget")
+    if total_bytes > max_total_bytes:
+        raise PublicationError("Pack exceeds its declared total-byte budget")
 
     destination = output_root / f"{pack_id}-v{pack_version}"
     archive_path = output_root / f"{pack_id}-v{pack_version}.zip"
@@ -358,7 +370,12 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
         "source_count": len(records),
         "total_size_bytes": total_bytes,
         "total_word_count": total_words,
-        "source_budget": {"max_sources": max_sources, "max_total_words": max_words},
+        "source_budget": {
+            "max_sources": max_sources,
+            "max_total_words": max_words,
+            "max_source_bytes": max_source_bytes,
+            "max_total_bytes": max_total_bytes,
+        },
         "sources": sorted(records, key=lambda item: item["source_id"]),
     }
     manifest_bytes = _canonical_json(manifest)
