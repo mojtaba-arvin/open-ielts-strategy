@@ -130,6 +130,11 @@ def enrich_plan(plan_path: Path, output: Path, releases: list[dict], downloader=
             current_manifest = json.loads((output / pack["manifest"]).read_text(encoding="utf-8"))
             prior_tag = previous_pack_tag(pack["id"], pack["version"], releases)
             previous_manifest = downloader(prior_tag, temporary_root) if prior_tag else None
+            if previous_manifest:
+                previous_match = PACK_TAG.fullmatch(prior_tag)
+                previous_pack = previous_manifest.get("pack", {})
+                if not previous_match or previous_pack.get("id") != pack["id"] or previous_pack.get("version") != previous_match.group("version"):
+                    raise ChangelogError(f"{prior_tag}: previous manifest Pack identity does not match its tag")
             changes = source_changes(current_manifest, previous_manifest)
             notes = output / pack["notes"]
             with notes.open("a", encoding="utf-8") as handle:
