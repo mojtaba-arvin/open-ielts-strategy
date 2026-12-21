@@ -16,7 +16,7 @@
     "rights": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["publication_status", "permitted_operations", "rights_holder", "license_expression", "evidence_ref", "reviewer", "reviewed_at", "content_digest"],
+      "required": ["publication_status", "permitted_operations", "rights_holder", "license_expression", "evidence_ref", "reviewer", "reviewed_at", "content_digest", "scope"],
       "properties": {
         "publication_status": {"enum": ["pending", "approved", "denied", "restricted", "expired"]},
         "permitted_operations": {"type": "array", "uniqueItems": true, "items": {"enum": ["read_for_internal_review", "quote", "transform_or_adapt", "redistribute_source", "redistribute_derived_content", "commercial_redistribution"]}},
@@ -25,7 +25,23 @@
         "evidence_ref": {"type": "string", "minLength": 1},
         "reviewer": {"type": "string", "minLength": 1},
         "reviewed_at": {"type": "string", "format": "date-time"},
-        "content_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+        "content_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "scope": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["content_digest", "edition_id", "pack_ids", "formats", "territories", "audiences", "permitted_operations", "valid_from", "expires_at"],
+          "properties": {
+            "content_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+            "edition_id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+            "pack_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"}},
+            "formats": {"type": "array", "uniqueItems": true, "items": {"enum": ["markdown", "zip", "pdf"]}},
+            "territories": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+            "audiences": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+            "permitted_operations": {"type": "array", "uniqueItems": true, "items": {"enum": ["read_for_internal_review", "quote", "transform_or_adapt", "redistribute_source", "redistribute_derived_content", "commercial_redistribution"]}},
+            "valid_from": {"type": "string", "format": "date-time"},
+            "expires_at": {"oneOf": [{"type": "string", "format": "date-time"}, {"type": "null"}]}
+          }
+        }
       }
     },
     "content_review": {
