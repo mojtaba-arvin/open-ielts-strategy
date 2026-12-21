@@ -27,6 +27,7 @@ jobs:
       contents: write
       attestations: write
       id-token: write
+      actions: write
     steps:
       - name: checkout
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
@@ -48,3 +49,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/notebooklm/publish_releases.py --plan dist/release-plan.json
+      - name: refresh public Pages catalog
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run notebooklm-pages.yml --ref main
