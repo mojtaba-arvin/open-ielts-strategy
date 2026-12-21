@@ -106,6 +106,9 @@ def publish_plan(plan_path: Path, root: Path) -> dict:
                 manifest = asset_path(output, pack["manifest"])
                 if not existing_asset_matches(tag, Path(pack["manifest"]).name, manifest, temporary_root):
                     raise ReleaseError(f"Pack tag {tag} already exists with different content; increment the Pack version")
+                catalog_entry = asset_path(output, pack["catalog_entry"])
+                if not existing_asset_matches(tag, Path(pack["catalog_entry"]).name, catalog_entry, temporary_root):
+                    raise ReleaseError(f"Pack tag {tag} has a different catalog entry; increment the Pack version")
             else:
                 pending_packs.append(pack)
 
@@ -119,7 +122,7 @@ def publish_plan(plan_path: Path, root: Path) -> dict:
 
     published = []
     for pack in pending_packs:
-        assets = [asset_path(output, pack[field]) for field in ("archive", "archive_checksum", "manifest", "checksums")]
+        assets = [asset_path(output, pack[field]) for field in ("archive", "archive_checksum", "manifest", "checksums", "catalog_entry")]
         publish_release(pack["tag"], pack["title"], pack["source_commit"], asset_path(output, pack["notes"]), assets, root)
         published.append(pack["tag"])
 
