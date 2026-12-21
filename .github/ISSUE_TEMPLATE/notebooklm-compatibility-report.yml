@@ -1,0 +1,91 @@
+name: NotebookLM compatibility report
+description: Submit manual import, citation, Chat, Quiz, Flashcards, or Studio acceptance evidence.
+title: "test(notebooklm): "
+labels:
+  - notebooklm
+  - compatibility
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Report only synthetic test content. Never share a private Notebook URL, Google account details, learner work, chat history, tokens, or unredacted screenshots. A report is tied to one exact Pack version and does not imply other versions are verified.
+  - type: input
+    id: pack_id
+    attributes:
+      label: Pack ID
+      placeholder: writing
+    validations:
+      required: true
+  - type: input
+    id: pack_version
+    attributes:
+      label: Exact Pack version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: NotebookLM surface
+      options:
+        - Web desktop
+        - Android
+        - iOS
+    validations:
+      required: true
+  - type: dropdown
+    id: scenario
+    attributes:
+      label: Tested scenario
+      options:
+        - Source import
+        - Source selection
+        - Citation and passage inspection
+        - Grounded Chat
+        - Mind Map
+        - Study Guide
+        - Flashcards
+        - Quiz
+        - Audio Overview
+        - Video Overview
+        - Slide Deck or Infographic
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Pass
+        - Partial
+        - Fail
+        - Not run
+    validations:
+      required: true
+  - type: textarea
+    id: procedure
+    attributes:
+      label: Reproduction procedure
+      description: Include the exact steps and source IDs, not private account data.
+    validations:
+      required: true
+  - type: textarea
+    id: observations
+    attributes:
+      label: Expected and observed behavior
+    validations:
+      required: true
+  - type: textarea
+    id: sanitized_evidence
+    attributes:
+      label: Sanitized evidence
+      description: Optional public or redacted evidence. Never link to a private Notebook.
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy_confirmation
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: This report uses synthetic test content and contains no personal or confidential data.
+          required: true
