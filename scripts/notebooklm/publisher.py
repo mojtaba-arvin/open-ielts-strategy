@@ -98,6 +98,12 @@ def _validate_rights(source: dict, digest: str) -> dict:
     operations = rights.get("permitted_operations")
     if not isinstance(operations, list) or "redistribute_source" not in operations:
         raise PublicationError(f"{source.get('source_id', 'source')}: redistribute_source permission is required")
+    if source.get("content_origin") == "derived":
+        if "transform_or_adapt" not in operations or "redistribute_derived_content" not in operations:
+            raise PublicationError(f"{source.get('source_id', 'source')}: derived content requires adaptation and derived-redistribution permission")
+        derived_from = source.get("derived_from")
+        if not isinstance(derived_from, list) or not derived_from or any(not isinstance(item, str) or not item.strip() for item in derived_from):
+            raise PublicationError(f"{source.get('source_id', 'source')}: derived_from must list source references")
     _require_text(rights.get("rights_holder"), "rights.rights_holder")
     _require_text(rights.get("license_expression"), "rights.license_expression")
     _require_text(rights.get("evidence_ref"), "rights.evidence_ref")
@@ -152,9 +158,19 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
         raise PublicationError("source_commit must be a full lowercase Git SHA")
 
     edition_path = root / "notebooklm" / "edition.json"
-    pack_dir = root / "notebooklm" / "packs" / pack_id
+    pack_root = root / "notebooklm" / "packs"
+    pack_dir = pack_root / pack_id
+    if edition_path.is_symlink() or pack_root.is_symlink() or pack_dir.is_symlink():
+        raise PublicationError("Edition and Pack roots must not be symlinks")
+    try:
+        pack_dir.resolve(strict=True).relative_to(pack_root.resolve(strict=True))
+    except (OSError, ValueError) as exc:
+        raise PublicationError("Pack directory is missing or escapes the Pack root") from exc
+    pack_file = pack_dir / "pack.json"
+    if pack_file.is_symlink():
+        raise PublicationError("Pack definition must not be a symlink")
     edition = _load_json(edition_path)
-    pack = _load_json(pack_dir / "pack.json")
+    pack = _load_json(pack_file)
 
     if edition.get("schema_version") != 1:
         raise PublicationError("unsupported Edition schema_version")
@@ -195,6 +211,8 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
     total_bytes = 0
 
     for index, metadata_path in enumerate(metadata_paths):
+        if not isinstance(metadata_path, str) or not metadata_path.startswith("metadata/") or not metadata_path.endswith(".json"):
+            raise PublicationError(f"sources[{index}] must reference a JSON file under metadata/")
         metadata_file, metadata_relative = _safe_file(pack_dir, metadata_path, f"sources[{index}] metadata path")
         source = _load_json(metadata_file)
         if source.get("schema_version") != 1:
@@ -208,7 +226,7 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
         source_title = _require_text(source.get("title"), f"{source_id}.title")
         source_language = _require_text(source.get("language", language), f"{source_id}.language")
         origin = _require_text(source.get("content_origin"), f"{source_id}.content_origin")
-        if origin not in {"original", "third_party", "public_domain", "user_supplied"}:
+        if origin not in {"original", "third_party", "public_domain", "user_supplied", "derived"}:
             raise PublicationError(f"{source_id}: invalid content_origin")
         rights = source.get("rights")
         if not isinstance(rights, dict):
@@ -235,6 +253,8 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
         digest = _sha256(raw)
         rights = _validate_rights(source, digest)
         words = _word_count(text)
+        if words < 1:
+            raise PublicationError(f"{source_id}: source must contain at least one word")
         total_words += words
         total_bytes += len(raw)
         records.append({
@@ -246,6 +266,7 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
             "word_count": words,
             "language": source_language,
             "content_origin": origin,
+            "derived_from": sorted(source.get("derived_from", [])),
             "license_expression": license_expression,
             "rights_evidence_ref": rights["evidence_ref"],
             "rights_status": rights["publication_status"],
