@@ -85,6 +85,7 @@ def validate_repository(root: Path = ROOT):
     with tempfile.TemporaryDirectory(prefix="notebooklm-validation-") as temporary:
         output = Path(temporary) / "builds"
         for pack_id in pack_ids:
+            pack_error_start = len(errors)
             pack_dir = pack_root / pack_id
             pack_file = pack_dir / "pack.json"
             if pack_dir.is_symlink() or pack_file.is_symlink():
@@ -126,7 +127,7 @@ def validate_repository(root: Path = ROOT):
                     errors.append(f"Pack {pack_id}: duplicate source_id {source_id}")
                 seen_source_ids.add(source_id)
 
-            if errors:
+            if len(errors) > pack_error_start:
                 continue
             try:
                 build_pack(root, pack_id, output, "a" * 40)
