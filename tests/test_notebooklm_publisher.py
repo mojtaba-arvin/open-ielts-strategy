@@ -156,6 +156,7 @@ class NotebookLMPublisherTests(unittest.TestCase):
             metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
             record = json.loads(metadata.read_text(encoding="utf-8"))
             record["rights"]["content_digest"] = digest
+            record["rights"]["scope"]["content_digest"] = digest
             record["publication_approval"]["content_digest"] = digest
             write_json(metadata, record)
             with self.assertRaisesRegex(PublicationError, "credential/private-key"):
