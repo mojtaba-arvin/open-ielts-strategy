@@ -184,7 +184,7 @@ def _canonical_json(value: dict) -> bytes:
 
 
 PRIVATE_DATA_MARKERS = (
-    re.compile(r"\\b(?:PRIVATE_LEARNER_DATA|STUDENT_SUBMISSION|PRIVATE_TRANSCRIPT|PRIVATE_CHAT_LOG)\\b", re.IGNORECASE),
+    re.compile(r"\b(?:PRIVATE_LEARNER_DATA|STUDENT_SUBMISSION|PRIVATE_TRANSCRIPT|PRIVATE_CHAT_LOG)\b", re.IGNORECASE),
 )
 
 def _word_count(text: str) -> int:
