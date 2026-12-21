@@ -12,15 +12,17 @@ class NotebookLMChangelogTests(unittest.TestCase):
             {"source_id": "WRT-001", "sha256": "a"},
             {"source_id": "WRT-002", "sha256": "c"},
             {"source_id": "WRT-004", "sha256": "d"},
+            {"source_id": "WRT-005", "sha256": "same", "title": "Updated title"},
         ]}
         previous = {"sources": [
             {"source_id": "WRT-001", "sha256": "a"},
             {"source_id": "WRT-002", "sha256": "b"},
             {"source_id": "WRT-003", "sha256": "x"},
+            {"source_id": "WRT-005", "sha256": "same", "title": "Previous title"},
         ]}
         self.assertEqual(source_changes(current, previous), {
             "added": ["WRT-004"],
-            "changed": ["WRT-002"],
+            "changed": ["WRT-002", "WRT-005"],
             "removed": ["WRT-003"],
         })
 
