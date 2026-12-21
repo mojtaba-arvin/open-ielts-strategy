@@ -125,23 +125,27 @@ def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -
     if not isinstance(pack_ids, list) or pack_id not in pack_ids:
         raise PublicationError(f"{source.get('source_id', 'source')}: rights scope does not include this Pack")
     formats = scope.get("formats")
-    if not isinstance(formats, list) or not {"markdown", "zip"}.issubset(set(formats)):
+    if not isinstance(formats, list) or any(not isinstance(item, str) for item in formats) or not {"markdown", "zip"}.issubset(set(formats)):
         raise PublicationError(f"{source.get('source_id', 'source')}: rights scope must permit Markdown and ZIP distribution")
     territories = scope.get("territories")
-    if not isinstance(territories, list) or "worldwide" not in territories:
+    if not isinstance(territories, list) or any(not isinstance(item, str) for item in territories) or "worldwide" not in territories:
         raise PublicationError(f"{source.get('source_id', 'source')}: rights scope must permit worldwide distribution")
     audiences = scope.get("audiences")
-    if not isinstance(audiences, list) or "public" not in audiences:
+    if not isinstance(audiences, list) or any(not isinstance(item, str) for item in audiences) or "public" not in audiences:
         raise PublicationError(f"{source.get('source_id', 'source')}: rights scope must permit public distribution")
     scoped_operations = scope.get("permitted_operations")
     required_operations = {"transform_or_adapt", "redistribute_derived_content"} if source.get("content_origin") == "derived" else {"redistribute_source"}
-    if not isinstance(scoped_operations, list) or not required_operations.issubset(set(scoped_operations)):
+    if not isinstance(scoped_operations, list) or any(not isinstance(item, str) for item in scoped_operations) or not required_operations.issubset(set(scoped_operations)):
         raise PublicationError(f"{source.get('source_id', 'source')}: rights scope does not cover the required operations")
+    if not set(scoped_operations).issubset(set(operations)):
+        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope exceeds the permitted operations")
     valid_from = _parse_timestamp(scope.get("valid_from"), "rights.scope.valid_from")
     valid_from_dt = datetime.fromisoformat(valid_from.replace("Z", "+00:00"))
     now = datetime.now(timezone.utc)
     if valid_from_dt > now:
         raise PublicationError(f"{source.get('source_id', 'source')}: rights scope is not yet effective")
+    if "expires_at" not in scope:
+        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope must explicitly declare expires_at or null")
     expires_at = scope.get("expires_at")
     if expires_at is not None:
         expires_at = _parse_timestamp(expires_at, "rights.scope.expires_at")
@@ -308,6 +312,7 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
             "rights_evidence_ref": rights["evidence_ref"],
             "rights_status": rights["publication_status"],
             "rights_scope": {
+                "content_digest": rights["scope"]["content_digest"],
                 "edition_id": rights["scope"]["edition_id"],
                 "pack_ids": sorted(rights["scope"]["pack_ids"]),
                 "formats": sorted(rights["scope"]["formats"]),
