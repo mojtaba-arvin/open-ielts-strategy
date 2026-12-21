@@ -232,8 +232,33 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
     language = _require_text(pack.get("language"), "pack.language")
     _require_text(pack.get("release_notes"), "pack.release_notes")
     metadata_paths = pack.get("sources")
-    if not isinstance(metadata_paths, list) or not metadata_paths:
-        raise PublicationError("Pack sources must be a non-empty list")
+    if not isinstance(metadata_paths, list) or not metadata_paths or any(not isinstance(item, str) for item in metadata_paths):
+        raise PublicationError("Pack sources must be a non-empty list of metadata paths")
+    if len(set(metadata_paths)) != len(metadata_paths):
+        raise PublicationError("Pack metadata paths must be unique")
+    allowed_entries = {"pack.json", "metadata", "sources"}
+    unexpected_entries = {item.name for item in pack_dir.iterdir()} - allowed_entries
+    if unexpected_entries:
+        raise PublicationError(f"Pack contains unmanifested top-level entries: {', '.join(sorted(unexpected_entries))}")
+    metadata_root = pack_dir / "metadata"
+    source_root = pack_dir / "sources"
+    if metadata_root.is_symlink() or source_root.is_symlink() or not metadata_root.is_dir() or not source_root.is_dir():
+        raise PublicationError("Pack metadata/ and sources/ must be regular directories")
+    actual_metadata_paths = set()
+    for item in metadata_root.rglob("*"):
+        if item.is_symlink():
+            raise PublicationError("Pack metadata tree must not contain symlinks")
+        if item.is_file():
+            if item.suffix.lower() != ".json":
+                raise PublicationError("Pack metadata tree may contain only JSON files")
+            actual_metadata_paths.add(item.relative_to(pack_dir).as_posix())
+    if actual_metadata_paths != set(metadata_paths):
+        raise PublicationError("Pack metadata inventory contains unmanifested or missing files")
+    for item in source_root.rglob("*"):
+        if item.is_symlink():
+            raise PublicationError("Pack source tree must not contain symlinks")
+        if item.is_file() and item.suffix.lower() != ".md":
+            raise PublicationError("Pack source tree may contain only Markdown files")
 
     budget = pack.get("source_budget", {})
     if not isinstance(budget, dict):
@@ -277,6 +302,12 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
         origin = _require_text(source.get("content_origin"), f"{source_id}.content_origin")
         if origin not in {"original", "third_party", "public_domain", "user_supplied", "derived"}:
             raise PublicationError(f"{source_id}: invalid content_origin")
+        derived_from = source.get("derived_from", [])
+        related_sources = source.get("related_sources", [])
+        if not isinstance(derived_from, list) or any(not isinstance(item, str) or not item.strip() for item in derived_from):
+            raise PublicationError(f"{source_id}: derived_from must be a list of source references")
+        if not isinstance(related_sources, list) or any(not isinstance(item, str) or not item.strip() for item in related_sources):
+            raise PublicationError(f"{source_id}: related_sources must be a list of source IDs")
         rights = source.get("rights")
         if not isinstance(rights, dict):
             raise PublicationError(f"{source_id}: rights record is required")
@@ -317,7 +348,8 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
             "word_count": words,
             "language": source_language,
             "content_origin": origin,
-            "derived_from": sorted(source.get("derived_from", [])) if isinstance(source.get("derived_from", []), list) else [],
+            "derived_from": sorted(derived_from),
+            "related_source_ids": sorted(related_sources),
             "license_expression": license_expression,
             "rights_evidence_ref": rights["evidence_ref"],
             "rights_status": rights["publication_status"],
@@ -336,6 +368,16 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
             "publication_approval_status": source["publication_approval"]["status"],
         })
 
+    if seen_paths != {
+        item.relative_to(pack_dir).as_posix()
+        for item in source_root.rglob("*")
+        if item.is_file()
+    }:
+        raise PublicationError("Pack source inventory contains unmanifested or missing files")
+    for record in records:
+        missing_references = set(record["related_source_ids"]) - seen_ids
+        if missing_references:
+            raise PublicationError(f"{record['source_id']}: missing related source references: {', '.join(sorted(missing_references))}")
     if total_words > max_words:
         raise PublicationError("Pack exceeds its declared total-word budget")
     if total_bytes > max_total_bytes:
