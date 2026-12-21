@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 import subprocess
@@ -83,7 +84,7 @@ def download_manifest(tag: str, temporary_root: Path):
     destination = temporary_root / tag
     destination.mkdir(parents=True, exist_ok=False)
     result = subprocess.run(
-        ["gh", "release", "download", tag, "--pattern", "manifest.json", "--dir", str(destination)],
+        ["gh", "release", "download", tag, "--pattern", "manifest.json", "--pattern", "checksums.sha256", "--dir", str(destination)],
         check=False,
         capture_output=True,
         text=True,
@@ -92,7 +93,16 @@ def download_manifest(tag: str, temporary_root: Path):
         detail = result.stderr.strip() or result.stdout.strip()
         raise ChangelogError(f"{tag}: unable to download previous manifest: {detail}")
     try:
-        manifest = json.loads((destination / "manifest.json").read_text(encoding="utf-8"))
+        manifest_path = destination / "manifest.json"
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        checksum_lines = (destination / "checksums.sha256").read_text(encoding="utf-8").splitlines()
+        expected_digest = next(
+            (line.split("  ", 1)[0] for line in checksum_lines if line.endswith("  manifest.json")),
+            None,
+        )
+        actual_digest = hashlib.sha256(manifest_path.read_bytes()).hexdigest()
+        if expected_digest != actual_digest:
+            raise ChangelogError(f"{tag}: previous manifest checksum is missing or invalid")
     except (OSError, json.JSONDecodeError) as exc:
         raise ChangelogError(f"{tag}: previous manifest is missing or invalid: {exc}") from exc
     if not isinstance(manifest, dict) or not isinstance(manifest.get("sources"), list):
