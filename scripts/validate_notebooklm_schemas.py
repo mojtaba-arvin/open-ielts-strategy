@@ -57,6 +57,8 @@ def validate_repository(root: Path = ROOT):
 
     edition_path = root / "notebooklm" / "edition.json"
     pack_root = root / "notebooklm" / "packs"
+    if edition_path.is_symlink():
+        return ["notebooklm/edition.json must not be a symlink"]
     if not edition_path.exists():
         if pack_root.exists() and any((item / "pack.json").is_file() for item in pack_root.iterdir() if item.is_dir()):
             return ["Pack definitions exist but notebooklm/edition.json is missing"]
@@ -85,12 +87,18 @@ def validate_repository(root: Path = ROOT):
         for pack_id in pack_ids:
             pack_dir = pack_root / pack_id
             pack_file = pack_dir / "pack.json"
+            if pack_dir.is_symlink() or pack_file.is_symlink():
+                errors.append(f"Pack {pack_id}: Pack directory and definition must not be symlinks")
+                continue
             try:
                 pack = _read_json(pack_file)
             except ValueError as exc:
                 errors.append(str(exc))
                 continue
-            errors.extend(_errors(schemas["pack.schema.json"], pack, f"Pack {pack_id}"))
+            pack_errors = _errors(schemas["pack.schema.json"], pack, f"Pack {pack_id}")
+            if pack_errors:
+                errors.extend(pack_errors)
+                continue
             if pack.get("pack_id") != pack_id or pack.get("edition_id") != edition.get("edition_id"):
                 errors.append(f"Pack {pack_id}: identity does not match the Edition registry")
                 continue
@@ -112,6 +120,8 @@ def validate_repository(root: Path = ROOT):
                     continue
                 errors.extend(_errors(schemas["source-metadata.schema.json"], metadata, f"Pack {pack_id} source metadata"))
                 source_id = metadata.get("source_id")
+                if not isinstance(source_id, str):
+                    continue
                 if source_id in seen_source_ids:
                     errors.append(f"Pack {pack_id}: duplicate source_id {source_id}")
                 seen_source_ids.add(source_id)
