@@ -83,6 +83,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Speaking money vocabulary, idiom meaning, and register](speaking-money-vocabulary-idioms-and-register.md)
 
 - [Speaking lexical repair and staged Part 3 practice](speaking-repair-and-staged-part3-practice.md)
+- [Established words and playful coinages](speaking-word-formation-and-coinages.md)
 
 - [Examiner neutrality and comfortable Speaking practice](speaking-examiner-neutrality-and-practice-comfort.md)
 
