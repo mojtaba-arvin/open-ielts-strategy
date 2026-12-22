@@ -152,7 +152,7 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "1.68.66",
+      "version": "1.68.67",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
