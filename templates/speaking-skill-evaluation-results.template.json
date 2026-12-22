@@ -2452,5 +2452,17 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-part2-related-extension-after-core-cue",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-part3-qualified-position-without-forced-opinion",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

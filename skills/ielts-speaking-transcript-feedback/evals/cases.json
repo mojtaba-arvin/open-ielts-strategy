@@ -5673,5 +5673,37 @@
       "rejects_memorized_scripts_and_narrow_preparation": 1,
       "avoids_claims_of_verification_or_fetching_third_party_material": 1
     }
+  },
+  {
+    "id": "speaking-part2-related-extension-after-core-cue",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-VK6xpzXBDDQ"
+    ],
+    "input": "A learner is answering a Part 2 cue card about a place. After describing the place itself, they want to add a brief story about a person they met there and ask whether that would be off-topic.",
+    "expected": "Explain that the learner should first address the cue card and its key constraints. A short adjacent anecdote can deepen the response if its connection to the described place is explicit, natural, and relevant; use a clear bridge and return to the cue-card focus. This is relevant development, not a tactic to go off topic or guarantee a higher band. Avoid unrelated padding and fixed-duration requirements.",
+    "rubric": {
+      "covers_core_cue_card_first": 1,
+      "permits_only_clearly_related_extension": 1,
+      "requires_explicit_coherent_connection": 1,
+      "rejects_unrelated_padding_or_off_topic_strategy": 1,
+      "avoids_fixed_time_or_band_claims": 1
+    }
+  },
+  {
+    "id": "speaking-part3-qualified-position-without-forced-opinion",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-XJ75A1CLTPY"
+    ],
+    "input": "A Part 3 question asks whether employers should always promote the longest-serving employee. The learner has no firm view and says only, \"I don't know.\" They ask whether they must sound forceful to answer well.",
+    "expected": "Explain that the candidate need not invent a strong or extreme opinion. They can state a tentative or conditional position, explain the main factor behind it, and acknowledge a reasonable alternative. If disagreeing, a brief natural softener may help when it fits the context, but the reasoned position must remain clear. Avoid ending at \"I don't know\", forced certainty, memorized disagreement formulas, or score guarantees.",
+    "rubric": {
+      "offers_a_qualified_or_conditional_position": 1,
+      "develops_position_with_a_reason_or_condition": 1,
+      "acknowledges_a_reasonable_alternative_when_relevant": 1,
+      "uses_softening_language_only_when_contextually_appropriate": 1,
+      "avoids_forced_certainty_memorized_formulas_and_score_claims": 1
+    }
   }
 ]
