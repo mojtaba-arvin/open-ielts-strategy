@@ -786,12 +786,12 @@ class GeminiNotebookApi:
         if parent.count("/") != 1:
             raise ValueError("parent must be notebooks/{notebook}")
         path = Path(file_path).expanduser()
-        file_bytes = _read_upload_file(path)
         selected_mime = mime_type or mimetypes.guess_type(path.name)[0]
         if selected_mime not in SUPPORTED_UPLOAD_TYPES and not (
             isinstance(selected_mime, str) and selected_mime.startswith("audio/")
         ):
             raise ValueError("file type is not in the official NotebookLM upload allowlist")
+        file_bytes = _read_upload_file(path)
         return self._upload_source_bytes(
             parent,
             file_bytes,
@@ -847,13 +847,13 @@ class GeminiNotebookApi:
             digest_source = selected_mime + ":" + text_content
         else:
             path = Path(file_path).expanduser()
-            file_bytes = _read_upload_file(path)
             selected_mime = mime_type or mimetypes.guess_type(path.name)[0]
             if selected_mime not in SUPPORTED_UPLOAD_TYPES and not (
                 isinstance(selected_mime, str)
                 and selected_mime.startswith("audio/")
             ):
                 raise ValueError("file type is not in the official NotebookLM upload allowlist")
+            file_bytes = _read_upload_file(path)
             digest_source = selected_mime + ":" + hashlib.sha256(file_bytes).hexdigest()
 
         digest = hashlib.sha256(digest_source.encode("utf-8")).hexdigest()
