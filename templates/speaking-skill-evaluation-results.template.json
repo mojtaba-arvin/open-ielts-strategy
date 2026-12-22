@@ -2482,5 +2482,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-each-every-agreement-in-spontaneous-response",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

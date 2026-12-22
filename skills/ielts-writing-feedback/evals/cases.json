@@ -3204,5 +3204,21 @@
       "corrects_people_quantifier": 1,
       "rejects_score_shortcut_claim": 1
     }
+  },
+  {
+    "id": "writing-each-every-and-each-of-agreement",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1348"
+    ],
+    "input": "A learner writes 'Every Saturdays, each students are invited' and asks whether 'each of the students are invited' is acceptable.",
+    "expected": "Correct the first sentence to 'Every Saturday, each student is invited.' Explain that each/every directly modifying a countable noun take a singular noun and singular verb. 'Each of the students is invited' is also correct: the noun after 'of' is plural, but 'each' remains the singular subject. If the intended meaning is the whole group, use 'All of the students are invited.'",
+    "rubric": {
+      "uses_singular_noun_after_each_every": 1,
+      "uses_singular_verb_with_each_every": 1,
+      "recognizes_each_of_plus_plural_noun": 1,
+      "uses_singular_verb_with_each_of": 1,
+      "distinguishes_all_of_plural_agreement": 1
+    }
   }
 ]
