@@ -64,7 +64,10 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                 destination = Path(command[command.index("--dir") + 1])
                 (destination / "edition-manifest.json").write_text(
                     json.dumps(
-                        {"source_commit": "a" * 40, "packs": [{"id": "writing", "version": "1.0.0"}]}
+                        {
+                            "source_commit": "a" * 40,
+                            "packs": [{"id": "writing", "version": "1.0.0"}],
+                        }
                     ),
                     encoding="utf-8",
                 )
