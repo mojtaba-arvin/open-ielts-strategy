@@ -10,4 +10,4 @@ A synthetic behavioral case checks whether the response preserves quantitative m
 
 ## Source handling
 
-Only independently authored guidance, a synthetic evaluation, and the opaque source identifier `YT-DqOXJGEexw` are included. No transcript text, captions, quotations, source filenames, or private paths are published.
+Only independently authored guidance, a synthetic evaluation, and the opaque source identifier `YT-DqOXJGEexw4` are included. No transcript text, captions, quotations, source filenames, or private paths are published.
