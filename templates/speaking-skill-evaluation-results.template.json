@@ -2560,5 +2560,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-treat-gonna-and-wanna-as-optional-natural-reductions",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
