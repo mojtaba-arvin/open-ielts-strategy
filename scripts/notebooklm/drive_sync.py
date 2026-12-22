@@ -575,31 +575,39 @@ class GoogleDriveApi:
             raise DriveSyncError("Drive returned an invalid resumable upload range")
 
     def _query_resumable_session(self, session_url: str, total: int):
-        status, headers, raw = self._send(
-            "PUT",
-            session_url,
-            body=b"",
-            headers={
-                "Content-Length": "0",
-                "Content-Range": f"bytes */{total}",
-            },
-            retry_safe=False,
-            include_auth=True,
-            retry_429=False,
-        )
-        if status in {200, 201}:
-            return total, _json_body(raw)
-        if status == 308:
-            return self._upload_offset(headers), None
-        if status in {404, 410}:
-            raise DriveSyncError("Drive resumable upload session expired")
-        if status == 429 or 500 <= status <= 599:
-            raise DriveRateLimitError(
-                "Drive resumable upload status could not be confirmed",
-                status_code=status,
+        for attempt in range(self.max_retries + 1):
+            status, headers, raw = self._send(
+                "PUT",
+                session_url,
+                body=b"",
+                headers={
+                    "Content-Length": "0",
+                    "Content-Range": f"bytes */{total}",
+                },
+                retry_safe=False,
+                include_auth=True,
+                retry_429=False,
             )
-        self._raise_for_status(status, raw)
-        raise DriveSyncError("unexpected Drive resumable upload status")
+            if status in {200, 201}:
+                return total, _json_body(raw)
+            if status == 308:
+                return self._upload_offset(headers), None
+            if status in {404, 410}:
+                raise DriveSyncError("Drive resumable upload session expired")
+            if status == 429 or 500 <= status <= 599:
+                if attempt < self.max_retries:
+                    self.sleep(
+                        _retry_delay(
+                            headers, attempt, self.backoff_base, self.jitter
+                        )
+                    )
+                    continue
+                raise DriveRateLimitError(
+                    "Drive resumable upload status could not be confirmed",
+                    status_code=status,
+                )
+            self._raise_for_status(status, raw)
+        raise DriveSyncError("Drive resumable upload status could not be confirmed")
 
     def _resumable_upload(
         self,
@@ -648,6 +656,7 @@ class GoogleDriveApi:
             raise DriveSyncError("Drive did not return a valid resumable upload session")
 
         offset = 0
+        chunk_retry_attempts = 0
         with path.open("rb") as handle:
             while offset < total:
                 handle.seek(offset)
@@ -670,6 +679,9 @@ class GoogleDriveApi:
                         retry_429=False,
                     )
                 except DriveTransportError:
+                    if chunk_retry_attempts >= self.max_retries:
+                        raise
+                    chunk_retry_attempts += 1
                     offset, completed = self._query_resumable_session(
                         session_url, total
                     )
@@ -684,19 +696,35 @@ class GoogleDriveApi:
                     if next_offset < offset or next_offset > total:
                         raise DriveSyncError("Drive returned an invalid resumable upload offset")
                     if next_offset == offset:
+                        if chunk_retry_attempts >= self.max_retries:
+                            raise DriveRateLimitError(
+                                "Drive resumable upload made no progress after bounded retries"
+                            )
+                        chunk_retry_attempts += 1
                         next_offset, completed = self._query_resumable_session(
                             session_url, total
                         )
                         if completed is not None:
                             return completed
+                    else:
+                        chunk_retry_attempts = 0
                     offset = next_offset
                     continue
                 if status == 429 or 500 <= status <= 599:
+                    if chunk_retry_attempts >= self.max_retries:
+                        raise DriveRateLimitError(
+                            "Drive resumable upload chunk failed after bounded retries",
+                            status_code=status,
+                        )
                     self.sleep(
                         _retry_delay(
-                            headers, 0, self.backoff_base, self.jitter
+                            headers,
+                            chunk_retry_attempts,
+                            self.backoff_base,
+                            self.jitter,
                         )
                     )
+                    chunk_retry_attempts += 1
                     offset, completed = self._query_resumable_session(
                         session_url, total
                     )
