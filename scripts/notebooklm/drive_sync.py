@@ -37,6 +37,11 @@ NOTEBOOK_SOURCE_MIME_TYPES = {
     "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
     "application/vnd.openxmlformats-officedocument.presentationml.presentation",
     "application/epub+zip",
+    "application/vnd.oasis.opendocument.text",
+    "application/x-hwp",
+    "application/x-hwp-v5",
+    "application/haansofthwp",
+    "application/hwp+zip",
     "application/rtf",
     "text/rtf",
     "text/csv",
@@ -119,7 +124,7 @@ def _safe_component(value: str, label: str) -> str:
     if (
         not isinstance(value, str)
         or not value.strip()
-        or len(value) > 128
+        or len(value) > 100
         or any(character not in "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789._-" for character in value)
     ):
         raise ValueError(f"{label} must contain only letters, numbers, dot, underscore, or hyphen")
@@ -347,6 +352,23 @@ class GoogleDriveApi:
                     )
                 )
                 continue
+            if status == 403 and retry_safe and attempt < self.max_retries:
+                error = _json_body(raw).get("error", {})
+                reasons = [
+                    str(item.get("reason"))
+                    for item in error.get("errors", [])
+                    if isinstance(item, dict) and item.get("reason")
+                ] if isinstance(error, dict) else []
+                if any(
+                    reason in {"rateLimitExceeded", "userRateLimitExceeded"}
+                    for reason in reasons
+                ):
+                    self.sleep(
+                        _retry_delay(
+                            response_headers, attempt, self.backoff_base, self.jitter
+                        )
+                    )
+                    continue
             if retry_safe and 500 <= status <= 599 and attempt < self.max_retries:
                 self.sleep(
                     _retry_delay(
@@ -753,6 +775,8 @@ class DriveSyncPublisher:
         release_tag: str,
         asset: dict,
     ) -> dict:
+        if not isinstance(asset, dict):
+            raise ValueError("each asset must be an object")
         source_id = _safe_component(asset.get("source_id"), "source_id")
         path = Path(asset.get("file_path", "")).expanduser()
         if not path.is_file():
@@ -837,12 +861,18 @@ class DriveSyncPublisher:
                 remote_digest == item["sha256"]
                 and remote_md5 == item["md5_checksum"]
             ):
-                action = (
-                    "unchanged"
-                    if record["version"] == item["version"]
+                if (
+                    properties.get("openIeltsVersion") != item["version"]
+                    or properties.get("openIeltsReleaseTag") != item["release_tag"]
+                ):
+                    action = "metadata_update"
+                elif (
+                    record["version"] == item["version"]
                     and record["sha256"] == item["sha256"]
-                    else "adopt"
-                )
+                ):
+                    action = "unchanged"
+                else:
+                    action = "adopt"
                 return {
                     **item,
                     "action": action,
@@ -895,9 +925,17 @@ class DriveSyncPublisher:
                 and remote.get("md5Checksum") == item["md5_checksum"]
                 and item["folder_id"] in remote.get("parents", [])
             ):
+                action = (
+                    "metadata_update"
+                    if (
+                        properties.get("openIeltsVersion") != item["version"]
+                        or properties.get("openIeltsReleaseTag") != item["release_tag"]
+                    )
+                    else "adopt"
+                )
                 return {
                     **item,
-                    "action": "adopt",
+                    "action": action,
                     "reason": "matching app-managed file found; adopt its existing ID",
                     "file_id": remote["id"],
                     "remote": remote,
@@ -966,6 +1004,60 @@ class DriveSyncPublisher:
             "release_tag": item["release_tag"],
         }
 
+    def bind_existing_file(
+        self,
+        *,
+        folder_id: str,
+        pack_id: str,
+        source_id: str,
+        file_id: str,
+        verified_by_user: bool = False,
+        authorized: bool = False,
+    ) -> dict:
+        """Recover a lost local mapping after the user verifies the Drive file."""
+
+        if authorized is not True or verified_by_user is not True:
+            raise DriveConsentRequiredError(
+                "explicit authorization and user verification are required before binding an existing Drive file"
+            )
+        folder_id = _safe_id(folder_id, "folder_id")
+        pack_id = _safe_component(pack_id, "pack_id")
+        source_id = _safe_component(source_id, "source_id")
+        file_id = _safe_id(file_id, "file_id")
+        remote = self.api.get_file(file_id)
+        key_material = f"{folder_id}|{pack_id}|{source_id}".encode("utf-8")
+        expected_key = hashlib.sha256(key_material).hexdigest()
+        properties = remote.get("appProperties", {})
+        if (
+            remote.get("trashed") is True
+            or folder_id not in remote.get("parents", [])
+            or properties.get("openIeltsKey") != expected_key
+            or not remote.get("md5Checksum")
+            or not properties.get("openIeltsSha256")
+            or not properties.get("openIeltsVersion")
+            or not properties.get("openIeltsReleaseTag")
+        ):
+            raise DriveConflictError(
+                "Drive file metadata does not match the requested app-managed source identity"
+            )
+        self.state_store.put(
+            {
+                "folder_id": folder_id,
+                "pack_id": pack_id,
+                "source_id": source_id,
+                "file_id": file_id,
+                "version": properties["openIeltsVersion"],
+                "sha256": properties["openIeltsSha256"],
+                "md5_checksum": remote["md5Checksum"],
+                "head_revision_id": remote.get("headRevisionId"),
+                "web_view_link": remote.get("webViewLink"),
+                "name": remote.get("name", ""),
+                "mime_type": remote.get("mimeType", ""),
+                "release_tag": properties["openIeltsReleaseTag"],
+            }
+        )
+        return remote
+
     def sync_files(
         self,
         *,
@@ -1026,9 +1118,12 @@ class DriveSyncPublisher:
                     remote = item.get("remote") or self.api.get_file(item["file_id"])
                     status = "adopted"
                 elif action in {"create", "update"}:
+                    metadata = dict(item["metadata"])
+                    if action == "update":
+                        metadata.pop("parents", None)
                     remote = self.api.upload_file(
                         item["path"],
-                        metadata=item["metadata"],
+                        metadata=metadata,
                         mime_type=item["mime_type"],
                         file_id=item.get("file_id"),
                     )
@@ -1036,6 +1131,16 @@ class DriveSyncPublisher:
                         raise DriveSyncError("Drive upload response did not contain a file ID")
                     remote = self.api.get_file(remote["id"])
                     status = "created" if action == "create" else "updated"
+                elif action == "metadata_update":
+                    remote = self.api.update_metadata(
+                        item["file_id"],
+                        {
+                            "name": item["name"],
+                            "appProperties": item["metadata"]["appProperties"],
+                        },
+                    )
+                    remote = self.api.get_file(item["file_id"])
+                    status = "metadata_updated"
                 else:
                     raise DriveSyncError(f"unknown Drive sync action: {action}")
 
