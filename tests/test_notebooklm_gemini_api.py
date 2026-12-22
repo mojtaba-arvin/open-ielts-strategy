@@ -1,4 +1,5 @@
 import hashlib
+import os
 import json
 import tempfile
 import unittest
@@ -466,6 +467,8 @@ class GeminiNotebookApiTests(unittest.TestCase):
         self.assertEqual(transport.calls, [])
 
     def test_state_store_secures_existing_file_and_rejects_symlinks(self):
+        if os.name == "nt":
+            self.skipTest("POSIX mode bits and symlink creation are not portable on Windows")
         with tempfile.TemporaryDirectory() as temporary:
             state_path = Path(temporary) / "state.json"
             state_path.write_text(
