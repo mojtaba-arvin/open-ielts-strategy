@@ -3188,5 +3188,21 @@
       "provides_clear_revision": 1,
       "avoids_score_shortcut": 1
     }
+  },
+  {
+    "id": "writing-amount-vs-number-and-head-agreement",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1342"
+    ],
+    "input": "A learner writes: 'The amount of students using public transport have increased.' They also ask whether 'a great deal of people' sounds more academic.",
+    "expected": "Correct the sentence to 'The number of students using public transport has increased.' Explain that 'amount of' and 'a great deal of' take uncountable nouns, while 'number of' takes plural countable nouns. Distinguish the head noun: 'the number of students has...' (singular 'number') versus 'a number of students have...' (plural construction). For 'people', use 'a large number of people', not 'a great deal of people'. Do not present a rare quantifier as a band shortcut.",
+    "rubric": {
+      "uses_number_with_countable_plural": 1,
+      "uses_amount_or_great_deal_with_uncountable": 1,
+      "explains_head_noun_agreement": 1,
+      "corrects_people_quantifier": 1,
+      "rejects_score_shortcut_claim": 1
+    }
   }
 ]
