@@ -3266,5 +3266,35 @@
       "distinguishes_preposition_to_from_infinitive_to": 1,
       "avoids_overgeneralizing_rather_than": 1
     }
+  },
+  {
+    "id": "writing-distinguish-besides-as-afterthought-from-formal-addition",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-unFvsI2acaM"
+    ],
+    "input": "A learner writes: 'Besides, public transport reduces traffic, and it lowers household costs.' They ask whether besides is always wrong in Task 2 and whether it means the same as furthermore.",
+    "expected": "Explain that sentence-adverbial besides often introduces an extra or afterthought-like reason and can sound conversational; it is not a universal formal substitute for furthermore or in addition. For a parallel formal supporting point, recommend a suitable additive connector only if it matches the logic. Clarify that prepositional besides, as in 'besides the cost', is a different construction and is not categorically prohibited.",
+    "rubric": {
+      "distinguishes_sentence_adverb_from_preposition": 1,
+      "explains_register_and_afterthought_nuance": 1,
+      "chooses_connector_by_logical_relation": 1,
+      "avoids_blanket_ban_or_connector_counting": 1
+    }
+  },
+  {
+    "id": "writing-verify-word-family-before-using-derived-form",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-uq8n73fCFbc"
+    ],
+    "input": "A learner writes: 'Global warming will detriment the planet and cause a dramatical change.' Explain the word-form problems and give accurate alternatives.",
+    "expected": "Explain that detriment is a noun and should not be guessed as a verb in this sentence; use 'will be detrimental to the planet' or 'will harm the planet'. Explain that dramatic is the adjective and dramatically the adverb, so use 'a dramatic change' or 'change dramatically'. Encourage checking established word-family forms rather than inventing conversions.",
+    "rubric": {
+      "identifies_unlicensed_noun_to_verb_conversion": 1,
+      "corrects_adjective_and_adverb_forms": 1,
+      "provides_natural_alternatives": 1,
+      "teaches_verification_not_mechanical_suffix_rules": 1
+    }
   }
 ]
