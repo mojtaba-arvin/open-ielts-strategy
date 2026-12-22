@@ -2,13 +2,13 @@ import hashlib
 import json
 import tempfile
 import unittest
+from urllib.error import URLError
 from pathlib import Path
 from unittest.mock import patch
 
 from scripts.notebooklm.drive_sync import (
     DRIVE_FILE_SCOPE,
     DriveConsentRequiredError,
-    DriveConflictError,
     DriveSyncPublisher,
     DriveSyncStateStore,
     GoogleDriveApi,
@@ -36,7 +36,10 @@ class FakeTransport:
         )
         if not self.responses:
             raise AssertionError("unexpected HTTP request")
-        return self.responses.pop(0)
+        response = self.responses.pop(0)
+        if isinstance(response, BaseException):
+            raise response
+        return response
 
 
 class FakeDriveApi:
@@ -67,7 +70,7 @@ class FakeDriveApi:
         if source_id == self.fail_source_id:
             raise OSError("simulated partial failure")
         content = Path(path).read_bytes()
-        md5 = hashlib.md5(content).hexdigest()
+        md5 = hashlib.md5(content, usedforsecurity=False).hexdigest()
         if file_id:
             record = self.files[file_id]
         else:
@@ -365,6 +368,92 @@ class DriveSyncTests(unittest.TestCase):
         self.assertIn("uploadType=resumable", transport.calls[0]["url"])
         self.assertEqual(len(transport.calls[1]["body"]), 6 * 1024 * 1024)
         self.assertIn("Content-Range", transport.calls[1]["headers"])
+
+    def test_resumable_upload_queries_offset_after_lost_chunk_response(self):
+        metadata = {
+            "id": "drive-file-resumed",
+            "name": "large.pdf",
+            "mimeType": "application/pdf",
+            "md5Checksum": "md5",
+        }
+        transport = FakeTransport(
+            response(
+                headers={
+                    "Location": "https://www.googleapis.com/upload/drive/v3/files?upload_id=session"
+                }
+            ),
+            URLError("response lost after server accepted the chunk"),
+            response(308, {}, {"Range": "bytes=0-262143"}),
+            response(payload=metadata),
+        )
+        api = GoogleDriveApi(
+            lambda: "private-access-token",
+            transport=transport,
+            chunk_size=256 * 1024,
+        )
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "large.pdf"
+            path.write_bytes(b"x" * (512 * 1024))
+            result = api.upload_file(
+                path,
+                metadata={"name": "large.pdf", "parents": ["folder"]},
+                mime_type="application/pdf",
+            )
+        self.assertEqual(result["id"], "drive-file-resumed")
+        self.assertEqual(
+            [call["method"] for call in transport.calls],
+            ["POST", "PUT", "PUT", "PUT"],
+        )
+        self.assertEqual(len(transport.calls[1]["body"]), 256 * 1024)
+        self.assertEqual(len(transport.calls[2]["body"]), 0)
+        self.assertEqual(len(transport.calls[3]["body"]), 256 * 1024)
+        self.assertIn("bytes 262144-524287/524288", transport.calls[3]["headers"]["Content-Range"])
+
+    def test_multipart_write_does_not_replay_ambiguous_server_failure(self):
+        transport = FakeTransport(
+            response(500, {"error": {"message": "temporary server error"}})
+        )
+        api = GoogleDriveApi(
+            lambda: "private-access-token",
+            transport=transport,
+            max_retries=3,
+        )
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "source.pdf"
+            path.write_bytes(b"%PDF small")
+            with self.assertRaises(Exception):
+                api.upload_file(
+                    path,
+                    metadata={"name": "source.pdf", "parents": ["folder"]},
+                    mime_type="application/pdf",
+                )
+        self.assertEqual(len(transport.calls), 1)
+
+    def test_update_upload_requests_revision_preservation(self):
+        transport = FakeTransport(
+            response(
+                payload={
+                    "id": "drive-file-1",
+                    "name": "source.pdf",
+                    "md5Checksum": "abc",
+                }
+            )
+        )
+        api = GoogleDriveApi(
+            lambda: "private-access-token",
+            transport=transport,
+        )
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "source.pdf"
+            path.write_bytes(b"%PDF updated")
+            api.upload_file(
+                path,
+                metadata={"name": "source.pdf", "appProperties": {"openIeltsKey": "key"}},
+                mime_type="application/pdf",
+                file_id="drive-file-1",
+            )
+        self.assertIn("keepRevisionForever=true", transport.calls[0]["url"])
+        self.assertEqual(transport.calls[0]["method"], "PATCH")
 
     def test_drive_api_retries_explicit_quota_rejection(self):
         transport = FakeTransport(
