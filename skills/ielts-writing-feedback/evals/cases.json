@@ -3251,5 +3251,20 @@
       "does_not_use_linker_to_mask_irrelevance": 1,
       "avoids_universal_paragraph_formula": 1
     }
+  },
+  {
+    "id": "writing-use-parallel-prefer-comparison-patterns",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1362"
+    ],
+    "input": "An IELTS Task 2 essay contains: 'Many people prefer public transport than private cars.' The learner asks how to correct the comparison formally.",
+    "expected": "Recommend a parallel construction such as 'Many people prefer public transport to private cars' or 'Many people prefer to use public transport rather than drive private cars.' Explain the noun comparison 'prefer A to B' and the infinitive pattern 'prefer to do A rather than (do) B'. Avoid implying that a single pattern is mandatory in every context.",
+    "rubric": {
+      "selects_a_standard_prefer_pattern": 1,
+      "keeps_comparison_parallel": 1,
+      "distinguishes_preposition_to_from_infinitive_to": 1,
+      "avoids_overgeneralizing_rather_than": 1
+    }
   }
 ]
