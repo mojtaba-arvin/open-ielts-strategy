@@ -483,3 +483,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 213 — Realistic workplace-training examples](knowledge-curation-batch-213.md)
 
 - [Batch 214 — Grammatical range: structures and forms](knowledge-curation-batch-214.md)
+
+- [Batch 215 — Optional body-paragraph closure to restore relevance](knowledge-curation-batch-215.md)
