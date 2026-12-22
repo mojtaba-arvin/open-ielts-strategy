@@ -438,9 +438,9 @@ class GeminiNotebookApiTests(unittest.TestCase):
     def test_nested_resource_names_are_rejected_for_notebook_operations(self):
         transport = FakeTransport()
         client = self.make_client(transport)
-        with self.assertRaisesRegex(ValueError, "notebooks/{notebook}"):
+        with self.assertRaisesRegex(ValueError, r"notebooks/\{notebook\}"):
             client.get_notebook("notebooks/n1/sources/s1")
-        with self.assertRaisesRegex(ValueError, "notebooks/{notebook}"):
+        with self.assertRaisesRegex(ValueError, r"notebooks/\{notebook\}"):
             client.update_notebook_display_name(
                 "notebooks/n1/sources/s1", "invalid", authorized=True
             )
