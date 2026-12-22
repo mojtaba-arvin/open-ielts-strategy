@@ -489,3 +489,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 216 — Stage new strategies from untimed to timed practice](knowledge-curation-batch-216.md)
 
 - [Batch 217 — Parallel comparison patterns with *prefer*](knowledge-curation-batch-217.md)
+
+- [Batch 218 — Natural spoken reductions and evidence-based test readiness](knowledge-curation-batch-218.md)
