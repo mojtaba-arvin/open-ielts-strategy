@@ -1028,5 +1028,21 @@
       "checks_material_validity_and_fatigue": 1,
       "avoids_overreliance_on_full_mocks_or_score_prediction": 1
     }
+  },
+  {
+    "id": "study-planning-separate-test-anxiety-from-readiness-evidence",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1520"
+    ],
+    "input": "A learner has a test booked in three weeks. Their recent Listening and Reading practice is near the target, but they have not received useful Writing or Speaking feedback. They are studying for many hours each day, feel increasingly anxious, and ask whether to postpone.",
+    "expected": "Separate possible fatigue/anxiety from actual preparation gaps. Recommend a short recovery break if study has become excessive, then reassess with reliable Listening/Reading practice and criterion-aware Writing/Speaking feedback. Compare evidence across all four skills with the target and practical constraints such as deadlines and rescheduling costs. Do not decide from one mock score or confidence alone, and do not prescribe endless extra practice or a guaranteed readiness threshold.",
+    "rubric": {
+      "distinguishes_anxiety_or_fatigue_from_skill_gaps": 1,
+      "recommends_recovery_then_reassessment": 1,
+      "uses_evidence_across_all_four_skills": 1,
+      "considers_practical_constraints": 1,
+      "avoids_single_score_or_guaranteed_readiness_claim": 1
+    }
   }
 ]
