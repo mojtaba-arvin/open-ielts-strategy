@@ -2530,5 +2530,17 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-part-two-narrative-without-formal-essay-conclusion",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-use-accurate-direct-speech-in-a-personal-narrative",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
