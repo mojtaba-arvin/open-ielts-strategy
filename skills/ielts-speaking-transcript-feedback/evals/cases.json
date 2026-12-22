@@ -5717,5 +5717,20 @@
       "offers_parallel_revision": 1,
       "avoids_score_shortcut": 1
     }
+  },
+  {
+    "id": "speaking-distinguish-established-words-from-playful-coinages",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1041"
+    ],
+    "input": "Review this synthetic Speaking response: 'I am a total musicaholic and laughaholic.' The learner says they formed both words by adding -aholic to any noun and believes this guarantees a higher vocabulary band.",
+    "expected": "Distinguish established forms such as 'workaholic' or 'shopaholic' from ad-hoc playful coinages. Explain that a transparent invented form may be understood as humorous in an informal context but is not automatically conventional, natural, or appropriate for the IELTS response. Offer clear established alternatives that preserve the intended meaning, and reject any guaranteed band-score claim.",
+    "rubric": {
+      "distinguishes_established_from_coinage": 1,
+      "explains_context_and_register": 1,
+      "offers_clear_established_alternative": 1,
+      "rejects_score_guarantee": 1
+    }
   }
 ]
