@@ -5934,5 +5934,20 @@
       "prioritizes_accuracy_and_meaning": 1,
       "rejects_forced_complexity_or_checklists": 1
     }
+  },
+  {
+    "id": "speaking-use-parallel-prefer-comparison-patterns",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1362"
+    ],
+    "input": "A learner answers a Speaking Part 1 preference question with: 'I prefer watching movies at home than at the cinema.' They ask for a natural correction and a rule they can reuse.",
+    "expected": "Offer parallel standard patterns: 'I prefer watching movies at home to watching them at the cinema' for a gerund comparison, or 'I prefer to watch movies at home rather than go to the cinema' for infinitive actions. Explain that 'prefer A to B' takes comparable noun or gerund phrases, while 'prefer to do A rather than (do) B' is a common infinitive pattern. Do not claim every use of 'rather than' is wrong; focus on the complement pattern and clarity.",
+    "rubric": {
+      "selects_a_standard_prefer_pattern": 1,
+      "keeps_comparison_parallel": 1,
+      "distinguishes_preposition_to_from_infinitive_to": 1,
+      "avoids_overgeneralizing_rather_than": 1
+    }
   }
 ]
