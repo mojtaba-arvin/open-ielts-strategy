@@ -5673,5 +5673,21 @@
       "rejects_memorized_scripts_and_narrow_preparation": 1,
       "avoids_claims_of_verification_or_fetching_third_party_material": 1
     }
+  },
+  {
+    "id": "speaking-part2-related-extension-after-core-cue",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-VK6xpzXBDDQ"
+    ],
+    "input": "A learner is answering a Part 2 cue card about a place. After describing the place itself, they want to add a brief story about a person they met there and ask whether that would be off-topic.",
+    "expected": "Explain that the learner should first address the cue card and its key constraints. A short adjacent anecdote can deepen the response if its connection to the described place is explicit, natural, and relevant; use a clear bridge and return to the cue-card focus. This is relevant development, not a tactic to go off topic or guarantee a higher band. Avoid unrelated padding and fixed-duration requirements.",
+    "rubric": {
+      "covers_core_cue_card_first": 1,
+      "permits_only_clearly_related_extension": 1,
+      "requires_explicit_coherent_connection": 1,
+      "rejects_unrelated_padding_or_off_topic_strategy": 1,
+      "avoids_fixed_time_or_band_claims": 1
+    }
   }
 ]
