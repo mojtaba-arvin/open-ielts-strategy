@@ -42,7 +42,7 @@ class NotebookLMAcceptanceTests(unittest.TestCase):
     def test_duplicate_or_missing_test_case_is_rejected(self):
         report = sample_report()
         report["test_cases"].pop()
-        self.assertTrue(validate_report(report, self.schema))
+        self.assertTrue(any("each of the six required IDs exactly once" in error for error in validate_report(report, self.schema)))
 
     def test_not_run_template_cannot_claim_partial_results(self):
         report = sample_report()
