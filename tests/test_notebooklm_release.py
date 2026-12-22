@@ -99,6 +99,7 @@ class NotebookLMReleasePreparationTests(unittest.TestCase):
             root = Path(temporary) / "repo"
             root.mkdir()
             commit = release_fixture(root)
+            shutil.copytree(Path(__file__).resolve().parents[1] / "notebooklm" / "schemas", root / "notebooklm" / "schemas")
             first = prepare_release(root, Path(temporary) / "dist-a", commit)
             second = prepare_release(root, Path(temporary) / "dist-b", commit)
             self.assertEqual(first["edition"]["tag"], "notebooklm-v0.1.0")
