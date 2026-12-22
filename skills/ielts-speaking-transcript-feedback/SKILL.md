@@ -1290,7 +1290,7 @@ Do not transfer a preposition mechanically from a related word or from the wordi
 
 ## Comparing preferences with *prefer*
 
-Keep the grammatical pattern parallel to the kind of comparison being made. With nouns or gerund phrases, use **prefer A to B**: *I prefer tea to coffee*; *I prefer reading to watching television*. With infinitive actions, use **prefer to do A rather than (do) B**: *I prefer to cook at home rather than eat out*. Repeat the verb on both sides when needed for clarity. Do not write **prefer than** by itself, and do not confuse the preposition **to** in *prefer A to B* with the infinitive marker in *prefer to do*. [Source: TR-1362]
+Keep the grammatical pattern parallel to the kind of comparison being made. With nouns or gerund phrases, use **prefer A to B**: *I prefer tea to coffee*; *I prefer reading to watching television*. With infinitive actions, use **prefer to do A rather than (do) B**: *I prefer to cook at home rather than eat out*. Repeat the verb on both sides when needed for clarity. Do not write **prefer than** by itself, and do not confuse the preposition **to** in *prefer A to B* with the infinitive marker in *prefer to do*. [Source: TR-1362] When a Part 1 preference question genuinely has no single choice, the learner does not need to invent one. Use *I like both*, *I enjoy both*, or *I don't have a clear preference between them* rather than the incomplete standalone answer *I prefer both*. If the choice depends on context, explain when each option suits better. Keep the response direct and truthful. [Source: TR-1343]
 
 
 ## Natural spoken reductions: optional, not a score shortcut
