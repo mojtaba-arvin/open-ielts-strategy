@@ -5949,5 +5949,20 @@
       "distinguishes_preposition_to_from_infinitive_to": 1,
       "avoids_overgeneralizing_rather_than": 1
     }
+  },
+  {
+    "id": "speaking-treat-gonna-and-wanna-as-optional-natural-reductions",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-tJXDRhBpEmU"
+    ],
+    "input": "A learner asks whether they must say 'gonna' and 'wanna' in IELTS Speaking to sound natural and obtain a higher vocabulary or pronunciation score. They currently use 'going to' and 'want to' clearly.",
+    "expected": "Explain that both full forms and ordinary reductions can be natural in speech. 'Gonna' and 'wanna' are optional colloquial reductions, not advanced vocabulary or a score shortcut. Do not require them or mark them automatically wrong; assess intelligibility, naturalness, and register. Full forms remain appropriate when they are clearer or more suitable.",
+    "rubric": {
+      "identifies_reductions_as_optional_colloquial_forms": 1,
+      "rejects_score_bonus_or_requirement": 1,
+      "prioritizes_intelligibility_and_register": 1,
+      "does_not_mark_full_forms_as_wrong": 1
+    }
   }
 ]

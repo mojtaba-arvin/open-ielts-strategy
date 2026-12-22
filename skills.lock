@@ -153,7 +153,7 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "1.68.71",
+      "version": "1.68.72",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
@@ -352,7 +352,8 @@
         "YT-c_LqcsXsyJU",
         "YT-lAlyAFSFmis",
         "TR-1246",
-        "TR-1362"
+        "TR-1362",
+        "YT-tJXDRhBpEmU"
       ],
       "dependencies": [],
       "environment_contracts": [
@@ -363,7 +364,7 @@
     },
     {
       "name": "ielts-study-planning",
-      "version": "0.18.8",
+      "version": "0.18.9",
       "path": "skills/ielts-study-planning/SKILL.md",
       "evals": "skills/ielts-study-planning/evals/cases.json",
       "content_origin": "original",
@@ -401,7 +402,8 @@
         "YT-55k8dl8Z10Q",
         "YT-5KsPUou9tJE",
         "YT-9bS3xXgBkUM",
-        "TR-1478"
+        "TR-1478",
+        "TR-1520"
       ],
       "dependencies": [],
       "environment_contracts": [

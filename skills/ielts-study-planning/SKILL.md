@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.18.8
+  version: 0.18.9
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1004, TR-1018, TR-1026, TR-1163, TR-1339, TR-1413, TR-1464, TR-1505, TR-1524, TR-66, TR-946, YT--zH5LznlJro, YT-0i0rIusqR0k, YT-3RJmdolWhjs, YT-54nua7l-Vuc, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574, TR-1597, TR-1015, YT-4o8H8wS8H3c, YT-0-gKwwf5sE8, YT-00cqR5TSPqk, YT-03u9yz0sylI, YT-0R3jq-uSX1U, YT-IfvNGImQLKU, YT-IpWsSJHCXI8, YT-LWp-ZCIEgyQ, YT-NBnE7Zh8LJI, YT-55k8dl8Z10Q, YT-5KsPUou9tJE, YT-9bS3xXgBkUM, TR-1478]
+  source_ids: [TR-1004, TR-1018, TR-1026, TR-1163, TR-1339, TR-1413, TR-1464, TR-1505, TR-1524, TR-66, TR-946, YT--zH5LznlJro, YT-0i0rIusqR0k, YT-3RJmdolWhjs, YT-54nua7l-Vuc, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574, TR-1597, TR-1015, YT-4o8H8wS8H3c, YT-0-gKwwf5sE8, YT-00cqR5TSPqk, YT-03u9yz0sylI, YT-0R3jq-uSX1U, YT-IfvNGImQLKU, YT-IpWsSJHCXI8, YT-LWp-ZCIEgyQ, YT-NBnE7Zh8LJI, YT-55k8dl8Z10Q, YT-5KsPUou9tJE, YT-9bS3xXgBkUM, TR-1478, TR-1520]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -146,7 +146,7 @@ For a short horizon, prioritize the learner's highest-impact demonstrated gaps a
 
 Use full tests deliberately. An initial diagnostic can be useful when it will reveal priorities, but repeated full tests before the learner has practised the relevant task strategies—or without reviewing errors—are low-value. After focused strategy practice, use a limited number of timed simulations to test pacing and integration, then review the evidence and adjust the plan. [Source: TR-1574]
 
-A supplied test date can serve as a planning anchor; otherwise, use review milestones and revise the horizon as the learner's readiness becomes clearer. Do not prescribe a universal number of study hours, days per week, or minimum preparation duration. Set workload from the learner's available time, current performance, target, responsibilities, and recovery needs. [Source: TR-1574]
+A supplied test date can serve as a planning anchor; otherwise, use review milestones and revise the horizon as the learner's readiness becomes clearer. Do not prescribe a universal number of study hours, days per week, or minimum preparation duration. Set workload from the learner's available time, current performance, target, responsibilities, and recovery needs. [Source: TR-1574] Before recommending that a learner postpone an exam because they feel unready, separate anxiety or fatigue from demonstrated skill gaps. If preparation has become excessive or unfocused, schedule a short recovery break and reassess with reliable evidence. Review objective Listening and Reading practice, and obtain criterion-aware feedback on Writing and Speaking rather than guessing those results alone. Compare the evidence with the required target and practical constraints such as deadlines and rescheduling costs. A persistent gap may justify revising the plan or date; strong evidence with high nerves may call for recovery and a calmer routine, not endless extra mocks. Do not decide from one practice score or confidence alone.
 
 ## Short-horizon preparation
 
