@@ -3326,5 +3326,20 @@
       "adapts_advice_to_typed_or_handwritten_medium": 1,
       "recommends_legible_efficient_corrections": 1
     }
+  },
+  {
+    "id": "writing-accept-standard-british-and-american-spelling-variants",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-cSJnwhYk1nQ"
+    ],
+    "input": "A learner asks whether using 'colour' in one paragraph and 'organize' in another is automatically a spelling error because they are mixing British and American forms. Give accurate IELTS Writing advice.",
+    "expected": "Explain that IELTS accepts standard British and American spelling variants, so a recognized form such as colour/color or organise/organize is not wrong merely because it belongs to a different variety. Recommend choosing a preferred variety and using it consistently where practical, while checking the established spelling of each word. Do not claim that every alternative spelling is acceptable.",
+    "rubric": {
+      "recognizes_both_standard_varieties_as_accepted": 1,
+      "distinguishes_regional_variant_from_misspelling": 1,
+      "recommends_consistency_without_making_it_mandatory": 1,
+      "avoids_blanket_acceptance_of_all_variants": 1
+    }
   }
 ]

@@ -646,5 +646,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "listening-recognize-standard-regional-spelling-variants",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

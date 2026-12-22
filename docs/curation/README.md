@@ -501,3 +501,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 222 — Distinguish the functions of *would* from ordinary future *will*](knowledge-curation-batch-222.md)
 
 - [Batch 223 — Clear paragraph boundaries and legible handwritten corrections](knowledge-curation-batch-223.md)
+
+- [Batch 224 — Accepted British and American spelling variants](knowledge-curation-batch-224.md)
