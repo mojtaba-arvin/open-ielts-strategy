@@ -1348,5 +1348,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "writing-comparison-connectors-parallel-structure",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
