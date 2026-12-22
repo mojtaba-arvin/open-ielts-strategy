@@ -77,8 +77,11 @@ print(source["state"])  # ACTIVE or FAILED
 
 The example intentionally does not print or persist the access token. The
 private state file stores only resource IDs, content digests, display names,
-MIME types, and timestamps; it is written with owner-only permissions. Keep it
+MIME types, and timestamps; on POSIX systems it is written with mode `0600`; on Windows, keep the parent directory ACL private. Keep it
 outside the repository and back it up only through a private mechanism.
+
+
+The adapter rejects web URLs with embedded credentials or fragments, local hostnames, and private/non-public IP literals. It also rejects Google Drive URL hosts; Drive remains a separate integration. Public reachability is ultimately enforced by Google's API. Local upload paths must be regular non-symlink files, and the reader enforces the byte limit while reading. On POSIX systems, existing state files are changed to mode `0600`; Windows relies on the parent directory ACL. Symlink state paths are rejected.
 
 ## Idempotency and recovery
 
