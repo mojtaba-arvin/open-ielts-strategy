@@ -3220,5 +3220,20 @@
       "uses_singular_verb_with_each_of": 1,
       "distinguishes_all_of_plural_agreement": 1
     }
+  },
+  {
+    "id": "writing-assess-grammar-range-beyond-complex-sentence-count",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1246"
+    ],
+    "input": "An IELTS Task 2 essay contains several complex sentences but repeats the same grammatical forms throughout. The learner asks whether complex-sentence count alone demonstrates grammatical range.",
+    "expected": "Explain that range includes both sentence architecture and grammatical form choices. Review simple/compound/complex clause patterns as well as appropriate tense/aspect, active/passive voice, modals, relative or participial clauses, and noun-phrase structures. Recommend only forms that fit the intended meaning and task; do not force a checklist or add complexity that reduces accuracy.",
+    "rubric": {
+      "distinguishes_sentence_architecture_from_grammatical_forms": 1,
+      "identifies_relevant_form_variety": 1,
+      "prioritizes_accuracy_and_meaning": 1,
+      "rejects_forced_complexity_or_checklists": 1
+    }
   }
 ]
