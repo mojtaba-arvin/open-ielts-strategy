@@ -3204,5 +3204,20 @@
       "corrects_people_quantifier": 1,
       "rejects_score_shortcut_claim": 1
     }
+  },
+  {
+    "id": "writing-each-every-takes-singular-noun-and-agreement",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1348"
+    ],
+    "input": "Review this Task 2 sentence: 'Every students are responsible for their education, and each of the participants have a different opinion.'",
+    "expected": "Correct it to 'Every student is responsible for their education, and each of the participants has a different opinion.' Explain that each/every takes a singular count noun and singular verb, and that each of + plural noun phrase takes a singular verb in standard written English. If a plural subject is intended, use 'all students are' or 'all participants have'.",
+    "rubric": {
+      "uses_singular_noun_after_each_every": 1,
+      "uses_singular_verb_after_each_every": 1,
+      "uses_singular_verb_after_each_of_plural_phrase": 1,
+      "offers_valid_plural_alternative_without_overcorrecting": 1
+    }
   }
 ]
