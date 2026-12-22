@@ -1402,5 +1402,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "writing-clear-paragraph-boundaries-and-legible-handwritten-corrections",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
