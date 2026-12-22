@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.68.65
+  version: 1.68.66
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-1516
-  source_ids: [TR-1153, TR-1163, TR-1176, TR-1186, TR-1261, TR-1278, TR-1285, TR-1299, TR-1312, TR-1314, TR-1315, TR-1318, TR-1349, TR-1383, TR-1384, TR-1461, TR-1463, TR-1472, TR-1507, TR-1514, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1603, TR-1609, TR-1629, TR-1630, TR-1632, TR-1636, TR-1647, TR-1649, TR-875, TR-885, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, YT-0JVx1Eqem6s, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-2VQY5eP41UE, YT-2_KXCPOWR7E, YT-2sWSjbmErow, YT-2vKbwAuVzw4, YT-3LmnJ8JnG5k, YT-3MLkIGzuz1E, YT-43xi-9m-wX0, YT-4xdktuh6B3U, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1638, TR-1616, TR-1624, TR-1634, TR-1584, TR-1576, TR-1567, TR-1562, TR-1592, TR-1555, TR-1559, TR-1643, TR-1641, TR-1637, TR-1625, TR-1613, TR-1610, TR-1606, TR-1601, TR-1600, TR-1594, TR-1593, TR-1591, TR-1581, TR-1588, TR-1573, TR-1575, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY, YT-2R9cXNltf1c, YT-2cSkrbEshHI, YT-2rPO1Sjou1w, YT-3PXssT4MpMM, TR-1398, TR-961, TR-1532, TR-1351, YT-1BiNgS_WBVY, YT-1JPX6a0-SXU, YT-0-gKwwf5sE8, YT--31OhAHRWLE, YT--6dKRVTiECk, YT--MDosPDXY1o, YT--g5oTQb1jHM, YT--pm_ed9f9mI, YT-0R3jq-uSX1U, YT-10KtwfTX6Sc, YT-18IufAd3OyI, YT-2RI-a_6eVbc, YT-5ZHxHHkmQqY, YT-6eHAkGgNgNA, YT-FyiJEFFgXik, YT-Dj9UAhLOoK8, YT-G6G7U_Fgz8Q, YT-SOFHBENgaJo, YT-UQvU9mcZb6c, YT-XMbuci7iBEI, YT-hFzOnl0rZXg, YT-iuFNFUeMlsI, YT-mAksn4-ETlQ, YT-o7likrSJDpg, YT-tlYcR9Hgso8, YT-u6iqVarBPYE, YT-6jICwppxxxo, YT-VaHUg5NfPFQ, YT-Wm0av-67WYQ, YT-WTOdX0BiUsg, YT-Y98dFQTI_6w, YT-_LzJr1zub74, YT-bisZWwZtZ3E, YT-JNvsvsOGVQI, YT-MFUeCFDVyWI, YT-LqS4OYnefi4, YT-N-VxjvgCd1A, YT-U7Ceo8L6x8Y, YT-Aa0oUMGdAtU, YT-56LVx4Nh9dY, YT-5RYzhGCCsVw, YT-5ULHy5shAjM, YT-6R58w1uIMVM, YT-8D4l-A9ncDs, YT-8TT0Pg8_xms, YT-ADWxtSk1gFo, YT-B8lGURDmG2Q, YT-Bqpmd5lOj5Y, YT-Bwwuov5iFY8, YT-CK7T0WUgZMc, YT-CKwO-B_wgLw, YT-CSDchyS4RYE, YT-CpDakiyk-_o, YT-Cxz7Bsv0gMU, YT-DHPTrR_kbME, YT-DSVoZLIn8o8, YT-FYgHlgy9YqM, YT-E6nrc-fssXU, YT-FOu2dgcQ_rM, YT-EHMraXoAplM, YT-EpvLdlobQbk, YT-GEbip4MduDU, YT-HcFi-HyDN8I, YT-LZ39B6niI7w, YT-LL-WRnStazI, YT-NNOfpAimHAU, YT-PBeqQRFYF8c, YT-VK6xpzXBDDQ, YT-XJ75A1CLTPY, TR-1157, YT-DBxU3GvCvSk, YT-GIjsdEn7jSM, TR-1348, TR-1626, TR-1548, YT-YfVcay1Oz3E, TR-1431, YT-Ze91-mCPfbc]
+  source_ids: [TR-1153, TR-1163, TR-1176, TR-1186, TR-1261, TR-1278, TR-1285, TR-1299, TR-1312, TR-1314, TR-1315, TR-1318, TR-1349, TR-1383, TR-1384, TR-1461, TR-1463, TR-1472, TR-1507, TR-1514, TR-1516, TR-1518, TR-1521, TR-1522, TR-1523, TR-1556, TR-1603, TR-1609, TR-1629, TR-1630, TR-1632, TR-1636, TR-1647, TR-1649, TR-875, TR-885, YT---wivPCMhzE, YT--3pQNWotMCg, YT--7OIPvoZqQg, YT--AXY8guYyWo, YT--EicryCXJtY, YT--Gq-AZqVAms, YT--VG0J-I8WXw, YT--s4S92loZTo, YT--xLhGK-G4Tw, YT-062VO4JZRUM, YT-0JVx1Eqem6s, YT-0bPBjAI8mIo, YT-0i0rIusqR0k, YT-0pm_BKlD4lQ, YT-0xspxJr3pHg, YT-2VQY5eP41UE, YT-2_KXCPOWR7E, YT-2sWSjbmErow, YT-2vKbwAuVzw4, YT-3LmnJ8JnG5k, YT-3MLkIGzuz1E, YT-43xi-9m-wX0, YT-4xdktuh6B3U, YT-6SRoamRF7gM, TR-1250, YT-82684V9YvG0, TR-1063, YT-9PbzCpvKxBA, YT-AAMg9qcOVbI, TR-1201, TR-1241, TR-1428, YT-B_In8OXPe7c, TR-1154, YT-Bv5Ml5581YM, TR-1092, TR-1259, TR-1638, TR-1616, TR-1624, TR-1634, TR-1584, TR-1576, TR-1567, TR-1562, TR-1592, TR-1555, TR-1559, TR-1643, TR-1641, TR-1637, TR-1625, TR-1613, TR-1610, TR-1606, TR-1601, TR-1600, TR-1594, TR-1593, TR-1591, TR-1581, TR-1588, TR-1573, TR-1575, YT-1j9LOX3JZCQ, YT-1rxzXsdFVEY, YT-2R9cXNltf1c, YT-2cSkrbEshHI, YT-2rPO1Sjou1w, YT-3PXssT4MpMM, TR-1398, TR-961, TR-1532, TR-1351, YT-1BiNgS_WBVY, YT-1JPX6a0-SXU, YT-0-gKwwf5sE8, YT--31OhAHRWLE, YT--6dKRVTiECk, YT--MDosPDXY1o, YT--g5oTQb1jHM, YT--pm_ed9f9mI, YT-0R3jq-uSX1U, YT-10KtwfTX6Sc, YT-18IufAd3OyI, YT-2RI-a_6eVbc, YT-5ZHxHHkmQqY, YT-6eHAkGgNgNA, YT-FyiJEFFgXik, YT-Dj9UAhLOoK8, YT-G6G7U_Fgz8Q, YT-SOFHBENgaJo, YT-UQvU9mcZb6c, YT-XMbuci7iBEI, YT-hFzOnl0rZXg, YT-iuFNFUeMlsI, YT-mAksn4-ETlQ, YT-o7likrSJDpg, YT-tlYcR9Hgso8, YT-u6iqVarBPYE, YT-6jICwppxxxo, YT-VaHUg5NfPFQ, YT-Wm0av-67WYQ, YT-WTOdX0BiUsg, YT-Y98dFQTI_6w, YT-_LzJr1zub74, YT-bisZWwZtZ3E, YT-JNvsvsOGVQI, YT-MFUeCFDVyWI, YT-LqS4OYnefi4, YT-N-VxjvgCd1A, YT-U7Ceo8L6x8Y, YT-Aa0oUMGdAtU, YT-56LVx4Nh9dY, YT-5RYzhGCCsVw, YT-5ULHy5shAjM, YT-6R58w1uIMVM, YT-8D4l-A9ncDs, YT-8TT0Pg8_xms, YT-ADWxtSk1gFo, YT-B8lGURDmG2Q, YT-Bqpmd5lOj5Y, YT-Bwwuov5iFY8, YT-CK7T0WUgZMc, YT-CKwO-B_wgLw, YT-CSDchyS4RYE, YT-CpDakiyk-_o, YT-Cxz7Bsv0gMU, YT-DHPTrR_kbME, YT-DSVoZLIn8o8, YT-FYgHlgy9YqM, YT-E6nrc-fssXU, YT-FOu2dgcQ_rM, YT-EHMraXoAplM, YT-EpvLdlobQbk, YT-GEbip4MduDU, YT-HcFi-HyDN8I, YT-LZ39B6niI7w, YT-LL-WRnStazI, YT-NNOfpAimHAU, YT-PBeqQRFYF8c, YT-VK6xpzXBDDQ, YT-XJ75A1CLTPY, TR-1157, YT-DBxU3GvCvSk, YT-GIjsdEn7jSM, TR-1348, TR-1626, TR-1548, YT-YfVcay1Oz3E, TR-1431, YT-Ze91-mCPfbc, TR-1360, YT-bIcuBCAV-mA]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -1184,6 +1184,15 @@ Public procedure references: [Cambridge English IELTS FAQs](https://www.cambridg
 
 
 
+
+
+## Natural openings for Speaking Part 2
+
+Begin with a natural, topic-relevant statement or a genuine reaction that leads into the story. Avoid speech-like meta-openers such as announcing that you are about to talk about the topic, and do not read the cue card or repeat its bullet points as your opening. A brief reaction is useful only when it is genuine and fits the topic; do not memorize a universal opener or invent a recent event to make one sound engaging. [Source: TR-1360]
+
+## Make specialist terms understandable
+
+A candidate may mention a term from their work, study, or a specialist interest when it is relevant. If a general listener may not know it, add a short plain-English explanation or example so the point remains clear. Do not overload the answer with unexplained jargon, but do not avoid accurate technical vocabulary merely because it is specialized. [Source: YT-bIcuBCAV-mA]
 
 ## Preserve privacy while answering personal cue cards
 
