@@ -15,6 +15,7 @@ from pathlib import PurePosixPath
 from urllib.parse import urlsplit
 
 PUBLISHER_VERSION = "0.1.0"
+MAX_SOURCE_WORDS = 500_000
 SEMVER = re.compile(r"^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$")
 PACK_ID = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 SOURCE_ID = re.compile(r"^[a-z0-9][a-z0-9.-]*$")
@@ -371,6 +372,8 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
         words = _word_count(text)
         if words < 1:
             raise PublicationError(f"{source_id}: source must contain at least one word")
+        if words > MAX_SOURCE_WORDS:
+            raise PublicationError(f"{source_id}: exceeds the 500,000-word source ceiling")
         total_words += words
         total_bytes += len(raw)
         records.append({
