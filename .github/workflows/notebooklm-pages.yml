@@ -16,6 +16,11 @@ on:
       - "scripts/build_notebooklm_catalog.py"
       - ".github/workflows/notebooklm-pages.yml"
   workflow_dispatch:
+    inputs:
+      request_id:
+        description: Gateway correlation ID
+        required: false
+        type: string
 
 permissions:
   contents: read

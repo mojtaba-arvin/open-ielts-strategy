@@ -66,5 +66,20 @@ class NotebookLMReleaseReadinessTests(unittest.TestCase):
         self.assertIn("environment:", workflow)
 
 
+    def test_gateway_dispatch_correlation_inputs_are_declared(self):
+        root = Path(__file__).resolve().parents[1]
+        release = (root / ".github" / "workflows" / "notebooklm-release.yml").read_text(
+            encoding="utf-8"
+        )
+        pages = (root / ".github" / "workflows" / "notebooklm-pages.yml").read_text(
+            encoding="utf-8"
+        )
+        self.assertIn(".github/workflows/notebooklm-release.yml", release)
+        self.assertIn("request_id:", release)
+        self.assertIn("request_id:", pages)
+        self.assertIn("type: string", release)
+        self.assertIn("type: string", pages)
+
+
 if __name__ == "__main__":
     unittest.main()
