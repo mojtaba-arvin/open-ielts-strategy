@@ -466,3 +466,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 204 — Natural order of multiple attributive adjectives in Speaking](knowledge-curation-batch-204.md)
 
 - [Batch 205 — Brief repair of an audibility problem in Speaking](knowledge-curation-batch-205.md)
+
+- [Batch 206 — Distinguishing *fun* and *funny* in Speaking](knowledge-curation-batch-206.md)

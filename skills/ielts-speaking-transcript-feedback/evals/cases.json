@@ -5810,5 +5810,21 @@
       "returns_to_answer_once_audible": 1,
       "avoids_score_guarantee_or_vocab_showcase": 1
     }
+  },
+  {
+    "id": "speaking-distinguish-fun-funny-and-coincidental-opener",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1431"
+    ],
+    "input": "A learner says, 'I had a funny holiday' but means that the holiday was enjoyable. They also want to begin an answer with 'Funny you should ask' even though they have no recent experience related to the question.",
+    "expected": "Explain that 'fun' describes an enjoyable experience, while 'funny' usually means amusing and can also mean strange or unusual. 'Funny you should ask' signals a relevant coincidence and should be followed by the genuine recent event that makes the question timely. If there is no real connection, answer directly instead of forcing the phrase or inventing an anecdote.",
+    "rubric": {
+      "distinguishes_fun_from_funny": 1,
+      "explains_funny_as_amusing_or_strange_by_context": 1,
+      "identifies_coincidence_function_of_opener": 1,
+      "requires_genuine_relevant_follow_up": 1,
+      "rejects_forced_filler_or_fabricated_anecdote": 1
+    }
   }
 ]
