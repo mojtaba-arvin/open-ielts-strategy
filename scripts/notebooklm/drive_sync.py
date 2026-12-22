@@ -346,7 +346,8 @@ class GoogleDriveApi:
                     )
                     continue
                 raise DriveTransportError(
-                    "Drive API transport failed; credentials and upload-session URLs were not logged"
+                    "Drive API transport failed; credentials and upload-session "
+                    "URLs were not logged"
                 ) from exc
             response_headers = response_headers or {}
             response_headers = response_headers or {}
@@ -403,7 +404,8 @@ class GoogleDriveApi:
                     reason=reason,
                 )
             raise DriveAuthenticationError(
-                "Google Drive authorization failed; verify drive.file scope and selected-folder access",
+                "Google Drive authorization failed; verify drive.file scope "
+                "and selected-folder access",
                 status_code=status,
                 reason=reason,
             )
@@ -1025,7 +1027,8 @@ class DriveSyncPublisher:
 
         if authorized is not True or verified_by_user is not True:
             raise DriveConsentRequiredError(
-                "explicit authorization and user verification are required before binding an existing Drive file"
+                "explicit authorization and user verification are required before "
+                "binding an existing Drive file"
             )
         folder_id = _safe_id(folder_id, "folder_id")
         pack_id = _safe_component(pack_id, "pack_id")
