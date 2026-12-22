@@ -5717,5 +5717,20 @@
       "offers_parallel_revision": 1,
       "avoids_score_shortcut": 1
     }
+  },
+  {
+    "id": "speaking-use-context-to-repair-a-misheard-question",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-DBxU3GvCvSk"
+    ],
+    "input": "In Speaking Part 1, the examiner asks, 'Do you have many plants in your home?' The learner thinks they heard 'plans' and starts answering about future plans. They ask how to handle the mismatch.",
+    "expected": "Explain that the learner should use the topic and sentence context to check whether 'plants' is the plausible word, rather than immediately answering an interpretation that makes little sense. If still uncertain, they can politely ask for the question to be repeated or briefly clarified. Once clear, answer the actual question directly; do not invent a long exchange or claim that this tactic guarantees a score.",
+    "rubric": {
+      "uses_topic_and_sentence_context_to_check_hearing": 1,
+      "recommends_brief_repair_if_uncertain": 1,
+      "returns_to_the_actual_question": 1,
+      "avoids_unrelated_tangent_and_score_claim": 1
+    }
   }
 ]
