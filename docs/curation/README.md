@@ -493,3 +493,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 218 — Natural spoken reductions and evidence-based test readiness](knowledge-curation-batch-218.md)
 
 - [Batch 219 — A flexible entry point for unfamiliar Part 3 topics](knowledge-curation-batch-219.md)
+
+- [Batch 220 — Connector nuance and verified word-family forms](knowledge-curation-batch-220.md)
