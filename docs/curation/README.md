@@ -499,3 +499,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 221 — Identify the measure before describing a visual trend](knowledge-curation-batch-221.md)
 
 - [Batch 222 — Distinguish the functions of *would* from ordinary future *will*](knowledge-curation-batch-222.md)
+
+- [Batch 223 — Clear paragraph boundaries and legible handwritten corrections](knowledge-curation-batch-223.md)
