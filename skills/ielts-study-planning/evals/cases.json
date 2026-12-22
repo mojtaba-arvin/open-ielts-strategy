@@ -1012,5 +1012,21 @@
       "tests_strategies_against_practice_evidence": 1,
       "avoids_paid_provider_dependency": 1
     }
+  },
+  {
+    "id": "study-planning-stage-new-strategy-from-untimed-to-timed-practice",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1478"
+    ],
+    "input": "A learner has just learned a new Reading question-type strategy. They immediately take a full timed mock test and score lower than before, so they conclude the strategy does not work and want to take more full mocks every day.",
+    "expected": "Explain that one early timed result is not enough to judge the strategy. Isolate the relevant question type, practise the steps untimed until they can apply and explain them accurately, then gradually reintroduce time pressure before returning to full tests. Also check that the practice material and answer key are valid, and review fatigue and the actual error pattern. Do not prescribe daily full mocks or treat one score as a prediction of exam performance.",
+    "rubric": {
+      "recommends_untimed_question_type_practice_first": 1,
+      "checks_step_accuracy_and_rationale": 1,
+      "reintroduces_time_pressure_gradually": 1,
+      "checks_material_validity_and_fatigue": 1,
+      "avoids_overreliance_on_full_mocks_or_score_prediction": 1
+    }
   }
 ]
