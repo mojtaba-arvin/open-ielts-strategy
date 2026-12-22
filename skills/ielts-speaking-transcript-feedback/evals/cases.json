@@ -5747,5 +5747,21 @@
       "distinguishes_exhaustive_as_comprehensive": 1,
       "avoids_overgeneralizing_suffix_rule": 1
     }
+  },
+  {
+    "id": "speaking-each-every-agreement-in-spontaneous-response",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1348"
+    ],
+    "input": "In a Part 3 response, the learner says 'Every students need...' and 'Each of the people are affected.'",
+    "expected": "Offer concise corrections: 'Every student needs...' and 'Each of the people is affected.' Explain that each/every directly modifying a noun take singular noun and singular verb; in 'each of + plural noun', the noun remains plural but the subject 'each' takes singular agreement. Contrast 'All of the people are affected' when a plural subject is intended. Keep the correction focused on the learner's actual grammar.",
+    "rubric": {
+      "corrects_each_every_direct_determiner": 1,
+      "explains_singular_agreement": 1,
+      "preserves_plural_after_each_of": 1,
+      "distinguishes_all_of_construction": 1,
+      "gives_focused_actionable_feedback": 1
+    }
   }
 ]
