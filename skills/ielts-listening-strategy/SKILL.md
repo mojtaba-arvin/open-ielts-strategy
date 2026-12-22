@@ -9,14 +9,14 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.25.7
+  version: 0.25.8
   output_type: feedback
   legal_status: original
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1519
-  source_ids: [TR-1163, TR-1203, TR-1480, TR-1519, TR-1526, TR-967, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9Ge70q3IgFE, YT-9ei5uyDjEKc, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621, TR-1615, YT-1pN62xwqVSU, TR-1068, YT-VFz_efwctpg, YT-661ZQ0f63Vo, YT-Nc0gL4XHOX8, YT-6Tjjr8xzROE, YT-CfOLQd7VeuY, YT-HrYxgpNfWqc, YT-L4hZVByJvvs, YT-OTFgmuTnQpE]
+  source_ids: [TR-1163, TR-1203, TR-1480, TR-1519, TR-1526, TR-967, YT--iqWxnC7hcw, YT-1Q6NcJFTqtw, YT-3Dy0XOfh3VI, YT-9Ge70q3IgFE, YT-9ei5uyDjEKc, YT-CLeIBLxJKS8, YT-DEA8LHnvZvc, YT-JJV5gNPFWpc, YT-7J4vhY0U49M, TR-1587, TR-1509, YT-D28ndw65EMA, TR-90, TR-1389, TR-1589, TR-1619, TR-1618, TR-1621, TR-1615, YT-1pN62xwqVSU, TR-1068, YT-VFz_efwctpg, YT-661ZQ0f63Vo, YT-Nc0gL4XHOX8, YT-6Tjjr8xzROE, YT-CfOLQd7VeuY, YT-HrYxgpNfWqc, YT-L4hZVByJvvs, YT-OTFgmuTnQpE, TR-1194, TR-1366]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network; no-audio"
@@ -241,6 +241,14 @@ When the recording supplies the answer, preserve the spoken word and number form
 Revise an answer only when the recording, learner notes, or a clear task constraint provides evidence for the change. Do not change it solely from anxiety or repeated second-guessing. Follow an explicit task instruction if it genuinely requires a transformed form; do not assume such a transformation. [Source: YT-CLeIBLxJKS8]
 
 During practice, keep the answer key hidden until the listening attempt is complete. Record the learner's answers first, then compare them with the key and classify errors. Do not reveal answers before the attempt, because that removes the listening and retrieval practice. [Source: YT-9ei5uyDjEKc]
+### Articles and answer-slot structure
+
+Decide whether an article belongs by reading the full task layout, not by applying a blanket rule. A note, table, or short-form label may accept a bare noun; a blank that completes a full sentence must fit that sentence's grammar. Use the audio, printed context, and word limit together. Do not automatically add an article because a sentence usually needs one, or omit it merely because the answer is a note.
+
+### Slash notation in practice answer keys
+
+Some practice publishers use a slash to show alternative accepted forms, but this is publisher-specific notation. Check the key's legend or explanation before treating the alternatives as interchangeable. Do not infer that every slash marks officially accepted IELTS variants. In an actual response, enter one answer in the required format unless the task explicitly asks for more than one.
+
 
 When the test or practice platform provides a review or transfer period, use the time actually provided for a targeted check of word limits, spelling, grammar, articles, and singular/plural form. Do not skip the review period to start ahead, and revise only when the recording, notes, or a clear instruction supports the change. [Source: YT-9ei5uyDjEKc]
 
