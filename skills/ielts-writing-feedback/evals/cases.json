@@ -3176,5 +3176,17 @@
       "distinguishes_able_to_adapt": 1,
       "recommends_contextual_frame_practice": 1
     }
+  },
+  {
+    "id": "writing-comparison-connectors-parallel-structure",
+    "category": "behavioral",
+    "input": "Review this synthetic Task 2 sentence: 'Whereas city buses are affordable versus private cars offer greater flexibility.' The writer intends to contrast two complete claims.",
+    "expected": "Explain that whereas connects clauses with a subject and finite verb on each side, while versus and as opposed to normally compare parallel noun or gerund phrases. Revise the sentence into parallel clauses and do not treat connector rarity as a scoring advantage.",
+    "rubric": {
+      "identifies_clause_structure": 1,
+      "identifies_phrase_structure": 1,
+      "provides_clear_revision": 1,
+      "avoids_score_shortcut": 1
+    }
   }
 ]
