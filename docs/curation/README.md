@@ -452,3 +452,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 197 — Relevant development and qualified positions in Speaking](knowledge-curation-batch-197.md)
 
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
+
+- [Batch 198 — Context-first repair of a misheard Speaking question](knowledge-curation-batch-198.md)
