@@ -3311,5 +3311,20 @@
       "provides_a_measure_accurate_rewrite": 1,
       "avoids_inference_about_unreported_consumption": 1
     }
+  },
+  {
+    "id": "writing-clear-paragraph-boundaries-and-legible-handwritten-corrections",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1320"
+    ],
+    "input": "A learner writing IELTS Task 2 by hand asks whether they must leave a blank line between every paragraph and whether a spelling correction means they should rewrite the entire paragraph. Give practical, non-prescriptive advice.",
+    "expected": "Explain that paragraph boundaries should be unmistakable, but there is no need to present a blank line or first-line indent as a universal scoring formula. Use a consistent clear convention appropriate to the medium: paragraph breaks in typed responses, or indentation / a clear line break in handwriting. For a small handwritten correction, cross out the error once and write the replacement legibly nearby; do not waste time rewriting the whole paragraph. Emphasize readability and coherent paragraph organization.",
+    "rubric": {
+      "prioritizes_unambiguous_paragraph_boundaries": 1,
+      "avoids_claiming_one_layout_is_mandatory": 1,
+      "adapts_advice_to_typed_or_handwritten_medium": 1,
+      "recommends_legible_efficient_corrections": 1
+    }
   }
 ]
