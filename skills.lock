@@ -152,7 +152,7 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "1.68.54",
+      "version": "1.68.55",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
@@ -332,7 +332,8 @@
         "YT-HcFi-HyDN8I",
         "YT-LZ39B6niI7w",
         "YT-LL-WRnStazI",
-        "YT-NNOfpAimHAU"
+        "YT-NNOfpAimHAU",
+        "YT-PBeqQRFYF8c"
       ],
       "dependencies": [],
       "environment_contracts": [
