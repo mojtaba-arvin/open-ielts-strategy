@@ -34,8 +34,11 @@ Implementation: `scripts/notebooklm/drive_sync.py`.
 - Does not create native Google Docs documents in this first implementation.
 - Uses multipart upload for files up to 5 MiB and resumable, chunked upload for
   larger files.
-- Updates the same Drive file ID for a newer Pack version and requests
-  `keepRevisionForever=true` on binary content updates.
+- Updates the same Drive file ID for a newer Pack version and records each
+  previous `headRevisionId`, version, and digest in the private manifest.
+- Relies on Drive's native revision history rather than pinning every revision
+  forever. Google permits only 200 revisions per file to be kept forever, so
+  automatic permanent pinning would eventually make updates fail.
 - Does not delete files, trash files, or grant public/external sharing.
 - Does not trigger NotebookLM source ingestion or refresh.
 
@@ -53,11 +56,15 @@ The private local state store maps this identity to:
 - Pack version and release tag
 - SHA-256 and Drive MD5 checksums
 - Drive head revision ID
+- Previous head revision IDs, versions, digests, and sync timestamps
 - Private `webViewLink`
 - MIME type and last synchronization timestamp
 
 The state file is written with owner-only permissions and contains no OAuth
-access token, refresh token, client secret, or other credential. It must live
+access token, refresh token, client secret, or other credential. Drive's native
+revision history remains subject to Google's retention policy; the adapter does
+not pin every revision forever (Drive allows at most 200 permanently pinned
+revisions per binary file). It must live
 outside the repository and be backed up only through a private mechanism.
 
 ## Preview, apply, and conflict policy
@@ -81,7 +88,8 @@ Applying a plan requires both `dry_run=False` and `authorized=True`.
 Safety rules:
 
 - A new Pack version updates the existing Drive file ID only when the remote
-  MD5 still matches the last synchronized revision.
+  MD5 still matches the last synchronized revision; the previous head revision
+  ID is retained in the private manifest.
 - A content change without a Pack version change is rejected.
 - A manual Drive edit is detected and is never silently overwritten.
 - A missing or trashed mapped file is marked stale; the adapter does not create
