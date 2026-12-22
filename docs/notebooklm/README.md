@@ -1,6 +1,6 @@
 # NotebookLM Learning Edition
 
-**Status: planned; no public NotebookLM Pack or Edition release has been published yet.**
+**Status: core infrastructure deployed; no public NotebookLM Pack or Edition release has been published yet.**
 
 This product is designed to make original, rights-approved IELTS learning material easy to use in Google NotebookLM. The baseline workflow uses public GitHub Pages and immutable GitHub Release downloads; Drive and official NotebookLM API integrations are optional.
 
@@ -41,7 +41,7 @@ The current repository content notice reserves original Skill and editorial cont
 
 ## Current availability
 - Public downloadable Pack: not yet available.
-- GitHub Pages catalog: not yet deployed.
-- GitHub Release: not yet published.
-- Drive sync: not implemented.
+- GitHub Pages catalog: deployed at https://mojtaba-arvin.github.io/open-ielts-strategy/; the catalog currently has no approved public Packs.
+- GitHub Release: not yet published. NotebookLM Release preflight is healthy, but no approved Pack/Edition is registered, so release is correctly skipped.
+- Drive sync: implemented as an optional Google Drive v3 adapter; live user-authorized OAuth and NotebookLM refresh acceptance remain pending in [Issue #597](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/597).
 - Official Gemini Notebook API adapter: implemented as an optional personal-account integration; OAuth and explicit user authorization are required. No live user credentials are stored or tested in CI.
