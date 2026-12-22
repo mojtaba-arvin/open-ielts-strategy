@@ -352,7 +352,7 @@ class GoogleDriveApi:
                     )
                 )
                 continue
-            if status == 403 and retry_safe and attempt < self.max_retries:
+            if status == 403 and attempt < self.max_retries:
                 error = _json_body(raw).get("error", {})
                 reasons = [
                     str(item.get("reason"))
