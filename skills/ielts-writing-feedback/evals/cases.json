@@ -3235,5 +3235,21 @@
       "prioritizes_accuracy_and_meaning": 1,
       "rejects_forced_complexity_or_checklists": 1
     }
+  },
+  {
+    "id": "writing-use-body-paragraph-closure-only-to-reconnect-drift",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-934"
+    ],
+    "input": "A Task 2 body paragraph argues that unemployed people need internet access to search for jobs. The example then shifts to subsidizing monthly access fees rather than providing devices, and the learner is unsure whether to add a concluding sentence.",
+    "expected": "Explain that a separate closing sentence is optional when the paragraph's reasoning and support already remain clearly connected to the prompt. Here, if the example has shifted focus, a concise final sentence can clarify how subsidizing access fees supports the paragraph's main point and answers the question. If the example does not genuinely support the claim, revise it rather than adding a superficial linker. Do not require a fixed transition phrase or a concluding sentence in every body paragraph.",
+    "rubric": {
+      "recognizes_body_closure_is_optional": 1,
+      "uses_closure_to_reconnect_a_drifting_detail": 1,
+      "links_back_to_claim_and_prompt": 1,
+      "does_not_use_linker_to_mask_irrelevance": 1,
+      "avoids_universal_paragraph_formula": 1
+    }
   }
 ]
