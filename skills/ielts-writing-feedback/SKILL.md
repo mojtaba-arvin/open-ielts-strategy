@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.41.34
+  version: 0.41.35
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA, YT-_twgTyXRQt0, YT-aIBmNDBon8k, YT-bMu5uALBPLU, YT-bmkKNP1WxTk, YT-Jas71wwiMJ0, YT-AHNJCIiq4ZM, YT-DBxU3GvCvSk, YT-DqOXJGEexw4, YT-EBjRhpS3uig, YT-FgQsqH0uDBg, YT-K3qU8qYd0yg, YT-IDBf8Abhgg0, YT-J254mwQ4-EY, YT-LWp-ZCIEgyQ, YT-NNOfpAimHAU, TR-1157, TR-1342, TR-1348, TR-1246, TR-934]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA, YT-_twgTyXRQt0, YT-aIBmNDBon8k, YT-bMu5uALBPLU, YT-bmkKNP1WxTk, YT-Jas71wwiMJ0, YT-AHNJCIiq4ZM, YT-DBxU3GvCvSk, YT-DqOXJGEexw4, YT-EBjRhpS3uig, YT-FgQsqH0uDBg, YT-K3qU8qYd0yg, YT-IDBf8Abhgg0, YT-J254mwQ4-EY, YT-LWp-ZCIEgyQ, YT-NNOfpAimHAU, TR-1157, TR-1342, TR-1348, TR-1246, TR-934, TR-1362]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -684,3 +684,8 @@ In computer-delivered Academic Task 1, check the full screen and scroll where ne
 ## Grammar accuracy: prepositions belong to constructions
 
 When correcting a preposition, identify the head word, its part of speech, and its complement pattern. Related words or synonyms may take different constructions: **lack + noun** (verb) versus **a lack of + noun** (noun); **capable of + noun/-ing** versus **able to + base verb**; **interested in + noun/-ing**. Teach and practise the complete phrase in context rather than treating a preposition as a detachable rule or copying the preposition used in the task prompt. In feedback, explain the grammatical frame and give an independently worded example that preserves the learner's intended meaning. [Source: YT-NNOfpAimHAU]
+
+
+## Comparing preferences with *prefer*
+
+Use a standard, parallel construction when expressing a preference. With nouns or gerund phrases, use **prefer A to B** (*prefer tea to coffee*; *prefer reading to watching television*). With infinitive actions, use **prefer to do A rather than (do) B** (*prefer to cook at home rather than eat out*). Keep the compared elements grammatically parallel and repeat the verb where needed for clarity. Do not use **prefer than** as a standalone pattern or confuse the preposition **to** with the infinitive marker. [Source: TR-1362]
