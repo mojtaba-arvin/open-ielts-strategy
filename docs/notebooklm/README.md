@@ -19,6 +19,7 @@ This product is designed to make original, rights-approved IELTS learning materi
 - [Publisher contract](publisher-contract.md)
 - [Publication rights contract](publication-rights.md)
 - [Authoring templates](../../notebooklm/templates/README.md)
+- [Manual NotebookLM acceptance protocol](acceptance-test-protocol.md)
 
 ## Planned Packs
 Writing, Speaking, Reading, Listening, Vocabulary, and Study Planning will be independently versioned. Pack availability must be shown from actual Releases, not inferred from directory presence.
