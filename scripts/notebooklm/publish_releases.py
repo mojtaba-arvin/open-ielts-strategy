@@ -103,16 +103,10 @@ def existing_asset_matches(
     return previous.read_bytes() == current_file.read_bytes()
 
 
-def existing_edition_archive_matches(
-    tag: str,
-    asset_name: str,
-    current_file: Path,
-    temporary_root: Path,
-) -> bool:
-    previous = download_existing_asset(tag, asset_name, temporary_root)
+def edition_archive_contents_match(previous: Path, current: Path) -> bool:
     try:
         with zipfile.ZipFile(previous) as old_archive, zipfile.ZipFile(
-            current_file
+            current
         ) as new_archive:
             old_names = old_archive.namelist()
             new_names = new_archive.namelist()
@@ -141,8 +135,18 @@ def existing_edition_archive_matches(
                 elif old_bytes != new_bytes:
                     return False
     except (OSError, zipfile.BadZipFile, json.JSONDecodeError, UnicodeDecodeError) as exc:
-        raise ReleaseError(f"invalid existing Edition archive for {tag}: {exc}") from exc
+        raise ReleaseError(f"invalid existing Edition archive: {exc}") from exc
     return True
+
+
+def existing_edition_archive_matches(
+    tag: str,
+    asset_name: str,
+    current_file: Path,
+    temporary_root: Path,
+) -> bool:
+    previous = download_existing_asset(tag, asset_name, temporary_root)
+    return edition_archive_contents_match(previous, current_file)
 
 
 def verify_checksum_file(checksum_file: Path, assets: list[Path]) -> None:
@@ -312,16 +316,14 @@ def _verify_existing_edition(
         )
 
     archive = asset_path(output, edition["archive"])
-    if not existing_edition_archive_matches(
-        tag, Path(edition["archive"]).name, archive, temporary_root
-    ):
+    previous_archive = download_existing_asset(
+        tag, Path(edition["archive"]).name, temporary_root
+    )
+    if not edition_archive_contents_match(previous_archive, archive):
         raise ReleaseError(
             f"Edition tag {tag} already exists with different aggregate contents; "
             "increment the Edition version"
         )
-    previous_archive = download_existing_asset(
-        tag, Path(edition["archive"]).name, temporary_root
-    )
     previous_checksums = download_existing_asset(
         tag, Path(edition["checksums"]).name, temporary_root
     )
