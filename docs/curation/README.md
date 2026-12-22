@@ -454,3 +454,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
 
 - [Batch 198 — Context-first repair of a misheard Speaking question](knowledge-curation-batch-198.md)
+
+- [Batch 199 — Participial adjective meaning and lexicalized forms](knowledge-curation-batch-199.md)
