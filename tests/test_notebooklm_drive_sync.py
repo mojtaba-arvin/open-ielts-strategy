@@ -173,7 +173,7 @@ class DriveSyncTests(unittest.TestCase):
     def test_new_pack_version_updates_the_same_drive_file_id(self):
         with tempfile.TemporaryDirectory() as temporary:
             asset_v1 = self.make_asset(temporary, content=b"%PDF version one")
-            publisher, api, _store = self.make_publisher(temporary)
+            publisher, api, store = self.make_publisher(temporary)
             publisher.sync_files(
                 **self.sync_args([asset_v1], "1.0.0"),
                 dry_run=False,
@@ -189,6 +189,9 @@ class DriveSyncTests(unittest.TestCase):
             self.assertEqual(result["results"][0]["status"], "updated")
             self.assertEqual(next(iter(api.files)), file_id)
             self.assertEqual(api.uploads, [file_id, file_id])
+            history = store.export_manifest()["files"][0]["history"]
+            self.assertEqual(history[0]["version"], "1.0.0")
+            self.assertEqual(history[0]["head_revision_id"], "revision-1")
 
     def test_same_version_content_change_is_blocked(self):
         with tempfile.TemporaryDirectory() as temporary:
