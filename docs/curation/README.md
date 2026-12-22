@@ -462,3 +462,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 201 — Each/every singular agreement](knowledge-curation-batch-201.md)
 
 - [Batch 202 — Preparing authentic memory cues for distant personal topics](knowledge-curation-batch-202.md)
+
+- [Batch 204 — Natural order of multiple attributive adjectives in Speaking](knowledge-curation-batch-204.md)
