@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.41.37
+  version: 0.41.38
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA, YT-_twgTyXRQt0, YT-aIBmNDBon8k, YT-bMu5uALBPLU, YT-bmkKNP1WxTk, YT-Jas71wwiMJ0, YT-AHNJCIiq4ZM, YT-DBxU3GvCvSk, YT-DqOXJGEexw4, YT-EBjRhpS3uig, YT-FgQsqH0uDBg, YT-K3qU8qYd0yg, YT-IDBf8Abhgg0, YT-J254mwQ4-EY, YT-LWp-ZCIEgyQ, YT-NNOfpAimHAU, TR-1157, TR-1342, TR-1348, TR-1246, TR-934, TR-1362, YT-unFvsI2acaM, YT-uq8n73fCFbc, TR-1123]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA, YT-_twgTyXRQt0, YT-aIBmNDBon8k, YT-bMu5uALBPLU, YT-bmkKNP1WxTk, YT-Jas71wwiMJ0, YT-AHNJCIiq4ZM, YT-DBxU3GvCvSk, YT-DqOXJGEexw4, YT-EBjRhpS3uig, YT-FgQsqH0uDBg, YT-K3qU8qYd0yg, YT-IDBf8Abhgg0, YT-J254mwQ4-EY, YT-LWp-ZCIEgyQ, YT-NNOfpAimHAU, TR-1157, TR-1342, TR-1348, TR-1246, TR-934, TR-1362, YT-unFvsI2acaM, YT-uq8n73fCFbc, TR-1123, TR-1320]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -242,6 +242,11 @@ Report tied extremes accurately. If two categories share the highest or lowest v
 Choose the grouping that best explains the visual—by category, time period, or another coherent comparison pattern. Keep the report easy to follow and make sure each selected figure supports a relevant comparison rather than appearing as an isolated number. [Source: TR-1402]
 
 Use comparative vocabulary that matches the measure. Prefer precise descriptions such as `highest proportion`, `largest value`, or `lowest figure` when appropriate; avoid exaggerated or semantically unsuitable adjectives that do not describe the data accurately. [Source: TR-1402]
+
+### Paragraph visibility and legible handwritten corrections
+
+Make paragraph boundaries unmistakable, but do not treat one particular layout—such as a mandatory blank line or first-line indent—as an IELTS scoring formula. In a typed response, use clear paragraph breaks; in handwriting, use a consistent indent or a clear line break so the reader can identify each paragraph. If correcting a handwritten draft, cross out the unwanted word or phrase once and write the replacement legibly nearby rather than spending time rewriting a whole paragraph. Keep the final response readable and preserve the logical paragraph structure; extra blank space on every line is optional, not a requirement. [Source: TR-1320]
+
 
 
 ### Targeted grammar review and editing routine
