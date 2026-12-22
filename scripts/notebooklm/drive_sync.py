@@ -682,11 +682,14 @@ class GoogleDriveApi:
                     if chunk_retry_attempts >= self.max_retries:
                         raise
                     chunk_retry_attempts += 1
+                    previous_offset = offset
                     offset, completed = self._query_resumable_session(
                         session_url, total
                     )
                     if completed is not None:
                         return completed
+                    if offset > previous_offset:
+                        chunk_retry_attempts = 0
                     continue
 
                 if status in {200, 201}:
@@ -701,11 +704,14 @@ class GoogleDriveApi:
                                 "Drive resumable upload made no progress after bounded retries"
                             )
                         chunk_retry_attempts += 1
+                        previous_offset = offset
                         next_offset, completed = self._query_resumable_session(
                             session_url, total
                         )
                         if completed is not None:
                             return completed
+                        if next_offset > previous_offset:
+                            chunk_retry_attempts = 0
                     else:
                         chunk_retry_attempts = 0
                     offset = next_offset
@@ -725,11 +731,14 @@ class GoogleDriveApi:
                         )
                     )
                     chunk_retry_attempts += 1
+                    previous_offset = offset
                     offset, completed = self._query_resumable_session(
                         session_url, total
                     )
                     if completed is not None:
                         return completed
+                    if offset > previous_offset:
+                        chunk_retry_attempts = 0
                     continue
                 self._raise_for_status(status, raw)
         raise DriveSyncError("Drive resumable upload ended without a completed file")
