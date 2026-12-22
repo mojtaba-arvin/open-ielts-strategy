@@ -1384,5 +1384,17 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "writing-distinguish-besides-as-afterthought-from-formal-addition",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "writing-verify-word-family-before-using-derived-form",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

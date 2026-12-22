@@ -5979,5 +5979,20 @@
       "connects_to_a_consequence_or_perspective": 1,
       "keeps_the_scaffold_flexible_and_question_focused": 1
     }
+  },
+  {
+    "id": "speaking-verify-word-family-before-using-derived-form",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-uq8n73fCFbc"
+    ],
+    "input": "In a Speaking response, a learner says: 'This experience was very dramatical and it detrimented my confidence.' Give concise feedback that improves lexical accuracy without encouraging memorized advanced vocabulary.",
+    "expected": "Explain that 'dramatic' is the adjective and 'detriment' is a noun, not a verb in the intended use. Offer natural alternatives such as 'the experience was dramatic' or 'it had a detrimental effect on my confidence'. Recommend using established forms or paraphrasing when uncertain; do not imply that unusual vocabulary automatically earns a higher band.",
+    "rubric": {
+      "corrects_nonstandard_derived_forms": 1,
+      "offers_natural_grammatical_alternatives": 1,
+      "prioritizes_meaning_and_accuracy": 1,
+      "avoids_score_shortcut_claims": 1
+    }
   }
 ]

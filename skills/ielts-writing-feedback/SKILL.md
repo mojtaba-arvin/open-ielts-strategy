@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.41.35
+  version: 0.41.36
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA, YT-_twgTyXRQt0, YT-aIBmNDBon8k, YT-bMu5uALBPLU, YT-bmkKNP1WxTk, YT-Jas71wwiMJ0, YT-AHNJCIiq4ZM, YT-DBxU3GvCvSk, YT-DqOXJGEexw4, YT-EBjRhpS3uig, YT-FgQsqH0uDBg, YT-K3qU8qYd0yg, YT-IDBf8Abhgg0, YT-J254mwQ4-EY, YT-LWp-ZCIEgyQ, YT-NNOfpAimHAU, TR-1157, TR-1342, TR-1348, TR-1246, TR-934, TR-1362]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA, YT-_twgTyXRQt0, YT-aIBmNDBon8k, YT-bMu5uALBPLU, YT-bmkKNP1WxTk, YT-Jas71wwiMJ0, YT-AHNJCIiq4ZM, YT-DBxU3GvCvSk, YT-DqOXJGEexw4, YT-EBjRhpS3uig, YT-FgQsqH0uDBg, YT-K3qU8qYd0yg, YT-IDBf8Abhgg0, YT-J254mwQ4-EY, YT-LWp-ZCIEgyQ, YT-NNOfpAimHAU, TR-1157, TR-1342, TR-1348, TR-1246, TR-934, TR-1362, YT-unFvsI2acaM, YT-uq8n73fCFbc]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -48,6 +48,14 @@ Do not trigger for speaking practice, general grammar questions without a draft,
 - Academic Task 1: assess the overview, key features, comparisons, and accuracy of supplied visual data. If the chart/table/diagram or its values are absent, explicitly withhold conclusions about factual accuracy and feature selection.
 - General Training Task 1: assess whether the letter fulfils its purpose, addresses every requested point, uses an appropriate tone for its audience, and is organized clearly. Do not demand a chart overview, visual-data comparisons, or data accuracy checks for a letter.
 - Ambiguous Task 1: do not assume Academic or General Training. Ask whether the task is a visual report or a letter; until clarified, limit feedback to aspects that do not depend on the task subtype.
+
+## Additive connectors: distinguish *besides* from formal addition
+
+Choose an additive connector by its grammatical role and discourse meaning. Sentence-adverbial *besides* often introduces an extra, sometimes afterthought-like reason and can sound conversational; it is not a universal substitute for *in addition* or *furthermore* in a formal Task 2 argument. For a clearly parallel additional point, choose a suitable formal connector such as *in addition* or *furthermore*, but use it only when the logic genuinely adds information. The preposition *besides* in a phrase such as *besides the cost* has a different construction and should not be banned categorically. [Source: YT-unFvsI2acaM]
+
+## Verify word-family forms instead of guessing conversions
+
+Do not assume that a noun or adjective can be converted into a verb, or that removing an adverb ending automatically produces a valid adjective. English word families are not fully predictable: check that the intended form is established and that its grammatical role fits the sentence. If uncertain, use a known construction or paraphrase rather than inventing a form. For example, use *is detrimental to* or *causes harm* rather than treating *detriment* as a verb; use *a dramatic change* or *changes dramatically*, not *a dramatical change*. [Source: YT-uq8n73fCFbc]
 
 ## Task 2 presentation
 
