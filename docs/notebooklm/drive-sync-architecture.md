@@ -1,196 +1,148 @@
-# NotebookLM Google Drive Sync Architecture
+# Google Drive publishing and NotebookLM synchronization
 
-- Issue: #597.
-- Status: architecture decision; no OAuth integration is enabled.
-- Research baseline: 2026-12-21.
-- Related: publisher contract, API capability matrix, release engineering.
+## Purpose and boundary
 
-## 1. Product decision
+Google Drive publishing is an **optional** path for users who want stable,
+versioned files in a Drive folder before adding or refreshing those files in
+Gemini Notebook (formerly NotebookLM).
 
-Google Drive synchronization is an optional convenience layer for learners who want a long-lived NotebookLM Notebook to receive source updates.
+The normal GitHub Pages and Release download path remains public and requires
+no Google Drive permission. The Drive adapter is never loaded by the normal
+release workflow and never asks for Drive access merely to download a Pack.
 
-It is not the default publishing channel and is not required to use the public Edition. The default remains:
+The personal Gemini Notebook API does not accept Google Drive URLs as sources
+and does not expose a source-refresh operation. Therefore:
 
-GitHub Release ZIP/PDF/Markdown → learner-managed NotebookLM import.
+1. This adapter publishes supported binary files into a user-selected Drive
+   folder and preserves their Drive file IDs.
+2. The user adds those files to NotebookLM through its UI and refreshes the
+   source when a new Pack version is available.
+3. The adapter does not claim that NotebookLM ingestion, refresh, or Studio
+   artifact regeneration happened automatically.
 
-The Drive path is:
+## Current implementation
 
-Approved Pack sources → user-authorized Drive Publisher → stable Google Docs files → learner adds those Docs as NotebookLM sources → NotebookLM refreshes the Drive-backed sources.
+Implementation: `scripts/notebooklm/drive_sync.py`.
 
-This is distinct from the personal NotebookLM API. The personal API contract reviewed does not currently support adding Drive URLs directly. Do not describe Drive publishing as NotebookLM API ingestion.
+- Uses Google Drive API v3 and the least-privilege
+  `https://www.googleapis.com/auth/drive.file` OAuth scope.
+- The caller supplies a folder ID selected and authorized by the user, normally
+  through Google Picker. The adapter does not implement a Picker UI and does
+  not scan the user's entire Drive.
+- Supports NotebookLM-compatible binary files such as PDF, DOCX, PPTX, EPUB,
+  RTF, Markdown, TXT, CSV, supported images, and audio files.
+- Does not create native Google Docs documents in this first implementation.
+- Uses multipart upload for files up to 5 MiB and resumable, chunked upload for
+  larger files.
+- Updates the same Drive file ID for a newer Pack version and records each
+  previous `headRevisionId`, version, and digest in the private manifest.
+- Relies on Drive's native revision history rather than pinning every revision
+  forever. Google permits only 200 revisions per file to be kept forever, so
+  automatic permanent pinning would eventually make updates fail.
+- Does not delete files, trash files, or grant public/external sharing.
+- Does not trigger NotebookLM source ingestion or refresh.
 
-## 2. NotebookLM Drive behavior
+## Stable identity and private state
 
-Google's NotebookLM Help describes importing Google Drive files as sources and refreshing Drive-backed sources when the original file changes. The Help documentation describes automatic refresh behavior, including periodic refresh and refresh when opening a Notebook.
+The stable source identity is:
 
-Important boundaries:
-- The user must add the Drive document as a source in NotebookLM.
-- A GitHub change does not update a manually uploaded file.
-- A Drive Publisher must update the same Drive document/file identity; creating a new file each time produces duplicate sources rather than an update.
-- Studio artifacts are independent generated outputs and do not automatically regenerate when their source changes.
-- Drive sync behavior, supported formats, and refresh timing can change; recheck official Help before every release.
+`selected_folder_id + pack_id + source_id`
 
-Official references:
-- NotebookLM Help Center: https://support.google.com/notebooklm/
-- Add sources and supported source types: https://support.google.com/notebooklm/answer/16215270
-- Google Workspace Drive sync announcement: https://workspace.google.com/blog/product-announcements/notebooklm-google-drive-sync
+The adapter stores an app-private `openIeltsKey` in Drive `appProperties`,
+together with Pack ID, source ID, Pack version, release tag, and SHA-256 digest.
+The private local state store maps this identity to:
 
-## 3. User experience
+- Drive file ID and name
+- Pack version and release tag
+- SHA-256 and Drive MD5 checksums
+- Drive head revision ID
+- Previous head revision IDs, versions, digests, and sync timestamps
+- Private `webViewLink`
+- MIME type and last synchronization timestamp
 
-The Drive flow must be opt-in and explicit:
+The state file is written with owner-only permissions and contains no OAuth
+access token, refresh token, client secret, or other credential. Drive's native
+revision history remains subject to Google's retention policy; the adapter does
+not pin every revision forever (Drive allows at most 200 permanently pinned
+revisions per binary file). It must live
+outside the repository and be backed up only through a private mechanism.
 
-1. User selects a Pack and its version on GitHub Pages.
-2. User chooses Connect Google Drive.
-3. The application explains the exact data written, folder location, scopes, retention, and revocation behavior before OAuth consent.
-4. The user authorizes the Drive Publisher.
-5. The Publisher creates a dedicated app-managed folder and one Google Doc per selected source.
-6. The user opens NotebookLM and adds the created Google Docs as sources.
-7. Future approved Pack updates update those same Docs.
-8. The user sees the last successful sync, pending changes, conflicts, and unsupported operations.
+## Preview, apply, and conflict policy
 
-The UI must offer a clear disconnect action and explain that disconnecting OAuth stops future updates but does not delete the user's Drive documents or remove NotebookLM sources.
+`DriveSyncPublisher.preview_sync(...)` is read-only. It returns one action per
+source:
 
-## 4. Drive ownership and file identity
-
-The Drive Publisher must create a dedicated folder such as:
-
-Open IELTS Strategy/
-  NotebookLM/
-    writing/
-      00-start-here
-      01-learning-map
-      WRT-001-prompt-analysis
-      ...
-
-Rules:
-- Only create and modify files owned by the integration or explicitly selected by the user.
-- Never scan, index, or modify the user's entire Drive.
-- Never overwrite an existing user document with a matching title.
-- Store the Drive file ID for every managed source.
-- Update the existing file ID for compatible source changes.
-- Do not create a new Doc on every sync.
-- Do not rename or delete user-owned files.
-- If a managed file has been manually edited, detect the conflict and ask the user before overwriting.
-- Keep a human-readable Pack version and source ID in each document title or header.
-
-The file ID mapping is private user state. It must not be written to public GitHub manifests, release assets, Issues, Pages, or CI logs.
-
-## 5. Private sync manifest
-
-The user's private sync state should record:
-
-| Field | Purpose |
+| Action | Meaning |
 |---|---|
-| account_binding | Non-public reference to the authorized Google account |
-| edition_id / pack_id | Stable product identity |
-| pack_version | Version last synchronized |
-| source_id | Stable source identity |
-| source_sha256 | Exact GitHub source content hash |
-| drive_file_id | Stable Google Drive file ID |
-| drive_revision_id | Last observed Drive revision, when available |
-| last_synced_at | Timezone-aware sync timestamp |
-| sync_status | synced, pending, stale, conflict, needs_auth, blocked, or removed |
-| last_error_code | Safe machine-readable error |
-| last_error_summary | Redacted explanation |
+| `create` | No app-managed file exists for this stable source ID |
+| `update` | A new Pack version is available and the managed file has not been edited externally |
+| `metadata_update` | Content is unchanged but the Pack version or release tag changed |
+| `adopt` | A matching app-managed Drive file exists and can be safely recorded locally |
+| `unchanged` | Remote content and version already match |
+| `conflict` | External edit, same-version content drift, duplicate app key, or metadata mismatch |
+| `stale` | The mapped file is missing, trashed, or moved out of the selected folder |
+| `failed` | A local validation or remote read failed |
 
-Do not include OAuth tokens or refresh tokens in this manifest. Credentials belong in the platform's secure credential store.
+Applying a plan requires both `dry_run=False` and `authorized=True`.
 
-## 6. Update algorithm
+Safety rules:
 
-For each source in a new Pack release:
+- A new Pack version updates the existing Drive file ID only when the remote
+  MD5 still matches the last synchronized revision; the previous head revision
+  ID is retained in the private manifest.
+- A content change without a Pack version change is rejected.
+- A manual Drive edit is detected and is never silently overwritten.
+- A missing or trashed mapped file is marked stale; the adapter does not create
+  a replacement automatically.
+- If a local state mapping was lost, `bind_existing_file(...,
+  verified_by_user=True, authorized=True)` requires the user to verify the
+  remote file before adopting its ID.
+- Ambiguous create/update failures are reconciled by querying the stable
+  `appProperties` key. Non-idempotent writes are not blindly replayed.
+- Partial failures are reported per source; successful sources are retained
+  and a later run can continue safely.
 
-1. Verify the GitHub Release manifest and SHA-256 checksums.
-2. Verify publication rights and content status before syncing.
-3. Load the private mapping for the user's Pack.
-4. Compare the new source digest with the last synchronized digest.
-5. If unchanged, do nothing.
-6. If no Drive file ID exists, create a new Google Doc in the app-managed folder and store the returned file ID.
-7. If a Drive file ID exists, inspect the current managed document and revision state.
-8. If no user-side conflict is detected, update the same document while preserving its file ID.
-9. If a conflict is detected, stop and ask the user to resolve it; never silently overwrite.
-10. Store the new source digest, revision ID, version, and sync timestamp.
-11. Report per-source results and any partial failures.
+## OAuth and account access
 
-The sync must be resumable and idempotent. A retry must not create duplicate Docs for sources that were already created successfully.
+The adapter accepts a caller-provided OAuth token function. It does not launch
+an OAuth consent screen or store credentials. The caller must configure the
+`drive.file` scope and pass a folder ID the user has selected and authorized.
+The adapter does not request the broad `drive` scope.
 
-## 7. Deletions and source retirement
+A 401/403 authorization failure is reported without exposing the token. Rate
+limits are retried only when Google explicitly rejects the request; safe reads
+and metadata-only updates use bounded exponential backoff. Ambiguous binary
+uploads are reconciled rather than blindly repeated.
 
-A source removed from a Pack must not cause automatic deletion of the user's Google Doc or NotebookLM source.
+## Operational workflow
 
-Instead:
-- mark the source as retired in the next Pack release;
-- display a retirement warning;
-- preserve the Drive document by default;
-- offer an explicit user-controlled deletion action only after the Drive API permissions and deletion behavior are reviewed;
-- explain that deleting a Drive document and removing an already-imported NotebookLM source are different operations.
+1. Download the immutable Pack or Edition from GitHub Releases (no Drive
+   permission is required).
+2. Select a Drive folder through a user-consented Picker flow and provide its
+   folder ID to the optional adapter.
+3. Run a dry-run preview and inspect every proposed create/update/conflict.
+4. After explicit user authorization, apply the sync.
+5. Review the private manifest and per-source results.
+6. In NotebookLM, add the Drive files as sources or refresh the existing
+   sources. Confirm their processing state in the NotebookLM UI.
 
-The personal NotebookLM API currently does not provide the source deletion lifecycle required for full automated reconciliation. The Drive adapter must not claim to remove stale NotebookLM sources.
+## Manual acceptance still required
 
-## 8. Authentication and least privilege
+The repository includes mocked transport tests for OAuth header handling,
+multipart/resumable uploads, idempotency, stable file IDs, revision preservation,
+manual-edit conflicts, stale-file handling, and partial failure recovery.
 
-OAuth implementation is not authorized by this architecture document. Before coding:
-- verify the current Google Drive API OAuth scope definitions;
-- choose the narrowest scope that supports creating and updating only app-managed files;
-- confirm whether Google Docs API and Drive API scopes are both required;
-- review verification/consent-screen requirements and unverified-app warnings;
-- use PKCE and state/nonce protections where applicable;
-- keep access and refresh tokens in secure platform storage;
-- never put a user refresh token in GitHub Actions, a public repository, browser local storage, or a release artifact;
-- support token revocation and disconnected states;
-- obtain a separate security/privacy review for any server-side token handling.
+A live end-to-end test has not been performed because it requires a dedicated
+personal Google test account, a user-selected Drive folder, and an authorized
+`drive.file` OAuth grant. The test must confirm that a file updated in Drive
+can be refreshed as a NotebookLM source and that the source reflects the new
+content. This manual test is separate from the GitHub Release/Pages pipeline.
 
-Do not assume a Drive scope or consent screen is approved merely because it works in a local test.
+## Official references
 
-## 9. Sync conflict and failure handling
-
-| Condition | Required behavior |
-|---|---|
-| OAuth revoked/expired | Mark needs_auth; do not retry indefinitely |
-| Rate limit / transient 5xx | Bounded exponential backoff with jitter |
-| File ID missing | Mark stale; do not create a duplicate until the user confirms |
-| File edited outside the app | Mark conflict; preserve both versions |
-| Pack rights revoked | Block further sync and provide a safe removal/retirement notice |
-| One source fails | Continue only where safe; report partial status |
-| NotebookLM has not refreshed yet | Show waiting-for-NotebookLM-refresh; do not claim sync complete |
-| Studio output is old | Ask the learner to regenerate and review it |
-
-A successful Drive document update means only that the Drive source was updated. It does not prove that NotebookLM has already refreshed it or that a Studio artifact is current.
-
-## 10. Privacy and data minimization
-
-- Sync only public, rights-approved Pack sources by default.
-- Never sync learner essays, speaking transcripts, chat logs, private notes, or progress records automatically.
-- If personal learning materials are supported in the future, require a separate user action and explicit privacy notice.
-- Keep private Drive file IDs, account references, and error details out of public telemetry.
-- Provide a per-Pack disconnect and a full integration revocation path.
-- Explain that previously imported NotebookLM sources and generated Studio artifacts may remain in the user's account after Drive authorization is revoked.
-
-## 11. Rollout gates
-
-P0 — Architecture and documentation:
-- complete this design;
-- define a private sync manifest;
-- document source lifecycle and user consent.
-
-P1 — Local/sandbox prototype:
-- dedicated Google test account;
-- create one synthetic Doc;
-- update the same file ID;
-- detect external edits;
-- test token revocation and rate limiting;
-- verify NotebookLM Drive-source refresh manually.
-
-P2 — User opt-in beta:
-- security/privacy review;
-- OAuth consent and scope approval;
-- per-source status and conflict UI;
-- tested disconnect and deletion semantics;
-- no public launch until the manual acceptance report passes.
-
-P3 — General availability:
-- documented quotas, supported account types, retention, error recovery, and support process;
-- ongoing integration regression tests.
-
-## 12. Current implementation status
-
-This is a design document only. No Google OAuth client, Drive folder, Google Doc, user token, Drive file ID, or live sync operation has been created. The feature remains optional and disabled. Public ZIP/PDF/Markdown downloads remain fully usable without Drive access.
+- [Google Drive API v3 overview](https://developers.google.com/workspace/drive/api/guides/about-sdk)
+- [Choose Google Drive API scopes](https://developers.google.com/workspace/drive/api/guides/api-specific-auth)
+- [Upload file data](https://developers.google.com/workspace/drive/api/guides/manage-uploads)
+- [Search for files and folders](https://developers.google.com/workspace/drive/api/guides/search-files)
+- [Custom file properties](https://developers.google.com/workspace/drive/api/guides/properties)
+- [NotebookLM source support and Drive URL limitation](https://developers.google.com/notebook/docs/sources)
