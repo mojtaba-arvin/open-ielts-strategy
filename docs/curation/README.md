@@ -495,3 +495,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 219 — A flexible entry point for unfamiliar Part 3 topics](knowledge-curation-batch-219.md)
 
 - [Batch 220 — Connector nuance and verified word-family forms](knowledge-curation-batch-220.md)
+
+- [Batch 221 — Identify the measure before describing a visual trend](knowledge-curation-batch-221.md)

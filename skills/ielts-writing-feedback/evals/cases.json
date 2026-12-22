@@ -3296,5 +3296,20 @@
       "provides_natural_alternatives": 1,
       "teaches_verification_not_mechanical_suffix_rules": 1
     }
+  },
+  {
+    "id": "writing-task1-distinguish-expenditure-from-consumption-volume",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1123"
+    ],
+    "input": "A chart reports euros spent on four food categories over time. A learner writes: 'The number of nuts purchased fell sharply.' Explain why this may misrepresent the visual and how to revise it.",
+    "expected": "Explain that the chart measures expenditure, not the number or volume of products purchased. The trend should be described as spending on nuts falling (or the amount of money spent declining), unless the visual separately reports quantities. Do not infer consumption volume or purchasing behavior from expenditure alone because prices and unit costs may change.",
+    "rubric": {
+      "identifies_the_actual_measure_and_units": 1,
+      "distinguishes_expenditure_from_quantity": 1,
+      "provides_a_measure_accurate_rewrite": 1,
+      "avoids_inference_about_unreported_consumption": 1
+    }
   }
 ]
