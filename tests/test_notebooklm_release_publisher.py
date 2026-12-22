@@ -1,0 +1,271 @@
+import json
+import hashlib
+import json
+import tempfile
+import unittest
+import zipfile
+from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import patch
+
+from scripts.notebooklm.publish_releases import (
+    ReleaseError,
+    asset_path,
+    existing_asset_matches,
+    existing_edition_archive_matches,
+    publish_release,
+    remote_tag_exists,
+    verify_checksum_file,
+)
+
+
+class NotebookLMReleasePublisherTests(unittest.TestCase):
+    def test_remote_tag_absence_is_distinct_from_git_error(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            with patch(
+                "scripts.notebooklm.publish_releases.run",
+                return_value=SimpleNamespace(returncode=2, stdout="", stderr=""),
+            ):
+                self.assertFalse(
+                    remote_tag_exists("notebooklm-writing-v1.0.0", Path(temporary))
+                )
+            with patch(
+                "scripts.notebooklm.publish_releases.run",
+                return_value=SimpleNamespace(
+                    returncode=0,
+                    stdout="abc\trefs/tags/notebooklm-writing-v1.0.0\n",
+                    stderr="",
+                ),
+            ):
+                self.assertTrue(
+                    remote_tag_exists("notebooklm-writing-v1.0.0", Path(temporary))
+                )
+
+    def test_release_asset_path_rejects_traversal(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            with self.assertRaisesRegex(ReleaseError, "unsafe release asset path"):
+                asset_path(root, "../secret.txt")
+
+    def test_existing_edition_manifest_ignores_only_source_commit(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            current = root / "edition-manifest.json"
+            current.write_text(
+                json.dumps(
+                    {"source_commit": "b" * 40, "packs": [{"id": "writing", "version": "1.0.0"}]}
+                ),
+                encoding="utf-8",
+            )
+            preflight = root / "preflight"
+            preflight.mkdir()
+
+            def fake_run(command, check=False):
+                destination = Path(command[command.index("--dir") + 1])
+                (destination / "edition-manifest.json").write_text(
+                    json.dumps(
+                        {
+                            "source_commit": "a" * 40,
+                            "packs": [{"id": "writing", "version": "1.0.0"}],
+                        }
+                    ),
+                    encoding="utf-8",
+                )
+                return SimpleNamespace(returncode=0, stdout="", stderr="")
+
+            with patch("scripts.notebooklm.publish_releases.run", side_effect=fake_run):
+                self.assertTrue(
+                    existing_asset_matches(
+                        "notebooklm-v1.0.0", "edition-manifest.json", current, preflight
+                    )
+                )
+
+    def test_existing_pack_manifest_requires_exact_match(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            current = root / "manifest.json"
+            current.write_text('{"source_commit":"b"}', encoding="utf-8")
+            preflight = root / "preflight"
+            preflight.mkdir()
+
+            def fake_run(command, check=False):
+                destination = Path(command[command.index("--dir") + 1])
+                (destination / "manifest.json").write_text(
+                    '{"source_commit":"a"}', encoding="utf-8"
+                )
+                return SimpleNamespace(returncode=0, stdout="", stderr="")
+
+            with patch("scripts.notebooklm.publish_releases.run", side_effect=fake_run):
+                self.assertFalse(
+                    existing_asset_matches(
+                        "notebooklm-writing-v1.0.0", "manifest.json", current, preflight
+                    )
+                )
+
+
+    def test_existing_release_can_verify_multiple_assets_under_one_tag(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            preflight = root / "preflight"
+            current_manifest = root / "manifest.json"
+            current_catalog = root / "catalog-entry.json"
+            current_manifest.write_text('{"version":"1.0.0"}', encoding="utf-8")
+            current_catalog.write_text('{"id":"writing"}', encoding="utf-8")
+
+            def fake_run(command, check=False):
+                asset_name = command[command.index("--pattern") + 1]
+                destination = Path(command[command.index("--dir") + 1])
+                source = root / asset_name
+                (destination / asset_name).write_bytes(source.read_bytes())
+                return SimpleNamespace(returncode=0, stdout="", stderr="")
+
+            with patch("scripts.notebooklm.publish_releases.run", side_effect=fake_run):
+                self.assertTrue(
+                    existing_asset_matches(
+                        "notebooklm-writing-v1.0.0",
+                        "manifest.json",
+                        current_manifest,
+                        preflight,
+                    )
+                )
+                self.assertTrue(
+                    existing_asset_matches(
+                        "notebooklm-writing-v1.0.0",
+                        "catalog-entry.json",
+                        current_catalog,
+                        preflight,
+                    )
+                )
+
+    def test_existing_edition_archive_ignores_only_top_level_source_commit(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            current = root / "edition.zip"
+            preflight = root / "preflight"
+
+            def write_archive(path, source_commit, pack_content):
+                with zipfile.ZipFile(path, "w", compression=zipfile.ZIP_DEFLATED) as archive:
+                    archive.writestr(
+                        "edition-manifest.json",
+                        json.dumps(
+                            {
+                                "source_commit": source_commit,
+                                "packs": [{"id": "writing", "version": "1.0.0"}],
+                            },
+                            sort_keys=True,
+                        ),
+                    )
+                    archive.writestr("packs/writing.zip", pack_content)
+
+            write_archive(current, "b" * 40, b"immutable pack bytes")
+
+            def fake_run(command, check=False):
+                destination = Path(command[command.index("--dir") + 1])
+                write_archive(
+                    destination / "edition.zip",
+                    "a" * 40,
+                    b"immutable pack bytes",
+                )
+                return SimpleNamespace(returncode=0, stdout="", stderr="")
+
+            with patch("scripts.notebooklm.publish_releases.run", side_effect=fake_run):
+                self.assertTrue(
+                    existing_edition_archive_matches(
+                        "notebooklm-v1.0.0",
+                        "edition.zip",
+                        current,
+                        preflight,
+                    )
+                )
+
+    def test_edition_checksum_file_must_cover_and_match_all_assets(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            manifest = root / "edition-manifest.json"
+            archive = root / "edition.zip"
+            checksums = root / "release-checksums.sha256"
+            manifest.write_bytes(b'{"packs":[]}')
+            archive.write_bytes(b"archive")
+            checksums.write_text(
+                f"{hashlib.sha256(manifest.read_bytes()).hexdigest()}  {manifest.name}\n"
+                f"{hashlib.sha256(archive.read_bytes()).hexdigest()}  {archive.name}\n",
+                encoding="utf-8",
+            )
+            verify_checksum_file(checksums, [manifest, archive])
+            archive.write_bytes(b"tampered")
+            with self.assertRaisesRegex(ReleaseError, "checksum mismatch"):
+                verify_checksum_file(checksums, [manifest, archive])
+
+    def test_new_release_verification_rejects_missing_uploaded_assets(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            archive = root / "pack.zip"
+            checksum = root / "pack.sha256"
+            notes.write_text("Release notes", encoding="utf-8")
+            archive.write_bytes(b"pack")
+            checksum.write_text("digest", encoding="utf-8")
+
+            def fake_run(command, cwd=None, check=True):
+                if command[1:3] == ["release", "create"]:
+                    return SimpleNamespace(returncode=0, stdout="", stderr="")
+                return SimpleNamespace(
+                    returncode=0,
+                    stdout=json.dumps(
+                        {
+                            "tagName": "notebooklm-writing-v1.0.0",
+                            "title": "writing v1.0.0",
+                            "body": "Release notes",
+                            "assets": [{"name": "pack.zip"}],
+                        }
+                    ),
+                    stderr="",
+                )
+
+            with patch("scripts.notebooklm.publish_releases.run", side_effect=fake_run):
+                with self.assertRaisesRegex(ReleaseError, "missing assets"):
+                    publish_release(
+                        "notebooklm-writing-v1.0.0",
+                        "writing v1.0.0",
+                        "main",
+                        notes,
+                        [archive, checksum],
+                        root,
+                    )
+
+    def test_existing_release_metadata_mismatch_is_not_treated_as_identical(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            notes.write_text("Expected release notes", encoding="utf-8")
+            response = SimpleNamespace(
+                returncode=0,
+                stdout=json.dumps(
+                    {
+                        "tagName": "notebooklm-writing-v1.0.0",
+                        "title": "unexpected title",
+                        "body": "Expected release notes",
+                    }
+                ),
+                stderr="",
+            )
+            with patch(
+                "scripts.notebooklm.publish_releases.run",
+                return_value=response,
+            ):
+                from scripts.notebooklm.publish_releases import (
+                    existing_release_metadata_matches,
+                )
+
+                self.assertFalse(
+                    existing_release_metadata_matches(
+                        "notebooklm-writing-v1.0.0",
+                        "writing v1.0.0",
+                        notes,
+                        root,
+                    )
+                )
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -83,7 +83,7 @@ class LinkParser(HTMLParser):
                 self.links.append(values[field])
 
 
-def validate_site(source):
+def validate_site(source, catalog_override=None):
     errors = []
     for name in ("index.html", "styles.css", "app.js", "catalog.json"):
         path = source / name
@@ -92,7 +92,8 @@ def validate_site(source):
     if errors:
         return errors
     try:
-        catalog = json.loads((source / "catalog.json").read_text(encoding="utf-8"))
+        catalog_path = Path(catalog_override).resolve() if catalog_override else source / "catalog.json"
+        catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:
         return [f"invalid catalog.json: {exc}"]
     errors.extend(validate_catalog(catalog))
@@ -119,10 +120,10 @@ def validate_site(source):
     return errors
 
 
-def build_site(source=SITE_ROOT, output=ROOT / "_site"):
+def build_site(source=SITE_ROOT, output=ROOT / "_site", catalog_override=None):
     source = Path(source).resolve()
     output = Path(output).resolve()
-    errors = validate_site(source)
+    errors = validate_site(source, catalog_override)
     if errors:
         raise SiteBuildError("\n".join(errors))
     if output == source or source in output.parents:
@@ -132,6 +133,8 @@ def build_site(source=SITE_ROOT, output=ROOT / "_site"):
             raise SiteBuildError("output directory must not be a symlink")
         shutil.rmtree(output)
     shutil.copytree(source, output, symlinks=False)
+    if catalog_override:
+        shutil.copyfile(Path(catalog_override).resolve(), output / "catalog.json")
     return output
 
 
@@ -139,9 +142,10 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--source", type=Path, default=SITE_ROOT)
     parser.add_argument("--output", type=Path, default=ROOT / "_site")
+    parser.add_argument("--catalog", type=Path, help="Release-derived catalog JSON to publish instead of the checked-in fallback")
     args = parser.parse_args(argv)
     try:
-        output = build_site(args.source, args.output)
+        output = build_site(args.source, args.output, args.catalog)
     except SiteBuildError as exc:
         print(f"NOTEBOOKLM PAGES BUILD FAILED:\n{exc}", file=sys.stderr)
         return 1

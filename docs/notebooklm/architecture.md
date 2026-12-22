@@ -121,7 +121,7 @@ The current content notice does not grant redistribution rights for original Ski
 
 No private learner submissions, transcripts, ChatGPT conversations, personal progress, Google tokens, or confidential permission evidence belong in the public repository or release assets. Third-party source URLs do not authorize copying. Original examples should be synthetic and must not reproduce protected test materials.
 
-The publisher fails closed on unknown or missing rights state. Human rights and educational review remain distinct from automated validation.
+The publisher fails closed on unknown or missing rights state. Rights approval, educational review, privacy review, and publication approval are separate decisions bound to the exact source digest. Automated secret/private-data-marker checks are heuristic and never replace human privacy or legal review.
 
 ## 11. Optional integration adapters
 

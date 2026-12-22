@@ -25,6 +25,7 @@ def fixture(root: Path, *, approved: bool = True) -> str:
         "schema_version": 1,
         "edition_id": "notebooklm",
         "version": "0.1.0",
+        "release_notes": "Initial test Edition release notes.",
         "packs": ["writing"],
     })
     write_json(pack_dir / "pack.json", {
@@ -35,6 +36,7 @@ def fixture(root: Path, *, approved: bool = True) -> str:
         "title": "Writing",
         "description": "Original writing strategy source.",
         "language": "en",
+        "release_notes": "Initial test Pack release notes.",
         "source_budget": {"max_sources": 40, "max_total_words": 1000},
         "sources": ["metadata/wrt-001.json"],
     })
@@ -70,6 +72,13 @@ def fixture(root: Path, *, approved: bool = True) -> str:
             "status": "approved",
             "reviewer": "editor",
             "reviewed_at": "2026-12-21T12:00:00Z",
+            "content_digest": digest,
+        },
+        "privacy_review": {
+            "status": "approved",
+            "reviewer": "privacy-reviewer",
+            "reviewed_at": "2026-12-21T12:00:00Z",
+            "content_digest": digest,
         },
         "publication_approval": {
             "status": status,
@@ -154,6 +163,9 @@ class NotebookLMPublisherTests(unittest.TestCase):
             metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
             record = json.loads(metadata.read_text(encoding="utf-8"))
             record["rights"]["content_digest"] = digest
+            record["rights"]["scope"]["content_digest"] = digest
+            record["content_review"]["content_digest"] = digest
+            record["privacy_review"]["content_digest"] = digest
             record["publication_approval"]["content_digest"] = digest
             write_json(metadata, record)
             with self.assertRaisesRegex(PublicationError, "credential/private-key"):
@@ -216,6 +228,158 @@ class NotebookLMPublisherTests(unittest.TestCase):
             manifest = json.loads((Path(result["directory"]) / "manifest.json").read_text(encoding="utf-8"))
             self.assertEqual(manifest["sources"][0]["content_origin"], "derived")
             self.assertEqual(manifest["sources"][0]["derived_from"], ["external-source:abc"])
+
+
+    def test_per_source_byte_budget_blocks_publication(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            pack_file = root / "notebooklm/packs/writing/pack.json"
+            pack = json.loads(pack_file.read_text(encoding="utf-8"))
+            pack["source_budget"]["max_source_bytes"] = 10
+            write_json(pack_file, pack)
+            with self.assertRaisesRegex(PublicationError, "source exceeds its configured byte budget"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_total_byte_budget_blocks_publication(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            pack_file = root / "notebooklm/packs/writing/pack.json"
+            pack = json.loads(pack_file.read_text(encoding="utf-8"))
+            pack["source_budget"]["max_total_bytes"] = 10
+            write_json(pack_file, pack)
+            with self.assertRaisesRegex(PublicationError, "total-byte budget"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+
+    def test_unmanifested_source_file_blocks_publication(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            (root / "notebooklm/packs/writing/sources/unlisted.md").write_text("Unlisted source.", encoding="utf-8")
+            with self.assertRaisesRegex(PublicationError, "source inventory contains unmanifested"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_unmanifested_metadata_file_blocks_publication(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            write_json(root / "notebooklm/packs/writing/metadata/unlisted.json", {"source_id": "unlisted"})
+            with self.assertRaisesRegex(PublicationError, "metadata inventory contains unmanifested"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_missing_related_source_reference_blocks_publication(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["related_sources"] = ["missing-source"]
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "missing related source references"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+
+    def test_per_source_word_ceiling_blocks_publication(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            source_path = root / "notebooklm/packs/writing/sources/wrt-001.md"
+            content = "# Large source\n\n" + ("word " * 500001)
+            source_path.write_text(content, encoding="utf-8")
+            digest = hashlib.sha256(content.encode("utf-8")).hexdigest()
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["rights"]["content_digest"] = digest
+            record["rights"]["scope"]["content_digest"] = digest
+            record["content_review"]["content_digest"] = digest
+            record["privacy_review"]["content_digest"] = digest
+            record["publication_approval"]["content_digest"] = digest
+            write_json(metadata, record)
+            pack_file = root / "notebooklm/packs/writing/pack.json"
+            pack = json.loads(pack_file.read_text(encoding="utf-8"))
+            pack["source_budget"]["max_total_words"] = 600000
+            write_json(pack_file, pack)
+            with self.assertRaisesRegex(PublicationError, "500,000-word source ceiling"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+
+    def test_privacy_review_must_be_approved(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["privacy_review"]["status"] = "pending"
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "privacy review is not approved"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_privacy_review_is_bound_to_exact_source_digest(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["privacy_review"]["content_digest"] = "0" * 64
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "privacy review digest does not match"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_educational_review_is_bound_to_exact_source_digest(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["content_review"]["content_digest"] = "0" * 64
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "educational review digest does not match"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+
+    def test_explicit_private_learner_data_marker_blocks_publication(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            source_path = root / "notebooklm/packs/writing/sources/wrt-001.md"
+            content = "# Practice\n\nPRIVATE_LEARNER_DATA\n"
+            source_path.write_text(content, encoding="utf-8")
+            digest = hashlib.sha256(content.encode("utf-8")).hexdigest()
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["rights"]["content_digest"] = digest
+            record["rights"]["scope"]["content_digest"] = digest
+            record["content_review"]["content_digest"] = digest
+            record["privacy_review"]["content_digest"] = digest
+            record["publication_approval"]["content_digest"] = digest
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "explicit private learner data marker"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+
+    def test_private_rights_evidence_path_is_rejected(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["rights"]["evidence_ref"] = "/Users/maintainer/private/permission.pdf"
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "rights.evidence_ref must be"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+
+    def test_private_query_parameters_in_public_evidence_url_are_rejected(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["rights"]["evidence_ref"] = "https://example.org/license?token=private"
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "rights.evidence_ref must be"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
 
 
 if __name__ == "__main__":

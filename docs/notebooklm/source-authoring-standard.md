@@ -40,8 +40,10 @@ Every source must have:
 - prerequisites;
 - related source IDs;
 - content origin;
-- publication/rights status reference;
-- educational review state;
+- publication/rights status reference and exact scope;
+- educational review state bound to the exact content digest;
+- privacy review state bound to the exact content digest;
+- separate publication approval bound to the exact content digest;
 - last reviewed date;
 - known limitations.
 
@@ -154,8 +156,9 @@ Removing a source requires a deprecation record and replacement guidance. Never 
 - [ ] Claims and citations have been checked.
 - [ ] Answer explanations match the stated learning objectives.
 - [ ] Related-source references resolve.
-- [ ] Rights status is approved for the exact operations.
-- [ ] No private learner data, secrets, or restricted source material is present.
+- [ ] Rights status is approved for the exact operations and Pack scope.
+- [ ] Educational review, privacy review, and publication approval are separately approved for the exact source digest.
+- [ ] Automated secret/private-data marker checks pass and a human reviewer confirms no private learner data or restricted source material is present.
 - [ ] Word count, file size, and Pack source budget are recorded.
 - [ ] Markdown and any PDF rendition have been checked.
 - [ ] Manual NotebookLM acceptance includes this source in a real test.

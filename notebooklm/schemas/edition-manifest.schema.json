@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://mojtaba-arvin.github.io/open-ielts-strategy/schemas/notebooklm-edition-manifest.schema.json",
+  "title": "NotebookLM Edition release manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["format", "schema_version", "edition", "release_notes_sha256", "source_commit", "packs"],
+  "properties": {
+    "format": {"const": "notebooklm-learning-edition"},
+    "schema_version": {"const": 1},
+    "edition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "version"],
+      "properties": {
+        "id": {"type": "string"},
+        "version": {"type": "string", "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"}
+      }
+    },
+    "release_notes_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "source_commit": {"type": "string", "pattern": "^[0-9a-f]{40,64}$"},
+    "packs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "version", "tag", "source_commit", "source_count", "total_word_count", "manifest_sha256", "archive", "archive_sha256"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+          "version": {"type": "string", "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"},
+          "tag": {"type": "string"},
+          "source_commit": {"type": "string", "pattern": "^[0-9a-f]{40,64}$"},
+          "source_count": {"type": "integer", "minimum": 1},
+          "total_word_count": {"type": "integer", "minimum": 1},
+          "manifest_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "archive": {"type": "string"},
+          "archive_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+        }
+      }
+    }
+  }
+}
