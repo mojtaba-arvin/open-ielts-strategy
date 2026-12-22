@@ -8,14 +8,14 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.41.31
+  version: 0.41.32
   output_type: feedback
   legal_status: cleared
   source_type: original
   source_url: ""
   source_timestamp: ""
   source_id: TR-1515
-  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA, YT-_twgTyXRQt0, YT-aIBmNDBon8k, YT-bMu5uALBPLU, YT-bmkKNP1WxTk, YT-Jas71wwiMJ0, YT-AHNJCIiq4ZM, YT-DBxU3GvCvSk, YT-DqOXJGEexw4, YT-EBjRhpS3uig, YT-FgQsqH0uDBg, YT-K3qU8qYd0yg, YT-IDBf8Abhgg0, YT-J254mwQ4-EY, YT-LWp-ZCIEgyQ, YT-NNOfpAimHAU, TR-1157, TR-1342]
+  source_ids: [TR-1023, TR-1176, TR-1207, TR-1438, TR-1515, TR-1517, TR-1533, TR-1609, YT---wivPCMhzE, YT--C7yiY-dOAo, YT-07n3jvxpAQo, TR-1349, YT-0PSyGd8ahOU, TR-1507, TR-1426, TR-1331, YT-1zfgugSTJrM, TR-1097, YT-FDPXgD-sGZ0, YT-3egZ9sBTMl4, YT-BD4zJ2Jp48E, TR-1577, TR-1445, TR-1340, TR-1152, TR-1376, TR-1402, TR-871, TR-874, TR-1186, TR-1644, TR-1298, TR-1529, TR-1418, TR-1642, TR-1299, TR-1112, TR-1551, TR-1015, YT-2vd0I_7kR_4, YT-2_KXCPOWR7E, YT-3xoBxfQzFKY, YT-5b10hLXBf7Y, YT-78qP3yTxQMc, TR-741, TR-1433, TR-1582, TR-1575, YT-1DzJ9yb5qZw, YT--FakRg0YWdo, YT--J5zMm4W5G4, YT--ZjKwgvo19o, YT-0GmeoCNA--A, YT-0R3jq-uSX1U, YT-0UK-Op4pLrM, YT-0Wfw1Bmt3lQ, YT-0_hs78yWck8, YT-0bg7LrooAYM, YT-0rMq-q_kGDY, YT-1IJEDS3f9_8, YT-1Il-Fij2Ibk, YT--WkLzgxXo4c, YT-7r_-ibWjiYA, YT-dHu5dBIkSDc, YT-mAksn4-ETlQ, YT-Tin4CYvFcC4, YT-Uonzo4Jltok, YT-UuFtYkeLSHg, YT-V8JwE9qBzJA, YT-XdPYzfnsFIA, YT-_twgTyXRQt0, YT-aIBmNDBon8k, YT-bMu5uALBPLU, YT-bmkKNP1WxTk, YT-Jas71wwiMJ0, YT-AHNJCIiq4ZM, YT-DBxU3GvCvSk, YT-DqOXJGEexw4, YT-EBjRhpS3uig, YT-FgQsqH0uDBg, YT-K3qU8qYd0yg, YT-IDBf8Abhgg0, YT-J254mwQ4-EY, YT-LWp-ZCIEgyQ, YT-NNOfpAimHAU, TR-1157, TR-1342, TR-1348]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "text-only; no-network"
@@ -444,6 +444,10 @@ When a noun is uncountable in the intended sense, do not add a regular plural `-
 Use quantifiers and measure phrases that fit uncountable nouns, such as `some`, `much`, `a lot of`, or a unit phrase like `a piece of` or `several pieces of`. When the learner needs to count individual units, name the unit rather than pluralizing the mass noun incorrectly. [Source: TR-1340] [Source: TR-1152]
 
 Distinguish **amount of** from **number of**. Use *amount of* and *a great deal of* with uncountable quantities (*an amount of research; a great deal of evidence*), and *number of* with plural countable nouns (*the number of participants; a number of people*). In formal writing, avoid *amount of people* when *number of people* is intended. Check agreement against the construction's head: *the number of participants has increased*, but *a number of participants have responded*. [Source: TR-1342]
+
+### Each and every: singular agreement
+
+Use **each** and **every** with a singular count noun and a singular verb (*every student has*; *each applicant is*). In standard written English, **each of** followed by a plural noun phrase also takes a singular verb (*each of the participants has*). Use **all** with a plural count noun and plural verb when the intended subject is the group (*all participants have*). Check the determiner, noun form, and verb agreement together; do not write *every students are* or *each of the participants have*. [Source: TR-1348]
 
 Distinguish a mass reference from individual countable items where English permits both. For example, `hair` can refer to hair collectively or to individual strands; the appropriate article, plural form, and verb agreement follow the chosen meaning. Do not mark a valid count use as wrong merely because the same noun is often uncountable. [Source: TR-1340] [Source: TR-1152]
 
