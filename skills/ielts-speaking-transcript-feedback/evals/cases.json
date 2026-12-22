@@ -6010,5 +6010,20 @@
       "limits_correction_to_standalone_prefer_both": 1,
       "avoids_forcing_a_choice": 1
     }
+  },
+  {
+    "id": "speaking-distinguish-would-functions-from-ordinary-future-will",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1247"
+    ],
+    "input": "A learner says: (1) 'I would go hiking this weekend' when making a definite plan; (2) 'If the weather were clear, I would go hiking'; (3) 'When I was young, we would visit the lake every summer'; and (4) replies 'Would you like to join us?' with 'I would.' Explain the different uses.",
+    "expected": "Explain that ordinary definite future plans usually use a form such as 'I will go' or 'I'm going to go' rather than using would as a generic future substitute. In (2), would marks a hypothetical result; in (3), it describes a repeated past habit; and in (4), 'I would' can be a context-dependent short form of 'I would like to'. Distinguish these functions from future-in-the-past and assess the surrounding context rather than treating every instance of would as wrong.",
+    "rubric": {
+      "rejects_would_as_generic_future_replacement": 1,
+      "identifies_hypothetical_conditional_use": 1,
+      "identifies_past_habitual_use": 1,
+      "recognizes_contextual_elliptical_willingness_response": 1
+    }
   }
 ]
