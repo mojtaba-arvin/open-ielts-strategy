@@ -5794,5 +5794,21 @@
       "discourages_unnecessary_adjective_stacking": 1,
       "rejects_adjective_count_as_score_shortcut": 1
     }
+  },
+  {
+    "id": "speaking-repair-audibility-with-a-polite-volume-request",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-YfVcay1Oz3E"
+    ],
+    "input": "During a Speaking test, the candidate cannot hear the examiner clearly because the voice is too quiet or muffled. They ask whether they should guess, stay silent, or make a long explanation.",
+    "expected": "Recommend a brief, polite request for the examiner to speak more loudly or repeat the question, optionally giving a short reason that the voice is difficult to hear. Once audible, answer the question directly. Distinguish this from not understanding the question's meaning, which may call for repetition or an appropriate clarification. Do not claim that a particular phrase guarantees a score or prescribe an elaborate vocabulary display.",
+    "rubric": {
+      "identifies_audibility_as_distinct_from_comprehension": 1,
+      "recommends_polite_request_for_more_volume_or_repetition": 1,
+      "keeps_repair_brief_and_respectful": 1,
+      "returns_to_answer_once_audible": 1,
+      "avoids_score_guarantee_or_vocab_showcase": 1
+    }
   }
 ]
