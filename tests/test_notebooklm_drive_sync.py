@@ -387,17 +387,17 @@ class DriveSyncTests(unittest.TestCase):
                 }
             ),
             URLError("response lost after server accepted the chunk"),
-            response(308, {}, {"Range": "bytes=0-262143"}),
+            response(308, {}, {"Range": "bytes=0-5242879"}),
             response(payload=metadata),
         )
         api = GoogleDriveApi(
             lambda: "private-access-token",
             transport=transport,
-            chunk_size=256 * 1024,
+            chunk_size=5 * 1024 * 1024,
         )
         with tempfile.TemporaryDirectory() as temporary:
             path = Path(temporary) / "large.pdf"
-            path.write_bytes(b"x" * (512 * 1024))
+            path.write_bytes(b"x" * (6 * 1024 * 1024))
             result = api.upload_file(
                 path,
                 metadata={"name": "large.pdf", "parents": ["folder"]},
@@ -408,10 +408,16 @@ class DriveSyncTests(unittest.TestCase):
             [call["method"] for call in transport.calls],
             ["POST", "PUT", "PUT", "PUT"],
         )
-        self.assertEqual(len(transport.calls[1]["body"]), 256 * 1024)
+        self.assertEqual(len(transport.calls[1]["body"]), 5 * 1024 * 1024)
         self.assertEqual(len(transport.calls[2]["body"]), 0)
-        self.assertEqual(len(transport.calls[3]["body"]), 256 * 1024)
-        self.assertIn("bytes 262144-524287/524288", transport.calls[3]["headers"]["Content-Range"])
+        self.assertEqual(
+            transport.calls[2]["headers"]["Content-Range"], "bytes */6291456"
+        )
+        self.assertEqual(len(transport.calls[3]["body"]), 1 * 1024 * 1024)
+        self.assertIn(
+            "bytes 5242880-6291455/6291456",
+            transport.calls[3]["headers"]["Content-Range"],
+        )
 
     def test_multipart_write_does_not_replay_ambiguous_server_failure(self):
         transport = FakeTransport(
