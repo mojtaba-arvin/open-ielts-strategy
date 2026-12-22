@@ -11,7 +11,8 @@ import sys
 import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
-from urllib.parse import urlsplit, PurePosixPath
+from pathlib import PurePosixPath
+from urllib.parse import urlsplit
 
 PUBLISHER_VERSION = "0.1.0"
 SEMVER = re.compile(r"^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$")
