@@ -5826,5 +5826,21 @@
       "requires_genuine_relevant_follow_up": 1,
       "rejects_forced_filler_or_fabricated_anecdote": 1
     }
+  },
+  {
+    "id": "speaking-preserve-privacy-with-a-relevant-true-cue-card-example",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-Ze91-mCPfbc"
+    ],
+    "input": "A Part 2 cue card asks the learner to describe a time they gave someone advice. The most recent example involves a close family member's private difficulty, and the learner does not want to disclose it. They ask whether they must share that story or invent another one.",
+    "expected": "Explain that the learner does not need to disclose sensitive personal information. They can choose another truthful experience that still directly fits the cue card, or share only non-sensitive details from the relevant event. Check that the alternative covers the requested action, person, and context; do not pivot to a loosely related story or fabricate details.",
+    "rubric": {
+      "respects_candidate_privacy": 1,
+      "offers_another_truthful_relevant_example_or_limited_disclosure": 1,
+      "preserves_all_defining_cue_card_requirements": 1,
+      "rejects_unrelated_pivot": 1,
+      "rejects_fabrication": 1
+    }
   }
 ]

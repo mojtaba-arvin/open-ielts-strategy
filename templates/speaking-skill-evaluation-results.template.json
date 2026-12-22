@@ -2512,5 +2512,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-preserve-privacy-with-a-relevant-true-cue-card-example",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

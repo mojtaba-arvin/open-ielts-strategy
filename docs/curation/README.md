@@ -468,3 +468,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 205 — Brief repair of an audibility problem in Speaking](knowledge-curation-batch-205.md)
 
 - [Batch 206 — Distinguishing *fun* and *funny* in Speaking](knowledge-curation-batch-206.md)
+
+- [Batch 207 — Privacy-preserving selection of a relevant Speaking cue-card example](knowledge-curation-batch-207.md)
