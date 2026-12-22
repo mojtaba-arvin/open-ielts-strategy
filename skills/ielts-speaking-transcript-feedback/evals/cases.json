@@ -5732,5 +5732,20 @@
       "returns_to_the_actual_question": 1,
       "avoids_unrelated_tangent_and_score_claim": 1
     }
+  },
+  {
+    "id": "speaking-distinguish-exhausted-exhausting-and-exhaustive",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-GIjsdEn7jSM"
+    ],
+    "input": "Review this synthetic spoken response: 'After the hike, I was exhausting. The hike was exhausted, and I made an exhaustive list because I was tired.'",
+    "expected": "Correct the intended meanings: the speaker was exhausted, the hike was exhausting, and an exhaustive list is a comprehensive or thorough list. Explain that -ed often describes an affected state and -ing often describes a cause, but this is a useful pattern rather than a universal rule; check the established meaning of each word.",
+    "rubric": {
+      "identifies_affected_state_form": 1,
+      "identifies_cause_form": 1,
+      "distinguishes_exhaustive_as_comprehensive": 1,
+      "avoids_overgeneralizing_suffix_rule": 1
+    }
   }
 ]
