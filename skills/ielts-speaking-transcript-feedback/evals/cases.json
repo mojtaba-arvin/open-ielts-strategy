@@ -5763,5 +5763,20 @@
       "distinguishes_all_of_construction": 1,
       "gives_focused_actionable_feedback": 1
     }
+  },
+  {
+    "id": "speaking-prepare-authentic-memory-cues-without-scripting",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1626"
+    ],
+    "input": "A learner may be asked about high school or childhood, but those memories are distant. They ask whether to invent a detailed story or memorize a complete answer before the IELTS Speaking test.",
+    "expected": "Recommend briefly refreshing a few genuine memory anchors before test day (for example, a class, teacher, activity, place, or overall impression) and using them flexibly if a relevant question appears. Do not memorize a full script or fabricate missing facts. If details remain unclear during the test, acknowledge that honestly and share only what is genuinely remembered.",
+    "rubric": {
+      "recommends_genuine_memory_anchors": 1,
+      "frames_anchors_as_flexible_not_scripted": 1,
+      "rejects_fabrication": 1,
+      "handles_incomplete_recall_honestly": 1
+    }
   }
 ]

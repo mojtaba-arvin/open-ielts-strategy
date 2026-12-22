@@ -2488,5 +2488,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-prepare-authentic-memory-cues-without-scripting",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
