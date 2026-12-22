@@ -9,11 +9,11 @@ compatibility: >-
   Text-first coaching with learner-side audio practice; no external tools,
   audio storage, or automatic pronunciation scoring required.
 metadata:
-  version: 0.6.5
+  version: 0.6.6
   output_type: pronunciation-practice
   legal_status: original
   source_type: user-supplied-private-reference
-  source_ids: [TR-1158, YT-hV0mjc23PLY, TR-1415, TR-1428, YT-BFmcx1wya5c, TR-1184, YT--6dKRVTiECk, YT-1qqq9YrkSIw, YT-I-BGzRZtKoY, YT-L4hZVByJvvs, YT-gJu3RcJiRg8, YT-6-CcOmoe2EU]
+  source_ids: [TR-1158, YT-k4Xlzup_Cgg, YT-hV0mjc23PLY, TR-1415, TR-1428, YT-BFmcx1wya5c, TR-1184, YT--6dKRVTiECk, YT-1qqq9YrkSIw, YT-I-BGzRZtKoY, YT-L4hZVByJvvs, YT-gJu3RcJiRg8, YT-6-CcOmoe2EU]
   source_url: ""
   source_timestamp: ""
   source_id: ""
@@ -102,6 +102,11 @@ the learner select one feature to practise first.
    Listening awareness and production practice can support one another, but
    do not assume that difficulty in one automatically proves difficulty in
    the other. [Source: TR-1158]
+
+
+## Meaning-focused sentence stress
+
+Treat sentence stress as a choice shaped by the speaker's intended message, not a fixed rule that every content word must always be stressed. Content words often carry prominence, but a speaker may shift stress to contrast, correct, or highlight a particular detail; even a normally unstressed grammatical word can receive emphasis when the meaning calls for it. In practice, ask what information the speaker wants the listener to notice, then mark and practise that focus in context. For example, contrastive stress can distinguish “I said TO her” from “I said ABOUT her,” even though the preposition is a function word. Avoid prescribing one stress pattern without the sentence's intended meaning, and do not equate louder or faster delivery with better communication. [Source: YT-k4Xlzup_Cgg]
 
 
 ## Recording-led target selection

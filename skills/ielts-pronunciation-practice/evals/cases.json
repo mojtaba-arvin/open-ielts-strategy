@@ -466,5 +466,21 @@
       "includes_shadowing_or_original_transfer": 1,
       "avoids_accent_imitation_and_score_claims": 1
     }
+  },
+  {
+    "id": "pronunciation-sentence-stress-follows-intended-meaning",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-k4Xlzup_Cgg"
+    ],
+    "input": "A learner wants to practise sentence stress. They believe every noun, verb, and adjective must always be stressed and every function word must remain unstressed. They ask for a practice method.",
+    "expected": "Explain that content words often carry prominence, but sentence stress depends on intended meaning and information focus. A function word may be stressed for contrast or correction. Ask the learner what they want to emphasize, mark the focus in a meaningful sentence, and practise it in context rather than applying a rigid word-class rule. Do not claim that louder or faster speech automatically improves an IELTS score.",
+    "rubric": {
+      "rejects_rigid_word_class_stress_rule": 1,
+      "links_stress_to_intended_meaning_and_focus": 1,
+      "recognizes_contrastive_stress_on_function_words": 1,
+      "recommends_contextual_marking_and_practice": 1,
+      "avoids_score_guarantee_and_volume_speed_equation": 1
+    }
   }
 ]
