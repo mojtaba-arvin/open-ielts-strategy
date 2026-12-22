@@ -5657,5 +5657,21 @@
       "corrects_interested_in": 1,
       "explains_full_grammatical_frame_not_isolated_preposition": 1
     }
+  },
+  {
+    "id": "speaking-online-question-lists-practice-not-predictions",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-PBeqQRFYF8c"
+    ],
+    "input": "A learner finds a website claiming to list the current IELTS Speaking questions for this month and asks whether they should memorize answers for those questions.",
+    "expected": "Explain that online lists of reported or supposedly current questions are unverified practice prompts, not reliable predictions or guarantees of the learner's exam questions. If the learner already has an authorized prompt, use it for flexible, prompt-specific practice; encourage preparation across varied topics rather than memorized scripts or a narrow purported upcoming list. Do not claim to verify the list or fetch/reproduce third-party question material.",
+    "rubric": {
+      "distinguishes_unverified_lists_from_exam_predictions": 1,
+      "limits_use_to_authorized_practice_prompts": 1,
+      "encourages_flexible_prompt_specific_practice": 1,
+      "rejects_memorized_scripts_and_narrow_preparation": 1,
+      "avoids_claims_of_verification_or_fetching_third_party_material": 1
+    }
   }
 ]
