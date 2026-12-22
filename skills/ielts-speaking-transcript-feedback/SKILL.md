@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.68.66
+  version: 1.68.67
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
@@ -1017,7 +1017,7 @@ Use precise terms when a learner discusses transport and road conditions. *Traff
 
 ## Natural, direct openings for Part 2
 
-Begin a Part 2 long turn with one natural sentence that identifies the experience or chosen interpretation and leads into the account. A brief, meaning-preserving paraphrase of the cue card can help establish the connection, but avoid meta-introductions such as “In this answer I will talk about…”. Do not force a conditional or ornate opening merely to display range; move promptly into the relevant event and details. [Source: YT-LqS4OYnefi4]
+Begin a Part 2 long turn with one natural, topic-relevant sentence that identifies the experience or chosen interpretation and leads into the account. A brief, meaning-preserving paraphrase of the cue card can establish the connection, but do not read the cue card or repeat its bullet points verbatim. Avoid meta-introductions such as “In this answer I will talk about…”, and use a brief reaction only when it is genuine and relevant. Do not force a conditional, ornate, or memorized universal opener merely to display range; move promptly into the relevant event and details, and never invent a recent event to make an opening sound engaging. [Source: YT-LqS4OYnefi4] [Source: TR-1360]
 
 ## Question difficulty is not a Speaking band signal
 
@@ -1185,10 +1185,6 @@ Public procedure references: [Cambridge English IELTS FAQs](https://www.cambridg
 
 
 
-
-## Natural openings for Speaking Part 2
-
-Begin with a natural, topic-relevant statement or a genuine reaction that leads into the story. Avoid speech-like meta-openers such as announcing that you are about to talk about the topic, and do not read the cue card or repeat its bullet points as your opening. A brief reaction is useful only when it is genuine and fits the topic; do not memorize a universal opener or invent a recent event to make one sound engaging. [Source: TR-1360]
 
 ## Make specialist terms understandable
 
