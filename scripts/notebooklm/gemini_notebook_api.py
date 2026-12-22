@@ -9,6 +9,7 @@ OAuth tokens are supplied by the caller and are never persisted or logged.
 from __future__ import annotations
 
 import hashlib
+import ipaddress
 import json
 import mimetypes
 import os
@@ -139,6 +140,55 @@ def _validate_resource_name(value: str, prefix: str, label: str) -> str:
     return value
 
 
+def _validate_notebook_name(value: str, label: str = "notebook name") -> str:
+    name = _validate_resource_name(value, "notebooks/", label)
+    if name.count("/") != 1:
+        raise ValueError(f"{label} must be notebooks/{{notebook}}")
+    return name
+
+
+def _validate_public_https_url(value: str) -> str:
+    if not isinstance(value, str):
+        raise ValueError("web_url must be a public HTTPS URL")
+    parsed = urlsplit(value)
+    try:
+        parsed.port
+    except ValueError as exc:
+        raise ValueError("web_url must contain a valid port") from exc
+    if (
+        parsed.scheme != "https"
+        or not parsed.hostname
+        or parsed.username is not None
+        or parsed.password is not None
+        or parsed.fragment
+    ):
+        raise ValueError("web_url must be a public HTTPS URL without embedded credentials or fragments")
+    host = parsed.hostname.lower().rstrip(".")
+    if host == "localhost" or host.endswith((".localhost", ".local")):
+        raise ValueError("web_url must use a publicly reachable host")
+    try:
+        address = ipaddress.ip_address(host)
+    except ValueError:
+        pass
+    else:
+        if not address.is_global:
+            raise ValueError("web_url must not target a private or non-public IP address")
+    return host
+
+
+def _read_upload_file(path: Path) -> bytes:
+    if path.is_symlink() or not path.is_file():
+        raise ValueError("upload file must exist and be a regular non-symlink file")
+    size = path.stat().st_size
+    if size <= 0 or size > MAX_UPLOAD_BYTES:
+        raise ValueError("upload file must be between 1 byte and 200 MiB")
+    with path.open("rb") as handle:
+        content = handle.read(MAX_UPLOAD_BYTES + 1)
+    if not content or len(content) > MAX_UPLOAD_BYTES:
+        raise ValueError("upload file must be between 1 byte and 200 MiB")
+    return content
+
+
 def _safe_display_name(value: str) -> str:
     if not isinstance(value, str) or not value.strip():
         raise ValueError("display_name is required")
@@ -177,9 +227,12 @@ class NotebookLMStateStore:
         self.path = Path(path).expanduser()
 
     def _read(self) -> dict:
+        if self.path.is_symlink():
+            raise NotebookLMApiError("private NotebookLM state must not be a symlink")
         if not self.path.exists():
             return {"schema_version": 1, "notebooks": {}, "sources": {}}
         try:
+            os.chmod(self.path, 0o600)
             value = json.loads(self.path.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError) as exc:
             raise NotebookLMApiError(f"unable to read private NotebookLM state: {exc}") from exc
@@ -522,7 +575,7 @@ class GeminiNotebookApi:
         return self._json_request(
             "POST",
             "v1/notebooks",
-            {"display_name": _safe_display_name(display_name)},
+            {"displayName": _safe_display_name(display_name)},
         )
 
     def create_notebook_once(
@@ -578,19 +631,19 @@ class GeminiNotebookApi:
         return notebook
 
     def get_notebook(self, name: str) -> dict:
-        name = _validate_resource_name(name, "notebooks/", "notebook name")
+        name = _validate_notebook_name(name, "notebook name")
         return self._json_request("GET", "v1/" + name)
 
     def update_notebook_display_name(
         self, name: str, display_name: str, *, authorized: bool = False
     ) -> dict:
         self._require_authorized(authorized)
-        name = _validate_resource_name(name, "notebooks/", "notebook name")
+        name = _validate_notebook_name(name, "notebook name")
         query = urlencode({"updateMask": "displayName"})
         return self._json_request(
             "PATCH",
             "v1/" + name + "?" + query,
-            {"name": name, "display_name": _safe_display_name(display_name)},
+            {"name": name, "displayName": _safe_display_name(display_name)},
         )
 
     def list_sources(
@@ -649,16 +702,11 @@ class GeminiNotebookApi:
             raise ValueError("parent must be notebooks/{notebook}")
         if (web_url is None) == (text_content is None):
             raise ValueError("provide exactly one of web_url or text_content")
-        payload = {"display_name": _safe_display_name(display_name)}
+        payload = {"displayName": _safe_display_name(display_name)}
         if web_url is not None:
-            if not isinstance(web_url, str):
-                raise ValueError("web_url must be a public HTTPS URL")
+            host = _validate_public_https_url(web_url)
             if mime_type is not None:
                 raise ValueError("mime_type applies only to text_content sources")
-            parsed_url = urlsplit(web_url)
-            if parsed_url.scheme != "https" or not parsed_url.hostname:
-                raise ValueError("web_url must be a public HTTPS URL")
-            host = parsed_url.hostname.lower()
             if host in {
                 "drive.google.com",
                 "docs.google.com",
@@ -668,7 +716,7 @@ class GeminiNotebookApi:
                     "Google Drive URLs are not supported as personal API sources; "
                     "use the separate Drive workflow"
                 )
-            payload["web_content"] = {"url": web_url}
+            payload["webContent"] = {"url": web_url}
         else:
             if not isinstance(text_content, str) or not text_content.strip():
                 raise ValueError("text_content must be non-empty text")
@@ -682,9 +730,9 @@ class GeminiNotebookApi:
                 "text/markdown",
             }:
                 raise ValueError("text sources support only text/plain or text/markdown")
-            payload["text_content"] = {"content": text_content}
+            payload["textContent"] = {"content": text_content}
             if mime_type:
-                payload["mime_type"] = mime_type
+                payload["mimeType"] = mime_type
         response = self._json_request(
             "POST", "v1/" + parent + "/sources", payload
         )
@@ -738,19 +786,15 @@ class GeminiNotebookApi:
         if parent.count("/") != 1:
             raise ValueError("parent must be notebooks/{notebook}")
         path = Path(file_path).expanduser()
-        if not path.is_file():
-            raise ValueError("upload file must exist and be a regular file")
-        size = path.stat().st_size
-        if size <= 0 or size > MAX_UPLOAD_BYTES:
-            raise ValueError("upload file must be between 1 byte and 200 MiB")
         selected_mime = mime_type or mimetypes.guess_type(path.name)[0]
         if selected_mime not in SUPPORTED_UPLOAD_TYPES and not (
             isinstance(selected_mime, str) and selected_mime.startswith("audio/")
         ):
             raise ValueError("file type is not in the official NotebookLM upload allowlist")
+        file_bytes = _read_upload_file(path)
         return self._upload_source_bytes(
             parent,
-            path.read_bytes(),
+            file_bytes,
             display_name=display_name or path.name,
             mime_type=selected_mime,
         )
@@ -780,14 +824,9 @@ class GeminiNotebookApi:
         display_name = _safe_display_name(display_name)
         file_bytes = None
         if web_url is not None:
-            if not isinstance(web_url, str):
-                raise ValueError("web_url must be a public HTTPS URL")
+            host = _validate_public_https_url(web_url)
             if mime_type is not None:
                 raise ValueError("mime_type applies only to text_content sources")
-            parsed_url = urlsplit(web_url)
-            if parsed_url.scheme != "https" or not parsed_url.hostname:
-                raise ValueError("web_url must be a public HTTPS URL")
-            host = parsed_url.hostname.lower()
             if host in {"drive.google.com", "docs.google.com", "drive.usercontent.google.com"}:
                 raise NotebookLMUnsupportedOperationError(
                     "Google Drive URLs are not supported by the personal NotebookLM API"
@@ -808,18 +847,13 @@ class GeminiNotebookApi:
             digest_source = selected_mime + ":" + text_content
         else:
             path = Path(file_path).expanduser()
-            if not path.is_file():
-                raise ValueError("upload file must exist and be a regular file")
-            size = path.stat().st_size
-            if size <= 0 or size > MAX_UPLOAD_BYTES:
-                raise ValueError("upload file must be between 1 byte and 200 MiB")
             selected_mime = mime_type or mimetypes.guess_type(path.name)[0]
             if selected_mime not in SUPPORTED_UPLOAD_TYPES and not (
                 isinstance(selected_mime, str)
                 and selected_mime.startswith("audio/")
             ):
                 raise ValueError("file type is not in the official NotebookLM upload allowlist")
-            file_bytes = path.read_bytes()
+            file_bytes = _read_upload_file(path)
             digest_source = selected_mime + ":" + hashlib.sha256(file_bytes).hexdigest()
 
         digest = hashlib.sha256(digest_source.encode("utf-8")).hexdigest()
