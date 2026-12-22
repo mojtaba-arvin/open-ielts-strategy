@@ -638,7 +638,7 @@ class GeminiNotebookApi:
         self, name: str, display_name: str, *, authorized: bool = False
     ) -> dict:
         self._require_authorized(authorized)
-        name = _validate_resource_name(name, "notebooks/", "notebook name")
+        name = _validate_notebook_name(name, "notebook name")
         query = urlencode({"updateMask": "displayName"})
         return self._json_request(
             "PATCH",
@@ -702,7 +702,7 @@ class GeminiNotebookApi:
             raise ValueError("parent must be notebooks/{notebook}")
         if (web_url is None) == (text_content is None):
             raise ValueError("provide exactly one of web_url or text_content")
-        payload = {"display_name": _safe_display_name(display_name)}
+        payload = {"displayName": _safe_display_name(display_name)}
         if web_url is not None:
             host = _validate_public_https_url(web_url)
             if mime_type is not None:
@@ -824,14 +824,9 @@ class GeminiNotebookApi:
         display_name = _safe_display_name(display_name)
         file_bytes = None
         if web_url is not None:
-            if not isinstance(web_url, str):
-                raise ValueError("web_url must be a public HTTPS URL")
+            host = _validate_public_https_url(web_url)
             if mime_type is not None:
                 raise ValueError("mime_type applies only to text_content sources")
-            parsed_url = urlsplit(web_url)
-            if parsed_url.scheme != "https" or not parsed_url.hostname:
-                raise ValueError("web_url must be a public HTTPS URL")
-            host = parsed_url.hostname.lower()
             if host in {"drive.google.com", "docs.google.com", "drive.usercontent.google.com"}:
                 raise NotebookLMUnsupportedOperationError(
                     "Google Drive URLs are not supported by the personal NotebookLM API"
