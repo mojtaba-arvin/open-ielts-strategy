@@ -2566,5 +2566,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-express-equal-preference-without-prefer-both",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
