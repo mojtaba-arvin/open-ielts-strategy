@@ -5872,5 +5872,36 @@
       "prioritizes_listener_comprehension": 1,
       "avoids_unexplained_jargon_and_assumed_followup": 1
     }
+  },
+  {
+    "id": "speaking-part-two-narrative-without-formal-essay-conclusion",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1091"
+    ],
+    "input": "A learner plans a Part 2 response as a formal essay with an introduction, body, and conclusion. They intend to summarize the same points again at the end even if the story has already reached its outcome.",
+    "expected": "Explain that a spoken Part 2 long turn does not need an essay-like structure or a formal conclusion. Use a coherent progression through context, the central event, relevant details, and outcome; add a brief reflection only if natural. Avoid repeated summaries and padding, and finish naturally when the account is complete while allowing the examiner to control the end of the turn.",
+    "rubric": {
+      "rejects_mandatory_essay_structure": 1,
+      "preserves_coherent_narrative_progression": 1,
+      "avoids_repeated_summary_and_padding": 1,
+      "allows_natural_completion_without_forced_closing": 1
+    }
+  },
+  {
+    "id": "speaking-use-accurate-direct-speech-in-a-personal-narrative",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-c_LqcsXsyJU"
+    ],
+    "input": "A learner is describing a real travel problem in Part 2 and remembers one short sentence a staff member said. They ask whether including the sentence could make the story clearer, but they are not certain of the exact wording.",
+    "expected": "Explain that a short line of direct speech can make the interaction concrete when the words are accurately remembered. If the exact wording is uncertain, paraphrase or use reported speech rather than inventing a quotation. Keep the register natural and avoid exaggerated character voices. Do not claim that quoting automatically raises pronunciation or fluency scores; audio is needed to assess vocal variation.",
+    "rubric": {
+      "recognizes_direct_speech_as_optional_narrative_detail": 1,
+      "requires_accurate_quote_or_paraphrase": 1,
+      "avoids_fabricated_dialogue": 1,
+      "recommends_natural_non_exaggerated_delivery": 1,
+      "respects_transcript_only_audio_assessment_boundary": 1
+    }
   }
 ]
