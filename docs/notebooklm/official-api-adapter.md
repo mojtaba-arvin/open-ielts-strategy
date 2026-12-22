@@ -80,6 +80,9 @@ private state file stores only resource IDs, content digests, display names,
 MIME types, and timestamps; it is written with owner-only permissions. Keep it
 outside the repository and back it up only through a private mechanism.
 
+
+The adapter rejects web URLs with embedded credentials or fragments, local hostnames, and private/non-public IP literals. It also rejects Google Drive URL hosts; Drive remains a separate integration. Public reachability is ultimately enforced by Google's API. Local upload paths must be regular non-symlink files, and the reader enforces the byte limit while reading. Existing state files are changed to mode `0600`; symlink state paths are rejected.
+
 ## Idempotency and recovery
 
 - Prefer `create_notebook_once` and `add_source_once` over the low-level
