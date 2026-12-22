@@ -5964,5 +5964,21 @@
       "prioritizes_intelligibility_and_register": 1,
       "does_not_mark_full_forms_as_wrong": 1
     }
+  },
+  {
+    "id": "speaking-express-equal-preference-without-prefer-both",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1343"
+    ],
+    "input": "The examiner asks, 'Do you prefer chocolate or strawberry ice cream?' The learner genuinely enjoys both equally and answers, 'I prefer both.' They ask how to express this naturally without inventing a preference.",
+    "expected": "Explain that they do not have to choose one. Suggest 'I like both', 'I enjoy both equally', or 'I don't really have a preference between the two.' If the choice depends on context, they can briefly explain when each is preferable. Clarify that 'I prefer both' is not a complete standalone answer to this either/or question, while 'I prefer both of them to...' can be grammatical when a third comparison is supplied.",
+    "rubric": {
+      "allows_an_honest_no_single_preference_answer": 1,
+      "offers_natural_alternatives": 1,
+      "explains_context_dependent_choice_if_relevant": 1,
+      "limits_correction_to_standalone_prefer_both": 1,
+      "avoids_forcing_a_choice": 1
+    }
   }
 ]
