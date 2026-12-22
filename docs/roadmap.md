@@ -59,37 +59,44 @@ The closed PRs #541, #544, #552, and #553 were superseded only after their usefu
 
 - The source-review ledger now reconciles all 1,279 opaque source identifiers: 1,279 reviewed, 0 unverified, and 138 integrated into maintained Skills/evaluations. Review coverage does not mean every source produced a new finding and does not establish publication rights.
 - The current `skills.lock` was read directly from `main`: Writing Feedback v0.41.20 (74 source IDs; 213 cases), Speaking Transcript Feedback v1.68.27 (143; 374), Reading Strategy v1.8.5 (21; 90), Listening Strategy v0.25.1 (28; 102), Pronunciation Practice v0.6.4 (11; 35), Study Planning v0.18.1 (26; 67), Knowledge Curator v0.8.0 (4; 33), and Skill Authoring v0.2.0 (0; 16). Skill frontmatter versions match the lockfile for all eight Skills.
-- The Writing, Speaking, Reading, Listening, and Pronunciation result-template row counts currently match their case inventories (213, 374, 90, 102, and 35 respectively). This is structural parity only; result rows are not model-run evidence.
+- The Writing, Speaking, Reading, Listening, and Pronunciation result-template row counts currently match their case inventories (225, 408, 91, 108, and 36 respectively). This is structural parity only; result rows are not model-run evidence.
 - The latest `main` CI run for `a6140581e9a47065c021e11ee2fcef29f0610e10` succeeded: [run #50280604529](https://github.com/mojtaba-arvin/open-ielts-strategy/actions/runs/50280604529).
 - Remaining product validation is external to repository automation: fixed-model paired comparisons and learner-private practice/review. Do not invent model outputs, learner participation, or educational outcomes. Issue #423 remains open for those evidence gates.
+
+### Verified status refresh — 2026-12-22
+
+- The live default branch was inspected at `222f5ee944a1ff9b2f1d898763e6f87175e0f39a`.
+- The source-review ledger records **1,279 reviewed, 0 unverified, and 195 integrated source IDs (15.25%)**. The integrated-ID set is reconciled with `skills.lock`; one truncated opaque source ID was corrected to the exact reviewed inventory ID. Review/integration traceability is not a rights clearance or permission to redistribute source material.
+- Current locked Skill versions, source counts, and synthetic case counts are listed below. All five result templates have exact ordered parity with their case inventories and remain blank: Writing 225, Speaking 408, Reading 91, Listening 108, and Pronunciation 36.
+- This update contains no source text, captions, quotations, source filenames, or private paths.
 
 ### Current locked Skill revisions
 
 | Skill | Locked version | Registered source IDs | Synthetic cases |
 |---|---:|---:|---:|
-| Writing Feedback | 0.41.20 | 74 | 213 |
-| Speaking Transcript Feedback | 1.68.27 | 143 | 374 |
-| Reading Strategy | 1.8.5 | 21 | 90 |
-| Listening Strategy | 0.25.1 | 28 | 102 |
-| Study Planning | 0.18.1 | 26 | 67 |
-| Pronunciation Practice | 0.6.4 | 11 | 35 |
+| Writing Feedback | 0.41.29 | 85 | 225 |
+| Speaking Transcript Feedback | 1.68.54 | 176 | 408 |
+| Reading Strategy | 1.8.6 | 22 | 91 |
+| Listening Strategy | 0.25.7 | 35 | 108 |
+| Study Planning | 0.18.7 | 33 | 75 |
+| Pronunciation Practice | 0.6.5 | 12 | 36 |
 | Knowledge Curator | 0.8.0 | 4 | 33 |
 | Skill Authoring | 0.2.0 | 0 | 16 |
 
-Five blank result templates exactly match their corresponding Writing, Speaking, Reading, Listening, and Pronunciation case IDs in order, with no duplicate case IDs. Study Planning has a 67-case synthetic inventory but is not part of those five result-template parity checks. These are repository-level regression checks only.
+Five blank result templates exactly match their corresponding Writing, Speaking, Reading, Listening, and Pronunciation case IDs in order, with no duplicate case IDs. Study Planning has a 75-case synthetic inventory but is not part of those five result-template parity checks. These are repository-level regression checks only.
 
 The public curation index is a partial navigation aid, not a processing manifest. The merged [source-review ledger](curation/source-review-ledger.json) now reconciles the complete 1,279-ID inventory: 1,279 reviewed, 0 unverified, and 138 integrated source identifiers. This is traceability/review coverage, not a rights clearance, proof that every source contributed a publishable finding, or authorization to redistribute source material. The separate Issue #423 processing snapshot dated 2026-12-16 (181 processed, 65 reviewed with no new finding, 1,033 pending, 29 identity-review items, and 14 unresolved episode-collision groups) is historical and is superseded by the 2026-12-18 complete-inventory reconciliation. The newer reconciliation records review coverage, not a new rights determination or a claim that every source yielded new guidance. Issue [#495](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/495) remains a non-blocking public source-registry metadata task; its two generic records are intentionally not treated as the complete curation inventory.
 
 | Priority | Repository evidence | Remaining acceptance gate |
 |---|---|---|
-| P0 — Writing | Writing Feedback v0.41.20 is locked with 74 registered source IDs and 213 synthetic cases; its blank result template contains 213 rows. | Run the paired baseline/with-Skill comparison using the exact v0.41.20 Skill text and a fixed model/settings record. Each of the 213 cases requires fresh isolated baseline and with-Skill runs plus rubric judgments; repository CI does not generate those model outputs. Complete private practice across relevant Writing task subtypes and retain only a non-identifying private summary. No paired model comparison or learner outcome is recorded. |
+| P0 — Writing | Writing Feedback v0.41.29 is locked with 85 registered source IDs and 225 synthetic cases; its blank result template contains 225 rows. | Run the paired baseline/with-Skill comparison using the exact v0.41.20 Skill text and a fixed model/settings record. Each of the 213 cases requires fresh isolated baseline and with-Skill runs plus rubric judgments; repository CI does not generate those model outputs. Complete private practice across relevant Writing task subtypes and retain only a non-identifying private summary. No paired model comparison or learner outcome is recorded. |
 | P1 — Author/review/revision | The [Chat-first Skill workflow](chat-first-skill-workflow.md) and Skill Authoring v0.2.0 define proposal, user review, practice, revision, versioning, and reuse. | Exercise the complete loop with a real user iteration: review a proposed change, practice it, incorporate feedback, save an approved version, and confirm it can be reused in a later conversation. |
-| P2 — Speaking, Reading, Listening, Pronunciation | Speaking v1.68.27 (143 sources; 374 cases), Reading v1.8.5 (21; 90), Listening v0.25.1 (28; 102), and Pronunciation Practice v0.6.4 (11; 35) have checked-in synthetic cases and matching blank result templates. Study Planning v0.18.1 (26 sources; 67 cases) remains an additional planning module. | Run paired comparisons against each Skill's exact current locked version and complete private practice one module at a time. Keep Speaking transcript-only claims separate from audio evidence; keep Listening within its text-only contract; do not claim Pronunciation audio assessment unless audio was actually reviewed. Study Planning also needs a recorded private practice/review iteration before any usability claim. |
+| P2 — Speaking, Reading, Listening, Pronunciation | Speaking v1.68.54 (176 sources; 408 cases), Reading v1.8.6 (22; 91), Listening v0.25.7 (35; 108), and Pronunciation Practice v0.6.5 (12; 36) have checked-in synthetic cases and matching blank result templates. Study Planning v0.18.7 (33 sources; 75 cases) remains an additional planning module. | Run paired comparisons against each Skill's exact current locked version and complete private practice one module at a time. Keep Speaking transcript-only claims separate from audio evidence; keep Listening within its text-only contract; do not claim Pronunciation audio assessment unless audio was actually reviewed. Study Planning also needs a recorded private practice/review iteration before any usability claim. |
 | P3 — Outcomes | The repository distinguishes structural, synthetic, private-practice, and educational-outcome evidence; a human-review protocol defines an annotation rubric. | No outcome study is recorded as complete. Any study requires a separately reviewed design, informed consent, qualified independent raters, adequate sampling, and an analysis limited to what the design supports. |
 
 ### Execution order and dependencies
 
-1. Run the P0 paired comparison against the exact Writing Feedback v0.41.20 revision, then complete private Writing practice. Keep completed experiment files and learner material private.
+1. Run the P0 paired comparison against the exact Writing Feedback v0.41.29 revision, then complete private Writing practice. Keep completed experiment files and learner material private.
 2. Complete the P1 author/review/revision loop with a real user iteration; repository workflow definitions do not substitute for user acceptance.
 3. Run P2 paired comparisons and private practice one Skill at a time, preserving each Skill's input and modality boundaries. Include Study Planning as a distinct module rather than folding it into another Skill.
 4. Consider P3 only after the earlier evidence is available and an appropriately reviewed study can be conducted.
