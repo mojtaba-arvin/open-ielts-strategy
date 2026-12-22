@@ -1,153 +1,139 @@
-# NotebookLM API Capability and Integration Matrix
+# NotebookLM / Gemini Notebook capability matrix
 
-- Issue: #598.
-- Research baseline: 2026-12-21.
-- Recheck before implementation: Google API status, eligibility, scopes, quotas, and preview terms can change.
-- Decision: API integration is optional. Public GitHub download and learner-managed import remain the default path.
+Last revalidated: 2026-12-22 against Google's official developer documentation.
 
-## 1. Do not conflate the two Google APIs
+Google now calls the consumer product **Gemini Notebook** (formerly NotebookLM).
+Its consumer REST API is an **Early Access Public Preview** at
+`https://notebook.googleapis.com`. This is distinct from the separately licensed
+NotebookLM Enterprise API.
 
-Google documentation describes two distinct API surfaces:
+## Official API eligibility and authentication
 
-1. Gemini Notebook API for personal NotebookLM accounts, currently documented as Early Access / Public Preview.
-2. Gemini Notebook for business/enterprise APIs, a separate Google Cloud product with separate licensing, project setup, authentication, and source-management contracts.
+| Item | Current contract |
+|---|---|
+| Product | Gemini Notebook API v1, Early Access Public Preview |
+| Eligible account | Personal Google Account only during preview |
+| Google Workspace | Not supported; requests return `403 WORKSPACE_ACCOUNT_NOT_SUPPORTED` |
+| First-use requirement | The account must sign in to Gemini Notebook once before API use |
+| Authentication | OAuth 2.0 bearer token |
+| Read/write scope | `https://www.googleapis.com/auth/notebook` |
+| Read-only scope | `https://www.googleapis.com/auth/notebook.readonly` |
+| API keys | Not accepted |
+| Quota project | Send `x-goog-user-project` when using Application Default Credentials |
+| Dependencies | The adapter uses Python standard library only; OAuth token refresh is supplied by the caller |
 
-The enterprise API is not a fallback credential for the personal NotebookLM app. The Edition must detect and document which product/account class is being integrated; never silently switch products or assume Workspace eligibility.
+The API is not enabled by an API key from Google AI Studio. The caller must
+enable `notebook.googleapis.com` in a Google Cloud project, configure OAuth,
+and provide a fresh access token through the adapter's `token_provider`.
 
-Official references:
-- Personal Gemini Notebook API: https://ai.google.dev/gemini-api/docs/notebooklm
-- Personal API roadmap: https://ai.google.dev/gemini-api/docs/notebooklm/roadmap
-- Personal API quotas: https://ai.google.dev/gemini-api/docs/notebooklm/quotas
-- Enterprise Gemini Notebook API: https://cloud.google.com/gemini/enterprise/notebooklm/docs
+## Supported and unsupported operations
 
-## 2. Personal API capability matrix
+| Capability | Official personal API | Repository adapter |
+|---|---:|---:|
+| List / get notebooks | Yes | Implemented |
+| Create notebook | Yes | Implemented; explicit authorization required |
+| Rename notebook | Yes | Implemented; explicit authorization required |
+| List / get sources | Yes | Implemented |
+| Add public HTTPS page / YouTube URL | Yes | Implemented; Drive URLs are rejected |
+| Add inline text / Markdown | Yes | Implemented |
+| Upload supported local file | Yes, up to 200 MiB | Implemented with multipart upload |
+| Poll source processing state | Yes | Implemented with bounded polling |
+| Delete notebook / source | No | Unsupported |
+| Ask questions / retrieve notebook answers | No | Unsupported |
+| Read full ingested source content | No | Unsupported |
+| Add Google Drive URL as a source | No | Unsupported; use the separate Drive publishing workflow |
+| Generate Audio Overviews, slides, or other Studio artifacts | No | Unsupported |
+| Google Workspace account support | No | Unsupported during preview |
 
-The following is a dated snapshot of the personal API documentation, not a permanent guarantee.
+The official roadmap lists Workspace support, deletion, Drive URLs, notebook
+information retrieval, and artifact generation as future work. No delivery dates
+are assumed.
 
-| Capability | Documented status | Edition decision |
-|---|---|---|
-| Create Notebook | Available in preview | Optional user-authorized adapter |
-| List Notebook metadata | Available in preview | Optional inventory feature |
-| Get/update Notebook metadata | Basic operations documented | Do not assume full Notebook content retrieval |
-| Add text/Markdown source | Available | Supported candidate ingestion path |
-| Add uploaded file source | Available | Supported candidate ingestion path |
-| Add web URL source | Available | Imported text may be incomplete; verify source content |
-| Add YouTube source | Available | Requires usable/public captions or transcript |
-| List/get source metadata and status | Available | Use for import-state reporting |
-| Delete Notebook/source | Not currently supported in the personal API contract reviewed | Never promise API cleanup |
-| Add Google Drive URL directly | Roadmap / not available in reviewed personal API contract | Use Drive UI sync workflow instead |
-| Read complete Notebook content | Roadmap / not available in reviewed contract | Do not build an export or backup promise on it |
-| Generate Studio artifacts through API | Roadmap / not available in reviewed contract | Generate in NotebookLM UI |
+## Limits and quotas
 
-Basic Notebook metadata operations are not the same as reading all sources, notes, chat history, or Studio outputs. The Edition must not claim backup, full export, deletion, or complete synchronization where the API does not provide those operations.
+| Limit | Official value |
+|---|---:|
+| Maximum inline `text_content` payload | 1,000,000 bytes (1 MB) |
+| Maximum source length | 500,000 words |
+| Maximum uploaded file | 200 MiB |
+| Maximum notebook/source display name | 500 characters |
+| Per-project read requests | 100 RPM |
+| Per-project write requests | 100 RPM |
+| Per-user `CreateSource` | 20 RPM |
+| Per-user `UploadSource` | 20 uploads/minute |
+| Per-user other methods | 60 RPM per method |
 
-## 3. Account and quota constraints
+Account capacity also follows the user's subscription tier:
 
-At the research baseline:
-- Personal API access is documented for personal Google accounts; Google Workspace account support is not available in the reviewed preview contract.
-- Free account quota: up to 100 Notebooks and 50 sources per Notebook.
-- Plus: up to 200 Notebooks and 100 sources per Notebook.
-- Pro: up to 500 Notebooks and 300 sources per Notebook.
-- Ultra: up to 500 Notebooks and 600 sources per Notebook.
-- A source may be up to 500,000 words or 200 MiB, subject to the source type and current service rules.
-- Read/write project rate limits and source-creation/upload per-user rate limits apply. The reviewed quota page documents 100 RPM project-level read/write and 20 RPM per-user create/upload limits for the corresponding operations.
+| Tier | Notebooks per user | Sources per notebook |
+|---|---:|---:|
+| Free | 100 | 50 |
+| Plus | 200 | 100 |
+| Pro | 500 | 300 |
+| Ultra | 500 | 600 |
 
-These limits must be re-read from the live official quota page before every release that changes the integration. The app UI and the user's actual account quota remain authoritative.
+The adapter honours server `RetryInfo` for HTTP 429 responses and uses bounded
+exponential backoff with jitter for safe reads/updates. It does **not** replay
+ambiguous POST writes after a transport failure or 5xx response, because the
+server may already have accepted the create/upload.
 
-## 4. Enterprise API is a separate adapter
+## Repository adapter and safety contract
 
-The enterprise API is documented through Google Cloud and may support a different set of source types and management operations, including Drive-backed Docs/Slides under its own auth and licensing model.
+Implementation: `scripts/notebooklm/gemini_notebook_api.py`.
 
-Do not implement enterprise support by adding a conditional branch to the personal adapter. Use a separate adapter with:
-- explicit product identifier and eligibility checks;
-- Google Cloud project and service enablement checks;
-- organization-approved OAuth/service identity and scopes;
-- tenant boundaries and admin consent;
-- enterprise-specific source and deletion semantics;
-- separate quotas, audit, privacy, and retention controls.
+- Optional integration; the GitHub Releases / Pages pipeline does not require
+  Google credentials.
+- OAuth tokens are injected through a caller-provided function. Tokens,
+  refresh tokens, and OAuth client secrets are never written to the repository
+  or the adapter's state file.
+- Every create, update, and upload method requires `authorized=True`.
+- `NotebookLMStateStore` stores only notebook/source resource names, local
+  content digests, display names, MIME types, and timestamps. It is intended
+  for a user-controlled private path outside the repository.
+- `create_notebook_once` and `add_source_once` use the private state mapping
+  and check remote names before creating resources. A same-name/different-content
+  source is blocked because the official API cannot delete or replace sources.
+- If a POST result is ambiguous, the adapter does not retry it. It reports the
+  condition and requires the caller to inspect the NotebookLM source list and
+  explicitly reconcile it with `bind_existing_source(...,
+  verified_by_user=True, authorized=True)`.
+- The adapter does not silently fall back to unofficial browser-cookie clients
+  or undocumented endpoints.
+- File uploads use the official multipart endpoint and can buffer up to the
+  documented 200 MiB limit in memory. Resumable streaming upload is not yet
+  implemented; avoid concurrent large uploads.
 
-The public GitHub Pack workflow must remain independent of this integration.
+## Official MCP server
 
-## 5. Recommended adapter contract
+Google also publishes a remote MCP server at
+`https://notebook.googleapis.com/mcp`. It exposes notebook/source management
+tools but its file upload limit is 4 MiB. It does not provide notebook chat,
+source-content retrieval, deletion, or Studio generation. The REST adapter is
+used here for file uploads larger than the MCP limit.
 
-If and when the personal API becomes available to a consenting user, isolate it behind an adapter with operations such as:
+## Separate integrations
 
-- capability discovery and account eligibility check;
-- list notebooks;
-- create a new Notebook;
-- add a source from a Pack file or supported URL;
-- list/get source import status;
-- report unsupported operations and partial failures.
+- **NotebookLM Enterprise API:** a separate Google Cloud product with separate
+  licensing, IAM roles, endpoints, and capabilities. It is not treated as a
+  drop-in replacement for the personal API.
+- **Google Drive publishing:** a separate OAuth/Drive API adapter. The personal
+  Gemini Notebook API rejects Drive and Google Docs URLs as source URLs; a
+  Drive upload is a publishing/synchronization step, not proof that NotebookLM
+  has ingested the file.
+- **Unofficial community clients:** tools that reuse browser cookies or
+  undocumented web endpoints are not part of the default integration because
+  they can break and carry broader account-session risk.
 
-Do not expose unsupported delete, full-content export, or Studio-generation methods in the adapter interface. Do not simulate deletion by creating a replacement Notebook and claiming the old one was deleted.
+## Official references
 
-### Idempotency
+- [Gemini Notebook API overview](https://developers.google.com/notebook/docs)
+- [Authentication and OAuth scopes](https://developers.google.com/notebook/docs/authentication)
+- [REST API reference](https://developers.google.com/notebook/reference/rest)
+- [Sources, file uploads, status, and errors](https://developers.google.com/notebook/docs/sources)
+- [Rate limits and account quotas](https://developers.google.com/notebook/docs/rate-limits)
+- [API roadmap](https://developers.google.com/notebook/docs/roadmap)
+- [Official MCP server](https://developers.google.com/notebook/docs/mcp)
+- [NotebookLM Enterprise API](https://docs.cloud.google.com/gemini/enterprise/notebooklm-enterprise/docs/api-notebooks)
 
-Because the personal API contract reviewed does not provide source deletion:
-- Persist the remote Notebook ID and source IDs only in a user-controlled private state store.
-- Compute the local source SHA-256 before upload.
-- Before adding a source, inspect the stored mapping and current remote source inventory where supported.
-- Never append the same source repeatedly after a retry.
-- If a Pack update changes content and the API cannot replace/delete the old source, recommend a fresh versioned Notebook rather than mixing stale and current copies.
-- Record incomplete reconciliation as a visible warning, not a success.
-
-### Rate limits and retries
-
-- Respect server rate-limit responses.
-- Use exponential backoff with jitter for transient 429/5xx failures.
-- Bound retries and total execution time.
-- Do not retry permanent authorization, unsupported-operation, or invalid-source errors.
-- Make the workflow resumable from persisted source IDs and content digests.
-- Report per-source success/failure; do not mark a whole Notebook synchronized when only some sources were accepted.
-
-## 6. Authentication and security requirements
-
-- Use Google's documented OAuth flow for the exact API product and account type.
-- Request only scopes required for the selected operations.
-- Never ask users to paste access tokens, refresh tokens, passwords, or private Notebook URLs into GitHub Issues, Discussions, or Pages.
-- Never store Google credentials in public repository files, Pack manifests, release assets, or Pages JavaScript.
-- Use GitHub Actions secrets only for a project-owned automation account if a separately approved product decision requires one; do not reuse an individual's token.
-- For personal accounts, prefer a user-authorized local/client-side integration only after a security review. A shared server-side token would cross user boundaries and is not acceptable.
-- Keep Drive OAuth and NotebookLM API OAuth as separate permissions until official documentation proves they can be safely combined.
-
-## 7. Rollout policy
-
-Phase 0 — No API dependency:
-- publish Markdown/PDF/ZIP from GitHub;
-- let the learner create and manage their own Notebook;
-- keep Pages and Releases fully usable without Google credentials.
-
-Phase 1 — Personal API preview experiment:
-- feature flag disabled by default;
-- explicit opt-in and account eligibility check;
-- create a new Notebook only after user confirmation;
-- import one small synthetic Pack;
-- verify source status and citations manually;
-- do not claim source replacement, deletion, full export, or Studio automation.
-
-Phase 2 — Stable adapter:
-- only after Google publishes a stable API contract and required source lifecycle operations;
-- add automated integration tests with a dedicated non-personal test account;
-- document supported account classes and quotas;
-- preserve manual import as a fallback.
-
-Phase 3 — Enterprise adapter:
-- separate product decision and security review;
-- no shared assumptions with the personal API.
-
-## 8. Go/no-go criteria
-
-Do not ship a user-facing API integration until all are true:
-- official API terms and preview status have been reviewed;
-- supported account types and scopes are verified;
-- create/add/list/status operations pass with a dedicated test account;
-- retries are idempotent and do not duplicate sources;
-- stale-source behavior is explicit and safe;
-- no unsupported deletion or full-sync promise is made;
-- credentials are user-controlled and isolated;
-- a manual import path remains available;
-- an integration acceptance report records the exact API version/date and test account class without personal identifiers.
-
-## 9. Current implementation status
-
-This document is an integration decision and capability matrix. No Google OAuth client, API credential, Workspace connection, personal Notebook, or live NotebookLM API operation has been created or tested by this repository change. The API adapter remains optional and not yet enabled.
+All preview behavior must be rechecked against these official pages before a
+release because Google may change preview contracts without notice.
