@@ -503,3 +503,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 223 — Clear paragraph boundaries and legible handwritten corrections](knowledge-curation-batch-223.md)
 
 - [Batch 224 — Accepted British and American spelling variants](knowledge-curation-batch-224.md)
+
+- [Batch 225 — Natural thinking phrases and measured speaking pace](knowledge-curation-batch-225.md)

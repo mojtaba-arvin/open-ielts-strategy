@@ -6025,5 +6025,20 @@
       "identifies_past_habitual_use": 1,
       "recognizes_contextual_elliptical_willingness_response": 1
     }
+  },
+  {
+    "id": "speaking-use-brief-thinking-phrases-without-mechanical-fillers",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-_KC2lt8rK1k"
+    ],
+    "input": "A learner asks whether they should memorize 'That's a good question' to start every Speaking Part 3 answer and deliberately speak very slowly to avoid mistakes. Give balanced advice.",
+    "expected": "Explain that a brief natural thinking phrase can occasionally buy a moment to organize an answer, but it should be followed promptly by a direct response and not repeated mechanically as a memorized opening. Empty or repetitive fillers can distract. If nervousness causes rushing, practise at a measured, comfortable pace with clear phrasing rather than speaking unnaturally slowly. Note that a text transcript alone cannot establish actual speech rate or pause length.",
+    "rubric": {
+      "allows_brief_natural_thinking_phrase": 1,
+      "discourages_mechanical_repetition": 1,
+      "recommends_comfortable_measured_pace_not_artificial_slowness": 1,
+      "distinguishes_text_evidence_from_audio_delivery": 1
+    }
   }
 ]
