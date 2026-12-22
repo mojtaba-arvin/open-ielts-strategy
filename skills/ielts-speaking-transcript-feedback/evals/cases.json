@@ -5842,5 +5842,35 @@
       "rejects_unrelated_pivot": 1,
       "rejects_fabrication": 1
     }
+  },
+  {
+    "id": "speaking-start-part-two-with-a-natural-topic-relevant-opening",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1360"
+    ],
+    "input": "A learner begins a Part 2 response with a long announcement that they are going to talk about the topic, then reads the cue-card wording aloud. They ask for a more natural opening.",
+    "expected": "Recommend starting with a concise, topic-relevant statement or a genuine reaction that leads into the story. Do not announce the task, repeat the cue card, or use a memorized universal opener. Any reaction or recent-event hook must be true and relevant; otherwise begin directly with the experience.",
+    "rubric": {
+      "recommends_topic_relevant_opening": 1,
+      "avoids_meta_announcement_and_cue_card_repetition": 1,
+      "avoids_universal_memorized_opener": 1,
+      "requires_genuine_relevant_hook_if_used": 1
+    }
+  },
+  {
+    "id": "speaking-explain-specialist-terms-for-a-general-listener",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-bIcuBCAV-mA"
+    ],
+    "input": "A candidate answers a Speaking Part 3 question about technology and uses a term from their IT job that a general listener may not recognize. They ask whether they should avoid all technical vocabulary or expect the examiner to ask what it means.",
+    "expected": "Explain that a relevant specialist term can be used, but the candidate should add a brief plain-English explanation or example when needed so the meaning is accessible. They should not overload the answer with unexplained jargon or rely on a follow-up clarification to make the point understandable.",
+    "rubric": {
+      "permits_relevant_specialist_vocabulary": 1,
+      "recommends_brief_plain_english_explanation": 1,
+      "prioritizes_listener_comprehension": 1,
+      "avoids_unexplained_jargon_and_assumed_followup": 1
+    }
   }
 ]
