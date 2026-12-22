@@ -1408,5 +1408,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "writing-accept-standard-british-and-american-spelling-variants",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
