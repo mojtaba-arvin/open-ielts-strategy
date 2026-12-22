@@ -4,10 +4,12 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import subprocess
 import sys
 import tempfile
+import zipfile
 from pathlib import Path
 
 
@@ -19,12 +21,18 @@ def run(command, *, cwd=None, check=True):
     result = subprocess.run(command, cwd=cwd, capture_output=True, text=True, check=False)
     if check and result.returncode != 0:
         detail = result.stderr.strip() or result.stdout.strip()
-        raise ReleaseError(f"command failed ({result.returncode}): {' '.join(command)}: {detail}")
+        raise ReleaseError(
+            f"command failed ({result.returncode}): {' '.join(command)}: {detail}"
+        )
     return result
 
 
 def remote_tag_exists(tag: str, cwd: Path) -> bool:
-    result = run(["git", "ls-remote", "--exit-code", "--tags", "origin", f"refs/tags/{tag}"], cwd=cwd, check=False)
+    result = run(
+        ["git", "ls-remote", "--exit-code", "--tags", "origin", f"refs/tags/{tag}"],
+        cwd=cwd,
+        check=False,
+    )
     if result.returncode == 0:
         return bool(result.stdout.strip())
     if result.returncode == 2:
@@ -33,40 +41,212 @@ def remote_tag_exists(tag: str, cwd: Path) -> bool:
     raise ReleaseError(f"unable to inspect remote tag {tag}: {detail}")
 
 
-def existing_asset_matches(tag: str, asset_name: str, current_file: Path, temporary_root: Path) -> bool:
-    destination = temporary_root / tag
+def download_existing_asset(tag: str, asset_name: str, temporary_root: Path) -> Path:
+    if (
+        not isinstance(asset_name, str)
+        or not asset_name.strip()
+        or Path(asset_name).name != asset_name
+        or asset_name in {".", ".."}
+    ):
+        raise ReleaseError("release asset name must be a safe basename")
+    tag_key = hashlib.sha256(tag.encode("utf-8")).hexdigest()
+    destination = temporary_root / tag_key / asset_name
     destination.mkdir(parents=True, exist_ok=False)
-    result = run(["gh", "release", "download", tag, "--pattern", asset_name, "--dir", str(destination)], check=False)
+    result = run(
+        [
+            "gh",
+            "release",
+            "download",
+            tag,
+            "--pattern",
+            asset_name,
+            "--dir",
+            str(destination),
+        ],
+        check=False,
+    )
     if result.returncode != 0:
         detail = result.stderr.strip() or result.stdout.strip()
-        raise ReleaseError(f"tag {tag} exists but its release asset {asset_name} could not be downloaded: {detail}")
+        raise ReleaseError(
+            f"tag {tag} is missing required release asset {asset_name}: {detail}"
+        )
     previous = destination / asset_name
     if not previous.is_file():
-        raise ReleaseError(f"existing release {tag} does not contain required asset {asset_name}")
+        raise ReleaseError(
+            f"existing release {tag} does not contain required asset {asset_name}"
+        )
+    return previous
+
+
+def _normalized_edition_manifest(path: Path) -> dict:
+    try:
+        value = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise ReleaseError(f"invalid Edition manifest {path}: {exc}") from exc
+    if not isinstance(value, dict):
+        raise ReleaseError("Edition manifest must be a JSON object")
+    value.pop("source_commit", None)
+    return value
+
+
+def existing_asset_matches(
+    tag: str,
+    asset_name: str,
+    current_file: Path,
+    temporary_root: Path,
+) -> bool:
+    previous = download_existing_asset(tag, asset_name, temporary_root)
     if asset_name == "edition-manifest.json":
-        try:
-            previous_data = json.loads(previous.read_text(encoding="utf-8"))
-            current_data = json.loads(current_file.read_text(encoding="utf-8"))
-        except json.JSONDecodeError as exc:
-            raise ReleaseError(f"invalid Edition manifest while checking tag {tag}: {exc}") from exc
-        previous_data.pop("source_commit", None)
-        current_data.pop("source_commit", None)
-        return previous_data == current_data
+        return _normalized_edition_manifest(previous) == _normalized_edition_manifest(
+            current_file
+        )
     return previous.read_bytes() == current_file.read_bytes()
 
 
-def publish_release(tag: str, title: str, target: str, notes: Path, assets: list[Path], cwd: Path) -> None:
+def existing_edition_archive_matches(
+    tag: str,
+    asset_name: str,
+    current_file: Path,
+    temporary_root: Path,
+) -> bool:
+    previous = download_existing_asset(tag, asset_name, temporary_root)
+    try:
+        with zipfile.ZipFile(previous) as old_archive, zipfile.ZipFile(
+            current_file
+        ) as new_archive:
+            old_names = old_archive.namelist()
+            new_names = new_archive.namelist()
+            if (
+                len(old_names) != len(set(old_names))
+                or len(new_names) != len(set(new_names))
+                or sorted(old_names) != sorted(new_names)
+            ):
+                return False
+            if "edition-manifest.json" not in old_names:
+                return False
+            for name in sorted(old_names):
+                old_bytes = old_archive.read(name)
+                new_bytes = new_archive.read(name)
+                if name == "edition-manifest.json":
+                    old_manifest = json.loads(old_bytes.decode("utf-8"))
+                    new_manifest = json.loads(new_bytes.decode("utf-8"))
+                    if not isinstance(old_manifest, dict) or not isinstance(
+                        new_manifest, dict
+                    ):
+                        return False
+                    old_manifest.pop("source_commit", None)
+                    new_manifest.pop("source_commit", None)
+                    if old_manifest != new_manifest:
+                        return False
+                elif old_bytes != new_bytes:
+                    return False
+    except (OSError, zipfile.BadZipFile, json.JSONDecodeError, UnicodeDecodeError) as exc:
+        raise ReleaseError(f"invalid existing Edition archive for {tag}: {exc}") from exc
+    return True
+
+
+def verify_checksum_file(checksum_file: Path, assets: list[Path]) -> None:
+    try:
+        lines = checksum_file.read_text(encoding="utf-8").splitlines()
+    except OSError as exc:
+        raise ReleaseError(f"unable to read release checksums {checksum_file}: {exc}") from exc
+    entries = {}
+    for line in lines:
+        parts = line.strip().split(maxsplit=1)
+        if len(parts) != 2:
+            raise ReleaseError(f"invalid checksum entry in {checksum_file}")
+        digest, name = parts
+        name = name.lstrip("*")
+        if len(digest) != 64 or any(
+            character not in "0123456789abcdef" for character in digest
+        ):
+            raise ReleaseError(f"invalid SHA-256 digest in {checksum_file}")
+        if name in entries:
+            raise ReleaseError(f"duplicate checksum entry for {name}")
+        entries[name] = digest
+    expected_names = {asset.name for asset in assets}
+    if set(entries) != expected_names:
+        raise ReleaseError(f"checksum inventory does not match required assets in {checksum_file}")
+    for asset in assets:
+        actual = hashlib.sha256(asset.read_bytes()).hexdigest()
+        if entries[asset.name] != actual:
+            raise ReleaseError(f"checksum mismatch for {asset.name} in {checksum_file}")
+
+
+def existing_release_metadata_matches(
+    tag: str,
+    title: str,
+    notes: Path,
+    cwd: Path,
+) -> bool:
+    result = run(
+        ["gh", "release", "view", tag, "--json", "tagName,title,body"],
+        cwd=cwd,
+        check=False,
+    )
+    if result.returncode != 0:
+        detail = result.stderr.strip() or result.stdout.strip()
+        raise ReleaseError(f"unable to verify release metadata for {tag}: {detail}")
+    try:
+        metadata = json.loads(result.stdout)
+        expected_body = notes.read_text(encoding="utf-8").strip()
+    except (json.JSONDecodeError, OSError) as exc:
+        raise ReleaseError(f"invalid release metadata for {tag}: {exc}") from exc
+    return (
+        metadata.get("tagName") == tag
+        and metadata.get("title") == title
+        and metadata.get("body", "").strip() == expected_body
+    )
+
+
+def publish_release(
+    tag: str,
+    title: str,
+    target: str,
+    notes: Path,
+    assets: list[Path],
+    cwd: Path,
+) -> None:
     command = [
-        "gh", "release", "create", tag,
+        "gh",
+        "release",
+        "create",
+        tag,
         *[str(path) for path in assets],
-        "--target", target,
-        "--title", title,
-        "--notes-file", str(notes),
+        "--target",
+        target,
+        "--title",
+        title,
+        "--notes-file",
+        str(notes),
     ]
     run(command, cwd=cwd)
-    verification = run(["gh", "release", "view", tag, "--json", "tagName"], cwd=cwd)
-    if tag not in verification.stdout:
-        raise ReleaseError(f"GitHub did not confirm the expected release tag {tag}")
+    verification = run(
+        ["gh", "release", "view", tag, "--json", "tagName,title,body,assets"],
+        cwd=cwd,
+    )
+    try:
+        metadata = json.loads(verification.stdout)
+        expected_body = notes.read_text(encoding="utf-8").strip()
+    except (json.JSONDecodeError, OSError) as exc:
+        raise ReleaseError(f"GitHub returned invalid release metadata for {tag}: {exc}") from exc
+    uploaded = {
+        asset.get("name")
+        for asset in metadata.get("assets", [])
+        if isinstance(asset, dict)
+    }
+    expected = {path.name for path in assets}
+    missing = expected - uploaded
+    if (
+        metadata.get("tagName") != tag
+        or metadata.get("title") != title
+        or metadata.get("body", "").strip() != expected_body
+        or missing
+    ):
+        raise ReleaseError(
+            f"GitHub did not confirm the complete expected release {tag}; "
+            f"missing assets: {sorted(missing)}"
+        )
 
 
 def asset_path(output: Path, relative: str) -> Path:
@@ -82,10 +262,74 @@ def asset_path(output: Path, relative: str) -> Path:
         resolved = path.resolve(strict=True)
         resolved.relative_to(output.resolve(strict=True))
     except (OSError, ValueError) as exc:
-        raise ReleaseError(f"release asset is missing or escapes output directory: {relative}") from exc
+        raise ReleaseError(
+            f"release asset is missing or escapes output directory: {relative}"
+        ) from exc
     if not resolved.is_file():
         raise ReleaseError(f"release asset is not a regular file: {relative}")
     return resolved
+
+
+def _verify_existing_pack(tag: str, pack: dict, output: Path, temporary_root: Path, root: Path) -> None:
+    fields = (
+        "archive",
+        "archive_checksum",
+        "manifest",
+        "checksums",
+        "catalog_entry",
+        "release_checksums",
+    )
+    for field in fields:
+        current = asset_path(output, pack[field])
+        asset_name = Path(pack[field]).name
+        if not existing_asset_matches(tag, asset_name, current, temporary_root):
+            raise ReleaseError(
+                f"Pack tag {tag} already exists with different {field}; "
+                "increment the Pack version"
+            )
+    notes = asset_path(output, pack["notes"])
+    if not existing_release_metadata_matches(tag, pack["title"], notes, root):
+        raise ReleaseError(f"Pack tag {tag} already exists with different release metadata")
+
+
+def _verify_existing_edition(
+    tag: str,
+    edition: dict,
+    output: Path,
+    temporary_root: Path,
+    root: Path,
+) -> None:
+    manifest = asset_path(output, edition["manifest"])
+    previous_manifest = download_existing_asset(
+        tag, Path(edition["manifest"]).name, temporary_root
+    )
+    if _normalized_edition_manifest(previous_manifest) != _normalized_edition_manifest(
+        manifest
+    ):
+        raise ReleaseError(
+            f"Edition tag {tag} already exists with different composition; "
+            "increment the Edition version"
+        )
+
+    archive = asset_path(output, edition["archive"])
+    if not existing_edition_archive_matches(
+        tag, Path(edition["archive"]).name, archive, temporary_root
+    ):
+        raise ReleaseError(
+            f"Edition tag {tag} already exists with different aggregate contents; "
+            "increment the Edition version"
+        )
+    previous_archive = download_existing_asset(
+        tag, Path(edition["archive"]).name, temporary_root
+    )
+    previous_checksums = download_existing_asset(
+        tag, Path(edition["checksums"]).name, temporary_root
+    )
+    verify_checksum_file(previous_checksums, [previous_manifest, previous_archive])
+
+    notes = asset_path(output, edition["notes"])
+    if not existing_release_metadata_matches(tag, edition["title"], notes, root):
+        raise ReleaseError(f"Edition tag {tag} already exists with different release metadata")
 
 
 def publish_plan(plan_path: Path, root: Path) -> dict:
@@ -103,36 +347,65 @@ def publish_plan(plan_path: Path, root: Path) -> dict:
         for pack in plan.get("packs", []):
             tag = pack["tag"]
             if remote_tag_exists(tag, root):
-                manifest = asset_path(output, pack["manifest"])
-                if not existing_asset_matches(tag, Path(pack["manifest"]).name, manifest, temporary_root):
-                    raise ReleaseError(f"Pack tag {tag} already exists with different content; increment the Pack version")
-                catalog_entry = asset_path(output, pack["catalog_entry"])
-                if not existing_asset_matches(tag, Path(pack["catalog_entry"]).name, catalog_entry, temporary_root):
-                    raise ReleaseError(f"Pack tag {tag} has a different catalog entry; increment the Pack version")
+                _verify_existing_pack(tag, pack, output, temporary_root, root)
             else:
                 pending_packs.append(pack)
 
         edition = plan["edition"]
         if remote_tag_exists(edition["tag"], root):
-            current_manifest = asset_path(output, edition["manifest"])
-            if not existing_asset_matches(edition["tag"], edition["manifest"], current_manifest, temporary_root):
-                raise ReleaseError(f"Edition tag {edition['tag']} already exists with different composition; increment the Edition version")
+            _verify_existing_edition(
+                edition["tag"], edition, output, temporary_root, root
+            )
         else:
             pending_edition = True
 
     published = []
     for pack in pending_packs:
-        assets = [asset_path(output, pack[field]) for field in ("archive", "archive_checksum", "manifest", "checksums", "catalog_entry", "release_checksums")]
-        publish_release(pack["tag"], pack["title"], pack["source_commit"], asset_path(output, pack["notes"]), assets, root)
+        assets = [
+            asset_path(output, pack[field])
+            for field in (
+                "archive",
+                "archive_checksum",
+                "manifest",
+                "checksums",
+                "catalog_entry",
+                "release_checksums",
+            )
+        ]
+        publish_release(
+            pack["tag"],
+            pack["title"],
+            pack["source_commit"],
+            asset_path(output, pack["notes"]),
+            assets,
+            root,
+        )
         published.append(pack["tag"])
 
     if pending_edition:
         edition = plan["edition"]
-        assets = [asset_path(output, edition[field]) for field in ("archive", "manifest", "checksums")]
-        publish_release(edition["tag"], edition["title"], plan["source_commit"], asset_path(output, edition["notes"]), assets, root)
+        assets = [
+            asset_path(output, edition[field])
+            for field in ("archive", "manifest", "checksums")
+        ]
+        publish_release(
+            edition["tag"],
+            edition["title"],
+            plan["source_commit"],
+            asset_path(output, edition["notes"]),
+            assets,
+            root,
+        )
         published.append(edition["tag"])
 
-    return {"published": published, "skipped_existing_identical": len(plan.get("packs", [])) + (0 if pending_edition else 1) - len(pending_packs)}
+    return {
+        "published": published,
+        "skipped_existing_identical": (
+            len(plan.get("packs", []))
+            + (0 if pending_edition else 1)
+            - len(pending_packs)
+        ),
+    }
 
 
 def main(argv=None) -> int:
