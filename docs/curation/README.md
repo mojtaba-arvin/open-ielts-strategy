@@ -11,6 +11,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Answer quality and task analysis](cross-skill-answer-quality-and-task-analysis.md)
 - [Lexical verification and source reliability](transcript-lexical-verification-and-source-reliability.md)
 - [Lexical precision and language variety](lexical-precision-and-language-variety.md)
+- [Comparison connectors and parallel structure](comparison-connectors-and-parallel-structure.md)
 - [Integrated study habits and descriptive vocabulary](integrated-study-habits-and-descriptive-vocabulary.md)
 
 ## Reading
