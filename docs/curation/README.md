@@ -446,4 +446,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 195 — Listening audio setup and technical issue reporting](knowledge-curation-batch-195.md)
 
+- [Batch 196 — Reported speaking-question lists are practice prompts, not predictions](knowledge-curation-batch-196.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
