@@ -219,6 +219,24 @@ class DriveSyncStateStore:
     def put(self, record: dict) -> None:
         state = self._read()
         key = self.key(record["folder_id"], record["pack_id"], record["source_id"])
+        previous = state["files"].get(key, {})
+        history = list(previous.get("history", []))
+        if previous and (
+            previous.get("version") != record["version"]
+            or previous.get("sha256") != record["sha256"]
+            or previous.get("head_revision_id") != record.get("head_revision_id")
+            or previous.get("release_tag") != record["release_tag"]
+        ):
+            history.append(
+                {
+                    "version": previous.get("version"),
+                    "sha256": previous.get("sha256"),
+                    "md5_checksum": previous.get("md5_checksum"),
+                    "head_revision_id": previous.get("head_revision_id"),
+                    "release_tag": previous.get("release_tag"),
+                    "synced_at_utc": previous.get("synced_at_utc"),
+                }
+            )
         state["files"][key] = {
             "folder_id": record["folder_id"],
             "pack_id": record["pack_id"],
@@ -232,6 +250,7 @@ class DriveSyncStateStore:
             "name": record["name"],
             "mime_type": record["mime_type"],
             "release_tag": record["release_tag"],
+            "history": history,
             "synced_at_utc": datetime.now(timezone.utc).isoformat(),
         }
         self._write(state)
@@ -545,8 +564,6 @@ class GoogleDriveApi:
             "supportsAllDrives": "true",
             "fields": FILE_FIELDS,
         }
-        if file_id:
-            upload_parameters["keepRevisionForever"] = "true"
         query = urlencode(upload_parameters)
         method = "PATCH" if file_id else "POST"
         status, _headers, raw = self._send(
@@ -626,8 +643,6 @@ class GoogleDriveApi:
             "supportsAllDrives": "true",
             "fields": FILE_FIELDS,
         }
-        if file_id:
-            upload_parameters["keepRevisionForever"] = "true"
         query = urlencode(upload_parameters)
         method = "PATCH" if file_id else "POST"
         status, response_headers, raw = self._send(
