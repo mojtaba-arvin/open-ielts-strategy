@@ -430,7 +430,7 @@ class DriveSyncTests(unittest.TestCase):
                 )
         self.assertEqual(len(transport.calls), 1)
 
-    def test_update_upload_requests_revision_preservation(self):
+    def test_update_upload_keeps_file_id_without_pinning_revisions_forever(self):
         transport = FakeTransport(
             response(
                 payload={
@@ -453,7 +453,8 @@ class DriveSyncTests(unittest.TestCase):
                 mime_type="application/pdf",
                 file_id="drive-file-1",
             )
-        self.assertIn("keepRevisionForever=true", transport.calls[0]["url"])
+        self.assertIn("/files/drive-file-1?", transport.calls[0]["url"])
+        self.assertNotIn("keepRevisionForever=true", transport.calls[0]["url"])
         self.assertEqual(transport.calls[0]["method"], "PATCH")
 
     def test_drive_api_retries_explicit_quota_rejection(self):
