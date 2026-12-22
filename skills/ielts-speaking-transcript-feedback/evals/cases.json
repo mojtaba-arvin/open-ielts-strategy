@@ -5919,5 +5919,20 @@
       "provides_honest_alternative_when_no_training_occurred": 1,
       "avoids_claiming_every_job_must_have_formal_training": 1
     }
+  },
+  {
+    "id": "speaking-assess-grammar-range-beyond-complex-sentence-count",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1246"
+    ],
+    "input": "A learner mostly uses simple sentences and tries to add a long subordinate clause to every answer because they believe grammatical range means using complex sentences as often as possible. They ask how to improve.",
+    "expected": "Explain that grammatical range includes both sentence architecture and grammatical form choices. Consider simple, compound, and complex clause patterns alongside appropriate choices such as tense/aspect, active/passive voice, modals, relative or participial clauses, and noun phrases. Recommend practising forms that express the intended meaning accurately; do not prescribe an advanced-form checklist or encourage complexity for its own sake.",
+    "rubric": {
+      "distinguishes_sentence_architecture_from_grammatical_forms": 1,
+      "identifies_relevant_form_variety": 1,
+      "prioritizes_accuracy_and_meaning": 1,
+      "rejects_forced_complexity_or_checklists": 1
+    }
   }
 ]
