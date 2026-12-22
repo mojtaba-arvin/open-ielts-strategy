@@ -9,6 +9,7 @@ from unittest.mock import patch
 from scripts.notebooklm.drive_sync import (
     DRIVE_FILE_SCOPE,
     DriveConsentRequiredError,
+    DriveSyncError,
     DriveSyncPublisher,
     DriveSyncStateStore,
     GoogleDriveApi,
@@ -421,7 +422,7 @@ class DriveSyncTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             path = Path(temporary) / "source.pdf"
             path.write_bytes(b"%PDF small")
-            with self.assertRaises(Exception):
+            with self.assertRaises(DriveSyncError):
                 api.upload_file(
                     path,
                     metadata={"name": "source.pdf", "parents": ["folder"]},
