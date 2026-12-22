@@ -13,7 +13,6 @@ This product is designed to make original, rights-approved IELTS learning materi
 
 - [Release engineering](release-engineering.md)
 - [Personal and enterprise API capability matrix](api-capability-matrix.md)
-- [Official API adapter setup and safety guide](official-api-adapter.md)
 - [Optional Google Drive sync architecture](drive-sync-architecture.md)
 
 ## Start here
@@ -43,5 +42,5 @@ The current repository content notice reserves original Skill and editorial cont
 - Public downloadable Pack: not yet available.
 - GitHub Pages catalog: not yet deployed.
 - GitHub Release: not yet published.
-- Drive publishing/sync adapter: implemented as an optional `drive.file` integration; live NotebookLM refresh acceptance remains pending.
+- Drive sync: not implemented.
 - Official NotebookLM API adapter: not implemented.
