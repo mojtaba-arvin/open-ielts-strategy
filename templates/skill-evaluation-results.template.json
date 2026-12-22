@@ -1372,5 +1372,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "writing-use-body-paragraph-closure-only-to-reconnect-drift",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
