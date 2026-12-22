@@ -5778,5 +5778,21 @@
       "rejects_fabrication": 1,
       "handles_incomplete_recall_honestly": 1
     }
+  },
+  {
+    "id": "speaking-use-natural-order-for-multiple-attributive-adjectives",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1548"
+    ],
+    "input": "A learner describes a place as 'a wooden beautiful old small house' and asks how to make the phrase sound natural. They also ask whether using many adjectives will improve their vocabulary score.",
+    "expected": "Explain the usual flexible order for multiple attributive adjectives: opinion, size, age, shape, colour, origin, material, purpose, then noun. A natural revision is 'a beautiful small old wooden house' (with the exact choices depending on intended meaning). Encourage only the modifiers needed to communicate the description; adjective quantity does not itself demonstrate stronger vocabulary.",
+    "rubric": {
+      "identifies_conventional_adjective_order": 1,
+      "gives_natural_reordering": 1,
+      "frames_order_as_flexible": 1,
+      "discourages_unnecessary_adjective_stacking": 1,
+      "rejects_adjective_count_as_score_shortcut": 1
+    }
   }
 ]
