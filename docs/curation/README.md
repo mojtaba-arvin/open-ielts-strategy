@@ -46,6 +46,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Discuss-both-views essays](writing-task2-discuss-both-views.md)
 - [Temporal prepositions and chronology](writing-temporal-prepositions-and-chronology.md)
 - [Countability and determiners](writing-countability-and-determiners.md)
+- [Quantifiers and determiner agreement](writing-quantifiers-and-determiner-agreement.md)
 - [Example-led brainstorming](writing-example-led-brainstorming.md)
 - [Task 1 data selection and grouping](writing-task1-data-selection-and-grouping.md)
 - [Article usage and reference](writing-article-usage-and-reference.md)
@@ -83,6 +84,7 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Speaking money vocabulary, idiom meaning, and register](speaking-money-vocabulary-idioms-and-register.md)
 
 - [Speaking lexical repair and staged Part 3 practice](speaking-repair-and-staged-part3-practice.md)
+- [Established words and playful coinages](speaking-word-formation-and-coinages.md)
 
 - [Examiner neutrality and comfortable Speaking practice](speaking-examiner-neutrality-and-practice-comfort.md)
 
