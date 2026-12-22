@@ -2458,5 +2458,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-part3-qualified-position-without-forced-opinion",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
