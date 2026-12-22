@@ -274,7 +274,9 @@ def asset_path(output: Path, relative: str) -> Path:
     return resolved
 
 
-def _verify_existing_pack(tag: str, pack: dict, output: Path, temporary_root: Path, root: Path) -> None:
+def _verify_existing_pack(
+    tag: str, pack: dict, output: Path, temporary_root: Path, root: Path
+) -> None:
     fields = (
         "archive",
         "archive_checksum",
