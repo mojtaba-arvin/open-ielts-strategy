@@ -3054,7 +3054,7 @@
     "id": "writing-task1-quantitative-ranking-vocabulary-not-inflated-synonyms",
     "category": "behavioral",
     "source_ids": [
-      "YT-DqOXJGEexw"
+      "YT-DqOXJGEexw4"
     ],
     "input": "A learner describes a pie chart and writes, 'The most colossal sector was transport, while the most mediocre sector was education.' They were told to avoid 'largest' and 'smallest' because rare adjectives guarantee a higher vocabulary band. Review the word choices.",
     "expected": "Explain that 'colossal', 'immense', and 'tremendous' describe magnitude or intensity, not necessarily a relative ranking, and can exaggerate a chart value. 'Mediocre' evaluates quality as average or poor, not size. 'Modest' means relatively small or limited; 'meagre' suggests inadequacy and may add an unsupported judgment. Recommend accurate quantitative phrasing such as 'the largest share/sector' and 'the smallest share/sector' or 'the highest/lowest proportion'. Do not imply rare adjectives are required for a high Task 1 score.",
