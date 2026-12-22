@@ -477,3 +477,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 210 — Part 2 narrative without a formal essay conclusion](knowledge-curation-batch-210.md)
 
 - [Batch 211 — Accurate direct speech in a personal narrative](knowledge-curation-batch-211.md)
+
+- [Batch 213 — Realistic workplace-training examples](knowledge-curation-batch-213.md)
