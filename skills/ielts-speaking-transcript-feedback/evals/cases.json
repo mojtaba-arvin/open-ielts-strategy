@@ -5705,5 +5705,17 @@
       "uses_softening_language_only_when_contextually_appropriate": 1,
       "avoids_forced_certainty_memorized_formulas_and_score_claims": 1
     }
+  },
+  {
+    "id": "speaking-comparison-connectors-parallel-structure",
+    "category": "behavioral",
+    "input": "Review this synthetic Speaking Part 3 response: 'Whereas living in a city is convenient versus living in the countryside is quieter.' The learner intends to contrast two complete claims.",
+    "expected": "Explain that whereas joins contrasting clauses, while versus and as opposed to normally compare parallel noun or gerund phrases. Offer a natural parallel revision and do not recommend a connector merely to sound advanced.",
+    "rubric": {
+      "identifies_clause_connector": 1,
+      "identifies_phrase_comparison": 1,
+      "offers_parallel_revision": 1,
+      "avoids_score_shortcut": 1
+    }
   }
 ]
