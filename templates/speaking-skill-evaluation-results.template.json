@@ -2476,5 +2476,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-distinguish-exhausted-exhausting-and-exhaustive",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
