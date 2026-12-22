@@ -1462,5 +1462,35 @@
       "rejects_silently_continuing_with_unclear_audio": 1,
       "rejects_candidate_adjustment_of_shared_equipment": 1
     }
+  },
+  {
+    "id": "listening-article-choice-follows-answer-slot-and-task-format",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1194"
+    ],
+    "input": "A practice note-completion item reads 'Facilities — availability of ___'. The audio gives the noun 'garden' without an article. The learner asks whether to add 'a'.",
+    "expected": "Inspect the complete task layout and answer format. In a note or list, the bare noun may be the intended form; in a blank completing a full sentence, the final answer must also fit the sentence grammar. Use the audio, printed context, and word limit together. Do not apply a blanket rule to always add or always omit articles.",
+    "rubric": {
+      "checks_task_layout_and_answer_format": 1,
+      "distinguishes_note_from_sentence_completion": 1,
+      "uses_audio_and_printed_context_together": 1,
+      "avoids_blanket_article_rule": 1
+    }
+  },
+  {
+    "id": "listening-practice-key-slash-notation-is-publisher-specific",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1366"
+    ],
+    "input": "A learner sees a third-party practice answer key written as 'two / 2' and asks whether every slash means both forms are officially accepted and whether they should write 'two/2' in the exam.",
+    "expected": "Explain that a slash may mark alternative accepted forms in that particular publisher's key, but the learner should check its legend or explanation. Do not generalize the notation to official IELTS marking. In the actual answer, provide one form that fits the recording and task instructions unless the task explicitly requests multiple answers.",
+    "rubric": {
+      "identifies_publisher_specific_notation": 1,
+      "recommends_checking_key_legend": 1,
+      "avoids_official_marking_overclaim": 1,
+      "recommends_one_answer_in_required_format": 1
+    }
   }
 ]
