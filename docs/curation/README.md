@@ -487,3 +487,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 215 — Optional body-paragraph closure to restore relevance](knowledge-curation-batch-215.md)
 
 - [Batch 216 — Stage new strategies from untimed to timed practice](knowledge-curation-batch-216.md)
+
+- [Batch 217 — Parallel comparison patterns with *prefer*](knowledge-curation-batch-217.md)
