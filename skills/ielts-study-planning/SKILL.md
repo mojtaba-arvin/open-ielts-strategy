@@ -8,14 +8,14 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.18.7
+  version: 0.18.8
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
   source_url: ""
   source_timestamp: ""
   source_id: TR-66
-  source_ids: [TR-1004, TR-1018, TR-1026, TR-1163, TR-1339, TR-1413, TR-1464, TR-1505, TR-1524, TR-66, TR-946, YT--zH5LznlJro, YT-0i0rIusqR0k, YT-3RJmdolWhjs, YT-54nua7l-Vuc, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574, TR-1597, TR-1015, YT-4o8H8wS8H3c, YT-0-gKwwf5sE8, YT-00cqR5TSPqk, YT-03u9yz0sylI, YT-0R3jq-uSX1U, YT-IfvNGImQLKU, YT-IpWsSJHCXI8, YT-LWp-ZCIEgyQ, YT-NBnE7Zh8LJI, YT-55k8dl8Z10Q, YT-5KsPUou9tJE, YT-9bS3xXgBkUM]
+  source_ids: [TR-1004, TR-1018, TR-1026, TR-1163, TR-1339, TR-1413, TR-1464, TR-1505, TR-1524, TR-66, TR-946, YT--zH5LznlJro, YT-0i0rIusqR0k, YT-3RJmdolWhjs, YT-54nua7l-Vuc, TR-1048, TR-1241, YT-Bs0nf_obj14, TR-1574, TR-1597, TR-1015, YT-4o8H8wS8H3c, YT-0-gKwwf5sE8, YT-00cqR5TSPqk, YT-03u9yz0sylI, YT-0R3jq-uSX1U, YT-IfvNGImQLKU, YT-IpWsSJHCXI8, YT-LWp-ZCIEgyQ, YT-NBnE7Zh8LJI, YT-55k8dl8Z10Q, YT-5KsPUou9tJE, YT-9bS3xXgBkUM, TR-1478]
   last_verified_commit: ""
   permission_record: ""
   environment_contracts: "conversation-input-only; no-network; no-score-guarantee"
@@ -254,7 +254,7 @@ Before scheduling a timed practice task, check that its source is identifiable a
 
 Match practice to the delivery mode the learner will sit. For computer-delivered Writing, include timed keyboard-based practice in a comparable on-screen environment; rehearse typing, editing, checking word count, and reviewing the response under the available time limit. For paper-based Writing, practise producing legible handwriting at a sustainable pace. Keep language goals and task requirements constant across modes, and do not assume one mode is easier or that typing speed alone improves a score. Verify the current test format and interface with official or reputable provider materials. [Source: YT-LWp-ZCIEgyQ]
 
-Use a lightweight practice log when it helps the learner see patterns over time. Record the task or question type, the result or observation, a recurring error, and the next review action. Treat scores as diagnostic evidence about that attempt; do not convert a short streak, one mock result, or another learner's outcome into a prediction of the official exam result. [Source: TR-1015]
+Use a lightweight practice log when it helps the learner see patterns over time. Record the task or question type, the result or observation, a recurring error, and the next review action. Treat scores as diagnostic evidence about that attempt; do not convert a short streak, one mock result, or another learner's outcome into a prediction of the official exam result. [Source: TR-1015] When introducing a new strategy, do not judge it immediately from one full timed test. Isolate one question type and first practise the strategy without a time limit until the learner can carry out the steps accurately and explain their purpose. Then reintroduce timing gradually and integrate the strategy into complete practice. If results dip, inspect execution, material validity, fatigue, and the error pattern before abandoning the method or simply increasing test volume.
 
 Adapt the frequency and workload to the learner's actual time, responsibilities, stamina, and preparation horizon. A schedule that worked for someone with different family or work commitments is not a suitable default. If the plan becomes too heavy, reduce scope while preserving a clear next action and a regular review point; do not prescribe a universal daily quota. [Source: TR-1015]
 
