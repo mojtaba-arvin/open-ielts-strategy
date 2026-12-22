@@ -5964,5 +5964,20 @@
       "prioritizes_intelligibility_and_register": 1,
       "does_not_mark_full_forms_as_wrong": 1
     }
+  },
+  {
+    "id": "speaking-part3-unpack-unfamiliar-topic-before-developing",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1295"
+    ],
+    "input": "A learner receives a Part 3 question about the social value of digital art and says they have no specialist knowledge, so they cannot answer. Explain a flexible way to generate a relevant response without inventing expertise.",
+    "expected": "Suggest identifying the central concept in plain language, considering one general mechanism or example, and connecting it to a relevant consequence or perspective. The learner may use a personal or familiar context only if it genuinely supports the question. Emphasize that this is an optional planning scaffold, not a fixed script, and that specialist facts are not required when a reasoned general answer is possible.",
+    "rubric": {
+      "identifies_the_core_concept_without_fabricated_expertise": 1,
+      "develops_one_relevant_general_example_or_mechanism": 1,
+      "connects_to_a_consequence_or_perspective": 1,
+      "keeps_the_scaffold_flexible_and_question_focused": 1
+    }
   }
 ]
