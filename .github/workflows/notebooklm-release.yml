@@ -17,8 +17,28 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  release:
+  preflight:
     if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      ready: ${{ steps.release-readiness.outputs.ready }}
+    steps:
+      - name: checkout
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: set up python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+        with:
+          python-version: "3.11"
+      - name: check for a complete Edition and Pack registration
+        id: release-readiness
+        run: python scripts/notebooklm/check_release_readiness.py
+
+  release:
+    needs: preflight
+    if: github.ref == 'refs/heads/main' && needs.preflight.outputs.ready == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     environment:
@@ -56,8 +76,8 @@ jobs:
 
 
   refresh-pages:
-    needs: release
-    if: github.ref == 'refs/heads/main'
+    needs: [preflight, release]
+    if: github.ref == 'refs/heads/main' && needs.preflight.outputs.ready == 'true' && needs.release.result == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     permissions:
