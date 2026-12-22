@@ -2518,5 +2518,17 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-start-part-two-with-a-natural-topic-relevant-opening",
+    "passed": false,
+    "score": 0,
+    "notes": ""
+  },
+  {
+    "case_id": "speaking-explain-specialist-terms-for-a-general-listener",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]

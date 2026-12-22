@@ -470,3 +470,6 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 206 — Distinguishing *fun* and *funny* in Speaking](knowledge-curation-batch-206.md)
 
 - [Batch 207 — Privacy-preserving selection of a relevant Speaking cue-card example](knowledge-curation-batch-207.md)
+
+- [Batch 208 — Natural openings for Speaking Part 2](knowledge-curation-batch-208.md)
+- [Batch 209 — Making specialist terms understandable in Speaking](knowledge-curation-batch-209.md)
