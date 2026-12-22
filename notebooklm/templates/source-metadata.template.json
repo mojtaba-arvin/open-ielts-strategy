@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "source_id": "replace-with-stable-id",
+  "title": "Replace with source title",
+  "path": "sources/replace-with-stable-id.md",
+  "language": "en",
+  "content_origin": "original",
+  "derived_from": [],
+  "related_sources": [],
+  "rights": {
+    "publication_status": "pending",
+    "permitted_operations": [],
+    "rights_holder": "REQUIRED: identify the author or authorized rights holder",
+    "license_expression": "REQUIRED: select an explicit content license",
+    "evidence_ref": "rights-record:REPLACE",
+    "reviewer": "REQUIRED: rights reviewer",
+    "reviewed_at": "REPLACE_WITH_REVIEW_TIMESTAMP",
+    "content_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "scope": {
+      "content_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "edition_id": "notebooklm",
+      "pack_ids": ["replace-pack-id"],
+      "formats": ["markdown", "zip"],
+      "territories": ["worldwide"],
+      "audiences": ["public"],
+      "permitted_operations": [],
+      "valid_from": "REPLACE_WITH_REVIEW_TIMESTAMP",
+      "expires_at": null
+    }
+  },
+  "content_review": {
+    "status": "pending",
+    "reviewer": "REQUIRED: educational reviewer",
+    "reviewed_at": "REPLACE_WITH_REVIEW_TIMESTAMP",
+    "content_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "privacy_review": {
+    "status": "pending",
+    "reviewer": "REQUIRED: privacy reviewer",
+    "reviewed_at": "REPLACE_WITH_REVIEW_TIMESTAMP",
+    "content_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "publication_approval": {
+    "status": "pending",
+    "reviewer": "REQUIRED: publication approver",
+    "reviewed_at": "REPLACE_WITH_REVIEW_TIMESTAMP",
+    "content_digest": "0000000000000000000000000000000000000000000000000000000000000000"
+  }
+}

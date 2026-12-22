@@ -1,0 +1,50 @@
+name: NotebookLM Pack content request
+description: Request an original learning source or Pack addition.
+title: "content: "
+labels:
+  - notebooklm
+  - content
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include learner submissions, transcripts, chat logs, private documents, official IELTS test questions, answer keys, or paid third-party material. Link only to public references you are authorized to share.
+  - type: input
+    id: learning_goal
+    attributes:
+      label: Learning goal
+      description: What should the learner be able to do?
+      placeholder: Analyze IELTS Writing Task 2 prompts
+    validations:
+      required: true
+  - type: textarea
+    id: requested_scope
+    attributes:
+      label: Requested scope
+      description: Describe the skill, subskill, learner level, and use case.
+    validations:
+      required: true
+  - type: textarea
+    id: public_references
+    attributes:
+      label: Public references
+      description: Add public URLs and identify the applicable license or permission. Do not paste copyrighted source text.
+    validations:
+      required: false
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - High
+        - Normal
+        - Low
+    validations:
+      required: true
+  - type: checkboxes
+    id: content_safety
+    attributes:
+      label: Content confirmation
+      options:
+        - label: I have not included private learner data or material that I am not authorized to share.
+          required: true
