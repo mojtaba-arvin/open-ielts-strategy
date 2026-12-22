@@ -125,7 +125,11 @@ def _safe_component(value: str, label: str) -> str:
         not isinstance(value, str)
         or not value.strip()
         or len(value) > 100
-        or any(character not in "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789._-" for character in value)
+        or any(
+            character
+            not in "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789._-"
+            for character in value
+        )
     ):
         raise ValueError(f"{label} must contain only letters, numbers, dot, underscore, or hyphen")
     return value
@@ -137,7 +141,7 @@ def _escape_drive_query(value: str) -> str:
 
 def _hash_file(path: Path) -> tuple[str, str, int]:
     sha256 = hashlib.sha256()
-    md5 = hashlib.md5()
+    md5 = hashlib.md5(usedforsecurity=False)
     size = 0
     with path.open("rb") as handle:
         while chunk := handle.read(1024 * 1024):
@@ -345,6 +349,7 @@ class GoogleDriveApi:
                     "Drive API transport failed; credentials and upload-session URLs were not logged"
                 ) from exc
             response_headers = response_headers or {}
+            response_headers = response_headers or {}
             if status == 429 and retry_429 and attempt < self.max_retries:
                 self.sleep(
                     _retry_delay(
@@ -533,13 +538,14 @@ class GoogleDriveApi:
         resource = "/drive/v3/files" + (
             "/" + quote(file_id, safe="") if file_id else ""
         )
-        query = urlencode(
-            {
-                "uploadType": "multipart",
-                "supportsAllDrives": "true",
-                "fields": FILE_FIELDS,
-            }
-        )
+        upload_parameters = {
+            "uploadType": "multipart",
+            "supportsAllDrives": "true",
+            "fields": FILE_FIELDS,
+        }
+        if file_id:
+            upload_parameters["keepRevisionForever"] = "true"
+        query = urlencode(upload_parameters)
         method = "PATCH" if file_id else "POST"
         status, _headers, raw = self._send(
             method,
@@ -605,13 +611,14 @@ class GoogleDriveApi:
         resource = "/drive/v3/files" + (
             "/" + quote(file_id, safe="") if file_id else ""
         )
-        query = urlencode(
-            {
-                "uploadType": "resumable",
-                "supportsAllDrives": "true",
-                "fields": FILE_FIELDS,
-            }
-        )
+        upload_parameters = {
+            "uploadType": "resumable",
+            "supportsAllDrives": "true",
+            "fields": FILE_FIELDS,
+        }
+        if file_id:
+            upload_parameters["keepRevisionForever"] = "true"
+        query = urlencode(upload_parameters)
         method = "PATCH" if file_id else "POST"
         status, response_headers, raw = self._send(
             method,
