@@ -1,0 +1,65 @@
+name: NotebookLM Pack bug report
+description: Report a source, download, manifest, or Pages catalog problem.
+title: "bug: "
+labels:
+  - notebooklm
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include private NotebookLM URLs, account identifiers, access tokens, learner submissions, transcripts, or confidential files. Redact screenshots and logs before attaching them.
+  - type: input
+    id: pack_id
+    attributes:
+      label: Pack ID
+      placeholder: writing
+    validations:
+      required: true
+  - type: input
+    id: pack_version
+    attributes:
+      label: Pack version
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: affected_surface
+    attributes:
+      label: Affected surface
+      options:
+        - GitHub Pages catalog
+        - GitHub Release download
+        - ZIP integrity or checksum
+        - Markdown source import
+        - NotebookLM Chat or citations
+        - NotebookLM Studio output
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: expected_behavior
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual_behavior
+    attributes:
+      label: Actual behavior and reproduction steps
+    validations:
+      required: true
+  - type: textarea
+    id: safe_evidence
+    attributes:
+      label: Sanitized evidence
+      description: Optional. Use public links only and remove personal or confidential information.
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy_confirmation
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I checked that this report contains no personal data, credentials, private Notebook URLs, or learner content.
+          required: true
