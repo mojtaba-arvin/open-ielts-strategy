@@ -241,6 +241,7 @@ When the recording supplies the answer, preserve the spoken word and number form
 Revise an answer only when the recording, learner notes, or a clear task constraint provides evidence for the change. Do not change it solely from anxiety or repeated second-guessing. Follow an explicit task instruction if it genuinely requires a transformed form; do not assume such a transformation. [Source: YT-CLeIBLxJKS8]
 
 During practice, keep the answer key hidden until the listening attempt is complete. Record the learner's answers first, then compare them with the key and classify errors. Do not reveal answers before the attempt, because that removes the listening and retrieval practice. [Source: YT-9ei5uyDjEKc]
+
 ### Articles and answer-slot structure
 
 Decide whether an article belongs by reading the full task layout, not by applying a blanket rule. A note, table, or short-form label may accept a bare noun; a blank that completes a full sentence must fit that sentence's grammar. Use the audio, printed context, and word limit together. Do not automatically add an article because a sentence usually needs one, or omit it merely because the answer is a note.
