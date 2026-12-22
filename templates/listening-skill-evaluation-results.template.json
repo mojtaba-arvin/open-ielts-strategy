@@ -474,18 +474,6 @@
     "notes": ""
   },
   {
-    "case_id": "listening-article-choice-follows-answer-slot-and-task-format",
-    "passed": false,
-    "score": 0,
-    "notes": ""
-  },
-  {
-    "case_id": "listening-practice-key-slash-notation-is-publisher-specific",
-    "passed": false,
-    "score": 0,
-    "notes": ""
-  },
-  {
     "case_id": "listening-signpost-cue-is-not-the-answer",
     "passed": false,
     "score": 0,
