@@ -1462,5 +1462,20 @@
       "rejects_silently_continuing_with_unclear_audio": 1,
       "rejects_candidate_adjustment_of_shared_equipment": 1
     }
+  },
+  {
+    "id": "listening-recognize-standard-regional-spelling-variants",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-cSJnwhYk1nQ"
+    ],
+    "input": "During review of an IELTS-style Listening answer, the official answer key gives 'color' while the learner wrote 'colour'. The task asks for one word. Explain whether this should automatically be counted as wrong and what else must be checked.",
+    "expected": "Explain that standard British and American spellings are both recognized in IELTS, so colour/color should not automatically be treated as a spelling error solely because of the regional variant. Check the actual task word limit and grammatical answer form, and consult the authorized answer key or official guidance if the particular alternative is uncertain. Do not generalize this to arbitrary phonetic or nonstandard spellings.",
+    "rubric": {
+      "recognizes_standard_regional_variants": 1,
+      "does_not_mark_variant_wrong_automatically": 1,
+      "checks_word_limit_and_answer_form": 1,
+      "avoids_claiming_all_alternatives_are_accepted": 1
+    }
   }
 ]
