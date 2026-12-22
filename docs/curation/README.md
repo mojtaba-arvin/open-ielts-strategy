@@ -479,3 +479,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 211 — Accurate direct speech in a personal narrative](knowledge-curation-batch-211.md)
 
 - [Batch 212 — Meaning-focused sentence stress](knowledge-curation-batch-212.md)
+
+- [Batch 213 — Realistic workplace-training examples](knowledge-curation-batch-213.md)

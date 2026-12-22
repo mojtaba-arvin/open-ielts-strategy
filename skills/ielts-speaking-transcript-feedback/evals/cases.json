@@ -5903,5 +5903,21 @@
       "recommends_natural_non_exaggerated_delivery": 1,
       "respects_transcript_only_audio_assessment_boundary": 1
     }
+  },
+  {
+    "id": "speaking-recall-realistic-workplace-training-examples",
+    "category": "behavioral",
+    "source_ids": [
+      "YT-lAlyAFSFmis"
+    ],
+    "input": "A learner is asked in Speaking Part 1 or Part 3 whether they have received training for their job. They say they have never attended a formal course, so they believe they have no answer.",
+    "expected": "Help them distinguish formal courses from workplace induction, learning systems and procedures, safety guidance, product or service knowledge, shadowing, customer communication, and ongoing updates. Invite them to mention only experiences that are true. If they genuinely had no training, they should say so honestly and can explain how they learned the role or developed relevant skills instead of inventing a course.",
+    "rubric": {
+      "distinguishes_formal_training_from_on_the_job_learning": 1,
+      "offers_relevant_training_categories": 1,
+      "preserves_truthfulness_and_personal_relevance": 1,
+      "provides_honest_alternative_when_no_training_occurred": 1,
+      "avoids_claiming_every_job_must_have_formal_training": 1
+    }
   }
 ]

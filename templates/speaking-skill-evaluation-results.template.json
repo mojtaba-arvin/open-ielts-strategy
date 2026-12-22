@@ -2542,5 +2542,11 @@
     "passed": false,
     "score": 0,
     "notes": ""
+  },
+  {
+    "case_id": "speaking-recall-realistic-workplace-training-examples",
+    "passed": false,
+    "score": 0,
+    "notes": ""
   }
 ]
