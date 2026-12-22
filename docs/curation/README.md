@@ -473,3 +473,7 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 208 — Natural openings for Speaking Part 2](knowledge-curation-batch-208.md)
 - [Batch 209 — Making specialist terms understandable in Speaking](knowledge-curation-batch-209.md)
+
+- [Batch 210 — Part 2 narrative without a formal essay conclusion](knowledge-curation-batch-210.md)
+
+- [Batch 211 — Accurate direct speech in a personal narrative](knowledge-curation-batch-211.md)
