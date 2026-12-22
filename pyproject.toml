@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=77,<82"]
+requires = ["setuptools>=77,<85"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -14,11 +14,11 @@ authors = [{ name = "Mojtaba Arvin" }]
 dependencies = []
 
 [project.optional-dependencies]
-documents = ["pypdf>=6,<7"]
+documents = ["pypdf>=6,<8"]
 local-embeddings = ["sentence-transformers>=3,<6"]
 mcp = ["mcp>=1.9,<2"]
 http-mcp = ["mcp>=1.9,<2", "uvicorn>=0.30,<1"]
-redis-rate-limit = ["redis>=5,<7"]
+redis-rate-limit = ["redis>=5,<9"]
 schema-validation = ["jsonschema>=4.23,<5"]
 test = ["PyYAML>=6,<7"]
 

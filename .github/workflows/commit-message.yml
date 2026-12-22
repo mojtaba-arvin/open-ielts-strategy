@@ -27,7 +27,7 @@ jobs:
           git -C "$RUNNER_TEMP/policy" remote add origin "https://github.com/$REPOSITORY.git"
           git -C "$RUNNER_TEMP/policy" fetch --depth 1 origin "$BASE_SHA"
           git -C "$RUNNER_TEMP/policy" checkout --detach FETCH_HEAD
-      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: "3.11"
       - name: Validate PR title and every commit subject
