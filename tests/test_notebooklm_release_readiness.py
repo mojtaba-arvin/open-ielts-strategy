@@ -60,7 +60,7 @@ class NotebookLMReleaseReadinessTests(unittest.TestCase):
             / "notebooklm-release.yml"
         ).read_text(encoding="utf-8")
         self.assertIn("outputs:", workflow)
-        self.assertIn("ready: \${{ steps.release-readiness.outputs.ready }}", workflow)
+        self.assertIn("ready: " + "$" + "{{ steps.release-readiness.outputs.ready }}", workflow)
         self.assertIn("needs: preflight", workflow)
         self.assertIn("needs.preflight.outputs.ready == 'true'", workflow)
         self.assertIn("environment:", workflow)
