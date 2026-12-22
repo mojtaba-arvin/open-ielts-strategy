@@ -448,4 +448,6 @@ The sequence labels retained inside individual records are historical identifier
 
 - [Batch 196 — Reported speaking-question lists are practice prompts, not predictions](knowledge-curation-batch-196.md)
 
+- [Batch 197 — Relevant adjacent detail after the core Part 2 cue](knowledge-curation-batch-197.md)
+
 - [Private-source review ledger (opaque IDs only)](source-review-ledger.json)
