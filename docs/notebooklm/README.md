@@ -44,4 +44,4 @@ The current repository content notice reserves original Skill and editorial cont
 - GitHub Pages catalog: not yet deployed.
 - GitHub Release: not yet published.
 - Drive sync: not implemented.
-- Official NotebookLM API adapter: implemented as an optional personal-account integration; OAuth required.
+- Official Gemini Notebook API adapter: implemented as an optional personal-account integration; OAuth and explicit user authorization are required. No live user credentials are stored or tested in CI.

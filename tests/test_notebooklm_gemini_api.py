@@ -1,4 +1,5 @@
 import hashlib
+import os
 import json
 import tempfile
 import unittest
@@ -95,7 +96,7 @@ class GeminiNotebookApiTests(unittest.TestCase):
         notebook = client.create_notebook("IELTS Edition", authorized=True)
         self.assertEqual(notebook["name"], "notebooks/n1")
         payload = json.loads(transport.calls[0]["body"])
-        self.assertEqual(payload["display_name"], "IELTS Edition")
+        self.assertEqual(payload["displayName"], "IELTS Edition")
 
     def test_create_notebook_once_reuses_private_state_mapping(self):
         notebook = {
@@ -394,6 +395,100 @@ class GeminiNotebookApiTests(unittest.TestCase):
         self.assertIn("query_notebook", capabilities["unsupported"])
         self.assertFalse(capabilities["account_eligibility"]["google_workspace_accounts"])
         self.assertFalse(capabilities["auth"]["api_keys_supported"])
+
+
+    def test_create_source_uses_official_camel_case_json_fields(self):
+        transport = FakeTransport(api_response(payload={"name": "notebooks/n1/sources/s1"}))
+        client = self.make_client(transport)
+        client.create_source(
+            "notebooks/n1",
+            display_name="Public guide",
+            web_url="https://example.org/guide",
+            authorized=True,
+        )
+        payload = json.loads(transport.calls[0]["body"])
+        self.assertEqual(payload["displayName"], "Public guide")
+        self.assertEqual(payload["webContent"]["url"], "https://example.org/guide")
+        self.assertNotIn("display_name", payload)
+        self.assertNotIn("web_content", payload)
+
+    def test_text_source_uses_official_camel_case_json_fields(self):
+        transport = FakeTransport(api_response(payload={"name": "notebooks/n1/sources/s2"}))
+        client = self.make_client(transport)
+        client.create_source(
+            "notebooks/n1",
+            display_name="Markdown guide",
+            text_content="# IELTS",
+            mime_type="text/markdown",
+            authorized=True,
+        )
+        payload = json.loads(transport.calls[0]["body"])
+        self.assertEqual(payload["displayName"], "Markdown guide")
+        self.assertEqual(payload["textContent"]["content"], "# IELTS")
+        self.assertEqual(payload["mimeType"], "text/markdown")
+
+    def test_update_notebook_uses_official_camel_case_json_field(self):
+        transport = FakeTransport(api_response(payload={"name": "notebooks/n1", "displayName": "Renamed"}))
+        client = self.make_client(transport)
+        client.update_notebook_display_name("notebooks/n1", "Renamed", authorized=True)
+        payload = json.loads(transport.calls[0]["body"])
+        self.assertEqual(payload["displayName"], "Renamed")
+        self.assertNotIn("display_name", payload)
+        self.assertIn("updateMask=displayName", transport.calls[0]["url"])
+
+    def test_nested_resource_names_are_rejected_for_notebook_operations(self):
+        transport = FakeTransport()
+        client = self.make_client(transport)
+        with self.assertRaisesRegex(ValueError, r"notebooks/\{notebook\}"):
+            client.get_notebook("notebooks/n1/sources/s1")
+        with self.assertRaisesRegex(ValueError, r"notebooks/\{notebook\}"):
+            client.update_notebook_display_name(
+                "notebooks/n1/sources/s1", "invalid", authorized=True
+            )
+        self.assertEqual(transport.calls, [])
+
+    def test_public_web_source_urls_reject_credentials_and_private_hosts(self):
+        transport = FakeTransport()
+        client = self.make_client(transport)
+        for url in (
+            "https://user:password@example.org/guide",
+            "https://localhost/guide",
+            "https://127.0.0.1/guide",
+            "https://[::1]/guide",
+        ):
+            with self.subTest(url=url):
+                with self.assertRaises(ValueError):
+                    client.create_source(
+                        "notebooks/n1",
+                        display_name="Unsafe URL",
+                        web_url=url,
+                        authorized=True,
+                    )
+        self.assertEqual(transport.calls, [])
+
+    def test_state_store_secures_existing_file_and_rejects_symlinks(self):
+        if os.name == "nt":
+            self.skipTest("POSIX mode bits and symlink creation are not portable on Windows")
+        with tempfile.TemporaryDirectory() as temporary:
+            state_path = Path(temporary) / "state.json"
+            state_path.write_text(
+                json.dumps({"schema_version": 1, "notebooks": {}, "sources": {}}),
+                encoding="utf-8",
+            )
+            state_path.chmod(0o644)
+            store = NotebookLMStateStore(state_path)
+            self.assertIsNone(store.get_notebook("missing"))
+            self.assertEqual(state_path.stat().st_mode & 0o777, 0o600)
+
+            target = Path(temporary) / "target.json"
+            target.write_text(
+                json.dumps({"schema_version": 1, "notebooks": {}, "sources": {}}),
+                encoding="utf-8",
+            )
+            link = Path(temporary) / "link.json"
+            link.symlink_to(target)
+            with self.assertRaises(NotebookLMApiError):
+                NotebookLMStateStore(link).get_notebook("missing")
 
 
 if __name__ == "__main__":
