@@ -22,6 +22,10 @@ The current [NotebookLM Learning Edition v0.9.0](https://github.com/mojtaba-arvi
 
 The earlier Writing Task 2 Foundations v0.1.0 and Edition v0.1.0 releases carried an incorrect CC BY 4.0 metadata declaration and are superseded. Use Writing Task 2 Foundations v0.1.1 and Edition v0.9.0; do not treat superseded tags as current Pack sources.
 
+## Direct Website import
+
+The recommended path is one-step Website import from the public [NotebookLM Learning Edition catalog](https://mojtaba-arvin.github.io/open-ielts-strategy/). Its versioned import pages provide **Copy all Pack URLs** for the Edition and **Copy source URL** for an individual Pack; paste the copied URLs into NotebookLM using **Add sources → Website**. See the [learner guide](learner-guide.md) for the complete walkthrough. ZIP downloads remain available as an optional offline path.
+
 ## Start here
 
 - [Learner guide](learner-guide.md) — import a Pack, configure Chat, use citations, practise, and explore available NotebookLM features.
