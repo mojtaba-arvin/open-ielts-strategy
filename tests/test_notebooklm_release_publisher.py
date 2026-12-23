@@ -270,6 +270,34 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                 )
 
     @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
+    def test_existing_edition_release_ignores_only_source_commit_line(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            notes.write_text(
+                "# Edition release\\n\\n- Source commit: " + "a" * 40 + "\\n\\nRelease notes\\n",
+                encoding="utf-8",
+            )
+            response = SimpleNamespace(
+                returncode=0,
+                stdout=json.dumps({
+                    "tag_name": "notebooklm-v0.1.0",
+                    "name": "notebooklm learning edition v0.1.0",
+                    "body": "# Edition release\\n\\n- Source commit: " + "b" * 40 + "\\n\\nRelease notes\\n",
+                }),
+                stderr="",
+            )
+            with patch("scripts.notebooklm.publish_releases.run", return_value=response):
+                self.assertTrue(
+                    existing_release_metadata_matches(
+                        "notebooklm-v0.1.0",
+                        "notebooklm learning edition v0.1.0",
+                        notes,
+                        root,
+                    )
+                )
+
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
     def test_existing_release_metadata_mismatch_is_not_treated_as_identical(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
