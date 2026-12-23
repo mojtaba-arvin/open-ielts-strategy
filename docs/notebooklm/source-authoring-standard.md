@@ -43,16 +43,9 @@ Every source must have:
 - exact content digest and Pack/Edition scope;
 - known limitations.
 
-For original NotebookLM Pack sources, record the standing project grant
-(`MIT`, `project-license:MIT`) and the permitted public formats.
-Do not invent per-source legal reviewers, educational sign-offs, privacy
-approvals, or publication approvals. The repository-wide MIT license plus a merged main-branch
-change is the publication authorization.
+For original NotebookLM Pack sources and derivatives whose complete `derived_from` list uses verified `project:<repo-relative-path>` references, record the repository-wide MIT license (`MIT`, `project-license:MIT`) and permitted public formats. No per-source legal, educational, privacy, or publication approval is required; the merged main-branch change authorizes publication.
 
-For third-party, user-supplied, public-domain, or derived material, add the
-source-specific rights evidence, permitted operations, educational review,
-independent license evidence required by the
-[Publication Rights Contract](publication-rights.md).
+For third-party, user-supplied, public-domain, or externally derived material, add the independent license evidence and source-specific review required by the [Publication Rights Contract](publication-rights.md). A derivative that mixes project files with external sources is not first-party project content.
 
 Stable IDs must not encode mutable titles or version numbers. Renaming a file or title must not silently change its identity. A source ID is not a private upstream source identifier.
 
@@ -163,9 +156,9 @@ Removing a source requires a deprecation record and replacement guidance. Never 
 - [ ] Claims and citations have been checked.
 - [ ] Answer explanations match the stated learning objectives.
 - [ ] Related-source references resolve.
-- [ ] Rights status is approved for the exact operations and Pack scope.
-- [ ] The source is original project-authored content; automated factual, integrity, privacy, and security checks pass.
-- [ ] Automated secret/private-data marker checks pass and a human reviewer confirms no private learner data or restricted source material is present.
+- [ ] For original or project-derived content: MIT license metadata, exact digest, and Pack scope are valid. For external material: independent license evidence covers the exact operations and Pack scope.
+- [ ] Automated factual, source-integrity, privacy, and security checks pass.
+- [ ] Automated secret/private-data marker checks pass. Human privacy review is required only when the source actually contains third-party, user-supplied, or private learner material.
 - [ ] Word count, file size, and Pack source budget are recorded.
 - [ ] Markdown and any PDF rendition have been checked.
-- [ ] Manual NotebookLM acceptance includes this source in a real test.
+- [ ] After publication, include this source in a real NotebookLM import/retrieval acceptance test; this product check does not block public release.
