@@ -26,4 +26,4 @@ Opaque source IDs: `TR-1505`, `TR-1634`, `TR-1638`, `TR-1523`, `TR-1584`, `TR-16
 
 ## Source handling
 
-No transcript text, captions, quotations, source filenames, URLs, or private paths are copied. The change only adds provenance links to existing synthetic evaluations and bumps the affected Skill version.
+No transcript text, captions, quotations, source filenames, URLs, or private paths are copied. The existing evaluation prompts, expected behaviors, and rubrics remain unchanged; only source provenance metadata is added. The change only adds provenance links to existing synthetic evaluations and bumps the affected Skill version.
