@@ -125,3 +125,16 @@
 - PR workflow: .github/workflows/commit-message.yml uses pull_request_target, reads validator from exact trusted base SHA, does not execute PR code, has no secrets/write token, and checks title plus all commit subjects.
 - The CI workflow's commit-message-gate propagates validation failure into validate, which Protect main already requires. The trusted-commit-message-gate check is an additional base-trusted defense and is not required today. Do not claim resistance to workflow-tampering PRs until an administrator requires that exact trusted check.
 - Historical history and IELTS content/source registries remain untouched.
+
+
+## Current enforcement status — 2026-12-23
+
+This section supersedes the enforcement-status statements above where they conflict. The 2026-11-30 inventory, counts, and historical findings remain an unchanged snapshot.
+
+- The active `Protect main` ruleset is ID `27785173`. Its two required status contexts are `validate` and `trusted-commit-message`, both from GitHub Actions integration `15368`. PR [#782](https://github.com/mojtaba-arvin/open-ielts-strategy/pull/782) records the live ruleset read-back and rollout.
+- The required `trusted-commit-message` context is produced by the independent `.github/workflows/trusted-commit-message.yml` workflow. It listens for completion of the CI workflow through `workflow_run`, checks out only the trusted default-branch policy, reads PR metadata and commit subjects without checking out or executing PR code, and publishes the check against the exact PR head SHA.
+- The CI workflow's internal `commit-message-gate` job propagates its result into required `validate`; it is not the separately required `trusted-commit-message` context. Do not conflate either with the older name `trusted-commit-message-gate`, which is not the configured required context.
+- The earlier `pull_request_target` validator was retired after GitHub terminated it with `startup_failure`; the active `workflow_run` implementation is the enforcement path.
+- Operational verification: PR [#784](https://github.com/mojtaba-arvin/open-ielts-strategy/pull/784) passed exact-head CI run [#51378864794](https://github.com/mojtaba-arvin/open-ielts-strategy/actions/runs/51378864794), and its separate trusted validator completed successfully in run [#51379670900](https://github.com/mojtaba-arvin/open-ielts-strategy/actions/runs/51379670900).
+- Because the trusted validator is triggered by `workflow_run`, it may be associated with the trusted default-branch workflow SHA rather than appearing in a PR-head `pull_request` run listing. Verify the exact PR/head in the trusted workflow job before declaring the required context missing.
+- Future ruleset changes must preserve both required contexts and be verified by live read-back. A successful CI run alone is insufficient if the trusted context is absent, skipped, pending, or failing.
