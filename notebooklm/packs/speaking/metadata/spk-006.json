@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "source_id": "spk-006",
+  "title": "Review and practise with learner-authored transcripts",
+  "path": "sources/spk-006.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "spk-000",
+    "spk-001",
+    "spk-002",
+    "spk-003",
+    "spk-004",
+    "spk-005"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "348624bff5a6705be0206c4fa798212b0a3d57dd0b93e16b9443f5e673944ebf",
+    "scope": {
+      "content_digest": "348624bff5a6705be0206c4fa798212b0a3d57dd0b93e16b9443f5e673944ebf",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "speaking"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}

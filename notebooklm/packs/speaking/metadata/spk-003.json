@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "source_id": "spk-003",
+  "title": "Organize ideas for clear spoken communication",
+  "path": "sources/spk-003.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "spk-002",
+    "spk-004",
+    "spk-006"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "8df37adf1bb09dacd5a68cb210e5c4539cb215ce9540862a4b85f6ec84256db0",
+    "scope": {
+      "content_digest": "8df37adf1bb09dacd5a68cb210e5c4539cb215ce9540862a4b85f6ec84256db0",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "speaking"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}
