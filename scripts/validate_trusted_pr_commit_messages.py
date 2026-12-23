@@ -156,6 +156,8 @@ def main() -> int:
         associated = api_request(repository, token, f"commits/{expected_head_sha}/pulls?per_page=100")
         if not isinstance(associated, list) or any(not isinstance(pull, dict) for pull in associated):
             raise RuntimeError("commit-to-PR association API returned a malformed response")
+        if not associated:
+            raise RuntimeError("no PR is associated with this pull_request CI head; refusing to publish a success check")
         current_pulls = matching_open_prs(associated, expected_head_sha, default_branch)
         failed = False
         published = 0
