@@ -23,7 +23,7 @@ For every source, the publisher requires:
 - non-empty valid UTF-8 content;
 - content digest equal to the exact source bytes and scope digest;
 - rights status approved and explicit scope for Edition, Pack, exact content digest, Markdown/ZIP formats, worldwide territory, public audience, permitted operations, and validity period;
-- for `content_origin: original`, the repository-wide MIT license (`MIT`, `project-license:MIT`) and `redistribute_source`; no manual rights, educational, privacy, or publication approval record is required;
+- for original content, or `derived` content whose complete `derived_from` list resolves through `project:<repo-relative-path>` references, the repository-wide MIT license (`MIT`, `project-license:MIT`) and the applicable redistribution operations; no manual rights, educational, privacy, or publication approval record is required;
 - for third-party, user-supplied, public-domain, or derived content, applicable independent license evidence for third-party or user-supplied material;
 - no detected private-key or common credential pattern;
 - source and total Pack budgets not exceeded: defaults are 40 sources, 100,000 total words, 10 MiB per source, and 50 MiB total; hard per-source ceilings are 500,000 words and 200 MiB.
