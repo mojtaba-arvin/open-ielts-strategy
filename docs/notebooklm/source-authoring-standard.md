@@ -40,12 +40,19 @@ Every source must have:
 - prerequisites;
 - related source IDs;
 - content origin;
-- publication/rights status reference and exact scope;
-- educational review state bound to the exact content digest;
-- privacy review state bound to the exact content digest;
-- separate publication approval bound to the exact content digest;
-- last reviewed date;
+- exact content digest and Pack/Edition scope;
 - known limitations.
+
+For original NotebookLM Pack sources, record the standing project grant
+(`CC-BY-4.0`, `project-license:CC-BY-4.0`) and the permitted public formats.
+Do not invent per-source legal reviewers, educational sign-offs, privacy
+approvals, or publication approvals. The project grant plus merged main-branch
+change is the publication authorization.
+
+For third-party, user-supplied, public-domain, or derived material, add the
+source-specific rights evidence, permitted operations, educational review,
+privacy review, and publication approval required by the
+[Publication Rights Contract](publication-rights.md).
 
 Stable IDs must not encode mutable titles or version numbers. Renaming a file or title must not silently change its identity. A source ID is not a private upstream source identifier.
 

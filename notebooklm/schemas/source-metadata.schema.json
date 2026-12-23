@@ -4,43 +4,223 @@
   "title": "NotebookLM source metadata",
   "type": "object",
   "additionalProperties": false,
-  "required": ["schema_version", "source_id", "title", "path", "language", "content_origin", "rights", "content_review", "privacy_review", "publication_approval"],
+  "required": [
+    "schema_version",
+    "source_id",
+    "title",
+    "path",
+    "language",
+    "content_origin",
+    "rights"
+  ],
   "properties": {
-    "schema_version": {"const": 1},
-    "source_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9.-]*$"},
-    "title": {"type": "string", "minLength": 1},
-    "path": {"type": "string", "pattern": "^sources/[a-z0-9][a-z0-9.-]*\\.md$"},
-    "language": {"type": "string", "minLength": 2},
-    "content_origin": {"enum": ["original", "third_party", "public_domain", "user_supplied", "derived"]},
-    "derived_from": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
-    "related_sources": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "schema_version": {
+      "const": 1
+    },
+    "source_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9.-]*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "path": {
+      "type": "string",
+      "pattern": "^sources/[a-z0-9][a-z0-9.-]*\\.md$"
+    },
+    "language": {
+      "type": "string",
+      "minLength": 2
+    },
+    "content_origin": {
+      "enum": [
+        "original",
+        "third_party",
+        "public_domain",
+        "user_supplied",
+        "derived"
+      ]
+    },
+    "derived_from": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "related_sources": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
     "rights": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["publication_status", "permitted_operations", "rights_holder", "license_expression", "evidence_ref", "reviewer", "reviewed_at", "content_digest", "scope"],
+      "required": [
+        "publication_status",
+        "permitted_operations",
+        "rights_holder",
+        "license_expression",
+        "evidence_ref",
+        "content_digest",
+        "scope"
+      ],
       "properties": {
-        "publication_status": {"enum": ["pending", "approved", "denied", "restricted", "expired"]},
-        "permitted_operations": {"type": "array", "uniqueItems": true, "items": {"enum": ["read_for_internal_review", "quote", "transform_or_adapt", "redistribute_source", "redistribute_derived_content", "commercial_redistribution"]}},
-        "rights_holder": {"type": "string", "minLength": 1},
-        "license_expression": {"type": "string", "minLength": 1},
-        "evidence_ref": {"oneOf": [{"type": "string", "pattern": "^rights-record:[A-Za-z0-9][A-Za-z0-9._:-]*$"}, {"type": "string", "format": "uri", "pattern": "^https://[^/?#@]+(?:/[^?#]*)?$"}]},
-        "reviewer": {"type": "string", "minLength": 1},
-        "reviewed_at": {"type": "string", "format": "date-time"},
-        "content_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "publication_status": {
+          "enum": [
+            "pending",
+            "approved",
+            "denied",
+            "restricted",
+            "expired"
+          ]
+        },
+        "permitted_operations": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "read_for_internal_review",
+              "quote",
+              "transform_or_adapt",
+              "redistribute_source",
+              "redistribute_derived_content",
+              "commercial_redistribution"
+            ]
+          }
+        },
+        "rights_holder": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license_expression": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_ref": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^rights-record:[A-Za-z0-9][A-Za-z0-9._:-]*$"
+            },
+            {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://[^/?#@]+(?:/[^?#]*)?$"
+            },
+            {
+              "type": "string",
+              "const": "project-license:CC-BY-4.0"
+            }
+          ]
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "content_digest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
         "scope": {
           "type": "object",
           "additionalProperties": false,
-          "required": ["content_digest", "edition_id", "pack_ids", "formats", "territories", "audiences", "permitted_operations", "valid_from", "expires_at"],
+          "required": [
+            "content_digest",
+            "edition_id",
+            "pack_ids",
+            "formats",
+            "territories",
+            "audiences",
+            "permitted_operations",
+            "valid_from",
+            "expires_at"
+          ],
           "properties": {
-            "content_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
-            "edition_id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
-            "pack_ids": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"}},
-            "formats": {"type": "array", "uniqueItems": true, "items": {"enum": ["markdown", "zip", "pdf"]}},
-            "territories": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
-            "audiences": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
-            "permitted_operations": {"type": "array", "uniqueItems": true, "items": {"enum": ["read_for_internal_review", "quote", "transform_or_adapt", "redistribute_source", "redistribute_derived_content", "commercial_redistribution"]}},
-            "valid_from": {"type": "string", "format": "date-time"},
-            "expires_at": {"oneOf": [{"type": "string", "format": "date-time"}, {"type": "null"}]}
+            "content_digest": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "edition_id": {
+              "type": "string",
+              "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+            },
+            "pack_ids": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              }
+            },
+            "formats": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "markdown",
+                  "zip",
+                  "pdf"
+                ]
+              }
+            },
+            "territories": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "audiences": {
+              "type": "array",
+              "minItems": 1,
+              "uniqueItems": true,
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "permitted_operations": {
+              "type": "array",
+              "uniqueItems": true,
+              "items": {
+                "enum": [
+                  "read_for_internal_review",
+                  "quote",
+                  "transform_or_adapt",
+                  "redistribute_source",
+                  "redistribute_derived_content",
+                  "commercial_redistribution"
+                ]
+              }
+            },
+            "valid_from": {
+              "type": "string",
+              "format": "date-time"
+            },
+            "expires_at": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
           }
         }
       }
@@ -48,34 +228,94 @@
     "content_review": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["status", "reviewer", "reviewed_at", "content_digest"],
+      "required": [
+        "status",
+        "reviewer",
+        "reviewed_at",
+        "content_digest"
+      ],
       "properties": {
-        "status": {"enum": ["pending", "approved", "rejected"]},
-        "reviewer": {"type": "string", "minLength": 1},
-        "reviewed_at": {"type": "string", "format": "date-time"},
-        "content_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "content_digest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
       }
     },
     "privacy_review": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["status", "reviewer", "reviewed_at", "content_digest"],
+      "required": [
+        "status",
+        "reviewer",
+        "reviewed_at",
+        "content_digest"
+      ],
       "properties": {
-        "status": {"enum": ["pending", "approved", "rejected"]},
-        "reviewer": {"type": "string", "minLength": 1},
-        "reviewed_at": {"type": "string", "format": "date-time"},
-        "content_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "rejected"
+          ]
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "content_digest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
       }
     },
     "publication_approval": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["status", "reviewer", "reviewed_at", "content_digest"],
+      "required": [
+        "status",
+        "reviewer",
+        "reviewed_at",
+        "content_digest"
+      ],
       "properties": {
-        "status": {"enum": ["pending", "approved", "revoked"]},
-        "reviewer": {"type": "string", "minLength": 1},
-        "reviewed_at": {"type": "string", "format": "date-time"},
-        "content_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+        "status": {
+          "enum": [
+            "pending",
+            "approved",
+            "revoked"
+          ]
+        },
+        "reviewer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "content_digest": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
       }
     }
   }

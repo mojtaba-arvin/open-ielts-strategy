@@ -1,15 +1,46 @@
 PROJECT CONTENT NOTICE
 
-Unless a file contains a different explicit license notice, original skill instructions,
-editorial text, evaluation rubrics, and project-authored learning content in this
-repository are NOT covered by the root MIT software license.
+This notice distinguishes project-authored NotebookLM learning content from other
+editorial and Skill materials.
 
-All rights are reserved by the respective copyright holder. No permission to
-reproduce, redistribute, adapt, commercially exploit, or create derivative works
-from this content is granted merely by accessing this public repository.
+1. NotebookLM Learning Edition first-party content
 
-The MIT license in LICENSE applies only to project software code. Third-party
-materials remain subject to their owners' terms and applicable law.
+Original learning sources authored specifically for the NotebookLM Learning Edition
+under notebooklm/packs/ are made available under the Creative Commons Attribution
+4.0 International license (CC BY 4.0), provided their metadata declares:
+  license_expression: CC-BY-4.0
+  evidence_ref: project-license:CC-BY-4.0
 
-For licensing inquiries, contact the repository owner through the contact method
-listed on the GitHub profile. This notice is not legal advice.
+License text: https://creativecommons.org/licenses/by/4.0/
+
+This is a standing project publication grant for qualifying original Pack content.
+It does not require a separate external rights-holder confirmation, legal sign-off,
+or per-source publication approval. The source's exact digest, Pack scope, and
+license declaration must still be recorded so releases remain reproducible.
+
+2. Other Skills and editorial content
+
+Unless a file contains a different explicit license notice, existing Skill
+instructions, editorial text, evaluation rubrics, and project-authored content
+outside the NotebookLM Learning Edition Pack tree remain reserved. No permission
+to reproduce, redistribute, adapt, commercially exploit, or create derivative
+works from those materials is granted merely by accessing this public repository.
+
+3. Third-party and user-supplied material
+
+Third-party works remain subject to their owners' rights and terms. User-supplied
+material is not automatically licensed to the project. Do not include it in a
+public Pack without documented permission covering the exact intended use.
+
+The MIT license in LICENSE applies only to project software code. CC BY 4.0
+does not grant rights in third-party content, trademarks, official IELTS materials,
+or any content whose rights are not held or controlled by the project.
+
+AI assistance does not itself create a third-party rights requirement. It also
+does not prove originality or non-infringement. Project-authored sources must be
+written independently, avoid reproducing recognizable protected expression, and
+pass the repository's originality, factual-quality, and automated privacy/security
+checks. If a concrete third-party overlap or ownership uncertainty is detected,
+exclude or replace only the affected material pending a targeted review.
+
+This notice is a project licensing statement, not legal advice.

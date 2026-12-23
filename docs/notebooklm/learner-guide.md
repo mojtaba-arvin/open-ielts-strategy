@@ -1,0 +1,176 @@
+# Use the IELTS Learning Pack in NotebookLM
+
+This guide starts after you have downloaded a Pack from the [NotebookLM Learning Edition catalog](https://mojtaba-arvin.github.io/open-ielts-strategy/). It explains how to turn the Pack into a practical IELTS study workspace.
+
+> The product may appear as **NotebookLM** or **Gemini Notebook** as Google's naming and interface evolve. Button labels and feature availability can differ by account, region, plan, and device. The steps below describe the desktop web experience; use desktop for the full Studio workflow.
+
+## 1. Download and prepare the Pack
+
+1. Open the public [Learning Edition catalog](https://mojtaba-arvin.github.io/open-ielts-strategy/).
+2. Choose the Pack matching the skill you want to improve, such as Writing. The initial Edition includes **IELTS Writing Task 2 Foundations**: eight original lessons covering task analysis, thesis, idea development, coherence, vocabulary, grammar, and practice.
+3. Open its GitHub Release and read the scope, version, changelog, and license.
+4. Download the Pack ZIP asset. If a checksum asset is provided, verify the ZIP against it before importing.
+5. Extract the ZIP on your computer. NotebookLM imports the Markdown source files; do not try to upload the ZIP itself.
+6. Open the extracted `sources/` folder. Keep the Pack's `manifest.json` for provenance, but do not add metadata JSON, checksums, templates, or internal rights records as learning sources.
+
+If the catalog has no published Pack yet, use the repository's existing [Chat-first IELTS Skills](../../README.md) instead. Do not treat a draft branch or untagged working files as a released Pack.
+
+## 2. Create one Notebook per learning goal
+
+1. Open [NotebookLM](https://notebooklm.google.com/) and sign in.
+2. Select **Create new notebook**.
+3. Give it a focused name, for example `IELTS — Writing Task 2 — Pack vX.Y.Z`.
+4. Start with one skill or one coherent study goal. Keep Writing, Speaking, Reading, and Listening in separate Notebooks so questions stay focused.
+5. Add a short goal in the opening Chat, such as: “Help me study Writing Task 2 using only the sources in this Notebook. Start by mapping the learning path and identifying prerequisites.”
+
+A Notebook is an independent source collection. Do not expect one Notebook to automatically search sources stored in another Notebook.
+
+## 3. Add the Pack sources
+
+1. In the **Sources** panel, choose **Add sources**.
+2. Choose **Upload** (or the equivalent local-file option).
+3. Select the Markdown files inside the extracted `sources/` folder. You can select multiple files in one operation.
+4. Wait for import to finish. Resolve any unsupported-file or import warnings before studying.
+5. Compare the imported source names/count with the Pack's manifest. If a file is missing, add it separately.
+6. Keep the **Start Here** source selected. It explains the Pack's learning order and how its sources fit together.
+7. For a first session, select only the sources for the current subtopic rather than asking a question across every source.
+
+Google changes source-count and file-size limits. Check the current limits shown in your own NotebookLM account; do not assume that every account has the same quota.
+
+## 4. Configure Chat for learning
+
+1. In the **Chat** panel, open **Configure Chat** (or the current settings control).
+2. Choose **Learning Guide** when available. Otherwise choose a style that gives clear, instructional explanations.
+3. Set a response length that allows worked reasoning rather than one-line answers.
+4. Ask NotebookLM to ground claims in the imported sources and cite the relevant passages.
+5. If the interface offers source-selection checkboxes, select only the relevant sources for the question.
+
+Use this instruction at the beginning of a study session:
+
+> Act as my IELTS learning coach. Use the selected Notebook sources as the primary authority. Teach one concept at a time. Explain why a strategy works, show an original example, point out common mistakes, then give me a short exercise without revealing the answer. Wait for my attempt before giving feedback. Cite the source passages supporting factual claims. If the sources do not establish something, say so instead of guessing. Do not claim to predict my official IELTS band score.
+
+## 5. Follow the learning sequence
+
+Work through one concept at a time:
+
+1. **Map:** Ask for a learning map, prerequisites, and the recommended order of sources.
+2. **Diagnose:** Ask for a short diagnostic quiz before studying. Answer without looking at the source.
+3. **Learn:** Ask for one concept, its purpose, when to use it, and a step-by-step method.
+4. **Inspect:** Ask for an original worked example and a counterexample. Check the citations.
+5. **Practise:** Request a new exercise. Attempt it yourself before asking for the answer.
+6. **Get feedback:** Submit your own answer and ask for feedback against the source's checklist or rubric.
+7. **Revise:** Rewrite the answer using the feedback. Ask NotebookLM to explain which changes improved clarity, accuracy, or coherence.
+8. **Retrieve:** Close or deselect the source and try to explain the concept from memory. Then reopen it and check what you missed.
+9. **Review:** Record weak points and schedule another short retrieval session later.
+
+### Ready-to-use prompts
+
+**Understand a topic**
+
+> Explain [topic] as a short lesson. Define the key terms, explain the reasoning, show one original example and one counterexample, and cite the supporting source passages.
+
+**Practise without seeing the answer**
+
+> Create three progressively harder exercises on [topic]. Show only the questions first. Wait for my answers before revealing explanations.
+
+**Review my Writing Task 2 essay**
+
+> Review the essay I provide using the Writing sources selected in this Notebook. Separate task response, position/development, paragraph coherence, vocabulary precision, and grammatical control. Quote short phrases from my essay as evidence. Explain the reason for each issue and give a focused revision task. Do not claim an official IELTS band score.
+
+**Find recurring errors**
+
+> Compare my last two attempts in this chat, if both are available. Identify recurring error patterns and cite the relevant learning sources. If the earlier attempt is not available, ask me to paste it; do not pretend to remember it.
+
+**Test source grounding**
+
+> Give me five claims about [topic]. For each, show which source supports it. Include one claim that the sources do not establish and explicitly label it unsupported.
+
+## 6. Use citations as a fact-checking tool
+
+1. When NotebookLM answers, select each citation chip.
+2. Read the highlighted source passage, not only the generated summary.
+3. Check whether the passage actually supports the sentence.
+4. If the answer combines multiple sources, ask which source supports each part.
+5. If a claim has no supporting passage, treat it as unverified and ask NotebookLM to correct it.
+6. Prefer the original source over an AI-generated summary when they disagree.
+
+NotebookLM is source-grounded, but it can still misread, omit, or overstate evidence. A citation is a verification path, not a guarantee of correctness.
+
+## 7. Create quizzes and flashcards
+
+1. Open **Studio**.
+2. Select **Quiz** or **Flashcards**.
+3. Choose a difficulty. Start with medium; use easy for terminology and hard for transfer/application.
+4. Customize the prompt, for example:
+
+   > Create a quiz on the selected Writing Task 2 sources. Test understanding and application, not memorization of wording. Include plausible distractors, explain why each answer is correct, and cite the source concept behind it.
+
+5. Generate the study aid and answer every item before checking the explanation.
+6. For every incorrect answer, return to the cited source and write down the misconception.
+7. Regenerate a focused set for weak concepts rather than repeating the entire Pack.
+
+You may also ask Chat to create a quiz in text when Studio quiz generation is unavailable on your account.
+
+## 8. Use Studio outputs
+
+Choose the output that serves the learning goal:
+
+| Studio output | IELTS study use |
+|---|---|
+| Study Guide / Report | Turn a Pack into a structured revision plan, topic summary, or FAQ. |
+| Mind Map | See relationships between task requirements, strategies, and common errors. |
+| Flashcards | Practise definitions, decision rules, and error recognition through retrieval. |
+| Quiz | Test understanding and application, then inspect explanations. |
+| Audio Overview | Listen to a discussion of concepts while revising; verify details against text. |
+| Video Overview / Slides | Create a visual recap of a strategy or learning sequence. |
+| Infographic | Summarize a process or checklist for quick review. |
+| Data Table | Compare strategies, error types, or revision priorities. |
+
+Before generating an artifact, select the relevant sources and use the customization prompt to specify the task, learner level, language, and desired structure. After generation:
+
+1. Open the artifact and inspect its contents.
+2. Verify important claims and examples against the source citations.
+3. Correct misleading simplifications in Chat.
+4. Save useful outputs as Notes when that option is available.
+5. Remember that editing an exported Google Doc or Sheet does not necessarily update the original Notebook or its source.
+
+Generated Studio artifacts are study aids, not authoritative replacements for the Pack sources.
+
+## 9. Save your own learning notes
+
+1. Use **Save to note** for a useful Chat response, or create a Note in the Sources panel.
+2. Add your own summary, mistakes, questions, and next practice task.
+3. Keep personal essays and progress notes private. Do not upload them to the public GitHub repository.
+4. Select or deselect Note sources just like other sources when asking questions.
+5. Export a note only if you need a separate copy; changes to an exported file do not sync back automatically.
+
+## 10. Update when a new Pack version is released
+
+1. Return to the catalog and read the new version's changelog.
+2. Download and extract the new Pack ZIP.
+3. In the existing Notebook, remove the old Pack sources that are being replaced, then add the new source files. Alternatively, create a fresh Notebook named with the new version if you want to preserve the old study history.
+4. Do not leave old and new copies of the same source selected together; that can produce conflicting answers.
+5. Re-run a short source-map and citation check.
+6. Recreate quizzes or Studio artifacts that depend on changed sources. Existing Studio outputs do not automatically change when a source is updated.
+
+The optional Drive sync integration is not required for this workflow. Manual download and import is the baseline.
+
+## 11. Important limitations
+
+- NotebookLM features, quotas, and mobile support vary by Google account, plan, region, and product version.
+- Use desktop web for the complete workflow; some mobile features may be missing or limited.
+- NotebookLM may generate inaccurate explanations, quizzes, summaries, or Studio artifacts. Verify them against source passages.
+- The Pack is an independent learning aid, not an official IELTS product, an examiner, or a score predictor.
+- Speaking transcript feedback does not assess pronunciation or audio unless you separately use an appropriate audio-capable workflow.
+- Listening sources in this Edition may be text-based; do not assume they provide audio playback or listening-test simulation.
+- Do not upload material you do not have permission to use. Do not upload another person's private work without permission.
+
+## Official NotebookLM help
+
+- [Create a notebook](https://support.google.com/gemininotebook/answer/16206563)
+- [Add or discover sources](https://support.google.com/gemininotebook/answer/16215270)
+- [Use Chat and citations](https://support.google.com/gemininotebook/answer/16179559)
+- [Generate Flashcards or Quizzes](https://support.google.com/gemininotebook/answer/16958963)
+- [Create and use Notes](https://support.google.com/gemininotebook/answer/16262519)
+
+Google may change interface labels or supported features. Recheck the official help pages if a control described here has moved.

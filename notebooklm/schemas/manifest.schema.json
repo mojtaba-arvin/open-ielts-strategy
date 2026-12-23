@@ -4,44 +4,112 @@
   "title": "NotebookLM Pack manifest",
   "type": "object",
   "additionalProperties": false,
-  "required": ["format", "schema_version", "edition", "pack", "source_commit", "publisher_version", "source_count", "total_size_bytes", "total_word_count", "source_budget", "sources"],
+  "required": [
+    "format",
+    "schema_version",
+    "edition",
+    "pack",
+    "source_commit",
+    "publisher_version",
+    "source_count",
+    "total_size_bytes",
+    "total_word_count",
+    "source_budget",
+    "sources"
+  ],
   "properties": {
-    "format": {"const": "notebooklm-learning-pack"},
-    "schema_version": {"const": 1},
+    "format": {
+      "const": "notebooklm-learning-pack"
+    },
+    "schema_version": {
+      "const": 1
+    },
     "edition": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id"],
+      "required": [
+        "id"
+      ],
       "properties": {
-        "id": {"type": "string"}
+        "id": {
+          "type": "string"
+        }
       }
     },
     "pack": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "version", "title", "description", "language"],
+      "required": [
+        "id",
+        "version",
+        "title",
+        "description",
+        "language"
+      ],
       "properties": {
-        "id": {"type": "string"},
-        "version": {"type": "string", "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"},
-        "title": {"type": "string"},
-        "description": {"type": "string"},
-        "language": {"type": "string"}
+        "id": {
+          "type": "string"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+        },
+        "title": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        },
+        "language": {
+          "type": "string"
+        }
       }
     },
-    "source_commit": {"type": "string", "pattern": "^[0-9a-f]{40,64}$"},
-    "publisher_version": {"type": "string"},
-    "source_count": {"type": "integer", "minimum": 1},
-    "total_size_bytes": {"type": "integer", "minimum": 1},
-    "total_word_count": {"type": "integer", "minimum": 1},
+    "source_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40,64}$"
+    },
+    "publisher_version": {
+      "type": "string"
+    },
+    "source_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "total_size_bytes": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "total_word_count": {
+      "type": "integer",
+      "minimum": 1
+    },
     "source_budget": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["max_sources", "max_total_words", "max_source_bytes", "max_total_bytes"],
+      "required": [
+        "max_sources",
+        "max_total_words",
+        "max_source_bytes",
+        "max_total_bytes"
+      ],
       "properties": {
-        "max_sources": {"type": "integer", "minimum": 1},
-        "max_total_words": {"type": "integer", "minimum": 1},
-        "max_source_bytes": {"type": "integer", "minimum": 1},
-        "max_total_bytes": {"type": "integer", "minimum": 1}
+        "max_sources": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_total_words": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_source_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "max_total_bytes": {
+          "type": "integer",
+          "minimum": 1
+        }
       }
     },
     "sources": {
@@ -50,40 +118,162 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["source_id", "title", "path", "sha256", "size_bytes", "word_count", "language", "content_origin", "derived_from", "related_source_ids", "license_expression", "rights_evidence_ref", "rights_status", "rights_scope", "educational_review_status", "privacy_review_status", "publication_approval_status"],
+        "required": [
+          "source_id",
+          "title",
+          "path",
+          "sha256",
+          "size_bytes",
+          "word_count",
+          "language",
+          "content_origin",
+          "derived_from",
+          "related_source_ids",
+          "license_expression",
+          "rights_evidence_ref",
+          "rights_status",
+          "rights_scope",
+          "educational_review_status",
+          "privacy_review_status",
+          "publication_approval_status"
+        ],
         "properties": {
-          "source_id": {"type": "string"},
-          "title": {"type": "string"},
-          "path": {"type": "string"},
-          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
-          "size_bytes": {"type": "integer", "minimum": 1},
-          "word_count": {"type": "integer", "minimum": 1},
-          "language": {"type": "string"},
-          "content_origin": {"type": "string"},
-          "derived_from": {"type": "array", "items": {"type": "string"}},
-          "related_source_ids": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
-          "license_expression": {"type": "string"},
-          "rights_evidence_ref": {"type": "string"},
-          "rights_status": {"const": "approved"},
+          "source_id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "size_bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "word_count": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "language": {
+            "type": "string"
+          },
+          "content_origin": {
+            "type": "string"
+          },
+          "derived_from": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "related_source_ids": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "license_expression": {
+            "type": "string"
+          },
+          "rights_evidence_ref": {
+            "type": "string"
+          },
+          "rights_status": {
+            "const": "approved"
+          },
           "rights_scope": {
             "type": "object",
             "additionalProperties": false,
-            "required": ["content_digest", "edition_id", "pack_ids", "formats", "territories", "audiences", "permitted_operations", "valid_from", "expires_at"],
+            "required": [
+              "content_digest",
+              "edition_id",
+              "pack_ids",
+              "formats",
+              "territories",
+              "audiences",
+              "permitted_operations",
+              "valid_from",
+              "expires_at"
+            ],
             "properties": {
-              "content_digest": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
-              "edition_id": {"type": "string"},
-              "pack_ids": {"type": "array", "items": {"type": "string"}},
-              "formats": {"type": "array", "items": {"type": "string"}},
-              "territories": {"type": "array", "items": {"type": "string"}},
-              "audiences": {"type": "array", "items": {"type": "string"}},
-              "permitted_operations": {"type": "array", "items": {"type": "string"}},
-              "valid_from": {"type": "string", "format": "date-time"},
-              "expires_at": {"oneOf": [{"type": "string", "format": "date-time"}, {"type": "null"}]}
+              "content_digest": {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              "edition_id": {
+                "type": "string"
+              },
+              "pack_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "formats": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "territories": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "audiences": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "permitted_operations": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "valid_from": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "expires_at": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "format": "date-time"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
             }
           },
-          "educational_review_status": {"const": "approved"},
-          "privacy_review_status": {"const": "approved"},
-          "publication_approval_status": {"const": "approved"}
+          "educational_review_status": {
+            "enum": [
+              "approved",
+              "not_required_first_party"
+            ]
+          },
+          "privacy_review_status": {
+            "enum": [
+              "approved",
+              "automated_checks_only"
+            ]
+          },
+          "publication_approval_status": {
+            "enum": [
+              "approved",
+              "covered_by_project_license"
+            ]
+          }
         }
       }
     }

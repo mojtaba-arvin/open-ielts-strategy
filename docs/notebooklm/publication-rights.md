@@ -10,9 +10,81 @@ This policy defines the minimum evidence required before any content is copied, 
 
 A successful schema check, public URL, citation, attribution, source hash, personal-use statement, or maintainer familiarity is not publication permission.
 
+## First-party NotebookLM content — standing project grant
+
+**This section supersedes any conflicting blanket approval requirement below for
+content whose metadata has `content_origin: original`.**
+
+Original learning sources authored specifically for `notebooklm/packs/**` are
+covered by the project's standing **CC BY 4.0** publication grant in
+[`LICENSE-CONTENT`](../../LICENSE-CONTENT). The publisher recognizes the exact
+declaration `license_expression: CC-BY-4.0` and
+`evidence_ref: project-license:CC-BY-4.0`.
+
+For this first-party original content:
+- no external rights-holder confirmation, separate legal review, manual rights
+  reviewer, educational sign-off, privacy sign-off, or per-source publication
+  approval is required as a routine release prerequisite;
+- the source must declare its first-party origin, CC BY 4.0 grant, exact digest,
+  Pack/Edition scope, and public Markdown/ZIP distribution;
+- normal engineering quality controls still apply: original/synthetic examples,
+  factual checks, schema and inventory validation, secret/private-data scans,
+  and passing CI;
+- a merged change to the protected default branch is the publication decision
+  for content covered by this standing grant;
+- if concrete evidence indicates third-party copying, user-supplied content,
+  personal data, credentials, or uncertain ownership, isolate that specific
+  source and review or replace it. Do not block unrelated first-party sources.
+
+AI-assisted authorship is not by itself a rights defect and must never trigger a
+generic legal hold. AI assistance also does not establish originality: content
+must be independently authored and screened for recognizable third-party
+expression. No claim is made that every AI output is copyrightable in every
+jurisdiction; the project grant applies to the extent the project has rights to
+grant.
+
+Third-party, user-supplied, and source-derived material remains under the
+source-specific rules below. A citation is provenance, not permission.
+
+## 2. First-party NotebookLM content — standing project grant
+
+**This section supersedes any conflicting blanket approval requirement below for
+content whose metadata has `content_origin: original`.**
+
+Original learning sources authored specifically for `notebooklm/packs/**` are
+covered by the project's standing **CC BY 4.0** publication grant in
+[`LICENSE-CONTENT`](../../LICENSE-CONTENT). The publisher recognizes the exact
+declaration `license_expression: CC-BY-4.0` and
+`evidence_ref: project-license:CC-BY-4.0`.
+
+For this first-party original content:
+- no external rights-holder confirmation, separate legal review, manual rights
+  reviewer, educational sign-off, privacy sign-off, or per-source publication
+  approval is required as a routine release prerequisite;
+- the source records its first-party origin, CC BY 4.0 grant, exact digest,
+  Pack/Edition scope, and public Markdown/ZIP distribution;
+- normal engineering quality controls still apply: original/synthetic examples,
+  factual checks, schema and inventory validation, secret/private-data scans,
+  and passing CI;
+- a merged change to the protected default branch is the publication decision
+  for content covered by this standing grant;
+- if concrete evidence indicates third-party copying, user-supplied content,
+  personal data, credentials, or uncertain ownership, isolate that specific
+  source and review or replace it. Do not block unrelated first-party sources.
+
+AI-assisted authorship is not by itself a rights defect and must never trigger a
+generic legal hold. AI assistance also does not establish originality: content
+must be independently authored and screened for recognizable third-party
+expression. No claim is made that every AI output is copyrightable in every
+jurisdiction; the project grant applies to the extent the project has rights to
+grant.
+
+Third-party, user-supplied, and source-derived material remains under the
+source-specific rules below. A citation is provenance, not permission.
+
 ## 2. Current repository baseline
 
-The root MIT license applies to software only. LICENSE-CONTENT reserves original Skills, editorial text, evaluation rubrics, and project-authored learning content unless a file has a different explicit license. Therefore:
+The root MIT license applies to software only. LICENSE-CONTENT reserves existing Skills, editorial text, evaluation rubrics, and project-authored learning content outside `notebooklm/packs/**`, unless a file has a different explicit license. The first-party NotebookLM Pack exception above is already licensed; the following requirements apply to other origins and reserved materials. Therefore:
 
 - Existing Skill files are not automatically eligible for NotebookLM redistribution.
 - Summarizing, paraphrasing, reorganizing, translating, or generating derivative lessons from reserved material does not automatically clear rights.
@@ -57,9 +129,9 @@ Every publishable source unit must have a machine-readable record with these log
 
 The public repository must not contain private contracts, email threads, identity documents, access tokens, confidential legal advice, local file paths, or raw source copies merely to prove permission. Use an opaque rights-record ID or a public HTTPS license URL without query/fragment credentials. Keep private evidence in an appropriately controlled system and publish only a non-sensitive evidence reference and the decision metadata needed for audit.
 
-## 5. Separate approvals
+## 5. Separate approvals for non-first-party sources
 
-These are independent gates and must not be collapsed into one boolean:
+For third-party, user-supplied, public-domain, and source-derived material, these are independent gates and must not be collapsed into one boolean. They are not routine prerequisites for original Pack content covered by the standing project grant:
 
 1. Authorship/origin review: who created or supplied the material and whether the record accurately identifies it.
 2. Content review: factual accuracy, clarity, instructional usefulness, and source fidelity.
@@ -70,9 +142,9 @@ These are independent gates and must not be collapsed into one boolean:
 
 A passing CI run does not replace any human gate. A learner's approval of a Skill does not grant the repository a redistribution license. A maintainer's ability to access a source does not prove that the maintainer owns it.
 
-## 6. Fail-closed release rules
+## 6. Fail-closed release rules for non-first-party sources
 
-A source is publishable only if all of the following hold:
+A non-first-party source is publishable only if all of the following hold. First-party original Pack sources follow the standing grant and the simplified publisher path described above:
 
 - Its stable content ID exists exactly once.
 - Its reviewed digest matches the exact bytes being packaged.
@@ -93,7 +165,7 @@ No force flag, environment variable, CI input, or maintainer convenience flag ma
 
 ## 7. Original and synthetic content
 
-Newly authored content must still have an identified author/rights holder and an explicit license decision. AI-generated is not a rights status and does not establish originality, non-infringement, factual accuracy, or permission to redistribute source-derived expression.
+Newly authored NotebookLM Pack content uses the standing CC BY 4.0 project grant; it does not need a new per-source license decision or external rights-holder confirmation. Record its origin, digest, and Pack scope. AI-generated is not a rights status and does not establish originality, non-infringement, factual accuracy, or permission to redistribute source-derived expression.
 
 Examples and practice prompts should be original and synthetic. They must not reconstruct official IELTS items, answer keys, proprietary sample responses, or recognizable third-party passages. Similarity screening is a signal for human review, not proof of originality or legal clearance.
 
@@ -117,7 +189,7 @@ Rights records must not leak private source IDs, local paths, private review not
 
 ## 10. Required tests
 
-The validator must reject at least:
+The validator must reject at least the following for all sources, with source-specific rights/review requirements applied only to non-first-party content:
 - absent rights record;
 - unknown publication status;
 - pending/denied/restricted/expired status;

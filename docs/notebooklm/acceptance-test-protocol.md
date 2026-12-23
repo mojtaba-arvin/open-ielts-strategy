@@ -4,6 +4,8 @@
 - Status: required before a Pack can be labeled NotebookLM-verified.
 - Applies to: every Pack version and every materially changed source-import contract.
 
+For the learner-facing procedure, see the [step-by-step NotebookLM learner guide](learner-guide.md).
+
 ## 1. Purpose
 
 Repository tests prove file integrity, schema correctness, deterministic packaging, and rights-gate behavior. They do not prove that NotebookLM imports a Pack correctly, retrieves the intended passages, cites them accurately, or generates useful Studio artifacts.
@@ -13,13 +15,14 @@ This protocol records a real, reproducible manual acceptance run using synthetic
 ## 2. Preconditions
 
 - The Pack has a successful deterministic build.
-- The Pack has a complete rights approval and educational review.
+- The Pack uses first-party original sources covered by the standing CC BY 4.0 project grant, or any included third-party/user-supplied/derived sources have their required source-specific evidence.
+- The Pack has passed repository content-quality and privacy/security checks. Manual NotebookLM acceptance tests verify import and learning behavior; they are not legal or educational sign-off gates.
 - The exact ZIP, manifest, and checksums are available from the candidate Release.
 - The test operator has access to a NotebookLM account and records only the account tier class, not an email or account ID.
 - The test uses a clean Notebook created for the candidate Pack version.
 - The source list and source count match the manifest.
 
-If rights or educational review is pending, do not upload the candidate Pack to a public or shared Notebook.
+If a specific source contains unresolved third-party rights or private learner material, exclude that source from the candidate Pack. Do not block unrelated first-party original content.
 
 ## 3. Required test cases
 
@@ -40,7 +43,7 @@ A test case is pass only when its explicit criteria are met. Record fail or not_
 
 1. Verify the Release asset checksum before import.
 2. Create a fresh Notebook with the Pack ID and version in its name.
-3. Import the Pack ZIP or the documented individual files.
+3. Extract the Pack ZIP on the computer, then import the individual Markdown source files from its `sources/` directory. Do not upload the ZIP itself unless NotebookLM explicitly lists ZIP as a supported source type.
 4. Record source count, file names, import warnings, and any unsupported formats.
 5. Run the source-map prompt from the prompt library.
 6. Ask at least three grounded questions, including one question not answered by the sources.

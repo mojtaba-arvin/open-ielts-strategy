@@ -50,7 +50,7 @@ def _require_text(value, field: str) -> str:
 
 def _validate_evidence_ref(value, source_id: str) -> str:
     reference = _require_text(value, "rights.evidence_ref")
-    if re.fullmatch(r"rights-record:[A-Za-z0-9][A-Za-z0-9._:-]*", reference):
+    if reference == "project-license:CC-BY-4.0" or re.fullmatch(r"rights-record:[A-Za-z0-9][A-Za-z0-9._:-]*", reference):
         return reference
     try:
         parsed = urlsplit(reference)
@@ -108,94 +108,118 @@ def _safe_file(base: Path, relative: str, field: str) -> tuple[Path, str]:
 
 
 def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -> dict:
+    """Validate first-party project content without inventing external approval gates.
+
+    Original NotebookLM content is released under the project's CC-BY-4.0 grant.
+    Third-party, user-supplied, public-domain, and derived content retain explicit
+    source-specific evidence and review requirements.
+    """
+    source_id = source.get("source_id", "source")
+    origin = source.get("content_origin")
     rights = source.get("rights")
     if not isinstance(rights, dict):
-        raise PublicationError(f"{source.get('source_id', 'source')}: rights record is required")
+        raise PublicationError(f"{source_id}: rights record is required")
     if rights.get("publication_status") != "approved":
-        raise PublicationError(f"{source.get('source_id', 'source')}: publication status is not approved")
+        raise PublicationError(f"{source_id}: publication status is not approved")
     operations = rights.get("permitted_operations")
     if not isinstance(operations, list) or any(not isinstance(item, str) for item in operations):
-        raise PublicationError(f"{source.get('source_id', 'source')}: permitted_operations must be a list of strings")
-    if source.get("content_origin") == "derived":
+        raise PublicationError(f"{source_id}: permitted_operations must be a list of strings")
+    if origin == "derived":
         if "transform_or_adapt" not in operations or "redistribute_derived_content" not in operations:
-            raise PublicationError(f"{source.get('source_id', 'source')}: derived content requires adaptation and derived-redistribution permission")
+            raise PublicationError(f"{source_id}: derived content requires adaptation and derived-redistribution permission")
         derived_from = source.get("derived_from")
         if not isinstance(derived_from, list) or not derived_from or any(not isinstance(item, str) or not item.strip() for item in derived_from):
-            raise PublicationError(f"{source.get('source_id', 'source')}: derived_from must list source references")
+            raise PublicationError(f"{source_id}: derived_from must list source references")
     elif "redistribute_source" not in operations:
-        raise PublicationError(f"{source.get('source_id', 'source')}: redistribute_source permission is required")
+        raise PublicationError(f"{source_id}: redistribute_source permission is required")
+
     _require_text(rights.get("rights_holder"), "rights.rights_holder")
-    _require_text(rights.get("license_expression"), "rights.license_expression")
-    _validate_evidence_ref(rights.get("evidence_ref"), source.get("source_id", "source"))
-    _require_text(rights.get("reviewer"), "rights.reviewer")
-    _parse_timestamp(rights.get("reviewed_at"), "rights.reviewed_at")
+    license_expression = _require_text(rights.get("license_expression"), "rights.license_expression")
+    evidence_ref = _validate_evidence_ref(rights.get("evidence_ref"), source_id)
     if rights.get("content_digest") != digest:
-        raise PublicationError(f"{source.get('source_id', 'source')}: rights content_digest does not match source bytes")
+        raise PublicationError(f"{source_id}: rights content_digest does not match source bytes")
+
+    first_party_original = origin == "original"
+    if first_party_original:
+        if license_expression != "CC-BY-4.0" or evidence_ref != "project-license:CC-BY-4.0":
+            raise PublicationError(f"{source_id}: original project content must use the declared CC-BY-4.0 project license")
+        if "redistribute_source" not in operations:
+            raise PublicationError(f"{source_id}: project license must permit source redistribution")
+    else:
+        if evidence_ref == "project-license:CC-BY-4.0":
+            raise PublicationError(f"{source_id}: the first-party project license cannot authorize third-party or user-supplied content")
+        _require_text(rights.get("reviewer"), "rights.reviewer")
+        _parse_timestamp(rights.get("reviewed_at"), "rights.reviewed_at")
 
     scope = rights.get("scope")
     if not isinstance(scope, dict):
-        raise PublicationError(f"{source.get('source_id', 'source')}: explicit rights scope is required")
+        raise PublicationError(f"{source_id}: explicit rights scope is required")
     if scope.get("content_digest") != digest:
-        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope digest does not match source bytes")
+        raise PublicationError(f"{source_id}: rights scope digest does not match source bytes")
     if scope.get("edition_id") != edition_id:
-        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope does not include this Edition")
+        raise PublicationError(f"{source_id}: rights scope does not include this Edition")
     pack_ids = scope.get("pack_ids")
     if not isinstance(pack_ids, list) or any(not isinstance(item, str) for item in pack_ids) or pack_id not in pack_ids:
-        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope does not include this Pack")
+        raise PublicationError(f"{source_id}: rights scope does not include this Pack")
     formats = scope.get("formats")
     if not isinstance(formats, list) or any(not isinstance(item, str) for item in formats) or not {"markdown", "zip"}.issubset(set(formats)):
-        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope must permit Markdown and ZIP distribution")
+        raise PublicationError(f"{source_id}: rights scope must permit Markdown and ZIP distribution")
     territories = scope.get("territories")
     if not isinstance(territories, list) or any(not isinstance(item, str) for item in territories) or "worldwide" not in territories:
-        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope must permit worldwide distribution")
+        raise PublicationError(f"{source_id}: rights scope must permit worldwide distribution")
     audiences = scope.get("audiences")
     if not isinstance(audiences, list) or any(not isinstance(item, str) for item in audiences) or "public" not in audiences:
-        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope must permit public distribution")
+        raise PublicationError(f"{source_id}: rights scope must permit public distribution")
     scoped_operations = scope.get("permitted_operations")
-    required_operations = {"transform_or_adapt", "redistribute_derived_content"} if source.get("content_origin") == "derived" else {"redistribute_source"}
+    required_operations = {"transform_or_adapt", "redistribute_derived_content"} if origin == "derived" else {"redistribute_source"}
     if not isinstance(scoped_operations, list) or any(not isinstance(item, str) for item in scoped_operations) or not required_operations.issubset(set(scoped_operations)):
-        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope does not cover the required operations")
+        raise PublicationError(f"{source_id}: rights scope does not cover the required operations")
     if not set(scoped_operations).issubset(set(operations)):
-        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope exceeds the permitted operations")
+        raise PublicationError(f"{source_id}: rights scope exceeds the permitted operations")
     valid_from = _parse_timestamp(scope.get("valid_from"), "rights.scope.valid_from")
     valid_from_dt = datetime.fromisoformat(valid_from.replace("Z", "+00:00"))
     now = datetime.now(timezone.utc)
     if valid_from_dt > now:
-        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope is not yet effective")
+        raise PublicationError(f"{source_id}: rights scope is not yet effective")
     if "expires_at" not in scope:
-        raise PublicationError(f"{source.get('source_id', 'source')}: rights scope must explicitly declare expires_at or null")
+        raise PublicationError(f"{source_id}: rights scope must explicitly declare expires_at or null")
     expires_at = scope.get("expires_at")
     if expires_at is not None:
         expires_at = _parse_timestamp(expires_at, "rights.scope.expires_at")
         expires_dt = datetime.fromisoformat(expires_at.replace("Z", "+00:00"))
         if expires_dt <= now:
-            raise PublicationError(f"{source.get('source_id', 'source')}: rights scope has expired")
+            raise PublicationError(f"{source_id}: rights scope has expired")
+
+    if first_party_original:
+        # Source quality is checked through authored structure, deterministic validation,
+        # synthetic regression tests, and CI. A separate legal/educational/privacy/
+        # publication sign-off is not a prerequisite for content authored by the project.
+        return rights
 
     content_review = source.get("content_review")
     if not isinstance(content_review, dict) or content_review.get("status") != "approved":
-        raise PublicationError(f"{source.get('source_id', 'source')}: educational content review is not approved")
+        raise PublicationError(f"{source_id}: educational content review is not approved")
     _require_text(content_review.get("reviewer"), "content_review.reviewer")
     _parse_timestamp(content_review.get("reviewed_at"), "content_review.reviewed_at")
     if content_review.get("content_digest") != digest:
-        raise PublicationError(f"{source.get('source_id', 'source')}: educational review digest does not match source bytes")
+        raise PublicationError(f"{source_id}: educational review digest does not match source bytes")
 
     privacy_review = source.get("privacy_review")
     if not isinstance(privacy_review, dict) or privacy_review.get("status") != "approved":
-        raise PublicationError(f"{source.get('source_id', 'source')}: privacy review is not approved")
+        raise PublicationError(f"{source_id}: privacy review is not approved")
     _require_text(privacy_review.get("reviewer"), "privacy_review.reviewer")
     _parse_timestamp(privacy_review.get("reviewed_at"), "privacy_review.reviewed_at")
     if privacy_review.get("content_digest") != digest:
-        raise PublicationError(f"{source.get('source_id', 'source')}: privacy review digest does not match source bytes")
+        raise PublicationError(f"{source_id}: privacy review digest does not match source bytes")
 
     publication = source.get("publication_approval")
     if not isinstance(publication, dict) or publication.get("status") != "approved":
-        raise PublicationError(f"{source.get('source_id', 'source')}: explicit publication approval is required")
+        raise PublicationError(f"{source_id}: explicit publication approval is required")
     _require_text(publication.get("reviewer"), "publication_approval.reviewer")
     _parse_timestamp(publication.get("reviewed_at"), "publication_approval.reviewed_at")
     if publication.get("content_digest") != digest:
-        raise PublicationError(f"{source.get('source_id', 'source')}: publication approval digest does not match source bytes")
+        raise PublicationError(f"{source_id}: publication approval digest does not match source bytes")
     return rights
-
 
 def _canonical_json(value: dict) -> bytes:
     return (json.dumps(value, ensure_ascii=False, sort_keys=True, indent=2) + "\n").encode("utf-8")
@@ -401,9 +425,9 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
                 "valid_from": rights["scope"]["valid_from"],
                 "expires_at": rights["scope"]["expires_at"],
             },
-            "educational_review_status": source["content_review"]["status"],
-            "privacy_review_status": source["privacy_review"]["status"],
-            "publication_approval_status": source["publication_approval"]["status"],
+            "educational_review_status": source.get("content_review", {}).get("status", "not_required_first_party"),
+            "privacy_review_status": source.get("privacy_review", {}).get("status", "automated_checks_only"),
+            "publication_approval_status": source.get("publication_approval", {}).get("status", "covered_by_project_license"),
         })
 
     if seen_paths != {

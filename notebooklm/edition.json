@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "edition_id": "notebooklm",
+  "version": "0.1.0",
+  "release_notes": "Initial NotebookLM Learning Edition with the original Writing Task 2 Foundations Pack. Additional skills will be added as independent versioned Packs.",
+  "packs": [
+    "writing-task-2-foundations"
+  ]
+}

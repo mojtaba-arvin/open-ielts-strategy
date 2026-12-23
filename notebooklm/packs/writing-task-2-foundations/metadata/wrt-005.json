@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "source_id": "wrt-005",
+  "title": "Choose vocabulary for precision",
+  "path": "sources/wrt-005.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "wrt-003",
+    "wrt-006",
+    "wrt-007"
+  ],
+  "rights": {
+    "publication_status": "approved",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "CC-BY-4.0",
+    "evidence_ref": "project-license:CC-BY-4.0",
+    "content_digest": "bef5b89dade65f87c66e1f5991aa519521331e302fb9dc80c46b8eacc6da5c7d",
+    "scope": {
+      "content_digest": "bef5b89dade65f87c66e1f5991aa519521331e302fb9dc80c46b8eacc6da5c7d",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "writing-task-2-foundations"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}

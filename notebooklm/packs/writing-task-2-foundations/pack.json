@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "edition_id": "notebooklm",
+  "pack_id": "writing-task-2-foundations",
+  "version": "0.1.0",
+  "title": "IELTS Writing Task 2 Foundations",
+  "description": "An original, source-grounded learning Pack for task analysis, clear positions, idea development, paragraph coherence, precise vocabulary, grammatical control, and deliberate practice. All prompts and examples are synthetic and project-authored.",
+  "language": "en",
+  "release_notes": "First public candidate: eight original Markdown lessons with a progressive learning path, synthetic prompts, practical exercises, and a self-review workflow. No official IELTS questions or paid-course materials are included.",
+  "sources": [
+    "metadata/wrt-000.json",
+    "metadata/wrt-001.json",
+    "metadata/wrt-002.json",
+    "metadata/wrt-003.json",
+    "metadata/wrt-004.json",
+    "metadata/wrt-005.json",
+    "metadata/wrt-006.json",
+    "metadata/wrt-007.json"
+  ],
+  "source_budget": {
+    "max_sources": 10,
+    "max_total_words": 10000,
+    "max_source_bytes": 50000,
+    "max_total_bytes": 300000
+  }
+}

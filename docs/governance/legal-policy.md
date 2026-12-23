@@ -36,10 +36,11 @@ A qualifying database may attract separate protection (including German UrhG Â§Â
 
 ## License separation
 - `LICENSE`: MIT applies to project software code only.
-- `LICENSE-CONTENT`: original skill and editorial content is separately reserved unless explicitly licensed per file.
-- Third-party materials retain their owners' rights; this project grants no rights in them.
+- `LICENSE-CONTENT`: original NotebookLM Learning Edition Pack sources under `notebooklm/packs/**` are covered by the project's standing CC BY 4.0 grant when their metadata declares `CC-BY-4.0` and `project-license:CC-BY-4.0`. No additional per-source legal approval is required for this first-party content.
+- Existing Skills and editorial content outside that Pack tree remain reserved unless explicitly licensed.
+- Third-party materials retain their owners' rights; this project grants no rights in them. User-supplied material is not automatically licensed to the project.
 
-A future open license for skill content must be selected explicitly.
+AI-assisted authorship alone is not a reason to block publication or demand an external license. Apply targeted review only when concrete third-party overlap, user-supplied material, personal data, or ownership uncertainty is present. The first-party publication grant and its scope are documented in `LICENSE-CONTENT`.
 
 ## NotebookLM Edition publication policy
 

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "source_id": "wrt-007",
+  "title": "Practice, review, and revise an essay",
+  "path": "sources/wrt-007.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "wrt-000",
+    "wrt-001",
+    "wrt-002",
+    "wrt-003",
+    "wrt-004",
+    "wrt-005",
+    "wrt-006"
+  ],
+  "rights": {
+    "publication_status": "approved",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "CC-BY-4.0",
+    "evidence_ref": "project-license:CC-BY-4.0",
+    "content_digest": "cc10d297d6eef83b6408751c1a20a60db0ca2364aedf41847af7295b89cb9db7",
+    "scope": {
+      "content_digest": "cc10d297d6eef83b6408751c1a20a60db0ca2364aedf41847af7295b89cb9db7",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "writing-task-2-foundations"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}
