@@ -44,14 +44,14 @@ Every source must have:
 - known limitations.
 
 For original NotebookLM Pack sources, record the standing project grant
-(`CC-BY-4.0`, `project-license:CC-BY-4.0`) and the permitted public formats.
+(`MIT`, `project-license:MIT`) and the permitted public formats.
 Do not invent per-source legal reviewers, educational sign-offs, privacy
-approvals, or publication approvals. The project grant plus merged main-branch
+approvals, or publication approvals. The repository-wide MIT license plus a merged main-branch
 change is the publication authorization.
 
 For third-party, user-supplied, public-domain, or derived material, add the
 source-specific rights evidence, permitted operations, educational review,
-privacy review, and publication approval required by the
+independent license evidence required by the
 [Publication Rights Contract](publication-rights.md).
 
 Stable IDs must not encode mutable titles or version numbers. Renaming a file or title must not silently change its identity. A source ID is not a private upstream source identifier.
@@ -164,7 +164,7 @@ Removing a source requires a deprecation record and replacement guidance. Never 
 - [ ] Answer explanations match the stated learning objectives.
 - [ ] Related-source references resolve.
 - [ ] Rights status is approved for the exact operations and Pack scope.
-- [ ] Educational review, privacy review, and publication approval are separately approved for the exact source digest.
+- [ ] The source is original project-authored content; automated factual, integrity, privacy, and security checks pass.
 - [ ] Automated secret/private-data marker checks pass and a human reviewer confirms no private learner data or restricted source material is present.
 - [ ] Word count, file size, and Pack source budget are recorded.
 - [ ] Markdown and any PDF rendition have been checked.
