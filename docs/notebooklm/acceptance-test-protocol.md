@@ -4,6 +4,8 @@
 - Status: required before a Pack can be labeled NotebookLM-verified.
 - Applies to: every Pack version and every materially changed source-import contract.
 
+For the learner-facing procedure, see the [step-by-step NotebookLM learner guide](learner-guide.md).
+
 ## 1. Purpose
 
 Repository tests prove file integrity, schema correctness, deterministic packaging, and rights-gate behavior. They do not prove that NotebookLM imports a Pack correctly, retrieves the intended passages, cites them accurately, or generates useful Studio artifacts.
@@ -41,7 +43,7 @@ A test case is pass only when its explicit criteria are met. Record fail or not_
 
 1. Verify the Release asset checksum before import.
 2. Create a fresh Notebook with the Pack ID and version in its name.
-3. Import the Pack ZIP or the documented individual files.
+3. Extract the Pack ZIP on the computer, then import the individual Markdown source files from its `sources/` directory. Do not upload the ZIP itself unless NotebookLM explicitly lists ZIP as a supported source type.
 4. Record source count, file names, import warnings, and any unsupported formats.
 5. Run the source-map prompt from the prompt library.
 6. Ask at least three grounded questions, including one question not answered by the sources.
