@@ -1,8 +1,8 @@
 # NotebookLM Learning Edition
 
-**Status: Edition v0.9.0 is published with nine Packs. All nine Packs have immutable GitHub Releases and are listed in the public Pages catalog. Live NotebookLM compatibility remains unverified until the real-account acceptance in [Issue #743](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/743) is completed.**
+**Status: Edition v0.9.0 is published with nine versioned Packs in the public Pages catalog. As of 2026-12-23, GitHub reports `immutable: false` for all 20 historical Releases; they are versioned but not GitHub-immutable. Issue [#595](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/595) enables immutability for future releases. Live NotebookLM compatibility remains unverified until the real-account acceptance in [Issue #743](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/743) is completed.**
 
-This product makes original, project-authored IELTS learning material available to Google NotebookLM. The baseline delivery path is the public GitHub Pages catalog backed by immutable GitHub Releases. ZIP downloads remain available for offline use. Google Drive sync and the official NotebookLM API adapter are optional integrations and are not required for the baseline Edition.
+This product makes original, project-authored IELTS learning material available to Google NotebookLM. The baseline delivery path is the public GitHub Pages catalog backed by versioned GitHub Releases. Historical releases remain mutable at the GitHub layer; newly published releases must be immutable after repository enforcement is enabled. ZIP downloads remain available for offline use. Google Drive sync and the official NotebookLM API adapter are optional integrations and are not required for the baseline Edition.
 
 ## Published Edition and Pack releases
 
@@ -55,7 +55,7 @@ Preserve source provenance and the explicit rights, privacy, and educational-rev
 
 ## Current availability and acceptance status
 
-- **Packs and Edition:** all nine Packs listed above are published in immutable GitHub Releases; Edition v0.9.0 is the current aggregate release.
+- **Packs and Edition:** all nine Packs listed above are published in versioned GitHub Releases; the 20 historical Releases currently report `immutable: false`. Issue #595 tracks enforcement for future Releases; Edition v0.9.0 is the current aggregate release.
 - **GitHub Pages:** the public catalog is deployed at [mojtaba-arvin.github.io/open-ielts-strategy](https://mojtaba-arvin.github.io/open-ielts-strategy/). Pack availability is derived from actual Releases, not draft branches or untagged working files.
 - **NotebookLM compatibility:** automated repository and Pages tests do not establish live Google import, citation, Chat, Quiz, Flashcards, or Studio behavior. The real-account acceptance remains pending in [Issue #743](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/743). Do not mark a Pack NotebookLM-verified until its sanitized acceptance evidence is recorded and accepted.
 - **Google Drive sync:** implemented as an optional Google Drive v3 adapter using least-privilege `drive.file` OAuth, explicit user authorization, stable file IDs, and private sync state. Live user-authorized OAuth and NotebookLM source-refresh acceptance remain pending in [Issue #597](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/597). Drive is not required for GitHub Release or Pages delivery.
