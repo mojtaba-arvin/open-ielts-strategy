@@ -1,15 +1,27 @@
 # Use the IELTS Learning Pack in NotebookLM
 
-This guide starts after you have downloaded a Pack from the [NotebookLM Learning Edition catalog](https://mojtaba-arvin.github.io/open-ielts-strategy/). It explains how to turn the Pack into a practical IELTS study workspace.
+This guide explains the quickest way to add a released Pack to NotebookLM. The primary path does not require downloading or extracting files.
 
 All original project-authored Pack content is licensed under the repository-wide MIT license. You may reuse and adapt it under the terms in the repository's `LICENSE`; third-party materials are not covered by that grant.
 
 > The product may appear as **NotebookLM** or **Gemini Notebook** as Google's naming and interface evolve. Button labels and feature availability can differ by account, region, plan, and device. The steps below describe the desktop web experience; use desktop for the full Studio workflow.
 
-## 1. Download and prepare the Pack
+## 1. One-step Website import (recommended)
+
+1. Open the [NotebookLM Learning Edition catalog](https://mojtaba-arvin.github.io/open-ielts-strategy/).
+2. Select **Copy all Pack URLs** to import the current Edition, or use **Copy source URL** on one Pack card.
+3. Open [NotebookLM](https://notebooklm.google.com/) and create a notebook for your learning goal.
+4. Choose **Add sources → Website**, paste the copied URL or newline-separated URL list, and add the sources.
+5. Keep each Pack as its own source. Each versioned page contains the complete approved Markdown source text for that Pack; NotebookLM does not need to follow links to other pages.
+
+The import URLs are immutable version snapshots. A later Pack release creates a new version URL; it does not silently change a source already imported into an existing Notebook. To use the newer version, add its new URL and remove the older source if appropriate.
+
+Google may display a source-import confirmation or a limit warning depending on your account. The site build verifies that the page embeds every source from the exact release archive, but live NotebookLM import, citation behavior, and Studio compatibility are tracked separately in [the manual acceptance issue](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/743).
+
+## 2. Optional offline ZIP import
 
 1. Open the public [Learning Edition catalog](https://mojtaba-arvin.github.io/open-ielts-strategy/).
-2. Choose the Pack matching the task you want to practise. The published Edition includes **IELTS Writing Task 2 Foundations**, **IELTS Writing Task 1**, **IELTS Writing Task 2 Advanced**, **IELTS Speaking Transcript Practice**, **IELTS Reading Strategy**, **IELTS Listening Strategy**, **IELTS Pronunciation Practice**, **IELTS Study Planning**, and **IELTS Vocabulary Development**. Foundations teaches the core essay workflow; Advanced develops position consistency, argument depth, counterarguments, paragraph progression, language precision, and revision. Task 1 covers Academic visual reports and General Training letters. Speaking, Listening, and Pronunciation are separate text-only companions with explicit audio-assessment limits. Reading uses original synthetic passages and questions. The **Study Planning** Pack contains seven original sources for adjustable preparation plans. The **Vocabulary Development** Pack is being prepared with seven original lessons on meaning in context, collocation, register, word families, paraphrase fidelity, and retrieval. Choose the Pack matching your current goal and use the exact version shown in the catalog.
+2. Choose the Pack matching the task you want to practise. The published Edition includes **IELTS Writing Task 2 Foundations**, **IELTS Writing Task 1**, **IELTS Writing Task 2 Advanced**, **IELTS Speaking Transcript Practice**, **IELTS Reading Strategy**, **IELTS Listening Strategy**, **IELTS Pronunciation Practice**, **IELTS Study Planning**, and **IELTS Vocabulary Development**. Foundations teaches the core essay workflow; Advanced develops position consistency, argument depth, counterarguments, paragraph progression, language precision, and revision. Task 1 covers Academic visual reports and General Training letters. Speaking, Listening, and Pronunciation are separate text-only companions with explicit audio-assessment limits. Reading uses original synthetic passages and questions. The **Study Planning** Pack contains seven original sources for adjustable preparation plans. The **Vocabulary Development** Pack contains seven original lessons on meaning in context, collocation, register, word families, paraphrase fidelity, and retrieval. Choose the Pack matching your current goal and use the exact version shown in the catalog.
 3. Open its GitHub Release and read the scope, version, changelog, and license.
 4. Download the Pack ZIP asset. If a checksum asset is provided, verify the ZIP against it before importing.
 5. Extract the ZIP on your computer. NotebookLM imports the Markdown source files; do not try to upload the ZIP itself.
@@ -17,7 +29,7 @@ All original project-authored Pack content is licensed under the repository-wide
 
 If the catalog has no published Pack yet, use the repository's existing [Chat-first IELTS Skills](../../README.md) instead. Do not treat a draft branch or untagged working files as a released Pack.
 
-## 2. Create one Notebook per learning goal
+## 3. Create one Notebook per learning goal
 
 1. Open [NotebookLM / Gemini Notebook](https://notebook.google.com/) and sign in.
 2. Select **Create new notebook**.
@@ -27,7 +39,7 @@ If the catalog has no published Pack yet, use the repository's existing [Chat-fi
 
 A Notebook is an independent source collection. Do not expect one Notebook to automatically search sources stored in another Notebook.
 
-## 3. Add the Pack sources
+## 4. Add the Pack sources (offline ZIP path)
 
 1. In the **Sources** panel, choose **Add sources**.
 2. Choose **Upload** (or the equivalent local-file option).
@@ -39,7 +51,7 @@ A Notebook is an independent source collection. Do not expect one Notebook to au
 
 The current Google help page lists Markdown (`.md`) as a supported source type. The Writing Task 2 Foundations Pack contains eight Markdown sources and the Writing Task 1 Pack contains seven; both are within the documented 50-source limit for free accounts; uploaded files are subject to a 200 MB per-file limit. These limits and availability can change, so check the [official source-type and usage guidance](https://support.google.com/gemininotebook/answer/16215270) and the limits shown in your own account.
 
-## 4. Configure Chat for learning
+## 5. Configure Chat for learning
 
 1. In the **Chat** panel, open **Configure Chat** (or the current settings control).
 2. Choose **Learning Guide** when available. Otherwise choose a style that gives clear, instructional explanations.
@@ -51,7 +63,7 @@ Use this instruction at the beginning of a study session:
 
 > Act as my IELTS learning coach. Use the selected Notebook sources as the primary authority. Teach one concept at a time. Explain why a strategy works, show an original example, point out common mistakes, then give me a short exercise without revealing the answer. Wait for my attempt before giving feedback. Cite the source passages supporting factual claims. If the sources do not establish something, say so instead of guessing. Do not claim to predict my official IELTS band score.
 
-## 5. Follow the learning sequence
+## 6. Follow the learning sequence
 
 Work through one concept at a time:
 

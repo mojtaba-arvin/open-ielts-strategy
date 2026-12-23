@@ -159,3 +159,23 @@ Evidence labels remain distinct: schema-validated, rights-reviewed, education-re
 - Drive adapter and official API adapter only after separate security, consent, quota, and lifecycle designs pass.
 
 The Edition is not ready for public content release until publication rights are explicit, at least one Pack is educationally reviewed, the deterministic publisher passes, and a real NotebookLM import/citation/Studio acceptance run is recorded.
+
+
+## One-step Website import (2026-12-23)
+
+The primary learner path is a direct Google NotebookLM Website import. It must not require downloading a ZIP, extracting it, or uploading multiple local files.
+
+### Build contract
+
+- The Pages catalog is derived from published Pack GitHub Releases, not the mutable default branch.
+- The catalog retains every non-revoked stable version for each Pack and identifies the latest version for the learner-facing card. Explicitly superseded or withdrawn release tags are listed in `notebooklm/revoked-releases.json` and are never published as import sources.
+- For every released Pack version, the Pages workflow downloads that exact version's ZIP asset and validates the archive manifest, Pack identity, SemVer, source count, source inventory, UTF-8 content, and every source SHA-256 digest.
+- The generator publishes a versioned URL at `/import/<pack-id>/<version>/`. The HTML page embeds all approved Markdown source text directly in source-bounded sections. It does not rely on crawler traversal, linked Markdown files, or JavaScript rendering.
+- Only `manifest.json`, `checksums.sha256`, and the exact manifest-listed `sources/*.md` files are accepted from the archive. Unsafe paths, symlinks, duplicate entries, unmanifested files, corrupt archives, and digest mismatches fail the Pages build.
+- Older version pages remain available because the Pages build regenerates the full stable Pack version history on every deployment.
+- The catalog offers per-Pack URL copy and a single action that copies all current Pack URLs newline-separated. The learner pastes the list into NotebookLM **Add sources → Website**.
+- ZIP and checksum downloads remain available as an optional offline/archive route.
+
+### Trust and compatibility boundaries
+
+The automated build proves that each HTML page contains the exact approved Markdown source bytes from the selected Release ZIP. It does not prove that Google's crawler accepted the URL, that citations resolve as expected, or that Chat, Quiz, Flashcards, and Studio behave correctly. Those remain the explicit live NotebookLM acceptance checks in Issue #743. A later Pack version receives a new URL; an existing NotebookLM source remains a snapshot and must be replaced manually to use the new version.
