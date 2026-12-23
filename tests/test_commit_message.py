@@ -32,7 +32,9 @@ class CommitMessageTests(unittest.TestCase):
             "fix(recovery): require explicit UTC manifest timestamps",
             "test(recovery): require active DB for destructive pruning",
             "docs(notebooklm): add NotebookLM learner guide",
-            "fix(import): escape metadata in HTML attributes",
+            "docs: include HTML source metadata",
+            "fix(import): reject unsafe ZIP archive paths",
+            "fix(ci): resolve PRs from the exact workflow head",
         ):
             with self.subTest(message=message):
                 validate_message(message)
