@@ -395,6 +395,8 @@ class NotebookLMPublisherTests(unittest.TestCase):
             metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
             record = json.loads(metadata.read_text(encoding="utf-8"))
             record["content_origin"] = "third_party"
+            record["rights"]["publication_status"] = "approved"
+            record["publication_approval"]["status"] = "approved"
             record["rights"]["evidence_ref"] = "rights-record:WRT-001"
             record["content_review"]["content_digest"] = "0" * 64
             write_json(metadata, record)
