@@ -466,7 +466,7 @@ class NotebookLMPublisherTests(unittest.TestCase):
             source_path = pack_root / metadata["path"]
             content = source_path.read_text(encoding="utf-8")
             self.assertTrue(source_path.name.endswith(".md"))
-            self.assertNotRegex(content, r"\\b(?:TR-[0-9]+|YT-[A-Za-z0-9_-]+)\\b")
+            self.assertNotRegex(content, r"\b(?:TR-[0-9]+|YT-[A-Za-z0-9_-]+)\b")
             self.assertNotIn("PRIVATE_LEARNER_DATA", content)
             self.assertEqual(
                 hashlib.sha256(content.encode("utf-8")).hexdigest(),
@@ -474,7 +474,7 @@ class NotebookLMPublisherTests(unittest.TestCase):
             )
             combined.append(content)
 
-        combined_text = "\\n".join(combined).lower()
+        combined_text = "\n".join(combined).lower()
         self.assertIn("part-aware", combined_text)
         self.assertIn("text-only", combined_text)
         self.assertIn("synthetic", combined_text)
