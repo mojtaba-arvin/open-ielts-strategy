@@ -37,8 +37,7 @@ def archive_bytes(source_text="# Start Here\n\nLearn the key strategy.\n", diges
         archive.writestr(archive_name, raw)
         if second_source_id is not None:
             archive.writestr("sources/wrt-002.md", second_raw)
-        archive.writestr("checksums.sha256", "fixture checksum file
-")
+        archive.writestr("checksums.sha256", "fixture checksum file\n")
         for name, content in (extra_entries or []):
             archive.writestr(name, content)
         if symlink:
