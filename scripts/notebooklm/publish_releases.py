@@ -268,6 +268,8 @@ def publish_release(
             f"GitHub did not confirm the complete expected release {tag}; "
             f"missing assets: {sorted(missing)}"
         )
+    if metadata.get("draft") is not False:
+        raise ReleaseError(f"GitHub did not publish {tag}; the Release remains a draft")
     if metadata.get("immutable") is not True:
         raise ReleaseError(
             f"GitHub published {tag} as mutable; enable repository immutable releases before publishing"
