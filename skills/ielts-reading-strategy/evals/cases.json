@@ -1071,7 +1071,10 @@
       "uses_progress_location": 1,
       "builds_passage_map": 1,
       "qualifies_sequence": 1
-    }
+    },
+    "source_ids": [
+      "TR-1620"
+    ]
   },
   {
     "id": "mark-and-return-nonsequential-reading-item",
@@ -1107,7 +1110,10 @@
       "rejects_official_confidence_threshold": 1,
       "calibrates_practice_budget": 1,
       "prioritizes_evidence": 1
-    }
+    },
+    "source_ids": [
+      "TR-1614"
+    ]
   },
   {
     "id": "reading-confidence-does-not-replace-evidence",
