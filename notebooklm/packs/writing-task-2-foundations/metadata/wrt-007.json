@@ -15,7 +15,7 @@
     "wrt-006"
   ],
   "rights": {
-    "publication_status": "approved",
+    "publication_status": "covered_by_project_license",
     "permitted_operations": [
       "transform_or_adapt",
       "redistribute_source",
@@ -23,8 +23,8 @@
       "commercial_redistribution"
     ],
     "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
-    "license_expression": "CC-BY-4.0",
-    "evidence_ref": "project-license:CC-BY-4.0",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
     "content_digest": "cc10d297d6eef83b6408751c1a20a60db0ca2364aedf41847af7295b89cb9db7",
     "scope": {
       "content_digest": "cc10d297d6eef83b6408751c1a20a60db0ca2364aedf41847af7295b89cb9db7",
