@@ -20,7 +20,7 @@ def fixture(root: Path, *, approved: bool = True) -> str:
     content = "# Prompt analysis\n\nIdentify the task, constraints, and required response.\n"
     source_path.write_text(content, encoding="utf-8")
     digest = hashlib.sha256(content.encode("utf-8")).hexdigest()
-    status = "approved" if approved else "pending"
+    status = "covered_by_project_license" if approved else "pending"
     write_json(root / "notebooklm" / "edition.json", {
         "schema_version": 1,
         "edition_id": "notebooklm",
@@ -51,8 +51,8 @@ def fixture(root: Path, *, approved: bool = True) -> str:
             "publication_status": status,
             "permitted_operations": ["redistribute_source"],
             "rights_holder": "Project author",
-            "license_expression": "CC-BY-4.0",
-            "evidence_ref": "project-license:CC-BY-4.0",
+            "license_expression": "MIT",
+            "evidence_ref": "project-license:MIT",
             "reviewer": "maintainer",
             "reviewed_at": "2026-12-21T12:00:00Z",
             "content_digest": digest,
@@ -121,7 +121,7 @@ class NotebookLMPublisherTests(unittest.TestCase):
             record = json.loads(metadata.read_text(encoding="utf-8"))
             record["content_origin"] = "third_party"
             write_json(metadata, record)
-            with self.assertRaisesRegex(PublicationError, "publication status is not approved"):
+            with self.assertRaisesRegex(PublicationError, "publication_status must be approved"):
                 build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
 
     def test_digest_mismatch_blocks_publication(self):
@@ -159,7 +159,8 @@ class NotebookLMPublisherTests(unittest.TestCase):
             metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
             record = json.loads(metadata.read_text(encoding="utf-8"))
             record["content_origin"] = "third_party"
-            record["rights"]["evidence_ref"] = "project-license:CC-BY-4.0"
+            record["rights"]["publication_status"] = "approved"
+            record["rights"]["evidence_ref"] = "project-license:MIT"
             write_json(metadata, record)
             with self.assertRaisesRegex(PublicationError, "project license cannot authorize third-party"):
                 build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
@@ -241,6 +242,7 @@ class NotebookLMPublisherTests(unittest.TestCase):
             metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
             record = json.loads(metadata.read_text(encoding="utf-8"))
             record["content_origin"] = "derived"
+            record["rights"]["publication_status"] = "approved"
             record["rights"]["evidence_ref"] = "rights-record:WRT-001"
             record["derived_from"] = ["external-source:abc"]
             operations = ["transform_or_adapt", "redistribute_derived_content"]
@@ -335,6 +337,7 @@ class NotebookLMPublisherTests(unittest.TestCase):
             metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
             record = json.loads(metadata.read_text(encoding="utf-8"))
             record["content_origin"] = "third_party"
+            record["rights"]["publication_status"] = "approved"
             record["rights"]["evidence_ref"] = "rights-record:WRT-001"
             record["privacy_review"]["status"] = "pending"
             write_json(metadata, record)
