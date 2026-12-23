@@ -215,8 +215,8 @@ def prepare_release(root: Path, output: Path, source_commit: str, repository: st
         f"- Source commit: {source_commit}\n"
         f"- Packs: {len(edition_pack_records)}\n\n"
         f"{edition_release_notes.strip()}\n\n"
-        "This is an immutable snapshot of the listed Pack versions. Individual Packs are also released independently. "
-        "See edition-manifest.json and release-checksums.sha256 for inventory and integrity. "
+        "This is a versioned snapshot of the listed Pack versions. Individual Packs are also released independently. "
+        "See edition-manifest.json and release-checksums.sha256 for inventory and integrity. New GitHub Releases must be immutable after repository enforcement is enabled. "
         "NotebookLM compatibility is asserted only for Pack versions with a passing manual acceptance report.\n",
         encoding="utf-8",
     )
