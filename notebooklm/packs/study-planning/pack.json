@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "edition_id": "notebooklm",
+  "pack_id": "study-planning",
+  "version": "0.1.0",
+  "title": "IELTS Study Planning",
+  "description": "An original learning Pack for building realistic, adjustable IELTS preparation plans from learner-provided goals, timeline, current evidence, available time, and constraints. Covers priorities, phases, bounded sessions, milestones, review loops, missed-session recovery, resource selection, and test-day logistics. All learner profiles and schedules are synthetic.",
+  "language": "en",
+  "release_notes": "Initial release: seven original sources with synthetic planning examples. No personal learner plans or data are included. First-party content is licensed under MIT.",
+  "sources": [
+    "metadata/stp-000.json",
+    "metadata/stp-001.json",
+    "metadata/stp-002.json",
+    "metadata/stp-003.json",
+    "metadata/stp-004.json",
+    "metadata/stp-005.json",
+    "metadata/stp-006.json"
+  ],
+  "source_budget": {
+    "max_sources": 10,
+    "max_total_words": 12000,
+    "max_source_bytes": 50000,
+    "max_total_bytes": 350000
+  }
+}
