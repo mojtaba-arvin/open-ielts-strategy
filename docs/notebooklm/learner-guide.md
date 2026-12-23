@@ -7,7 +7,7 @@ This guide starts after you have downloaded a Pack from the [NotebookLM Learning
 ## 1. Download and prepare the Pack
 
 1. Open the public [Learning Edition catalog](https://mojtaba-arvin.github.io/open-ielts-strategy/).
-2. Choose the Pack matching the skill you want to improve, such as Writing.
+2. Choose the Pack matching the skill you want to improve, such as Writing. The initial Edition includes **IELTS Writing Task 2 Foundations**: eight original lessons covering task analysis, thesis, idea development, coherence, vocabulary, grammar, and practice.
 3. Open its GitHub Release and read the scope, version, changelog, and license.
 4. Download the Pack ZIP asset. If a checksum asset is provided, verify the ZIP against it before importing.
 5. Extract the ZIP on your computer. NotebookLM imports the Markdown source files; do not try to upload the ZIP itself.
