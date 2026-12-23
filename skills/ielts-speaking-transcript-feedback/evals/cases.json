@@ -3667,7 +3667,10 @@
       "recalls_practised_strategies": 1,
       "focuses_on_next_question": 1,
       "does_not_promise_anxiety_elimination": 1
-    }
+    },
+    "source_ids": [
+      "TR-1613"
+    ]
   },
   {
     "id": "speaking-pretest-review-not-last-minute-cramming",
@@ -3679,7 +3682,10 @@
       "uses_familiar_review": 1,
       "relies_on_practised_language": 1,
       "adapts_to_actual_prompt": 1
-    }
+    },
+    "source_ids": [
+      "TR-1613"
+    ]
   },
   {
     "id": "speaking-confidence-not-a-score-guarantee",
