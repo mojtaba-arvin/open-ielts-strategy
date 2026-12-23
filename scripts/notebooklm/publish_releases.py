@@ -251,22 +251,33 @@ def publish_release(
         expected_body = notes.read_text(encoding="utf-8").strip()
     except (json.JSONDecodeError, OSError) as exc:
         raise ReleaseError(f"GitHub returned invalid release metadata for {tag}: {exc}") from exc
-    uploaded = {
-        asset.get("name")
-        for asset in metadata.get("assets", [])
-        if isinstance(asset, dict)
-    }
-    expected = {path.name for path in assets}
+    expected_names = [path.name for path in assets]
+    if len(expected_names) != len(set(expected_names)):
+        raise ReleaseError("release plan contains duplicate asset names")
+    expected = set(expected_names)
+    asset_records = metadata.get("assets")
+    if not isinstance(asset_records, list):
+        raise ReleaseError(f"GitHub returned malformed asset inventory for {tag}")
+    uploaded_names = []
+    for asset in asset_records:
+        if not isinstance(asset, dict) or not isinstance(asset.get("name"), str) or not asset["name"]:
+            raise ReleaseError(f"GitHub returned malformed asset metadata for {tag}")
+        uploaded_names.append(asset["name"])
+    if len(uploaded_names) != len(set(uploaded_names)):
+        raise ReleaseError(f"GitHub returned duplicate release asset names for {tag}")
+    uploaded = set(uploaded_names)
     missing = expected - uploaded
+    unexpected = uploaded - expected
     if (
         metadata.get("tag_name") != tag
         or metadata.get("name") != title
         or normalize_release_notes(metadata.get("body") or "") != normalize_release_notes(expected_body)
         or missing
+        or unexpected
     ):
         raise ReleaseError(
             f"GitHub did not confirm the complete expected release {tag}; "
-            f"missing assets: {sorted(missing)}"
+            f"missing assets: {sorted(missing)}; unexpected assets: {sorted(unexpected)}"
         )
     if metadata.get("draft") is not False:
         raise ReleaseError(f"GitHub did not publish {tag}; the Release remains a draft")
