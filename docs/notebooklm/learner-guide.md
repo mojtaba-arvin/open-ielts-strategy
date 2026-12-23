@@ -9,7 +9,7 @@ All original project-authored Pack content is licensed under the repository-wide
 ## 1. Download and prepare the Pack
 
 1. Open the public [Learning Edition catalog](https://mojtaba-arvin.github.io/open-ielts-strategy/).
-2. Choose the Pack matching the task you want to practise. The published Edition includes **IELTS Writing Task 2 Foundations**, **IELTS Writing Task 1**, **IELTS Writing Task 2 Advanced**, **IELTS Speaking Transcript Practice**, and **IELTS Reading Strategy**. Foundations teaches the core essay workflow; Advanced develops position consistency, argument depth, counterarguments, paragraph progression, language precision, and revision. Task 1 covers Academic visual reports and General Training letters. Speaking is a separate, text-only companion for learner-authored transcripts. Reading uses original synthetic passages and questions. The **Listening Strategy** Pack is being prepared as a text-only guide; it contains no audio files and cannot assess listening. Choose the Pack matching your current goal and use the exact version shown in the catalog.
+2. Choose the Pack matching the task you want to practise. The published Edition includes **IELTS Writing Task 2 Foundations**, **IELTS Writing Task 1**, **IELTS Writing Task 2 Advanced**, **IELTS Speaking Transcript Practice**, **IELTS Reading Strategy**, and **IELTS Listening Strategy**. Foundations teaches the core essay workflow; Advanced develops position consistency, argument depth, counterarguments, paragraph progression, language precision, and revision. Task 1 covers Academic visual reports and General Training letters. Speaking, Listening, and the upcoming Pronunciation Pack are separate text-only companions with explicit audio-assessment limits. Reading uses original synthetic passages and questions. The **Pronunciation Practice** Pack is being prepared with written explanations and synthetic practice prompts. Choose the Pack matching your current goal and use the exact version shown in the catalog.
 3. Open its GitHub Release and read the scope, version, changelog, and license.
 4. Download the Pack ZIP asset. If a checksum asset is provided, verify the ZIP against it before importing.
 5. Extract the ZIP on your computer. NotebookLM imports the Markdown source files; do not try to upload the ZIP itself.
@@ -21,7 +21,7 @@ If the catalog has no published Pack yet, use the repository's existing [Chat-fi
 
 1. Open [NotebookLM / Gemini Notebook](https://notebook.google.com/) and sign in.
 2. Select **Create new notebook**.
-3. Give it a focused name, for example `IELTS — Writing Task 1 — Pack vX.Y.Z`, `IELTS — Writing Task 2 — Foundations vX.Y.Z`, `IELTS — Writing Task 2 — Advanced vX.Y.Z`, or `IELTS — Speaking Transcript Practice vX.Y.Z` or `IELTS — Reading Strategy vX.Y.Z` or `IELTS — Listening Strategy vX.Y.Z`.
+3. Give it a focused name, for example `IELTS — Writing Task 1 — Pack vX.Y.Z`, `IELTS — Writing Task 2 — Foundations vX.Y.Z`, `IELTS — Writing Task 2 — Advanced vX.Y.Z`, or `IELTS — Speaking Transcript Practice vX.Y.Z` or `IELTS — Reading Strategy vX.Y.Z` or `IELTS — Listening Strategy vX.Y.Z` or `IELTS — Pronunciation Practice vX.Y.Z`.
 4. Start with one skill or one coherent study goal. Keep Task 1 and Task 2 in separate Notebooks, and keep Speaking, Reading, and Listening separate so questions stay focused.
 5. Add a short goal in the opening Chat, such as: “Help me study Writing Task 1 using only the sources in this Notebook. First identify whether my task is an Academic visual report or a General Training letter, then map the relevant learning path.”
 
@@ -94,6 +94,10 @@ Work through one concept at a time:
 **Review my Listening notes**
 
 > Review only my own notes and the task I provide after I have completed listening independently. Check task understanding, answer-form prediction, signposts, corrections, distractors, speaker tracking, and spelling/grammar. Do not infer or verify what the audio contained, and do not claim to play, hear, transcribe, or assess audio. Treat every Pack script as a synthetic written example, not a listening test. Do not reproduce official or third-party test content or claim an official band score.
+
+**Practise one pronunciation feature**
+
+> Explain the pronunciation feature I name using only the Pack sources. Give an articulatory explanation, one original example, and a short practice routine. Distinguish general patterns from accent-dependent variation. Do not infer my pronunciation from text, claim to hear or assess audio, imitate a person's accent, or promise an IELTS score improvement. Preserve intelligibility and natural communication as the goal.
 
 **Find recurring errors**
 
