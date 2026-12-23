@@ -779,7 +779,8 @@
     "category": "behavioral",
     "source_ids": [
       "TR-1480",
-      "TR-1621"
+      "TR-1621",
+      "TR-1615"
     ],
     "input": "A note-completion question contains a blank after an article and before a verb, and the learner asks how to prepare before the audio.",
     "expected": "Use the sentence frame and task wording to predict a plausible answer category or grammatical form, while remaining open to the specific information and wording in the recording. [Source: TR-1480]",
@@ -1048,7 +1049,8 @@
     "category": "behavioral",
     "source_ids": [
       "TR-1389",
-      "TR-1621"
+      "TR-1621",
+      "TR-1615"
     ],
     "input": "A synthetic note-completion item reads: 'The workshop will be held in the ___.' The learner asks what to do before the recording.",
     "expected": "Use the sentence frame to predict a likely grammatical form and broad category (a place noun), but do not guess the specific answer; confirm it only from the recording. [Source: TR-1389]",
@@ -1247,7 +1249,10 @@
       "uses_filled_details_as_anchors": 1,
       "tracks_sequence": 1,
       "avoids_rewriting_provided_content": 1
-    }
+    },
+    "source_ids": [
+      "TR-1615"
+    ]
   },
   {
     "id": "listening-nonblank-bullets-as-navigation-cues",
@@ -1258,7 +1263,10 @@
       "recognizes_filled_lines_as_signposts": 1,
       "uses_preview_marking": 1,
       "maintains_position": 1
-    }
+    },
+    "source_ids": [
+      "TR-1615"
+    ]
   },
   {
     "id": "listening-multi-speaker-contribution-map",
