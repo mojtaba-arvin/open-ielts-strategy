@@ -865,7 +865,8 @@
     "id": "topic-vocabulary-learned-in-context",
     "category": "behavioral",
     "source_ids": [
-      "YT--Gq-AZqVAms"
+      "YT--Gq-AZqVAms",
+      "TR-1505"
     ],
     "input": "A learner memorizes a long list of specialist terms for one topic and plans to insert all of them into any speaking response on that topic.",
     "expected": "Recommend learning a manageable topic lexicon with meanings, grammatical roles, collocations, and distinctions; use only terms that accurately fit the actual question and intended message.",
@@ -2066,7 +2067,8 @@
     "id": "speaking-active-retrieval-from-new-vocabulary",
     "category": "behavioral",
     "source_ids": [
-      "TR-1314"
+      "TR-1314",
+      "TR-1505"
     ],
     "input": "A learner recognizes several new words while reading but cannot retrieve them when answering an unfamiliar speaking prompt.",
     "expected": "Move a small selected set into original spoken responses to varied prompts; prompt retrieval without reading a model answer, then review whether each word was accurate and natural in context. [Source: TR-1314]",
