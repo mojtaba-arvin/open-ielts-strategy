@@ -119,8 +119,15 @@ def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -
     rights = source.get("rights")
     if not isinstance(rights, dict):
         raise PublicationError(f"{source_id}: rights record is required")
-    first_party_original = origin == "original"
-    expected_status = "covered_by_project_license" if first_party_original else "approved"
+    derived_from = source.get("derived_from")
+    if origin == "derived":
+        if not isinstance(derived_from, list) or not derived_from or any(not isinstance(item, str) or not item.strip() for item in derived_from):
+            raise PublicationError(f"{source_id}: derived_from must list source references")
+        project_derived = all(item.startswith("project:") for item in derived_from)
+    else:
+        project_derived = False
+    first_party_project = origin == "original" or project_derived
+    expected_status = "covered_by_project_license" if first_party_project else "approved"
     if rights.get("publication_status") != expected_status:
         raise PublicationError(
             f"{source_id}: publication_status must be {expected_status} for this content origin"
@@ -131,9 +138,6 @@ def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -
     if origin == "derived":
         if "transform_or_adapt" not in operations or "redistribute_derived_content" not in operations:
             raise PublicationError(f"{source_id}: derived content requires adaptation and derived-redistribution permission")
-        derived_from = source.get("derived_from")
-        if not isinstance(derived_from, list) or not derived_from or any(not isinstance(item, str) or not item.strip() for item in derived_from):
-            raise PublicationError(f"{source_id}: derived_from must list source references")
     elif "redistribute_source" not in operations:
         raise PublicationError(f"{source_id}: redistribute_source permission is required")
 
