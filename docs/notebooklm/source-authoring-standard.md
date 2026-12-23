@@ -46,7 +46,7 @@ Every source must have:
 For original NotebookLM Pack sources, record the standing project grant
 (`MIT`, `project-license:MIT`) and the permitted public formats.
 Do not invent per-source legal reviewers, educational sign-offs, privacy
-approvals, or publication approvals. The project grant plus merged main-branch
+approvals, or publication approvals. The repository-wide MIT license plus a merged main-branch
 change is the publication authorization.
 
 For third-party, user-supplied, public-domain, or derived material, add the
