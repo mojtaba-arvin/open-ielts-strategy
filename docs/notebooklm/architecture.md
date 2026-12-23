@@ -15,10 +15,10 @@ The Edition is a curated source product, not a NotebookLM clone, autonomous cour
 ### Quick start
 1. Open the public Pages catalog.
 2. Choose a skill-focused Pack and review its version, scope, license, and source count.
-3. Download the immutable ZIP or individual source files from its GitHub Release.
-4. Create a NotebookLM notebook and import selected files.
-5. Start with the Pack's START HERE guide.
-6. Use included prompts and learning workflows; verify important answers against cited passages.
+3. Copy the Pack's version-pinned Website URL, or use the catalog's **Copy all Pack URLs** action.
+4. Create a NotebookLM notebook, choose **Add sources → Website**, and paste the URL or newline-separated URL list.
+5. Start with the Pack's START HERE guide and use its included prompts and learning workflows; verify important answers against cited passages.
+6. Use the immutable Release ZIP only when an offline/local-file import is preferred.
 
 ### Selective study
 Choose only sources relevant to a task. Keep NotebookLM source count below the user's account limit and reserve capacity for personal notes. Each Pack exposes a source inventory and recommended minimal source sets.
@@ -40,7 +40,7 @@ If official NotebookLM API operations are available to the user's account, an ad
 | Contracts | notebooklm/schemas/ | Manifest and source schemas |
 | Publisher | scripts/notebooklm/ | Offline deterministic build and validation |
 | CI/CD | .github/workflows/notebooklm-*.yml | Validation, release, Pages |
-| Public site | Existing Pages source to be identified during implementation | Public onboarding and catalog |
+| Public site | `site/notebooklm/`, built by `scripts/build_notebooklm_site.py` and `scripts/build_notebooklm_import_pages.py` | Public onboarding, Release-derived catalog, and version-pinned Website import pages |
 | Releases | GitHub tags and Releases | Immutable artifacts and checksums |
 
 Proposed paths are targets, not claims that these directories or workflows already exist. Implementation must inspect and reuse existing validators/build conventions.
