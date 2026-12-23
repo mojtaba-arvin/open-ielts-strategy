@@ -521,3 +521,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 231 — Complete remaining vocabulary provenance link](knowledge-curation-batch-231.md)
 
 - [Batch 232 — Trace Speaking, Writing, and Listening evidence to existing evaluations](knowledge-curation-batch-232.md)
+
+- [Batch 233 — Extend phrase accuracy and cross-skill provenance coverage](knowledge-curation-batch-233.md)
