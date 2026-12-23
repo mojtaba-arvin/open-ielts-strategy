@@ -179,12 +179,14 @@ def verify_checksum_file(checksum_file: Path, assets: list[Path]) -> None:
 
 
 def normalize_release_notes(value: str) -> str:
-    """Normalize line endings and the mutable Edition source-commit provenance line."""
+    """Normalize line endings and mutable Edition/Pack source-commit provenance lines."""
     normalized = value.replace("\r\n", "\n").replace("\r", "\n")
     lines = []
     for line in normalized.split("\n"):
-        if line.startswith("- Source commit: "):
-            line = "- Source commit: <source-commit>"
+        for prefix in ("- Source commit: ", "- Pack source commit: "):
+            if line.startswith(prefix):
+                line = prefix + "<source-commit>"
+                break
         lines.append(line.rstrip())
     return "\n".join(lines).strip()
 
