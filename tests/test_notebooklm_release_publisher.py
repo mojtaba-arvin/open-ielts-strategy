@@ -20,6 +20,23 @@ from scripts.notebooklm.publish_releases import (
 )
 
 
+def legacy_release_api_fields(tag):
+    inventory_path = (
+        Path(__file__).resolve().parents[1]
+        / "scripts"
+        / "notebooklm"
+        / "legacy-mutable-releases.json"
+    )
+    inventory = json.loads(inventory_path.read_text(encoding="utf-8"))
+    record = next(item for item in inventory["releases"] if item["tag_name"] == tag)
+    return {
+        "id": record["release_id"],
+        "published_at": record["published_at"],
+        "immutable": record["immutable"],
+        "assets": record["assets"],
+    }
+
+
 class NotebookLMReleasePublisherTests(unittest.TestCase):
     def test_remote_tag_absence_is_distinct_from_git_error(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -445,7 +462,7 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                     "tag_name": "notebooklm-v0.1.0",
                     "name": "notebooklm learning edition v0.1.0",
                     "body": "# Edition release\n\n- Source commit: " + "b" * 40 + "\n\nRelease notes\n",
-                    "immutable": False,
+                    **legacy_release_api_fields("notebooklm-v0.1.0"),
                 }),
                 stderr="",
             )
@@ -531,7 +548,7 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                     "tag_name": "notebooklm-writing-task-2-foundations-v0.1.1",
                     "name": "notebooklm: writing-task-2-foundations v0.1.1",
                     "body": response_body,
-                    "immutable": False,
+                    **legacy_release_api_fields("notebooklm-writing-task-2-foundations-v0.1.1"),
                 }),
                 stderr="",
             )
@@ -552,6 +569,7 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                 "body": response_body.replace(
                     "Release notes stay strict.", "A different release note."
                 ),
+                **legacy_release_api_fields("notebooklm-writing-task-2-foundations-v0.1.1"),
             })
             with patch("scripts.notebooklm.publish_releases.run", return_value=response):
                 self.assertFalse(
@@ -570,6 +588,7 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                 "body": response_body.replace(
                     pack_commit, "b" * 40
                 ),
+                **legacy_release_api_fields("notebooklm-writing-task-2-foundations-v0.1.1"),
             })
             with patch("scripts.notebooklm.publish_releases.run", return_value=response):
                 self.assertFalse(
