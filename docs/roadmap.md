@@ -138,3 +138,33 @@ Passing repository tests alone is not user acceptance or proof of educational be
 - The current lockfile contains 410 Skill/source memberships across 375 unique source IDs. The latest provenance audit reports 0 unmapped public IDs, 0 destination-Skill mismatches, and 0 processed source/Skill mappings without a case-level evaluation link. Keep these measures distinct from the ledger's 201 integrated IDs and the private inventory's 247 records with learning output.
 - The remaining gates are evidence outside repository automation: fixed-model paired baseline/with-Skill comparisons against exact current Skill revisions; voluntary private learner practice and review; and any appropriately designed educational-outcome study. CI, synthetic cases, and source-review coverage do not substitute for these observations. No model output, learner participation, or score improvement is inferred or fabricated.
 - Issue [#423](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/423) remains open for those remaining evidence gates. Further source review should be triggered by new inventory or a targeted quality issue, not by reprocessing the same 1,279 records.
+
+
+## Current verified snapshot — 2026-12-23
+
+This section supersedes earlier dated delivery snapshots where their status differs. It records repository evidence, not learner-outcome claims.
+
+### Chat-first Skill Workshop
+
+- The primary product remains the Chat-first IELTS Skill Workshop: users provide their own or rights-cleared material, review proposed Skill changes, practice, give feedback, and approve versions for GitHub reuse.
+- The eight registered Skills and their current versions, source memberships, and synthetic evaluation inventories remain defined by `skills.lock` and the individual Skill packages. The latest curation reconciliation is recorded separately in Issue [#423](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/423); do not conflate its private inventory, public provenance, and lockfile membership counts.
+- Repository CI and synthetic cases establish structural/regression behavior only. They do not establish fixed-model lift, learner benefit, band-score gains, examiner equivalence, or educational effectiveness.
+
+### NotebookLM distribution and published content
+
+- The MIT-licensed NotebookLM Edition and Writing Task 2 Foundations Pack v0.1.1 are the current public releases. The earlier v0.1.0 releases are superseded because their content metadata declared the wrong license; existing tags/assets are retained and not rewritten.
+- The current catalog contains nine version-pinned Pack import pages. Merged PR [#774](https://github.com/mojtaba-arvin/open-ielts-strategy/pull/774) added self-contained Website sources built from exact versioned Release ZIP assets, source-integrity checks, per-Pack URL copy, and copy-all import URLs. Main-branch Pages build and deployment succeeded in [run #51348983737](https://github.com/mojtaba-arvin/open-ielts-strategy/actions/runs/51348983737); the public catalog is [deployed here](https://mojtaba-arvin.github.io/open-ielts-strategy/).
+- The nine generated pages represent Writing Task 2 Foundations, Writing Task 1, Advanced Writing Task 2, Speaking transcript practice, Reading strategy, Listening strategy, Pronunciation practice, Study planning, and Vocabulary development. Generated Pages prove release-asset packaging and deployment, not live NotebookLM import/citation/Studio compatibility.
+- GitHub-level Release immutability is distinct from versioned tags, checksums, and provenance. The 20 historical Releases audited on 2026-12-23 report `immutable: false`; they remain unchanged. Merged PR [#781](https://github.com/mojtaba-arvin/open-ielts-strategy/pull/781) makes the publisher fail closed if a newly published Release is not immutable and pins the exact legacy baseline. Enabling the repository-level immutable-release setting is tracked by Gateway request [#13697](https://github.com/mojtaba-arvin/github-agent-gateway/issues/13697); do not claim the setting is active until Gateway returns a terminal success and independent read-back confirms it.
+
+### External acceptance and optional integrations
+
+- [#743](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/743) remains an owner/operator live NotebookLM compatibility check for import, source citations, Chat, Quiz/Flashcards, and Studio. It requires a real eligible Google account and must not be marked passed from CI.
+- [#597](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/597) tracks optional Drive sync. The adapter and mocked transport tests are implemented; only the live user-authorized `drive.file` OAuth, user-selected folder, and manual NotebookLM source-refresh acceptance remain. Drive is not required for GitHub Release/Pages delivery.
+- [#423](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/423) remains open for fixed-model paired baseline/with-Skill comparisons against exact locked revisions and voluntary private learner practice/review. Its inventory/provenance reconciliation and synthetic evaluation coverage are repository evidence, not substitutes for those observations. Keep private outputs and learner data outside this public repository.
+
+### Current automation verification
+
+- Main CI completed successfully for commit `01a75dddf07ebb9a7743c410202c5c1594dea5dd` in [run #51353419791](https://github.com/mojtaba-arvin/open-ielts-strategy/actions/runs/51353419791).
+- The trusted commit-message workflow is now required alongside the main validation check by the active `Protect main` ruleset, as recorded by merged PR [#782](https://github.com/mojtaba-arvin/open-ielts-strategy/pull/782).
+- Branch cleanup is governed separately by the pinned Gateway GH-005 lifecycle contract. A queued request or preview is not proof of deletion; record only terminal Gateway results and independent ref-absence read-back.
