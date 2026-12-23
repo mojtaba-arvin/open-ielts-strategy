@@ -115,7 +115,7 @@
             },
             {
               "type": "string",
-              "const": "project-license:CC-BY-4.0"
+              "const": "project-license:MIT"
             }
           ]
         },
