@@ -513,3 +513,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 227 — Trace existing source evidence to existing Speaking evaluations](knowledge-curation-batch-227.md)
 
 - [Batch 228 — Trace existing Speaking and Listening evidence to behavioral evaluations](knowledge-curation-batch-228.md)
+
+- [Batch 229 — Complete non-overlapping Speaking provenance links](knowledge-curation-batch-229.md)
