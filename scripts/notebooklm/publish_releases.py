@@ -248,7 +248,7 @@ def load_legacy_mutable_release_inventory() -> dict[str, dict]:
 
 def release_metadata_integrity_matches(metadata: dict, tag: str) -> bool:
     """Accept new Releases only when immutable; pin legacy mutable Releases exactly."""
-    if not isinstance(metadata, dict):
+    if not isinstance(metadata, dict) or not isinstance(metadata.get("immutable"), bool):
         return False
     legacy = load_legacy_mutable_release_inventory()
     record = legacy.get(tag)
