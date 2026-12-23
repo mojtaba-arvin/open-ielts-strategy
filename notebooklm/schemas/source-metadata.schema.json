@@ -112,6 +112,10 @@
               "type": "string",
               "format": "uri",
               "pattern": "^https://[^/?#@]+(?:/[^?#]*)?$"
+            },
+            {
+              "type": "string",
+              "const": "project-license:CC-BY-4.0"
             }
           ]
         },
