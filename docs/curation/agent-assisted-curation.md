@@ -1,6 +1,6 @@
 # Agent-assisted knowledge curation
 
-> Current fast path: provide the complete transcript in one active ChatGPT message. The agent analyzes it immediately; no completion marker is required. If a transcript is intentionally split across messages, the agent waits only for the user's clear indication that the final part has arrived. Follow `skills/ielts-knowledge-curator/SKILL.md`; keep the transcript and private extracted payload out of GitHub. See the [Agent System architecture](agent-system/README.md), [knowledge taxonomy](agent-system/knowledge-taxonomy.md), and [skill authoring guide](agent-system/adding-skills.md).
+> Current fast path: provide the complete transcript in one active ChatGPT message. The agent analyzes it immediately; no completion marker is required. If a transcript is intentionally split across messages, the agent waits only for the user's clear indication that the final part has arrived. Follow `skills/ielts-knowledge-curator/SKILL.md`; keep the transcript and private extracted payload out of GitHub. See the [Agent System architecture](../agent-system/README.md), [knowledge taxonomy](../agent-system/knowledge-taxonomy.md), and [skill authoring guide](../agent-system/adding-skills.md).
 
 This workflow supports a GitHub-connected general AI agent (for example, ChatGPT
 connected to this repository) without granting it access to repository secrets
@@ -70,7 +70,7 @@ Actions Secrets. Use a user-mediated JSON handoff instead:
 
 The connected agent must return this exact content shape (no envelope,
 approval fields, source IDs, offsets, or provenance claims). The canonical
-machine-readable contract is [`schemas/agent-strategy-handoff.schema.json`](../schemas/agent-strategy-handoff.schema.json), validated by the repository's Knowledge Schema workflow. The importer remains authoritative and rejects unknown fields even if a caller skips schema validation:
+machine-readable contract is [`schemas/agent-strategy-handoff.schema.json`](../../schemas/agent-strategy-handoff.schema.json), validated by the repository's Knowledge Schema workflow. The importer remains authoritative and rejects unknown fields even if a caller skips schema validation:
 
 ```json
 {

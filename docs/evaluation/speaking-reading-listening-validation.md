@@ -19,9 +19,9 @@ Current locked baselines (2026-12-18) are recorded below. Resolve the exact test
 
 The checked-in evaluation case files are the stable case inventories:
 
-- Speaking: `skills/ielts-speaking-transcript-feedback/evals/cases.json` (v1.68.21; 137 registered source IDs; 368 cases); blank output template: [speaking results](../templates/speaking-skill-evaluation-results.template.json) (368 rows).
-- Reading: `skills/ielts-reading-strategy/evals/cases.json` (v1.8.3; 19 registered source IDs; 88 cases); blank output template: [reading results](../templates/reading-skill-evaluation-results.template.json) (88 rows).
-- Listening: `skills/ielts-listening-strategy/evals/cases.json` (v0.25.1; 28 registered source IDs; 102 cases); blank output template: [listening results](../templates/listening-skill-evaluation-results.template.json) (102 rows).
+- Speaking: `skills/ielts-speaking-transcript-feedback/evals/cases.json` (v1.68.21; 137 registered source IDs; 368 cases); blank output template: [speaking results](../../templates/speaking-skill-evaluation-results.template.json) (368 rows).
+- Reading: `skills/ielts-reading-strategy/evals/cases.json` (v1.8.3; 19 registered source IDs; 88 cases); blank output template: [reading results](../../templates/reading-skill-evaluation-results.template.json) (88 rows).
+- Listening: `skills/ielts-listening-strategy/evals/cases.json` (v0.25.1; 28 registered source IDs; 102 cases); blank output template: [listening results](../../templates/listening-skill-evaluation-results.template.json) (102 rows).
 
 For each Skill independently:
 
