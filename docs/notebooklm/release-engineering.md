@@ -22,7 +22,7 @@ The Pack manifest identifies the Edition but deliberately does not embed the Edi
 Before a release candidate can be built:
 - notebooklm/edition.json must register one or more Packs and include an Edition version and human-reviewed release notes.
 - Every registered Pack must have pack.json with its own SemVer and human-reviewed release notes.
-- Every source must pass the publisher's content digest, rights scope, educational review, and publication approval gates.
+- Every source must pass content-digest, scope, inventory, and privacy/security checks. First-party original Pack sources use the standing CC BY 4.0 project grant and do not require per-source legal, educational, privacy, or publication sign-off. Third-party, user-supplied, and derived sources retain targeted source-specific evidence and review gates.
 - The source inventory must fit declared NotebookLM source budgets.
 - The current schemas and publisher tests must pass.
 
