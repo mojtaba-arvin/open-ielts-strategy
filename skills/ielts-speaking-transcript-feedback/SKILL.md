@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, audio processing, or source materials needed.
 metadata:
-  version: 1.68.86
+  version: 1.68.87
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
@@ -403,6 +403,10 @@ Develop an answer with a relevant reason, explanation, or specific detail rather
 
 When reviewing a transcript, identify visible repetition of prompt wording, repeated ideas, or repeated connectors. Do not infer the length of pauses, smoothness, intonation, or vocal confidence from text alone. [Source: TR-1461]
 
+
+## Surprise markers and wrongdoing idioms
+
+**Lo and behold** (not *low and behold*) is a marked interjection or discourse marker that introduces an unexpected or ironic result. **Caught red-handed** is a separate fixed idiom meaning that someone was discovered in the act of doing something wrong. They can appear in the same sentence when an unexpected discovery reveals wrongdoing, but they are not interchangeable. Use either only when the narrative supports its meaning; the first can sound theatrical or sarcastic, so a plain transition may be more natural in a neutral answer. [Source: TR-1463]
 
 ## Contextual discourse markers, idioms, and spoken register
 
@@ -1086,6 +1090,21 @@ Teach these expressions by their distinct meanings rather than presenting them a
 - **Without a second thought**: act without hesitation or reconsideration; in some contexts it can imply insufficient deliberation.
 
 Ask the learner to choose an expression that matches the intended timing and attitude. Do not insert idioms into every answer or claim that any one phrase guarantees a higher band. [Source: YT-5RYzhGCCsVw]
+
+## Daily-routine idioms: distinguish pace, disruption, and completion
+
+Choose routine-related expressions by the action and time relationship they describe:
+
+- **Ease into the day**: begin the morning gradually rather than abruptly.
+- **Get a head start**: begin earlier than usual to gain an advantage.
+- **Throw a wrench in a plan**: unexpectedly disrupt or complicate it.
+- **Power through**: continue despite difficulty or tiredness; do not present ignoring a genuine need for rest as universally desirable.
+- **Wind down**: gradually relax or reduce activity.
+- **Call it a day**: stop working or stop an activity for now.
+- **Stick to a routine**: follow a regular schedule.
+- **Be tied up with something**: be occupied and temporarily unavailable.
+
+In a short Speaking answer, select only the expression that matches the actual detail. Do not stack several idioms or use them as a substitute for a direct answer. [Source: TR-1576]
 
 ## Social conventions and culturally scoped vocabulary
 
