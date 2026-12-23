@@ -321,7 +321,8 @@
     "id": "listening-map-preview-and-anchor",
     "category": "behavioral",
     "source_ids": [
-      "YT-JJV5gNPFWpc"
+      "YT-JJV5gNPFWpc",
+      "TR-1618"
     ],
     "input": "A learner starts a map-listening task without inspecting the diagram and cannot distinguish the numbered locations.",
     "expected": "Recommend previewing the map, locating the start/entrance and fixed landmarks, and tracing numbered answer locations before listening.",
@@ -335,7 +336,8 @@
     "id": "listening-map-directional-vocabulary",
     "category": "behavioral",
     "source_ids": [
-      "YT-JJV5gNPFWpc"
+      "YT-JJV5gNPFWpc",
+      "TR-1618"
     ],
     "input": "A learner knows compass directions but struggles with relative locations on a plan.",
     "expected": "Teach a compact set of spatial relationships such as adjacent, opposite, between, behind, in front of, across, and along, and apply them to the actual map.",
