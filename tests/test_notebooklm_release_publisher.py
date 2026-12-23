@@ -275,7 +275,7 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
             root = Path(temporary)
             notes = root / "notes.md"
             notes.write_text(
-                "# Edition release\\n\\n- Source commit: " + "a" * 40 + "\\n\\nRelease notes\\n",
+                "# Edition release\n\n- Source commit: " + "a" * 40 + "\n\nRelease notes\n",
                 encoding="utf-8",
             )
             response = SimpleNamespace(
@@ -283,7 +283,7 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                 stdout=json.dumps({
                     "tag_name": "notebooklm-v0.1.0",
                     "name": "notebooklm learning edition v0.1.0",
-                    "body": "# Edition release\\n\\n- Source commit: " + "b" * 40 + "\\n\\nRelease notes\\n",
+                    "body": "# Edition release\n\n- Source commit: " + "b" * 40 + "\n\nRelease notes\n",
                 }),
                 stderr="",
             )
