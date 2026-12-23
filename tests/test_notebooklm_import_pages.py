@@ -111,7 +111,11 @@ class NotebookLMImportPageTests(unittest.TestCase):
         self.assertNotIn('id="wrt-001" onmouseover=', page)
 
     def test_release_url_must_be_a_github_release_for_this_repository(self):
-        for release_url in ("javascript:alert(1)", "https://evil.example/releases/tag/v0.1.0"):
+        for release_url in (
+            "javascript:alert(1)",
+            "https://evil.example/releases/tag/v0.1.0",
+            "https://github.com/attacker/repo/releases/tag/v0.1.0",
+        ):
             with self.subTest(release_url=release_url):
                 with self.assertRaisesRegex(ImportPageError, "release URL"):
                     render_import_page(
