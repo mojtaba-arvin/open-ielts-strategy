@@ -213,8 +213,8 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                     returncode=0,
                     stdout=json.dumps(
                         {
-                            "tagName": "notebooklm-writing-v1.0.0",
-                            "title": "writing v1.0.0",
+                            "tag_name": "notebooklm-writing-v1.0.0",
+                            "name": "writing v1.0.0",
                             "body": "Release notes",
                             "assets": [{"name": "pack.zip"}],
                         }
@@ -243,7 +243,7 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                 stdout=json.dumps(
                     {
                         "tagName": "notebooklm-writing-v1.0.0",
-                        "title": "unexpected title",
+                        "name": "unexpected title",
                         "body": "Expected release notes",
                     }
                 ),
