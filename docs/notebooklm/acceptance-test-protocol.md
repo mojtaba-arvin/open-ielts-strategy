@@ -15,7 +15,7 @@ This protocol records a real, reproducible manual acceptance run using synthetic
 ## 2. Preconditions
 
 - The Pack has a successful deterministic build.
-- The Pack uses first-party original sources covered by the standing CC BY 4.0 project grant, or any included third-party/user-supplied/derived sources have their required source-specific evidence.
+- The Pack uses original project-authored sources under the repository-wide MIT license. Third-party or user-supplied material is excluded unless independently licensed for redistribution.
 - The Pack has passed repository content-quality and privacy/security checks. Manual NotebookLM acceptance tests verify import and learning behavior; they are not legal or educational sign-off gates.
 - The exact ZIP, manifest, and checksums are available from the candidate Release.
 - The test operator has access to a NotebookLM account and records only the account tier class, not an email or account ID.
