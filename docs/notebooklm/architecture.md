@@ -34,12 +34,12 @@ If official NotebookLM API operations are available to the user's account, an ad
 | Layer | Canonical location | Contract |
 |---|---|---|
 | Product and decisions | docs/architecture/adr-002-notebooklm-learning-edition.md, docs/notebooklm/ | Decisions, workflows, limitations, standards |
-| Pack authoring | notebooklm/packs/<pack-id>/ (planned) | Original, reviewed, rights-approved source units |
-| Shared templates | notebooklm/templates/ (planned) | Source, prompt, and learning-unit templates |
-| Policy | notebooklm/policies/ (planned) | Rights, publication, quality and compatibility |
-| Contracts | notebooklm/schemas/ (planned) | Manifest and source schemas |
-| Publisher | scripts/notebooklm/ (planned) | Offline deterministic build and validation |
-| CI/CD | .github/workflows/notebooklm-*.yml (planned) | Validation, release, Pages |
+| Pack authoring | notebooklm/packs/<pack-id>/ | Original MIT-licensed source units |
+| Shared templates | notebooklm/templates/ | Source, prompt, and learning-unit templates |
+| Policy | notebooklm/policies/ | Rights, publication, quality and compatibility |
+| Contracts | notebooklm/schemas/ | Manifest and source schemas |
+| Publisher | scripts/notebooklm/ | Offline deterministic build and validation |
+| CI/CD | .github/workflows/notebooklm-*.yml | Validation, release, Pages |
 | Public site | Existing Pages source to be identified during implementation | Public onboarding and catalog |
 | Releases | GitHub tags and Releases | Immutable artifacts and checksums |
 
@@ -117,11 +117,11 @@ The first public release should be deliberately small: one fully reviewed and ri
 
 ## 10. Rights, privacy, and trust
 
-The current content notice does not grant redistribution rights for original Skills/editorial content. Until a separate explicit license/permission is approved, do not republish Skill text or derivative learning packs. This is a hard release gate.
+Original project-authored Skills and editorial content are covered by the repository-wide MIT license and may be adapted into public Packs. Third-party and user-supplied material remains excluded unless independently licensed.
 
 No private learner submissions, transcripts, ChatGPT conversations, personal progress, Google tokens, or confidential permission evidence belong in the public repository or release assets. Third-party source URLs do not authorize copying. Original examples should be synthetic and must not reproduce protected test materials.
 
-The publisher fails closed on unknown or missing rights state. Rights approval, educational review, privacy review, and publication approval are separate decisions bound to the exact source digest. Automated secret/private-data-marker checks are heuristic and never replace human privacy or legal review.
+The publisher validates the MIT license declaration, exact source digest, Pack scope, inventory, and deterministic outputs. It does not impose separate legal, educational, privacy, or publication sign-offs on first-party original content. Automated secret/private-data checks remain mandatory.
 
 ## 11. Optional integration adapters
 
@@ -141,7 +141,7 @@ Evidence labels remain distinct: schema-validated, rights-reviewed, education-re
 
 ### P0 — Foundation
 - ADR and product contract accepted.
-- Rights policy and content license path resolved.
+- Repository-wide MIT license is explicit; automated source-integrity and privacy/security checks pass.
 - Source/manifest schema and deterministic publisher tested.
 - One Pack passes source QA and actual NotebookLM manual acceptance.
 
