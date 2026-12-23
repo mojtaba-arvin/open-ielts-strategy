@@ -48,6 +48,15 @@ def render_import_page(pack: dict, version: dict, archive_bytes: bytes, canonica
         raise ImportPageError("invalid Pack version")
     if not isinstance(canonical_url, str) or not canonical_url.startswith("https://"):
         raise ImportPageError("canonical URL must use HTTPS")
+    release_url = version.get("release_url")
+    parsed_release_url = urlparse(release_url) if isinstance(release_url, str) else None
+    if (
+        parsed_release_url is None
+        or parsed_release_url.scheme != "https"
+        or parsed_release_url.netloc != "github.com"
+        or not parsed_release_url.path.startswith("/mojtaba-arvin/open-ielts-strategy/releases/tag/")
+    ):
+        raise ImportPageError("release URL must point to a GitHub Release for this repository")
 
     try:
         with zipfile.ZipFile(BytesIO(archive_bytes)) as archive:
@@ -120,7 +129,7 @@ def render_import_page(pack: dict, version: dict, archive_bytes: bytes, canonica
     canonical = html.escape(canonical_url, quote=True)
     sections = []
     for index, (record, content) in enumerate(sources, start=1):
-        source_id = html.escape(str(record.get("source_id", f"source-{index}")))
+        source_id = html.escape(str(record.get("source_id", f"source-{index}")), quote=True)
         source_title = html.escape(str(record.get("title", source_id)))
         source_text = html.escape(content)
         sections.append(
@@ -146,7 +155,7 @@ def render_import_page(pack: dict, version: dict, archive_bytes: bytes, canonica
 <dl><dt>Pack version</dt><dd>{version_number}</dd><dt>Pack ID</dt><dd>{html.escape(pack_id)}</dd>
 <dt>Sources</dt><dd>{len(sources)}</dd><dt>Language</dt><dd>{lang}</dd></dl>
 <p>This page is a complete, version-pinned learning source for Google NotebookLM. All learning content is included below; no linked pages are required.</p>
-<p>Source snapshot: <a href="{html.escape(str(version.get('release_url', '')), quote=True)}">GitHub Release</a>.</p>
+<p>Source snapshot: <a href="{html.escape(release_url, quote=True)}">GitHub Release</a>.</p>
 </header>
 {source_html}
 <footer><p>End of {title} v{version_number}. Source boundaries and source IDs are preserved for reference.</p></footer>
