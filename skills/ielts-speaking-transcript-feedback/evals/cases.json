@@ -3423,7 +3423,10 @@
       "adds_audio_review": 1,
       "adds_mock_interview": 1,
       "includes_human_calibration": 1
-    }
+    },
+    "source_ids": [
+      "TR-1592"
+    ]
   },
   {
     "id": "speaking-neutral-examiner-expression-not-feedback",
@@ -4856,7 +4859,12 @@
       "checks_register_and_force": 1,
       "discourages_forced_ornamentation": 1,
       "avoids_score_guarantee": 1
-    }
+    },
+    "source_ids": [
+      "TR-1576",
+      "TR-1637",
+      "TR-1463"
+    ]
   },
   {
     "id": "grammar-feedback-pattern-not-assumed-transfer",
