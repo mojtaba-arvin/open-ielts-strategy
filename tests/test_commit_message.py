@@ -31,6 +31,7 @@ class CommitMessageTests(unittest.TestCase):
             "chore(git): record generated PR suffix (#174)",
             "fix(recovery): require explicit UTC manifest timestamps",
             "test(recovery): require active DB for destructive pruning",
+            "docs(notebooklm): add NotebookLM learner guide",
         ):
             with self.subTest(message=message):
                 validate_message(message)
