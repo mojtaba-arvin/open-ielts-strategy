@@ -32,6 +32,7 @@ class CommitMessageTests(unittest.TestCase):
             "fix(recovery): require explicit UTC manifest timestamps",
             "test(recovery): require active DB for destructive pruning",
             "docs(notebooklm): add NotebookLM learner guide",
+            "docs: include HTML source metadata",
             "fix(import): reject unsafe ZIP archive paths",
             "fix(ci): resolve PRs from the exact workflow head",
         ):
