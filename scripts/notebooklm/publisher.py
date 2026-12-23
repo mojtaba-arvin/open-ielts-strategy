@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a deterministic NotebookLM Pack from explicitly approved Markdown sources."""
+"""Build a deterministic NotebookLM Pack from MIT-licensed project-authored Markdown sources."""
 
 from __future__ import annotations
 
@@ -50,7 +50,7 @@ def _require_text(value, field: str) -> str:
 
 def _validate_evidence_ref(value, source_id: str) -> str:
     reference = _require_text(value, "rights.evidence_ref")
-    if reference == "project-license:CC-BY-4.0" or re.fullmatch(r"rights-record:[A-Za-z0-9][A-Za-z0-9._:-]*", reference):
+    if reference == "project-license:MIT" or re.fullmatch(r"rights-record:[A-Za-z0-9][A-Za-z0-9._:-]*", reference):
         return reference
     try:
         parsed = urlsplit(reference)
@@ -110,7 +110,7 @@ def _safe_file(base: Path, relative: str, field: str) -> tuple[Path, str]:
 def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -> dict:
     """Validate first-party project content without inventing external approval gates.
 
-    Original NotebookLM content is released under the project's CC-BY-4.0 grant.
+    Original project-authored NotebookLM content is released under the repository-wide MIT license.
     Third-party, user-supplied, public-domain, and derived content retain explicit
     source-specific evidence and review requirements.
     """
@@ -119,8 +119,12 @@ def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -
     rights = source.get("rights")
     if not isinstance(rights, dict):
         raise PublicationError(f"{source_id}: rights record is required")
-    if rights.get("publication_status") != "approved":
-        raise PublicationError(f"{source_id}: publication status is not approved")
+    first_party_original = origin == "original"
+    expected_status = "covered_by_project_license" if first_party_original else "approved"
+    if rights.get("publication_status") != expected_status:
+        raise PublicationError(
+            f"{source_id}: publication_status must be {expected_status} for this content origin"
+        )
     operations = rights.get("permitted_operations")
     if not isinstance(operations, list) or any(not isinstance(item, str) for item in operations):
         raise PublicationError(f"{source_id}: permitted_operations must be a list of strings")
@@ -139,14 +143,13 @@ def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -
     if rights.get("content_digest") != digest:
         raise PublicationError(f"{source_id}: rights content_digest does not match source bytes")
 
-    first_party_original = origin == "original"
     if first_party_original:
-        if license_expression != "CC-BY-4.0" or evidence_ref != "project-license:CC-BY-4.0":
-            raise PublicationError(f"{source_id}: original project content must use the declared CC-BY-4.0 project license")
+        if license_expression != "MIT" or evidence_ref != "project-license:MIT":
+            raise PublicationError(f"{source_id}: original project content must use the declared MIT project license")
         if "redistribute_source" not in operations:
             raise PublicationError(f"{source_id}: project license must permit source redistribution")
     else:
-        if evidence_ref == "project-license:CC-BY-4.0":
+        if evidence_ref == "project-license:MIT":
             raise PublicationError(f"{source_id}: the first-party project license cannot authorize third-party or user-supplied content")
         _require_text(rights.get("reviewer"), "rights.reviewer")
         _parse_timestamp(rights.get("reviewed_at"), "rights.reviewed_at")
