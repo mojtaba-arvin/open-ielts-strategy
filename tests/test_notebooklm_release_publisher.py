@@ -273,6 +273,44 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                 )
 
     @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
+    def test_new_release_verification_rejects_unpublished_draft(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            archive = root / "pack.zip"
+            checksum = root / "pack.sha256"
+            notes.write_text("Release notes", encoding="utf-8")
+            archive.write_bytes(b"pack")
+            checksum.write_text("digest", encoding="utf-8")
+
+            def fake_run(command, cwd=None, check=True):
+                if command[1:3] == ["release", "create"]:
+                    return SimpleNamespace(returncode=0, stdout="", stderr="")
+                return SimpleNamespace(
+                    returncode=0,
+                    stdout=json.dumps({
+                        "tag_name": "notebooklm-writing-v1.0.0",
+                        "name": "writing v1.0.0",
+                        "body": "Release notes",
+                        "draft": True,
+                        "immutable": False,
+                        "assets": [{"name": "pack.zip"}, {"name": "pack.sha256"}],
+                    }),
+                    stderr="",
+                )
+
+            with patch("scripts.notebooklm.publish_releases.run", side_effect=fake_run):
+                with self.assertRaisesRegex(ReleaseError, "remains a draft"):
+                    publish_release(
+                        "notebooklm-writing-v1.0.0",
+                        "writing v1.0.0",
+                        "main",
+                        notes,
+                        [archive, checksum],
+                        root,
+                    )
+
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
     def test_new_release_verification_rejects_mutable_release(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
