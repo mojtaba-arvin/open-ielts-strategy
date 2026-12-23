@@ -48,7 +48,8 @@
       "items": {
         "type": "string",
         "minLength": 1
-      }
+      },
+      "description": "Source references for derived content. Use project:<repo-relative-path> for project-owned inputs; the publisher verifies every such path resolves to a regular file inside the repository. Any external reference keeps the source in the third-party review path."
     },
     "related_sources": {
       "type": "array",
