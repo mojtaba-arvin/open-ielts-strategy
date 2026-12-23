@@ -20,7 +20,7 @@ Deterministic rules:
 - Allowed lowercase types: feat, fix, docs, refactor, test, build, ci, chore, perf, revert, style, security.
 - Scope is optional; when present it is lowercase ASCII kebab-case.
 - A breaking marker ! appears immediately before the colon.
-- Summary is required, starts with lowercase letter/digit, and is lowercase except approved acronyms and the exact product token `NotebookLM` (AI, API, CI, CLI, DOCX, HTTP, HTML, IELTS, ID, JSON, MCP, MP3, PDF, PR, SDK, SQL, UI, URL, UTC, DB, WAL, WAV, YAML).
+- Summary is required, starts with lowercase letter/digit, and is lowercase except explicitly approved acronym forms (including the pluralized form `PRs`) and the exact product token `NotebookLM` (AI, API, CI, CLI, DOCX, HTML, HTTP, IELTS, ID, JSON, MCP, MP3, PDF, PR, PRs, SDK, SQL, UI, URL, UTC, DB, WAL, WAV, YAML, ZIP).
 - Maximum subject length is 100 characters, including generated suffix.
 - No leading/trailing whitespace or trailing period.
 - GitHub-generated squash suffix " (#123)" is allowed on commit subjects only, never PR titles.
@@ -40,9 +40,9 @@ The hook is advisory, bypassable with --no-verify, and must be installed in each
 
 ## CI and enforcement boundary
 
-The Commit message workflow uses pull_request_target to read the validator from the exact trusted base SHA. It checks PR title and every commit using paginated, unauthenticated GitHub API reads; it does not check out or execute PR code. API failures, malformed responses, missing commits, and invalid messages fail closed.
+The required CI workflow runs commit-message for pull requests, propagates its result through commit-message-gate, and makes validate depend on that gate. The live main ruleset currently requires validate, so this aggregate remains the active fail-closed commit-message gate.
 
-The CI workflow runs commit-message for PRs, propagates its result through commit-message-gate, and makes validate depend on that gate. Protect main already requires validate, so the PR commit-message check is part of the current required aggregate. A second pull_request_target workflow reads the validator from the exact trusted base SHA and does not execute PR code; its trusted-commit-message-gate check is not currently required. An administrator should add that exact context to protect against a PR that deliberately modifies CI workflow files. Until then, the independent trusted-workflow boundary is UNVERIFIED. CI does not prevent arbitrary branch/ref creation.
+The independent trusted workflow listens for completion of the CI workflow through workflow_run. It checks out only the trusted default branch, fetches PR metadata and commit subjects through pull-requests:read, never checks out or executes PR code, and publishes a trusted-commit-message check run against the exact PR head using checks:write. The previous pull_request_target validator was retired because GitHub terminated it with startup_failure before job creation. The workflow_run replacement becomes active only after its definition is merged to the default branch; verify it on a subsequent PR before treating it as operational. The trusted-commit-message context is not yet required by the live main ruleset. An administrator should add that exact context after the active ruleset is read and verified through the authorized Gateway path. CI does not prevent arbitrary branch/ref creation.
 
 ## Historical rollout
 
