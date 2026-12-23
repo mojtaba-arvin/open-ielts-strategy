@@ -1,12 +1,16 @@
 # NotebookLM Learning Edition
 
-**Status: Edition v0.2.0 is prepared with two Packs: Writing Task 2 Foundations v0.1.1 and Writing Task 1 v0.1.0. The Edition v0.2.0 / Writing Task 1 release and Pages refresh will be verified after merge. Manual NotebookLM compatibility acceptance remains unverified.**
+**Status: Edition v0.2.0 is published with two Packs: Writing Task 2 Foundations v0.1.1 and Writing Task 1 v0.1.0. Edition v0.3.0 is being prepared with the Advanced Writing Task 2 Pack v0.1.0 in Issue #735. Manual NotebookLM compatibility acceptance remains unverified.**
 
 This product is designed to make original, MIT-licensed project-authored IELTS learning material easy to use in Google NotebookLM. The baseline workflow uses public GitHub Pages and immutable GitHub Release downloads; Drive and official NotebookLM API integrations are optional.
 
-## First Pack and corrected release
+## Published Packs and release history
 
-The first public candidate is **IELTS Writing Task 2 Foundations v0.1.1**, containing eight original Markdown lessons. The sources live in [the Pack source directory](../../notebooklm/packs/writing-task-2-foundations/sources/) and are licensed under the repository-wide MIT license. The earlier [Pack v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-foundations-v0.1.0) and [Edition v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-v0.1.0) were published with an incorrect CC BY 4.0 metadata declaration and are superseded. Do not use v0.1.0; use the corrected [Pack v0.1.1](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-foundations-v0.1.1) and [Edition v0.1.1](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-v0.1.1), which are now published. Follow the [learner guide](learner-guide.md) to import the Markdown sources. Compatibility remains `not_tested` until a real NotebookLM acceptance run is recorded.
+The Edition currently publishes two independently versioned Packs:
+- **IELTS Writing Task 2 Foundations v0.1.1** — eight original Markdown lessons covering the core essay workflow.
+- **IELTS Writing Task 1 v0.1.0** — seven original Markdown lessons covering Academic visual reports and General Training letters.
+
+The earlier Writing Task 2 Foundations v0.1.0 and Edition v0.1.0 releases carried an incorrect CC BY 4.0 metadata declaration and are superseded. Use the corrected [Writing Task 2 Foundations v0.1.1](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-foundations-v0.1.1) and [Edition v0.2.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-v0.2.0). The [Writing Task 1 v0.1.0 Release](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-1-v0.1.0) is also published. Follow the [learner guide](learner-guide.md) to import the Markdown sources. Compatibility remains `not_tested` until a real NotebookLM acceptance run is recorded.
 
 ## Product contract
 
@@ -40,15 +44,16 @@ The first public candidate is **IELTS Writing Task 2 Foundations v0.1.1**, conta
 
 ## Pack portfolio
 - **Published:** [IELTS Writing Task 2 Foundations v0.1.1](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-foundations-v0.1.1).
-- **Prepared in this change:** IELTS Writing Task 1 v0.1.0, covering Academic visual reports and General Training letters. Its immutable Release will be available after the Issue-linked PR merges and the main-branch publisher verifies the assets.
-- **In progress:** Advanced Writing Task 2, Speaking, Reading, Listening, Pronunciation, Study Planning, and Vocabulary each have independent Issue-backed deliverables. Pack availability must be shown from actual Releases, not inferred from Issue or directory presence.
+- **Published:** [IELTS Writing Task 1 v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-1-v0.1.0).
+- **Prepared in Issue #735:** IELTS Writing Task 2 Advanced v0.1.0, a reasoning-and-revision companion to Foundations. Its immutable Release will be available after the Issue-linked PR merges and the main-branch publisher verifies the assets.
+- **In progress:** Speaking, Reading, Listening, Pronunciation, Study Planning, and Vocabulary each have independent Issue-backed deliverables. Pack availability must be shown from actual Releases, not inferred from Issue or directory presence.
 
 ## Content license and publication
 All original project-authored Skills and learning content, plus derivatives based exclusively on verified repository files, are licensed under MIT and may be included in public NotebookLM Packs without separate legal or educational approval. Third-party, official IELTS, paid-course, and user-supplied material remains excluded unless independently licensed for the intended use.
 
 ## Current availability
-- Public downloadable Pack: MIT-licensed Writing Task 2 Foundations v0.1.1 is published. Writing Task 1 v0.1.0 is prepared in the current Issue #734 branch and is not yet a published Release.
-- GitHub Pages catalog: deployed and refreshed successfully at https://mojtaba-arvin.github.io/open-ielts-strategy/.
-- GitHub Releases: [Edition v0.1.1](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-v0.1.1) and [Writing Task 2 Foundations v0.1.1](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-foundations-v0.1.1) are the current published releases. Edition v0.2.0 will include Writing Task 1 after the current PR merges and release verification completes. The earlier v0.1.0 metadata release is superseded.
+- Public downloadable Packs: Writing Task 2 Foundations v0.1.1 and Writing Task 1 v0.1.0 are published. Advanced Writing Task 2 v0.1.0 is prepared in the Issue #735 branch and is not yet a published Release.
+- Edition: [NotebookLM Learning Edition v0.2.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-v0.2.0) is published with two Packs.
+- GitHub Pages catalog: deployed from immutable Release assets; the latest verified build discovered and listed two Packs.
 - Drive sync: implemented as an optional Google Drive v3 adapter; live user-authorized OAuth and NotebookLM refresh acceptance remain pending in [Issue #597](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/597).
 - Official Gemini Notebook API adapter: implemented as an optional personal-account integration; OAuth and explicit user authorization are required. No live user credentials are stored or tested in CI.
