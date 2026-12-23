@@ -10,13 +10,13 @@ from pathlib import Path
 from scripts.build_notebooklm_import_pages import ImportPageError, render_import_page
 
 
-def archive_bytes(source_text="# Start Here\n\nLearn the key strategy.\n", digest_override=None, archive_name="sources/wrt-001.md", extra_entries=None, symlink=False):
+def archive_bytes(source_text="# Start Here\n\nLearn the key strategy.\n", digest_override=None, archive_name="sources/wrt-001.md", extra_entries=None, symlink=False, source_id="wrt-001"):
     raw = source_text.encode("utf-8")
     manifest = {
         "format": "notebooklm-learning-pack",
         "pack": {"id": "writing-task-2", "version": "0.1.0", "title": "Writing Task 2"},
         "sources": [{
-            "source_id": "wrt-001",
+            "source_id": source_id,
             "title": "Start Here",
             "path": "sources/wrt-001.md",
             "sha256": digest_override or hashlib.sha256(raw).hexdigest(),
@@ -101,6 +101,23 @@ class NotebookLMImportPageTests(unittest.TestCase):
         self.assertIn('content="quoted &quot; metadata"', page)
         self.assertIn('<html lang="en&quot; onload=&quot;alert(1)">', page)
         self.assertNotIn('<html lang="en" onload=', page)
+
+    def test_source_id_is_escaped_in_html_attributes(self):
+        malicious_id = 'wrt-001" onmouseover="alert(1)'
+        page = render_import_page(
+            PACK, VERSION, archive_bytes(source_id=malicious_id), "https://example.test/import/"
+        )
+        self.assertIn('id="wrt-001&quot; onmouseover=&quot;alert(1)"', page)
+        self.assertNotIn('id="wrt-001" onmouseover=', page)
+
+    def test_release_url_must_be_a_github_release_for_this_repository(self):
+        for release_url in ("javascript:alert(1)", "https://evil.example/releases/tag/v0.1.0"):
+            with self.subTest(release_url=release_url):
+                with self.assertRaisesRegex(ImportPageError, "release URL"):
+                    render_import_page(
+                        PACK, {**VERSION, "release_url": release_url},
+                        archive_bytes(), "https://example.test/import/"
+                    )
 
     def test_invalid_archive_blocks_page(self):
         with self.assertRaisesRegex(ImportPageError, "invalid Pack ZIP"):
