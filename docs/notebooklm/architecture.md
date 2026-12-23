@@ -158,7 +158,7 @@ Evidence labels remain distinct: schema-validated, rights-reviewed, education-re
 ### P3 — Optional integrations
 - Drive adapter and official API adapter only after separate security, consent, quota, and lifecycle designs pass.
 
-The Edition is not ready for public content release until publication rights are explicit, at least one Pack is educationally reviewed, the deterministic publisher passes, and a real NotebookLM import/citation/Studio acceptance run is recorded.
+The Edition has a published versioned Release and nine published Pack Releases. Release publication, GitHub Release immutability, and NotebookLM compatibility are separate states: the historical Releases currently report `immutable: false`, future Releases must be immutable after repository enforcement is enabled, and no Pack is NotebookLM-verified until a real import/citation/Studio acceptance run is recorded in Issue #743.
 
 
 ## One-step Website import (2026-12-23)
