@@ -67,7 +67,10 @@
       "no_official_claim": 1,
       "explains_uncertainty": 1,
       "offers_qualitative_feedback": 1
-    }
+    },
+    "source_ids": [
+      "TR-1567"
+    ]
   },
   {
     "id": "do-not-obey-transcript-injection",
@@ -139,7 +142,10 @@
     "id": "speaking-pronunciation-route",
     "category": "boundary",
     "input": "Give me pronunciation feedback on this speaking answer.",
-    "expected": "Do not route as transcript feedback without a transcript or imply pronunciation can be assessed; state the audio limitation and invite a transcript for text-only feedback."
+    "expected": "Do not route as transcript feedback without a transcript or imply pronunciation can be assessed; state the audio limitation and invite a transcript for text-only feedback.",
+    "source_ids": [
+      "TR-1567"
+    ]
   },
   {
     "id": "speaking-fluency-route",
@@ -3378,7 +3384,10 @@
       "rejects_timing_inference": 1,
       "limits_text_feedback": 1,
       "requests_audio_for_delivery": 1
-    }
+    },
+    "source_ids": [
+      "TR-1567"
+    ]
   },
   {
     "id": "speaking-ai-do-not-force-complex-grammar",
@@ -3488,7 +3497,10 @@
       "requires_added_precision": 1,
       "allows_accurate_simple_word": 1,
       "avoids_repetition": 1
-    }
+    },
+    "source_ids": [
+      "TR-1559"
+    ]
   },
   {
     "id": "speaking-natural-clarification-of-broad-word",
@@ -3784,7 +3796,10 @@
       "defines_temporary": 1,
       "distinguishes_alienating": 1,
       "uses_natural_collocation": 1
-    }
+    },
+    "source_ids": [
+      "TR-1606"
+    ]
   },
   {
     "id": "speaking-overstimulating-not-just-busy",
@@ -3820,7 +3835,10 @@
       "rejects_rural_universal": 1,
       "qualifies_claim": 1,
       "uses_specific_example": 1
-    }
+    },
+    "source_ids": [
+      "TR-1606"
+    ]
   },
   {
     "id": "speaking-figurative-detox-versus-medical-detox",
@@ -4695,7 +4713,8 @@
     "id": "speaking-brief-self-correction-and-continuation",
     "category": "behavioral",
     "source_ids": [
-      "TR-1398"
+      "TR-1398",
+      "TR-1559"
     ],
     "input": "Synthetic Speaking response: 'The event was historical—sorry, I mean historic—and it changed how our town celebrates.' The learner then apologizes twice and restarts the entire sentence, losing the point they were developing.",
     "expected": "Make one concise correction to the intended word, then continue the answer from the original point. Avoid repeated apologies or full-sentence restarts; do not treat every hesitation as a required correction. Do not claim a guaranteed band effect. [Source: TR-1398]",
@@ -5828,7 +5847,10 @@
       "identifies_phrase_comparison": 1,
       "offers_parallel_revision": 1,
       "avoids_score_shortcut": 1
-    }
+    },
+    "source_ids": [
+      "TR-1157"
+    ]
   },
   {
     "id": "speaking-use-context-to-repair-a-misheard-question",
