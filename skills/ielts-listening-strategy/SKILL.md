@@ -9,7 +9,7 @@ compatibility: >-
   Text-only assistant; no audio input, transcription, external tools, browsing,
   network access, or source materials needed.
 metadata:
-  version: 0.25.8
+  version: 0.25.9
   output_type: feedback
   legal_status: original
   source_type: original

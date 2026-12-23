@@ -418,7 +418,8 @@
     "id": "multi-speaker-listening-track-viewpoints",
     "category": "behavioral",
     "source_ids": [
-      "YT--iqWxnC7hcw"
+      "YT--iqWxnC7hcw",
+      "TR-1619"
     ],
     "input": "A learner listens to a short conversation with three speakers and remembers the topic but mixes up who supported which option.",
     "expected": "Recommend a second listen focused on speaker attribution, each person's position, supporting reasons, agreement/disagreement, and any later change; verify against a transcript or quiz if available.",
@@ -447,7 +448,8 @@
     "id": "listening-recovery-after-missed-answer-review-window",
     "category": "behavioral",
     "source_ids": [
-      "TR-1163"
+      "TR-1163",
+      "TR-1589"
     ],
     "input": "During a synthetic Listening exercise, a learner misses one answer and keeps thinking about it, causing them to miss the next two items.",
     "expected": "Advise releasing the missed item, rejoining at the next question cue, and returning only during a review period if the test format and instructions permit it.",
@@ -1259,7 +1261,8 @@
     "id": "listening-multi-speaker-contribution-map",
     "category": "behavioral",
     "source_ids": [
-      "YT-1pN62xwqVSU"
+      "YT-1pN62xwqVSU",
+      "TR-1619"
     ],
     "input": "A learner follows a three-person conversation but mixes up which person gave each reason and example.",
     "expected": "Recommend a compact speaker map: identify each speaker, their main point or preference, and one supporting reason or example. Check the map against a second listen or transcript when available. [Source: YT-1pN62xwqVSU]",

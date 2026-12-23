@@ -244,7 +244,8 @@
     "id": "fixed-chunk-integrity-and-naturalness",
     "category": "behavioral",
     "source_ids": [
-      "TR-1522"
+      "TR-1522",
+      "TR-1523"
     ],
     "input": "A learner inserts an unrelated advanced adjective into the middle of a familiar multiword expression.",
     "expected": "Treat the expression as a complete unit, explain why the alteration is unnatural, and offer a naturally worded alternative without rewarding complexity for its own sake. [Source: TR-1522]",
@@ -806,7 +807,8 @@
     "id": "fillers-not-scripted-for-naturalness",
     "category": "behavioral",
     "source_ids": [
-      "YT--AXY8guYyWo"
+      "YT--AXY8guYyWo",
+      "TR-1634"
     ],
     "input": "A learner plans to insert the same conversational filler into every sentence to sound more natural.",
     "expected": "Advise against mechanical insertion; fillers may be used when they serve a genuine discourse purpose, and visible repetition can be reviewed from text without claiming to assess actual delivery.",
@@ -1371,7 +1373,8 @@
     "id": "answer-opening-variety-post-practice-audit",
     "category": "behavioral",
     "source_ids": [
-      "TR-1636"
+      "TR-1636",
+      "TR-1638"
     ],
     "input": "A learner supplies three short synthetic Part 1 answers that all begin with the same opinion phrase and asks how to improve variety.",
     "expected": "Identify the repeated cross-answer pattern, suggest choosing an opening by communicative function (direct position, focused aspect, supported evaluation, or personal experience), and avoid giving a memorized phrase list or claiming that rarity raises a score. [Source: TR-1636]",
@@ -2746,7 +2749,8 @@
     "id": "speaking-do-not-ban-all-fillers",
     "category": "boundary",
     "source_ids": [
-      "YT-82684V9YvG0"
+      "YT-82684V9YvG0",
+      "TR-1634"
     ],
     "input": "A learner asks whether every 'well', 'actually', or 'you know' must be removed from a Part 3 answer because formal speech cannot contain fillers.",
     "expected": "Reject a blanket ban. Assess whether each marker has a useful discourse function and fits the context; remove mechanical repetition, but retain natural, purposeful language where appropriate. [Source: YT-82684V9YvG0]",
@@ -3330,7 +3334,10 @@
       "direct_answer_early": 1,
       "proportionate_development": 1,
       "avoids_fixed_sentence_count": 1
-    }
+    },
+    "source_ids": [
+      "TR-1634"
+    ]
   },
   {
     "id": "speaking-ai-feedback-needs-question-and-answer",
