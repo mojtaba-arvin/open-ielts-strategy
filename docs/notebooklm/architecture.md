@@ -18,7 +18,7 @@ The Edition is a curated source product, not a NotebookLM clone, autonomous cour
 3. Copy the Pack's version-pinned Website URL, or use the catalog's **Copy all Pack URLs** action.
 4. Create a NotebookLM notebook, choose **Add sources → Website**, and paste the URL or newline-separated URL list.
 5. Start with the Pack's START HERE guide and use its included prompts and learning workflows; verify important answers against cited passages.
-6. Use the immutable Release ZIP only when an offline/local-file import is preferred.
+6. Use the version-pinned Release ZIP only when an offline/local-file import is preferred. Historical Releases remain mutable at the GitHub layer; future Releases must be immutable after repository enforcement is enabled.
 
 ### Selective study
 Choose only sources relevant to a task. Keep NotebookLM source count below the user's account limit and reserve capacity for personal notes. Each Pack exposes a source inventory and recommended minimal source sets.
@@ -41,7 +41,7 @@ If official NotebookLM API operations are available to the user's account, an ad
 | Publisher | scripts/notebooklm/ | Offline deterministic build and validation |
 | CI/CD | .github/workflows/notebooklm-*.yml | Validation, release, Pages |
 | Public site | `site/notebooklm/`, built by `scripts/build_notebooklm_site.py` and `scripts/build_notebooklm_import_pages.py` | Public onboarding, Release-derived catalog, and version-pinned Website import pages |
-| Releases | GitHub tags and Releases | Immutable artifacts and checksums |
+| Releases | GitHub tags and Releases | Versioned artifacts and checksums; GitHub immutability is verified for new Releases after repository enforcement is enabled |
 
 Proposed paths are targets, not claims that these directories or workflows already exist. Implementation must inspect and reuse existing validators/build conventions.
 
@@ -53,7 +53,7 @@ A build consumes the exact source tree at a pinned Git commit, Edition/Pack meta
 
 It produces normalized source files, Pack and Edition manifests, SHA-256 inventory, per-Pack and aggregate ZIPs, Markdown bundle, optional validated PDF, machine-readable validation report, and build provenance.
 
-Build outputs are derived artifacts; publish them as immutable Release assets rather than committing generated copies unless repository conventions require otherwise.
+Build outputs are derived artifacts; publish them as versioned Release assets rather than committing generated copies unless repository conventions require otherwise. New Releases must be marked immutable by GitHub after repository enforcement is enabled.
 
 ## 5. Source contract
 
@@ -146,7 +146,7 @@ Evidence labels remain distinct: schema-validated, rights-reviewed, education-re
 - One Pack passes source QA and actual NotebookLM manual acceptance.
 
 ### P1 — Public delivery
-- GitHub Release workflow and immutable assets.
+- GitHub Release workflow with versioned assets and verified GitHub immutability for new Releases.
 - Pages catalog and no-install onboarding.
 - Checksums, provenance, changelog and verified downloads.
 
