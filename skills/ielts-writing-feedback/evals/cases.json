@@ -3196,7 +3196,10 @@
       "identifies_phrase_structure": 1,
       "provides_clear_revision": 1,
       "avoids_score_shortcut": 1
-    }
+    },
+    "source_ids": [
+      "TR-1157"
+    ]
   },
   {
     "id": "writing-amount-vs-number-and-head-agreement",
