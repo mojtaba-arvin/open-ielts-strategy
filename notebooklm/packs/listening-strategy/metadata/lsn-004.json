@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "source_id": "lsn-004",
+  "title": "Track contributions in multi-speaker conversations",
+  "path": "sources/lsn-004.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "lsn-002",
+    "lsn-003",
+    "lsn-007"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "711ffedffb11d9c0d4b2e3da5196ba3d95d268a7aed05657610cfa7478d55c9a",
+    "scope": {
+      "content_digest": "711ffedffb11d9c0d4b2e3da5196ba3d95d268a7aed05657610cfa7478d55c9a",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "listening-strategy"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}

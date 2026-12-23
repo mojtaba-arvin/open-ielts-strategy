@@ -1,18 +1,19 @@
 # NotebookLM Learning Edition
 
-**Status: Edition v0.4.0 is published with four Packs: Writing Task 2 Foundations v0.1.1, Writing Task 1 v0.1.0, Writing Task 2 Advanced v0.1.0, and Speaking Transcript Practice v0.1.0. Edition v0.5.0 is being prepared with the Reading Strategy Pack v0.1.0 in Issue #737. Manual NotebookLM compatibility acceptance remains unverified.**
+**Status: Edition v0.5.0 is published with five Packs: Writing Task 2 Foundations v0.1.1, Writing Task 1 v0.1.0, Writing Task 2 Advanced v0.1.0, Speaking Transcript Practice v0.1.0, and Reading Strategy v0.1.0. Edition v0.6.0 is being prepared with the text-only Listening Strategy Pack v0.1.0 in Issue #738. Manual NotebookLM compatibility acceptance remains unverified.**
 
 This product is designed to make original, MIT-licensed project-authored IELTS learning material easy to use in Google NotebookLM. The baseline workflow uses public GitHub Pages and immutable GitHub Release downloads; Drive and official NotebookLM API integrations are optional.
 
 ## Published Packs and release history
 
-The Edition currently publishes four independently versioned Packs:
+The Edition currently publishes five independently versioned Packs:
 - **IELTS Writing Task 2 Foundations v0.1.1** — eight original Markdown lessons covering the core essay workflow.
 - **IELTS Writing Task 1 v0.1.0** — seven original Markdown lessons covering Academic visual reports and General Training letters.
 - **IELTS Writing Task 2 Advanced v0.1.0** — seven original Markdown lessons on position consistency, argument development, counterarguments, paragraph progression, language precision, and revision.
 - **IELTS Speaking Transcript Practice v0.1.0** — seven original text-only lessons for learner-authored transcript review. It does not process audio or assess pronunciation, accent, timing, pace, intonation, or delivery.
+- **IELTS Reading Strategy v0.1.0** — eight original lessons with synthetic passages and questions for evidence-first Reading practice.
 
-The earlier Writing Task 2 Foundations v0.1.0 and Edition v0.1.0 releases carried an incorrect CC BY 4.0 metadata declaration and are superseded. Use the corrected [Writing Task 2 Foundations v0.1.1](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-foundations-v0.1.1), [Writing Task 1 v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-1-v0.1.0), [Writing Task 2 Advanced v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-advanced-v0.1.0), [Speaking v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-speaking-v0.1.0), and [Edition v0.4.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-v0.4.0). Follow the [learner guide](learner-guide.md) to import the Markdown sources. Compatibility remains `not_tested` until a real NotebookLM acceptance run is recorded.
+The earlier Writing Task 2 Foundations v0.1.0 and Edition v0.1.0 releases carried an incorrect CC BY 4.0 metadata declaration and are superseded. Use the corrected [Writing Task 2 Foundations v0.1.1](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-foundations-v0.1.1), [Writing Task 1 v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-1-v0.1.0), [Writing Task 2 Advanced v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-advanced-v0.1.0), [Speaking v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-speaking-v0.1.0), [Reading v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-reading-strategy-v0.1.0), and [Edition v0.5.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-v0.5.0). Follow the [learner guide](learner-guide.md) to import the Markdown sources. Compatibility remains `not_tested` until a real NotebookLM acceptance run is recorded.
 
 ## Product contract
 
@@ -49,15 +50,16 @@ The earlier Writing Task 2 Foundations v0.1.0 and Edition v0.1.0 releases carrie
 - **Published:** [IELTS Writing Task 1 v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-1-v0.1.0).
 - **Published:** [IELTS Writing Task 2 Advanced v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-advanced-v0.1.0).
 - **Published:** [IELTS Speaking Transcript Practice v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-speaking-v0.1.0). Text-only; no audio or delivery assessment.
-- **Prepared in Issue #737:** IELTS Reading Strategy v0.1.0, with eight original synthetic passages/exercises and evidence-first methods. Its immutable Release will be available after the Issue-linked PR merges and the main-branch publisher verifies the assets.
-- **In progress:** Listening, Pronunciation, Study Planning, and Vocabulary each have independent Issue-backed deliverables. Pack availability must be shown from actual Releases, not inferred from Issue or directory presence.
+- **Published:** [IELTS Reading Strategy v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-reading-strategy-v0.1.0). Original synthetic passages and questions only.
+- **Prepared in Issue #738:** IELTS Listening Strategy v0.1.0. This Pack is text-only: no audio files, playback, transcription, or listening assessment. All written scripts are synthetic. Its immutable Release will be available after the Issue-linked PR merges and the main-branch publisher verifies the assets.
+- **In progress:** Pronunciation, Study Planning, and Vocabulary each have independent Issue-backed deliverables. Pack availability must be shown from actual Releases, not inferred from Issue or directory presence.
 
 ## Content license and publication
-The original project-authored Pack sources in this Edition are licensed under the repository-wide MIT license. The Speaking Pack contains only original instructional material and synthetic examples; it does not include private learner transcripts, personal data, third-party transcripts, official IELTS questions/answers, or paid-preparation text. The Reading Pack uses original synthetic passages and questions only. Private or third-party source material remains excluded unless independently licensed and explicitly approved for the intended publication.
+The original project-authored Pack sources in this Edition are licensed under the repository-wide MIT license. The Speaking Pack contains only original instructional material and synthetic examples; it does not include private learner transcripts, personal data, third-party transcripts, official IELTS questions/answers, or paid-preparation text. The Reading Pack uses original synthetic passages and questions only. The Listening Pack uses synthetic written scripts only; it contains no audio files or private transcripts. Private or third-party source material remains excluded unless independently licensed and explicitly approved for the intended publication.
 
 ## Current availability
-- Public downloadable Packs: Writing Task 2 Foundations v0.1.1, Writing Task 1 v0.1.0, Writing Task 2 Advanced v0.1.0, and Speaking Transcript Practice v0.1.0 are published. Reading Strategy v0.1.0 is prepared in the Issue #737 branch and is not yet a published Release.
-- Edition: [NotebookLM Learning Edition v0.4.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-v0.4.0) is published with four Packs.
-- GitHub Pages catalog: deployed from immutable Release assets; the latest verified build discovered and listed four Packs.
+- Public downloadable Packs: Writing Task 2 Foundations v0.1.1, Writing Task 1 v0.1.0, Writing Task 2 Advanced v0.1.0, Speaking Transcript Practice v0.1.0, and Reading Strategy v0.1.0 are published. Listening Strategy v0.1.0 is prepared in the Issue #738 branch and is not yet a published Release.
+- Edition: [NotebookLM Learning Edition v0.5.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-v0.5.0) is published with five Packs.
+- GitHub Pages catalog: deployed from immutable Release assets; the latest verified build is being refreshed for the five-Pack Edition.
 - Drive sync: implemented as an optional Google Drive v3 adapter; live user-authorized OAuth and NotebookLM refresh acceptance remain pending in [Issue #597](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/597).
 - Official Gemini Notebook API adapter: implemented as an optional personal-account integration; OAuth and explicit user authorization are required. No live user credentials are stored or tested in CI.

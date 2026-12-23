@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "edition_id": "notebooklm",
+  "pack_id": "listening-strategy",
+  "version": "0.1.0",
+  "title": "IELTS Listening Strategy — Text-only companion",
+  "description": "An original text-only strategy Pack for IELTS Listening preparation: question preview, answer-form prediction, signposts and corrections, distractors, multiple-speaker tracking, numbers and spelling, maps and process diagrams, and review of learner-authored notes. It cannot play, hear, transcribe, or verify audio; all written scripts and examples are synthetic.",
+  "language": "en",
+  "release_notes": "Initial release: eight original text-only sources with synthetic written scripts and exercises. No audio files, private transcripts, official recordings, or third-party test content are included. First-party content is licensed under MIT.",
+  "sources": [
+    "metadata/lsn-000.json",
+    "metadata/lsn-001.json",
+    "metadata/lsn-002.json",
+    "metadata/lsn-003.json",
+    "metadata/lsn-004.json",
+    "metadata/lsn-005.json",
+    "metadata/lsn-006.json",
+    "metadata/lsn-007.json"
+  ],
+  "source_budget": {
+    "max_sources": 10,
+    "max_total_words": 12000,
+    "max_source_bytes": 50000,
+    "max_total_bytes": 350000
+  }
+}

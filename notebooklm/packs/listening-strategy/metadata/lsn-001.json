@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "source_id": "lsn-001",
+  "title": "Preview questions and predict answer forms",
+  "path": "sources/lsn-001.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "lsn-000",
+    "lsn-002",
+    "lsn-005"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "9fb68f1866966d9c24153f1f65e8d9c8269e34fea1a343fa5971eba28e1c569d",
+    "scope": {
+      "content_digest": "9fb68f1866966d9c24153f1f65e8d9c8269e34fea1a343fa5971eba28e1c569d",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "listening-strategy"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}
