@@ -2,7 +2,7 @@
 
 **Status: core infrastructure deployed; no public NotebookLM Pack or Edition release has been published yet.**
 
-This product is designed to make original, project-authored IELTS learning material easy to use in Google NotebookLM. The baseline workflow uses public GitHub Pages and immutable GitHub Release downloads; Drive and official NotebookLM API integrations are optional.
+This product is designed to make original, MIT-licensed project-authored IELTS learning material easy to use in Google NotebookLM. The baseline workflow uses public GitHub Pages and immutable GitHub Release downloads; Drive and official NotebookLM API integrations are optional.
 
 ## First Pack candidate
 
