@@ -3275,7 +3275,10 @@
       "rejects_topic_guarantee": 1,
       "labels_topic_as_practice_only": 1,
       "maintains_broad_preparation": 1
-    }
+    },
+    "source_ids": [
+      "TR-1624"
+    ]
   },
   {
     "id": "speaking-part1-reset-after-topic-change",
