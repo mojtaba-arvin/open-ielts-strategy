@@ -1,0 +1,707 @@
+{
+  "schema_version": 1,
+  "repository": "mojtaba-arvin/open-ielts-strategy",
+  "observed_at": "2026-12-23T17:13:00+04:00",
+  "releases": [
+    {
+      "tag_name": "notebooklm-listening-strategy-v0.1.0",
+      "release_id": 494302681,
+      "published_at": "2026-12-23T09:14:48Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 926977357,
+          "name": "catalog-entry.json",
+          "size": 1129,
+          "digest": "sha256:71734a9efb1651905cdec84133d5274c76fa994f439884cf8bbe16067cc50c4e"
+        },
+        {
+          "id": 926977361,
+          "name": "checksums.sha256",
+          "size": 760,
+          "digest": "sha256:f95ec774a2d420f9eead4c8177e271bf09c6dcc9e2b7aafb95e27386087b6492"
+        },
+        {
+          "id": 926977355,
+          "name": "listening-strategy-archive.sha256",
+          "size": 96,
+          "digest": "sha256:7faaaba3d06a8f8b940441f75714ce8777b3447cbd66dfc77f4b5c15b7631088"
+        },
+        {
+          "id": 926977456,
+          "name": "listening-strategy-release-checksums.sha256",
+          "size": 444,
+          "digest": "sha256:8b6c664e3c637ac37a688a3d34eb379af05a288ec53d8fe42db170f715d4b615"
+        },
+        {
+          "id": 926977358,
+          "name": "listening-strategy-v0.1.0.zip",
+          "size": 14542,
+          "digest": "sha256:785ca36d42acc7f845637f304c406dac445267df6dc2d5d440d3416b52f56edb"
+        },
+        {
+          "id": 926977364,
+          "name": "manifest.json",
+          "size": 12823,
+          "digest": "sha256:974b997580bb928ca92cd189ef541a643ba28d22d415c59831deb64590e22ce2"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-pronunciation-practice-v0.1.0",
+      "release_id": 494310234,
+      "published_at": "2026-12-23T09:20:48Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 927004878,
+          "name": "catalog-entry.json",
+          "size": 1115,
+          "digest": "sha256:0d390f0839ef4bf9d7805f9af68ef2cea4153256f95e580d9d1d41ac154eabf0"
+        },
+        {
+          "id": 927004875,
+          "name": "checksums.sha256",
+          "size": 675,
+          "digest": "sha256:800b23b8305047509ad8b7fb2f5c1db5cc5b8f2a6bb732971d19304409346a6d"
+        },
+        {
+          "id": 927004881,
+          "name": "manifest.json",
+          "size": 11296,
+          "digest": "sha256:f739084a248632456f736ad97d0d6cab050093bf5d48c0cbd0e27a9a26bac2d2"
+        },
+        {
+          "id": 927004888,
+          "name": "pronunciation-practice-archive.sha256",
+          "size": 100,
+          "digest": "sha256:3d588e16b5fa4ef05a0d902cd630f3b3789a2c2310e7eeca96561b96c625d094"
+        },
+        {
+          "id": 927004925,
+          "name": "pronunciation-practice-release-checksums.sha256",
+          "size": 452,
+          "digest": "sha256:bc004fc0c9bd3de5b56f125e31c709ec434f78dff37b868d723f9dcca09bad66"
+        },
+        {
+          "id": 927004882,
+          "name": "pronunciation-practice-v0.1.0.zip",
+          "size": 13825,
+          "digest": "sha256:45f8f2a970bcd76855903b5770d8ded311e415523c8e78b2cafa217f4a554afa"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-reading-strategy-v0.1.0",
+      "release_id": 494297827,
+      "published_at": "2026-12-23T09:10:43Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 926958196,
+          "name": "catalog-entry.json",
+          "size": 1024,
+          "digest": "sha256:21015b5a7f892345123f4c5ed5a990b51203c1a3df14c48ed782cc54474e87c8"
+        },
+        {
+          "id": 926958190,
+          "name": "checksums.sha256",
+          "size": 760,
+          "digest": "sha256:364c9e41f1f3d7d4fc1c6465f8ea0e37b3942b2230e04c60b628df44f7676a38"
+        },
+        {
+          "id": 926958198,
+          "name": "manifest.json",
+          "size": 12661,
+          "digest": "sha256:f901b47edb57d98a2608b6f6448c71fc3dccf2173c4d83e0ca44b8049e2672f2"
+        },
+        {
+          "id": 926958200,
+          "name": "reading-strategy-archive.sha256",
+          "size": 94,
+          "digest": "sha256:ae8f82f1d0b936d93e0b7bc96bbdde25e6842b3b173d47b7f97bd91a3e4a4396"
+        },
+        {
+          "id": 926958253,
+          "name": "reading-strategy-release-checksums.sha256",
+          "size": 440,
+          "digest": "sha256:a4bd599a4de9a04466d6b7744e002adbdef97f17ac2059b434b8b43533969d83"
+        },
+        {
+          "id": 926958203,
+          "name": "reading-strategy-v0.1.0.zip",
+          "size": 16319,
+          "digest": "sha256:b31207c746faccb0ee7ebe1da293061b9bffcf13ed01e949ee23a3aa1b1ad5d0"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-speaking-v0.1.0",
+      "release_id": 494287991,
+      "published_at": "2026-12-23T09:02:39Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 926923393,
+          "name": "catalog-entry.json",
+          "size": 1006,
+          "digest": "sha256:e5cf245a688968c97dfb43ec0a67d6b4319ff2267dd13f714ab5c7a6c33a3918"
+        },
+        {
+          "id": 926923387,
+          "name": "checksums.sha256",
+          "size": 675,
+          "digest": "sha256:58f7f6e2d2b44b7aa79de7f589e6d8f4bfb9de1585c0396e1ec89ada63a012a9"
+        },
+        {
+          "id": 926923386,
+          "name": "manifest.json",
+          "size": 11194,
+          "digest": "sha256:408e8152f9ab68ced6ba721439a356124d2de98dac473867cd5237f8db5d8349"
+        },
+        {
+          "id": 926923391,
+          "name": "speaking-archive.sha256",
+          "size": 86,
+          "digest": "sha256:ccf630267b6a7140860d4e880b4d521052d001723ecf65354cd9e03b46c91e98"
+        },
+        {
+          "id": 926923449,
+          "name": "speaking-release-checksums.sha256",
+          "size": 424,
+          "digest": "sha256:d2e690c85cabe0ce75285ee4a26100cff692b9f5420fbe1784b8c565d31e28ba"
+        },
+        {
+          "id": 926923388,
+          "name": "speaking-v0.1.0.zip",
+          "size": 14409,
+          "digest": "sha256:6a4166453aaa2a4ed76a9da26f10efccca94b691c169c71b892768d7aaf4ae28"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-study-planning-v0.1.0",
+      "release_id": 494317933,
+      "published_at": "2026-12-23T09:27:06Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 927037604,
+          "name": "catalog-entry.json",
+          "size": 1074,
+          "digest": "sha256:7c84223c9d3d16f47f41b8b47c9673b796d17d09e2697b9c9d14e1cd66e18311"
+        },
+        {
+          "id": 927037597,
+          "name": "checksums.sha256",
+          "size": 675,
+          "digest": "sha256:419088e10bd22eb88bb50da6cf9c9c142fd050cbb76885330dbeaf8dd6753693"
+        },
+        {
+          "id": 927037590,
+          "name": "manifest.json",
+          "size": 11245,
+          "digest": "sha256:74ea00563237b98ccb25f459f118955c64c74ec4cb757ac1d1b7a383f80b9c30"
+        },
+        {
+          "id": 927037593,
+          "name": "study-planning-archive.sha256",
+          "size": 92,
+          "digest": "sha256:bd0536194a86597345976b2969bdbe77e405dafadacc027a853be46f187521cc"
+        },
+        {
+          "id": 927037638,
+          "name": "study-planning-release-checksums.sha256",
+          "size": 436,
+          "digest": "sha256:5c603089cf4dc2df63bc9ad496810aa5fe0939e56fb3d873f21d0fc003fc46c2"
+        },
+        {
+          "id": 927037591,
+          "name": "study-planning-v0.1.0.zip",
+          "size": 13806,
+          "digest": "sha256:210b4b15bc99df14168a46b651b63c5b1fd547fc074c62dfdbceee1805ead10a"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-v0.1.0",
+      "release_id": 494187457,
+      "published_at": "2026-12-23T07:33:04Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 926524031,
+          "name": "edition-manifest.json",
+          "size": 818,
+          "digest": "sha256:6e633a0260a9d9fd95a40872c6d91546d47073c08db658739c147c390e95899e"
+        },
+        {
+          "id": 926524039,
+          "name": "notebooklm-v0.1.0.zip",
+          "size": 16255,
+          "digest": "sha256:86d578c7889a977723f88e2b3f6a1ee91aca1b6a7ab90c98a3c35150e0e8add9"
+        },
+        {
+          "id": 926524036,
+          "name": "release-checksums.sha256",
+          "size": 176,
+          "digest": "sha256:de8fd5e3e06f2447b2d2f539bb195bd4a41c8b81306b455b3d5a8d301abddf69"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-v0.1.1",
+      "release_id": 494213357,
+      "published_at": "2026-12-23T07:58:46Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 926633516,
+          "name": "edition-manifest.json",
+          "size": 818,
+          "digest": "sha256:fbf0ef23f90be2fb16bde31eaba7995b25e4362693f209a8be5d030fb44be112"
+        },
+        {
+          "id": 926633520,
+          "name": "notebooklm-v0.1.1.zip",
+          "size": 16222,
+          "digest": "sha256:a91892a76f55ae8b1f1acfa30a2dfe0fc65092cb16ae8fd22501f0f95448a9c2"
+        },
+        {
+          "id": 926633523,
+          "name": "release-checksums.sha256",
+          "size": 176,
+          "digest": "sha256:b5ce044fc0488b9a158f4d6dc6d4ea0f99c1cbb42bb1e2b98acf7b9b5c8b6b8d"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-v0.2.0",
+      "release_id": 494258437,
+      "published_at": "2026-12-23T08:38:25Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 926810817,
+          "name": "edition-manifest.json",
+          "size": 1290,
+          "digest": "sha256:62c3fb1b1664e9ac2d494ee10d09e3fbaf5d70d175db3746130210b9cd78522b"
+        },
+        {
+          "id": 926810815,
+          "name": "notebooklm-v0.2.0.zip",
+          "size": 32564,
+          "digest": "sha256:a5525ccf8564ca93ba86058eeb72c0cf1df7e8f0701bbebc56f6e7e511c61bf4"
+        },
+        {
+          "id": 926810820,
+          "name": "release-checksums.sha256",
+          "size": 176,
+          "digest": "sha256:1f0505a4f8656f26ff934fbe405c53eeeddb6a2085c8052b4c5cfba41b544690"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-v0.3.0",
+      "release_id": 494270457,
+      "published_at": "2026-12-23T08:48:37Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 926857682,
+          "name": "edition-manifest.json",
+          "size": 1789,
+          "digest": "sha256:6d1160a3b6370db85f8b6258d3f6dd6f362b622734cc661945163249b49d7e21"
+        },
+        {
+          "id": 926857683,
+          "name": "notebooklm-v0.3.0.zip",
+          "size": 48443,
+          "digest": "sha256:44c40f1e939c15e3a2f9cb85ec95d10e81751c04540ffcb6d8690990940d2c67"
+        },
+        {
+          "id": 926857680,
+          "name": "release-checksums.sha256",
+          "size": 176,
+          "digest": "sha256:ef694d1723641e033a89f5b39229d1f7731856a730c9b7c8148d67d2954e27e6"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-v0.4.0",
+      "release_id": 494288036,
+      "published_at": "2026-12-23T09:02:42Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 926923603,
+          "name": "edition-manifest.json",
+          "size": 2243,
+          "digest": "sha256:5d98cee6c236c9977a7027aae8282d38f8877bbce3b682cb832726726f319f41"
+        },
+        {
+          "id": 926923605,
+          "name": "notebooklm-v0.4.0.zip",
+          "size": 62513,
+          "digest": "sha256:95f7be9d4fc5185a304e393201920771d0dd3109d3e73852fb8c0b2deecfe5f6"
+        },
+        {
+          "id": 926923604,
+          "name": "release-checksums.sha256",
+          "size": 176,
+          "digest": "sha256:9649102817b9ea91257e25e428624e542d24f01b65e18402e6f3a51fdea507ae"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-v0.5.0",
+      "release_id": 494297897,
+      "published_at": "2026-12-23T09:10:46Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 926958482,
+          "name": "edition-manifest.json",
+          "size": 2721,
+          "digest": "sha256:f348d9c9315671ae13ee10fd4f655c52d9fe55c561792af27ee328b933ae765e"
+        },
+        {
+          "id": 926958484,
+          "name": "notebooklm-v0.5.0.zip",
+          "size": 78437,
+          "digest": "sha256:e175593f98f03cdbdc6654c68a61e872f017f14b09b78c2cec5bf815cf0880e2"
+        },
+        {
+          "id": 926958483,
+          "name": "release-checksums.sha256",
+          "size": 176,
+          "digest": "sha256:d4a3e59e31addb8dc40478be6b2369c5cbf1dfc121b14a04ba04b7945e86111f"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-v0.6.0",
+      "release_id": 494302731,
+      "published_at": "2026-12-23T09:14:51Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 926977605,
+          "name": "edition-manifest.json",
+          "size": 3205,
+          "digest": "sha256:a1d053e875715bad92bfd4aa64a81cd723791d32c55efa2ce7e511f62d11ff19"
+        },
+        {
+          "id": 926977606,
+          "name": "notebooklm-v0.6.0.zip",
+          "size": 92578,
+          "digest": "sha256:58271d345220e1c3c9a06e6a9cc3d06e93610919919c0ec3477133c4d5093c8e"
+        },
+        {
+          "id": 926977607,
+          "name": "release-checksums.sha256",
+          "size": 176,
+          "digest": "sha256:27aa3b369a4cbc4c9e143f21fd8cbeb73c6b5745ad08f543e603bc052d5d9566"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-v0.7.0",
+      "release_id": 494310311,
+      "published_at": "2026-12-23T09:20:52Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 927005223,
+          "name": "edition-manifest.json",
+          "size": 3701,
+          "digest": "sha256:dcdee2f7a2f107135625660ca3eb5691e725dbb59ef6f71f448b00ba56312457"
+        },
+        {
+          "id": 927005209,
+          "name": "notebooklm-v0.7.0.zip",
+          "size": 106107,
+          "digest": "sha256:314cdfef4ca311805294c9c176336d007426624a0a5d97f6b95e6f95e215b6ca"
+        },
+        {
+          "id": 927005217,
+          "name": "release-checksums.sha256",
+          "size": 176,
+          "digest": "sha256:0c76ad9408817ee855f9575358e620b8c28d680de038bd39bc28496088bd7cb2"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-v0.8.0",
+      "release_id": 494317996,
+      "published_at": "2026-12-23T09:27:09Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 927037828,
+          "name": "edition-manifest.json",
+          "size": 4173,
+          "digest": "sha256:256ac47d8ca03a74dac75cbcc58afb7b4518c4e345f9248227ae14795d5feaa4"
+        },
+        {
+          "id": 927037832,
+          "name": "notebooklm-v0.8.0.zip",
+          "size": 119578,
+          "digest": "sha256:86d02814ef16def0b2e8b316c97969ec998f7809ab16ddc8b719221358364b6d"
+        },
+        {
+          "id": 927037824,
+          "name": "release-checksums.sha256",
+          "size": 176,
+          "digest": "sha256:87b9d133afd36a725a27b710fb0f527dcb8570a05fdc0e5de2b660bbd7ae83e5"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-v0.9.0",
+      "release_id": 494357447,
+      "published_at": "2026-12-23T09:58:35Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 927185014,
+          "name": "edition-manifest.json",
+          "size": 4669,
+          "digest": "sha256:1cbbd80471d2ebf33bcab41d01f3d87a6ad0ac7f5903a6ec831d2a3e9e98093c"
+        },
+        {
+          "id": 927185010,
+          "name": "notebooklm-v0.9.0.zip",
+          "size": 127435,
+          "digest": "sha256:87fa68a6222c8be5ff18eb937368274486cdfc8fcb20950566fb4af69eb91efb"
+        },
+        {
+          "id": 927185017,
+          "name": "release-checksums.sha256",
+          "size": 176,
+          "digest": "sha256:87110dadcdd2799ec621c1c33a36aca0c8a4825846ea3149cee0880f2b1034ba"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-vocabulary-development-v0.1.0",
+      "release_id": 494357381,
+      "published_at": "2026-12-23T09:58:33Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 927184744,
+          "name": "catalog-entry.json",
+          "size": 1136,
+          "digest": "sha256:ceb8f7ea1f2c00d911b7fad68442f95ef604597a564a90ff7aef8206569bfa93"
+        },
+        {
+          "id": 927184741,
+          "name": "checksums.sha256",
+          "size": 689,
+          "digest": "sha256:8116c6b2299cc038d7668d76ae684fe290da24ee7631dee26fcf6c9b90a5660d"
+        },
+        {
+          "id": 927184742,
+          "name": "manifest.json",
+          "size": 11285,
+          "digest": "sha256:c5ac5546112b0c2cc4533adbd3fd0af3eed7c527315b6a2126a04a4c06acadae"
+        },
+        {
+          "id": 927184739,
+          "name": "vocabulary-development-archive.sha256",
+          "size": 100,
+          "digest": "sha256:1efc6f4e366ef0bf717b57655558ea78b5d7bf55476bd38f4a50b6b865adc1c3"
+        },
+        {
+          "id": 927184781,
+          "name": "vocabulary-development-release-checksums.sha256",
+          "size": 452,
+          "digest": "sha256:3fee4b250b9273a146ece0b73ffc0bc2c128c93de6492469b38537e5d5d4bc0c"
+        },
+        {
+          "id": 927184740,
+          "name": "vocabulary-development-v0.1.0.zip",
+          "size": 8193,
+          "digest": "sha256:ca3d6d6b6483fcbf6a33ea9efa977d6bf9e5e41a94dc943e76e45bcc2d8c8d21"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-writing-task-1-v0.1.0",
+      "release_id": 494258334,
+      "published_at": "2026-12-23T08:38:20Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 926810429,
+          "name": "catalog-entry.json",
+          "size": 984,
+          "digest": "sha256:5165685b0dee660ce917ab5ffe498a3fb4106105aad06b63d35ae32b183ddcb2"
+        },
+        {
+          "id": 926810417,
+          "name": "checksums.sha256",
+          "size": 682,
+          "digest": "sha256:5f2353deabd52e3309d49eed3daac1370f9cbc37140096fc83fdf3caad9f2da2"
+        },
+        {
+          "id": 926810419,
+          "name": "manifest.json",
+          "size": 11144,
+          "digest": "sha256:fc549eefae0b4825ead649b2e8d3d1febcd738fb0f3075ffa5e5ed3383f068d5"
+        },
+        {
+          "id": 926810424,
+          "name": "writing-task-1-archive.sha256",
+          "size": 92,
+          "digest": "sha256:2b4a919171b930f0735dc0c3b47a95d967e61978b4d5879e8334d6ad3e09709a"
+        },
+        {
+          "id": 926810467,
+          "name": "writing-task-1-release-checksums.sha256",
+          "size": 436,
+          "digest": "sha256:034966ff29b27e20abbe57f4f6d8a7e91ebcf53c4862c8f34df6562ae42d1be5"
+        },
+        {
+          "id": 926810418,
+          "name": "writing-task-1-v0.1.0.zip",
+          "size": 16647,
+          "digest": "sha256:a34bd812bc6709bbe53597a6a1e0e314f557e0e34dd23d94f97cf475ce9a57a6"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-writing-task-2-advanced-v0.1.0",
+      "release_id": 494270380,
+      "published_at": "2026-12-23T08:48:33Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 926857425,
+          "name": "catalog-entry.json",
+          "size": 1085,
+          "digest": "sha256:9eacef70bdf2fd69d6bc4ba891457c993952218de01b5db875be3d390760eb56"
+        },
+        {
+          "id": 926857423,
+          "name": "checksums.sha256",
+          "size": 689,
+          "digest": "sha256:a90cd9ed75c4dc184ec3be97e7bbad524c777588bd5601d9bc7255d0805e21ec"
+        },
+        {
+          "id": 926857431,
+          "name": "manifest.json",
+          "size": 11370,
+          "digest": "sha256:b34d9cdbd231e72c791b87a5ee791f6d3928457b4932a5b53c933c04803bb060"
+        },
+        {
+          "id": 926857427,
+          "name": "writing-task-2-advanced-archive.sha256",
+          "size": 101,
+          "digest": "sha256:e421a3a31dfda743b808636fa1dfb2b7fb96f54b4a143c5e518627797ab68bc0"
+        },
+        {
+          "id": 926857485,
+          "name": "writing-task-2-advanced-release-checksums.sha256",
+          "size": 454,
+          "digest": "sha256:a26f433f1c08e252ff6162ab4da4cb10ff02dc37978f5034649431ffeb6a52ac"
+        },
+        {
+          "id": 926857428,
+          "name": "writing-task-2-advanced-v0.1.0.zip",
+          "size": 16230,
+          "digest": "sha256:1ade27a3834431b53330026929cefbaa66d1311cca9bc365a064be6e21cf18ac"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-writing-task-2-foundations-v0.1.0",
+      "release_id": 494183333,
+      "published_at": "2026-12-23T07:29:18Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 926506327,
+          "name": "catalog-entry.json",
+          "size": 1050,
+          "digest": "sha256:b035269369bafa88034a8c372fa2c0779d6779a693f0cebb399cc49e0be7d66b"
+        },
+        {
+          "id": 926506311,
+          "name": "checksums.sha256",
+          "size": 760,
+          "digest": "sha256:f7c770f93659789e3f972a41d613b72fad4d4cd9233fcf7cfc9024b5abebb39b"
+        },
+        {
+          "id": 926506310,
+          "name": "manifest.json",
+          "size": 12566,
+          "digest": "sha256:09a029183c96986d8c4404a297162989c888df0dcccea5c66c0760adaa760417"
+        },
+        {
+          "id": 926506322,
+          "name": "writing-task-2-foundations-archive.sha256",
+          "size": 104,
+          "digest": "sha256:09ec276ea0472d3fac195af6489610afb184437037cd31f19ba9f5fe66945b44"
+        },
+        {
+          "id": 926506365,
+          "name": "writing-task-2-foundations-release-checksums.sha256",
+          "size": 460,
+          "digest": "sha256:3b4bc3a6ed63d43baeae1e67a8de919aae697ef0fd84a52bca9845e253b23232"
+        },
+        {
+          "id": 926506305,
+          "name": "writing-task-2-foundations-v0.1.0.zip",
+          "size": 16213,
+          "digest": "sha256:af8db90fb2f4f996fe4d071e55a7deac36d4624f64ce017cd36145b48afd34a7"
+        }
+      ]
+    },
+    {
+      "tag_name": "notebooklm-writing-task-2-foundations-v0.1.1",
+      "release_id": 494213308,
+      "published_at": "2026-12-23T07:58:43Z",
+      "immutable": false,
+      "assets": [
+        {
+          "id": 926633273,
+          "name": "catalog-entry.json",
+          "size": 1050,
+          "digest": "sha256:c184ba5417e235e0e8d2288cca6d1e68b938f6a1fa28f43d620c9e4eb81ab796"
+        },
+        {
+          "id": 926633274,
+          "name": "checksums.sha256",
+          "size": 760,
+          "digest": "sha256:aa2c202d26fdc8d17bfce9e9d0b2b6498c48202c99fc1975dad9218a7ca8971e"
+        },
+        {
+          "id": 926633277,
+          "name": "manifest.json",
+          "size": 12614,
+          "digest": "sha256:bb6e622c15fd79f988f9388522eee007a496159ed05ff17f595214ae3b19bca1"
+        },
+        {
+          "id": 926633272,
+          "name": "writing-task-2-foundations-archive.sha256",
+          "size": 104,
+          "digest": "sha256:969203e3f6d73ef04eb8137de2686b3f9e16a13c69f49fcc35f6b2f088e6c9ce"
+        },
+        {
+          "id": 926633342,
+          "name": "writing-task-2-foundations-release-checksums.sha256",
+          "size": 460,
+          "digest": "sha256:bf08f749d29bc32b3cae712306bec6b8ac29ae3a40bf220fa5ffc4ef345815b1"
+        },
+        {
+          "id": 926633285,
+          "name": "writing-task-2-foundations-v0.1.1.zip",
+          "size": 16204,
+          "digest": "sha256:36603387c1c3b01abdb43997b5cb5b45939f0ee1005e63f95b3f7fe3b4eb84be"
+        }
+      ]
+    }
+  ]
+}
