@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "edition_id": "notebooklm",
+  "pack_id": "writing-task-2-advanced",
+  "version": "0.1.0",
+  "title": "IELTS Writing Task 2 Advanced",
+  "description": "An advanced companion to Writing Task 2 Foundations, teaching precise task analysis, consistent positions, developed arguments, responsible examples and counterarguments, paragraph progression, language precision, and evidence-led revision. All examples and exercises are synthetic and project-authored.",
+  "language": "en",
+  "release_notes": "Initial release: seven self-contained sources for advanced Task 2 reasoning and revision. The Pack complements rather than duplicates Writing Task 2 Foundations. All examples are original and synthetic; first-party content is licensed under MIT.",
+  "sources": [
+    "metadata/wta2a-000.json",
+    "metadata/wta2a-001.json",
+    "metadata/wta2a-002.json",
+    "metadata/wta2a-003.json",
+    "metadata/wta2a-004.json",
+    "metadata/wta2a-005.json",
+    "metadata/wta2a-006.json"
+  ],
+  "source_budget": {
+    "max_sources": 10,
+    "max_total_words": 10000,
+    "max_source_bytes": 50000,
+    "max_total_bytes": 300000
+  }
+}
