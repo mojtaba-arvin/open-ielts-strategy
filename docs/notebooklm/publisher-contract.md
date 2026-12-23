@@ -10,10 +10,10 @@ The publisher consumes a checked-out repository and one Pack definition. Edition
 
 - notebooklm/edition.json registers the Edition ID, SemVer, and Pack IDs.
 - notebooklm/packs/<pack-id>/pack.json defines Pack identity, version, locale, source inventory, and source budgets.
-- notebooklm/packs/<pack-id>/metadata/<source>.json defines stable source identity, content path, rights, educational review, and explicit publication approval.
+- notebooklm/packs/<pack-id>/metadata/<source>.json defines stable source identity, content path, MIT license, and exact publication scope.
 - notebooklm/packs/<pack-id>/sources/<source>.md contains the actual UTF-8 Markdown source.
 
-Metadata is intentionally separate from learner-facing source text. Private permission evidence is not stored in Git; metadata contains only a safe opaque evidence reference and approval facts.
+Metadata is intentionally separate from learner-facing source text. Private permission evidence is not stored in Git; metadata contains only a safe license evidence reference and provenance facts.
 
 ## Publication preconditions
 
@@ -23,8 +23,8 @@ For every source, the publisher requires:
 - non-empty valid UTF-8 content;
 - content digest equal to the exact source bytes and scope digest;
 - rights status approved and explicit scope for Edition, Pack, exact content digest, Markdown/ZIP formats, worldwide territory, public audience, permitted operations, and validity period;
-- for `content_origin: original`, the project CC BY 4.0 grant (`CC-BY-4.0`, `project-license:CC-BY-4.0`) and `redistribute_source`; no manual rights, educational, privacy, or publication approval record is required;
-- for third-party, user-supplied, public-domain, or derived content, the applicable source-specific rights evidence, reviewer, timestamp, educational review, privacy review, and publication approval;
+- for `content_origin: original`, the repository-wide MIT license (`MIT`, `project-license:MIT`) and `redistribute_source`; no manual rights, educational, privacy, or publication approval record is required;
+- for third-party, user-supplied, public-domain, or derived content, applicable independent license evidence for third-party or user-supplied material;
 - no detected private-key or common credential pattern;
 - source and total Pack budgets not exceeded: defaults are 40 sources, 100,000 total words, 10 MiB per source, and 50 MiB total; hard per-source ceilings are 500,000 words and 200 MiB.
 
@@ -39,7 +39,7 @@ The publisher writes a versioned directory and deterministic ZIP containing:
 - canonical manifest.json;
 - checksums.sha256 covering manifest and source files.
 
-Manifest records Edition/Pack SemVer, source commit, publisher version, stable source IDs, per-source SHA-256, byte and word counts, locale, origin, license, and safe approval status/reference.
+Manifest records Edition/Pack SemVer, source commit, publisher version, stable source IDs, per-source SHA-256, byte and word counts, locale, origin, license, and safe license status/reference.
 
 The ZIP uses sorted paths, fixed timestamps, fixed file permissions, and stable compression settings. Existing output directories and ZIPs are never overwritten.
 
