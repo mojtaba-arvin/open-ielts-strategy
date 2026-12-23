@@ -131,16 +131,22 @@ class NotebookLMPublisherTests(unittest.TestCase):
             with self.assertRaisesRegex(PublicationError, "content_digest does not match"):
                 build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
 
-    def test_missing_publication_approval_blocks_publication(self):
+    def test_original_project_content_does_not_need_separate_publication_approval(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary) / "repo"
             fixture(root)
             metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
             record = json.loads(metadata.read_text(encoding="utf-8"))
-            record["publication_approval"]["status"] = "pending"
+            record.pop("publication_approval")
+            record.pop("content_review")
+            record.pop("privacy_review")
             write_json(metadata, record)
-            with self.assertRaisesRegex(PublicationError, "explicit publication approval"):
-                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+            result = build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+            manifest = json.loads((Path(result["directory"]) / "manifest.json").read_text(encoding="utf-8"))
+            source = manifest["sources"][0]
+            self.assertEqual(source["educational_review_status"], "not_required_first_party")
+            self.assertEqual(source["privacy_review_status"], "automated_checks_only")
+            self.assertEqual(source["publication_approval_status"], "covered_by_project_license")
 
     def test_path_traversal_is_rejected(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -311,6 +317,7 @@ class NotebookLMPublisherTests(unittest.TestCase):
             fixture(root)
             metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
             record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["content_origin"] = "third_party"
             record["privacy_review"]["status"] = "pending"
             write_json(metadata, record)
             with self.assertRaisesRegex(PublicationError, "privacy review is not approved"):
@@ -322,6 +329,7 @@ class NotebookLMPublisherTests(unittest.TestCase):
             fixture(root)
             metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
             record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["content_origin"] = "third_party"
             record["privacy_review"]["content_digest"] = "0" * 64
             write_json(metadata, record)
             with self.assertRaisesRegex(PublicationError, "privacy review digest does not match"):
@@ -333,6 +341,7 @@ class NotebookLMPublisherTests(unittest.TestCase):
             fixture(root)
             metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
             record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["content_origin"] = "third_party"
             record["content_review"]["content_digest"] = "0" * 64
             write_json(metadata, record)
             with self.assertRaisesRegex(PublicationError, "educational review digest does not match"):
