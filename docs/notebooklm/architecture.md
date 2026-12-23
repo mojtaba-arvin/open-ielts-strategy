@@ -15,10 +15,10 @@ The Edition is a curated source product, not a NotebookLM clone, autonomous cour
 ### Quick start
 1. Open the public Pages catalog.
 2. Choose a skill-focused Pack and review its version, scope, license, and source count.
-3. Download the immutable ZIP or individual source files from its GitHub Release.
-4. Create a NotebookLM notebook and import selected files.
-5. Start with the Pack's START HERE guide.
-6. Use included prompts and learning workflows; verify important answers against cited passages.
+3. Copy the Pack's version-pinned Website URL, or use the catalog's **Copy all Pack URLs** action.
+4. Create a NotebookLM notebook, choose **Add sources → Website**, and paste the URL or newline-separated URL list.
+5. Start with the Pack's START HERE guide and use its included prompts and learning workflows; verify important answers against cited passages.
+6. Use the version-pinned Release ZIP only when an offline/local-file import is preferred. Historical Releases remain mutable at the GitHub layer; future Releases must be immutable after repository enforcement is enabled.
 
 ### Selective study
 Choose only sources relevant to a task. Keep NotebookLM source count below the user's account limit and reserve capacity for personal notes. Each Pack exposes a source inventory and recommended minimal source sets.
@@ -40,8 +40,8 @@ If official NotebookLM API operations are available to the user's account, an ad
 | Contracts | notebooklm/schemas/ | Manifest and source schemas |
 | Publisher | scripts/notebooklm/ | Offline deterministic build and validation |
 | CI/CD | .github/workflows/notebooklm-*.yml | Validation, release, Pages |
-| Public site | Existing Pages source to be identified during implementation | Public onboarding and catalog |
-| Releases | GitHub tags and Releases | Immutable artifacts and checksums |
+| Public site | `site/notebooklm/`, built by `scripts/build_notebooklm_site.py` and `scripts/build_notebooklm_import_pages.py` | Public onboarding, Release-derived catalog, and version-pinned Website import pages |
+| Releases | GitHub tags and Releases | Versioned artifacts and checksums; GitHub immutability is verified for new Releases after repository enforcement is enabled |
 
 Proposed paths are targets, not claims that these directories or workflows already exist. Implementation must inspect and reuse existing validators/build conventions.
 
@@ -53,7 +53,7 @@ A build consumes the exact source tree at a pinned Git commit, Edition/Pack meta
 
 It produces normalized source files, Pack and Edition manifests, SHA-256 inventory, per-Pack and aggregate ZIPs, Markdown bundle, optional validated PDF, machine-readable validation report, and build provenance.
 
-Build outputs are derived artifacts; publish them as immutable Release assets rather than committing generated copies unless repository conventions require otherwise.
+Build outputs are derived artifacts; publish them as versioned Release assets rather than committing generated copies unless repository conventions require otherwise. New Releases must be marked immutable by GitHub after repository enforcement is enabled.
 
 ## 5. Source contract
 
@@ -146,7 +146,7 @@ Evidence labels remain distinct: schema-validated, rights-reviewed, education-re
 - One Pack passes source QA and actual NotebookLM manual acceptance.
 
 ### P1 — Public delivery
-- GitHub Release workflow and immutable assets.
+- GitHub Release workflow with versioned assets and verified GitHub immutability for new Releases.
 - Pages catalog and no-install onboarding.
 - Checksums, provenance, changelog and verified downloads.
 
@@ -158,4 +158,24 @@ Evidence labels remain distinct: schema-validated, rights-reviewed, education-re
 ### P3 — Optional integrations
 - Drive adapter and official API adapter only after separate security, consent, quota, and lifecycle designs pass.
 
-The Edition is not ready for public content release until publication rights are explicit, at least one Pack is educationally reviewed, the deterministic publisher passes, and a real NotebookLM import/citation/Studio acceptance run is recorded.
+The Edition has a published versioned Release and nine published Pack Releases. Release publication, GitHub Release immutability, and NotebookLM compatibility are separate states: as of 2026-12-23, the historical Releases reported `immutable: false`; future Releases must be immutable after repository enforcement is enabled, and no Pack is NotebookLM-verified until a real import/citation/Studio acceptance run is recorded in Issue #743.
+
+
+## One-step Website import (2026-12-23)
+
+The primary learner path is a direct Google NotebookLM Website import. It must not require downloading a ZIP, extracting it, or uploading multiple local files.
+
+### Build contract
+
+- The Pages catalog is derived from published Pack GitHub Releases, not the mutable default branch.
+- The catalog retains every non-revoked stable version for each Pack and identifies the latest version for the learner-facing card. Explicitly superseded or withdrawn release tags are listed in `notebooklm/revoked-releases.json` and are never published as import sources.
+- For every released Pack version, the Pages workflow downloads that exact version's ZIP asset and validates the archive manifest, Pack identity, SemVer, source count, source inventory, UTF-8 content, and every source SHA-256 digest.
+- The generator publishes a versioned URL at `/import/<pack-id>/<version>/`. The HTML page embeds all approved Markdown source text directly in source-bounded sections. It does not rely on crawler traversal, linked Markdown files, or JavaScript rendering.
+- Only `manifest.json`, `checksums.sha256`, and the exact manifest-listed `sources/*.md` files are accepted from the archive. Unsafe paths, symlinks, duplicate entries, unmanifested files, corrupt archives, and digest mismatches fail the Pages build.
+- Older version pages remain available because the Pages build regenerates the full stable Pack version history on every deployment.
+- The catalog offers per-Pack URL copy and a single action that copies all current Pack URLs newline-separated. The learner pastes the list into NotebookLM **Add sources → Website**.
+- ZIP and checksum downloads remain available as an optional offline/archive route.
+
+### Trust and compatibility boundaries
+
+The automated build proves that each HTML page contains the exact approved Markdown source bytes from the selected Release ZIP. It does not prove that Google's crawler accepted the URL, that citations resolve as expected, or that Chat, Quiz, Flashcards, and Studio behave correctly. Those remain the explicit live NotebookLM acceptance checks in Issue #743. A later Pack version receives a new URL; an existing NotebookLM source remains a snapshot and must be replaced manually to use the new version.

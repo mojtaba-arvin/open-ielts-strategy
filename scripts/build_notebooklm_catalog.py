@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the public Pages Pack catalog from immutable GitHub Release assets."""
+"""Build the public Pages Pack catalog from versioned GitHub Release assets."""
 
 from __future__ import annotations
 
@@ -57,48 +57,37 @@ def validate_entry(entry: dict, pack_id: str, version: str, tag: str, release_ur
         raise CatalogError(f"{tag}: download links must identify the Pack ZIP and its checksum")
 
 
-def build_catalog(releases: list[dict], download_entry, repository: str) -> dict:
-    latest = {}
+def build_catalog(releases: list[dict], download_entry, repository: str, revoked_tags=None) -> dict:
+    revoked_tags = set(revoked_tags or ())
+    versions_by_pack = {}
     for release in releases:
         if release.get("draft") or release.get("prerelease"):
             continue
         tag = release.get("tag_name")
-        if not isinstance(tag, str):
+        if not isinstance(tag, str) or tag in revoked_tags:
             continue
         match = TAG_PATTERN.fullmatch(tag)
         if not match:
             continue
         pack_id = match.group("pack_id")
         version = match.group("version")
-        current = latest.get(pack_id)
-        if current is None or semver_key(version) > semver_key(current["version"]):
-            latest[pack_id] = {
-                "version": version,
-                "tag": tag,
-                "release_url": release.get("html_url"),
-                "assets": release.get("assets", []),
-            }
-
-    packs = []
-    for pack_id, selected in sorted(latest.items()):
-        tag = selected["tag"]
-        release_url = selected["release_url"]
-        if not isinstance(release_url, str) or not release_url.startswith(f"https://github.com/{repository}/releases/tag/"):
+        release_url = release.get("html_url")
+        if not isinstance(release_url, str) or not release_url.startswith(
+            f"https://github.com/{repository}/releases/tag/"
+        ):
             raise CatalogError(f"{tag}: Release URL is missing or points outside this repository")
         asset_names = {
-            asset.get("name")
-            for asset in selected["assets"]
-            if isinstance(asset, dict)
+            asset.get("name") for asset in release.get("assets", []) if isinstance(asset, dict)
         }
         if "catalog-entry.json" not in asset_names:
             raise CatalogError(f"{tag}: required catalog-entry.json Release asset is missing")
         entry = download_entry(tag)
-        validate_entry(entry, pack_id, selected["version"], tag, release_url, repository)
+        validate_entry(entry, pack_id, version, tag, release_url, repository)
         archive_name = Path(urlparse(entry["asset_url"]).path).name
         checksum_name = Path(urlparse(entry["checksum_url"]).path).name
         if archive_name not in asset_names or checksum_name not in asset_names:
             raise CatalogError(f"{tag}: Pack ZIP or checksum asset is missing from the Release")
-        packs.append({
+        record = {
             "id": entry["id"],
             "title": entry["title"],
             "description": entry["description"],
@@ -106,11 +95,20 @@ def build_catalog(releases: list[dict], download_entry, repository: str) -> dict
             "status": entry["status"],
             "version": entry["version"],
             "source_count": entry["source_count"],
+            "release_tag": tag,
             "release_url": entry["release_url"],
             "asset_url": entry["asset_url"],
             "checksum_url": entry["checksum_url"],
             "compatibility_status": entry["compatibility_status"],
-        })
+        }
+        versions_by_pack.setdefault(pack_id, []).append(record)
+
+    packs = []
+    for pack_id, versions in sorted(versions_by_pack.items()):
+        versions.sort(key=lambda item: semver_key(item["version"]))
+        latest = dict(versions[-1])
+        latest["versions"] = versions
+        packs.append(latest)
 
     return {
         "schema_version": 1,
@@ -118,7 +116,6 @@ def build_catalog(releases: list[dict], download_entry, repository: str) -> dict
         "status": "released" if packs else "planned",
         "packs": packs,
     }
-
 
 def gh_json_lines(repository: str) -> list[dict]:
     result = subprocess.run(
@@ -147,12 +144,23 @@ def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repository", default=os.environ.get("GITHUB_REPOSITORY", "mojtaba-arvin/open-ielts-strategy"))
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument(
+        "--revocations",
+        type=Path,
+        default=Path(__file__).resolve().parents[1] / "notebooklm" / "revoked-releases.json",
+    )
     args = parser.parse_args(argv)
     if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", args.repository):
         print("NOTEBOOKLM CATALOG BLOCKED: repository must be owner/name", file=sys.stderr)
         return 1
     try:
         releases = gh_json_lines(args.repository)
+        revocation_data = json.loads(args.revocations.read_text(encoding="utf-8"))
+        revoked_tags = revocation_data.get("revoked_release_tags") if isinstance(revocation_data, dict) else None
+        if not isinstance(revocation_data, dict) or revocation_data.get("schema_version") != 1 or not isinstance(revoked_tags, list) or any(
+            not isinstance(tag, str) or not TAG_PATTERN.fullmatch(tag) for tag in revoked_tags
+        ):
+            raise CatalogError("revocation registry must contain schema_version 1 and canonical release tags")
         with tempfile.TemporaryDirectory(prefix="notebooklm-catalog-") as temporary:
             temporary_root = Path(temporary)
 
@@ -175,10 +183,10 @@ def main(argv=None) -> int:
                     raise CatalogError(f"{tag}: invalid catalog-entry.json: {exc}") from exc
                 return value
 
-            catalog = build_catalog(releases, download_entry, args.repository)
+            catalog = build_catalog(releases, download_entry, args.repository, revoked_tags)
         args.output.parent.mkdir(parents=True, exist_ok=True)
         args.output.write_text(json.dumps(catalog, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
-    except (CatalogError, OSError) as exc:
+    except (CatalogError, OSError, json.JSONDecodeError) as exc:
         print(f"NOTEBOOKLM CATALOG BLOCKED: {exc}", file=sys.stderr)
         return 1
     print(f"NOTEBOOKLM CATALOG BUILT: {len(catalog['packs'])} Pack(s)")

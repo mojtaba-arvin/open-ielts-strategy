@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "revoked_release_tags": [
+    "notebooklm-writing-task-2-foundations-v0.1.0"
+  ],
+  "reasons": {
+    "notebooklm-writing-task-2-foundations-v0.1.0": "Superseded because its original CC BY 4.0 metadata declaration was incorrect; use v0.1.1."
+  }
+}
