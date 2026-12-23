@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "source_id": "wrt-006",
+  "title": "Improve grammatical range and control",
+  "path": "sources/wrt-006.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "wrt-004",
+    "wrt-005",
+    "wrt-007"
+  ],
+  "rights": {
+    "publication_status": "approved",
+    "permitted_operations": [
+      "redistribute_source"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "CC-BY-4.0",
+    "evidence_ref": "project-license:CC-BY-4.0",
+    "content_digest": "181e0bae2aa5fb28e576c75f471d78910eea33c3cb8594a14216b0c0d2953550",
+    "scope": {
+      "content_digest": "181e0bae2aa5fb28e576c75f471d78910eea33c3cb8594a14216b0c0d2953550",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "writing-task-2-foundations"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "redistribute_source"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}
