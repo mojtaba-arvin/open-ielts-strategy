@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "source_id": "vocab-000",
+  "title": "IELTS Vocabulary Development — start here",
+  "path": "sources/vocab-000.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "vocab-001",
+    "vocab-002",
+    "vocab-003",
+    "vocab-004",
+    "vocab-005",
+    "vocab-006"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "a2959a78f326d99a53e6fc5de399035009e0874d2dabae6891752502a53b9ba3",
+    "scope": {
+      "content_digest": "a2959a78f326d99a53e6fc5de399035009e0874d2dabae6891752502a53b9ba3",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "vocabulary-development"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}
