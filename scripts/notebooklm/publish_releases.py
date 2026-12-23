@@ -7,6 +7,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -179,7 +180,7 @@ def verify_checksum_file(checksum_file: Path, assets: list[Path]) -> None:
 
 
 def normalize_release_notes(value: str) -> str:
-    """Normalize line endings and mutable Edition/Pack source-commit provenance lines."""
+    """Normalize line endings and mutable Pack/Edition release provenance fields."""
     normalized = value.replace("\r\n", "\n").replace("\r", "\n")
     lines = []
     for line in normalized.split("\n"):
@@ -187,6 +188,8 @@ def normalize_release_notes(value: str) -> str:
             line = "- Source commit: <source-commit>"
         elif line.startswith("- Pack source commit: "):
             line = "- Pack source commit: <source-commit>"
+        elif re.fullmatch(r"- Edition: notebooklm v\d+\.\d+\.\d+", line):
+            line = "- Edition: notebooklm v<edition-version>"
         lines.append(line.rstrip())
     return "\n".join(lines).strip()
 

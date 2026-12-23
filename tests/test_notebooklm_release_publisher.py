@@ -365,6 +365,72 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                     )
                 )
 
+    def test_pack_release_notes_ignore_edition_version_but_keep_pack_identity_strict(self):
+        old = (
+            "# Pack release\n\n"
+            "- Edition: notebooklm v0.1.1\n"
+            "- Pack: writing-task-2-foundations v0.1.1\n"
+            "- Pack source commit: " + "a" * 40 + "\n\n"
+            "Release notes stay strict.\n"
+        )
+        new = (
+            "# Pack release\n\n"
+            "- Edition: notebooklm v0.2.0\n"
+            "- Pack: writing-task-2-foundations v0.1.1\n"
+            "- Pack source commit: " + "b" * 40 + "\n\n"
+            "Release notes stay strict.\n"
+        )
+        self.assertEqual(normalize_release_notes(old), normalize_release_notes(new))
+
+        changed_identity = new.replace(
+            "- Edition: notebooklm v0.2.0",
+            "- Edition: another-edition v0.2.0",
+        )
+        changed_pack = new.replace(
+            "- Pack: writing-task-2-foundations v0.1.1",
+            "- Pack: writing-task-2-foundations v0.1.2",
+        )
+        self.assertNotEqual(normalize_release_notes(old), normalize_release_notes(changed_identity))
+        self.assertNotEqual(normalize_release_notes(old), normalize_release_notes(changed_pack))
+
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
+    def test_existing_pack_release_ignores_only_edition_version_line(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            notes.write_text(
+                "# Pack release\n\n"
+                "- Edition: notebooklm v0.2.0\n"
+                "- Pack: writing-task-2-foundations v0.1.1\n"
+                "- Pack source commit: " + "a" * 40 + "\n\n"
+                "Release notes stay strict.\n",
+                encoding="utf-8",
+            )
+            response = SimpleNamespace(
+                returncode=0,
+                stdout=json.dumps({
+                    "tag_name": "notebooklm-writing-task-2-foundations-v0.1.1",
+                    "name": "notebooklm: writing-task-2-foundations v0.1.1",
+                    "body": (
+                        "# Pack release\n\n"
+                        "- Edition: notebooklm v0.1.1\n"
+                        "- Pack: writing-task-2-foundations v0.1.1\n"
+                        "- Pack source commit: " + "b" * 40 + "\n\n"
+                        "Release notes stay strict.\n"
+                    ),
+                }),
+                stderr="",
+            )
+            with patch("scripts.notebooklm.publish_releases.run", return_value=response):
+                self.assertTrue(
+                    existing_release_metadata_matches(
+                        "notebooklm-writing-task-2-foundations-v0.1.1",
+                        "notebooklm: writing-task-2-foundations v0.1.1",
+                        notes,
+                        root,
+                    )
+                )
+
     @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
     def test_existing_release_metadata_mismatch_is_not_treated_as_identical(self):
         with tempfile.TemporaryDirectory() as temporary:
