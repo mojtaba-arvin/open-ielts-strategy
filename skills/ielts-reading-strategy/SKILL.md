@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 1.8.6
+  version: 1.8.7
   output_type: feedback
   legal_status: original
   source_type: user-supplied-private-reference
