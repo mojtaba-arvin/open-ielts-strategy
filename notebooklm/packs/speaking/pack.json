@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "edition_id": "notebooklm",
+  "pack_id": "speaking",
+  "version": "0.1.0",
+  "title": "IELTS Speaking Transcript Practice",
+  "description": "A text-only learning Pack for reviewing learner-authored IELTS Speaking transcripts: task relevance, answer development, organization, natural vocabulary, grammar, clarification strategies, and evidence-based revision. No audio, pronunciation, accent, timing, pace, or delivery assessment; all public examples are synthetic.",
+  "language": "en",
+  "release_notes": "Initial release: seven original text-only sources for learner-authored transcript practice. No private learner transcript or personal data is included. All examples are synthetic; first-party content is licensed under MIT.",
+  "sources": [
+    "metadata/spk-000.json",
+    "metadata/spk-001.json",
+    "metadata/spk-002.json",
+    "metadata/spk-003.json",
+    "metadata/spk-004.json",
+    "metadata/spk-005.json",
+    "metadata/spk-006.json"
+  ],
+  "source_budget": {
+    "max_sources": 10,
+    "max_total_words": 10000,
+    "max_source_bytes": 50000,
+    "max_total_bytes": 300000
+  }
+}
