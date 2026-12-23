@@ -2,11 +2,11 @@
 
 **Status: core infrastructure deployed; no public NotebookLM Pack or Edition release has been published yet.**
 
-This product is designed to make original, rights-approved IELTS learning material easy to use in Google NotebookLM. The baseline workflow uses public GitHub Pages and immutable GitHub Release downloads; Drive and official NotebookLM API integrations are optional.
+This product is designed to make original, project-authored IELTS learning material easy to use in Google NotebookLM. The baseline workflow uses public GitHub Pages and immutable GitHub Release downloads; Drive and official NotebookLM API integrations are optional.
 
 ## First Pack candidate
 
-The initial Edition registers **IELTS Writing Task 2 Foundations v0.1.0** with eight original Markdown lessons. The candidate sources live in [the Pack source directory](../../notebooklm/packs/writing-task-2-foundations/sources/) and are published under the first-party CC BY 4.0 grant. The public catalog and immutable Release assets are generated after the Edition change reaches `main`.
+The initial Edition registers **IELTS Writing Task 2 Foundations v0.1.0** with eight original Markdown lessons. The candidate sources live in [the Pack source directory](../../notebooklm/packs/writing-task-2-foundations/sources/) and are published under the repository-wide MIT license. The public catalog and immutable Release assets are generated after the Edition change reaches `main`.
 
 ## Product contract
 
@@ -41,8 +41,8 @@ The initial Edition registers **IELTS Writing Task 2 Foundations v0.1.0** with e
 ## Planned Packs
 Writing, Speaking, Reading, Listening, Vocabulary, and Study Planning will be independently versioned. Pack availability must be shown from actual Releases, not inferred from directory presence.
 
-## Important content-rights notice
-The current repository content notice reserves original Skill and editorial content. No current Skill content may be copied into a public NotebookLM Pack until an applicable redistribution/adaptation license or permission is explicitly approved. Third-party material remains subject to its owners' rights.
+## Content license and publication
+All original project-authored Skills and learning content are licensed under MIT and may be included in public NotebookLM Packs without separate legal or educational approval. Third-party, official IELTS, paid-course, and user-supplied material remains excluded unless independently licensed for the intended use.
 
 ## Current availability
 - Public downloadable Pack: not yet available.
