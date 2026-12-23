@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "source_id": "wta1-002",
+  "title": "Report charts and tables accurately",
+  "path": "sources/wta1-002.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "wta1-000",
+    "wta1-001",
+    "wta1-005"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "00d83400734397915359b8e2c3d3bea654fce93d8e83b2aa067a25e1fb4f1371",
+    "scope": {
+      "content_digest": "00d83400734397915359b8e2c3d3bea654fce93d8e83b2aa067a25e1fb4f1371",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "writing-task-1"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}
