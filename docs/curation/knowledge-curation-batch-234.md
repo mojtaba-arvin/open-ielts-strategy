@@ -2,7 +2,7 @@
 
 ## Scope
 
-Eight reviewed source records are linked to twelve existing synthetic evaluation cases; two new Speaking cases add direct coverage for phrase meaning and natural usage.
+Eight reviewed source records are linked to ten existing synthetic evaluation cases; two new synthetic Speaking cases add direct coverage for phrase meaning and natural usage.
 
 - Speaking: distinguish the surprise marker `lo and behold` from the wrongdoing idiom `caught red-handed`, including standard spelling; select daily-routine expressions by their distinct meanings; reject guarantees about which topic will appear.
 - Study Planning: balance grammar practice against other demonstrated criteria needs; avoid universal grammar-improvement timelines; practise one theme across Speaking Parts 1, 2, and 3 and a related Writing Task 2 prompt while adapting response depth and register; treat a test date as a planning anchor, not a score guarantee.
