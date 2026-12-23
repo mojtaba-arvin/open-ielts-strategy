@@ -20,7 +20,7 @@ Deterministic rules:
 - Allowed lowercase types: feat, fix, docs, refactor, test, build, ci, chore, perf, revert, style, security.
 - Scope is optional; when present it is lowercase ASCII kebab-case.
 - A breaking marker ! appears immediately before the colon.
-- Summary is required, starts with lowercase letter/digit, and is lowercase except explicitly approved acronym forms (including the pluralized form `PRs`) and the exact product token `NotebookLM` (AI, API, CI, CLI, DOCX, HTTP, IELTS, ID, JSON, MCP, MP3, PDF, PR, PRs, SDK, SQL, UI, URL, UTC, DB, WAL, WAV, YAML, ZIP).
+- Summary is required, starts with lowercase letter/digit, and is lowercase except explicitly approved acronym forms (including the pluralized form `PRs`) and the exact product token `NotebookLM` (AI, API, CI, CLI, DOCX, HTTP, HTML, IELTS, ID, JSON, MCP, MP3, PDF, PR, PRs, SDK, SQL, UI, URL, UTC, DB, WAL, WAV, YAML, ZIP).
 - Maximum subject length is 100 characters, including generated suffix.
 - No leading/trailing whitespace or trailing period.
 - GitHub-generated squash suffix " (#123)" is allowed on commit subjects only, never PR titles.
