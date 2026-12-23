@@ -16,8 +16,8 @@
       "commercial_redistribution"
     ],
     "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
-    "license_expression": "CC-BY-4.0",
-    "evidence_ref": "project-license:CC-BY-4.0",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
     "content_digest": "REPLACE_WITH_SHA256_OF_EXACT_SOURCE_BYTES",
     "scope": {
       "content_digest": "REPLACE_WITH_SHA256_OF_EXACT_SOURCE_BYTES",
