@@ -79,6 +79,23 @@ class TrustedCommitMessageWorkflowTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "duplicate PR association"):
             matching_open_prs([pull, pull], "a" * 40, "main")
 
+    def test_check_run_response_must_match_exact_head_and_conclusion(self):
+        valid = {
+            "name": "trusted-commit-message",
+            "head_sha": "a" * 40,
+            "status": "completed",
+            "conclusion": "success",
+        }
+        self.assertIs(validate_check_run_response(valid, "a" * 40, "success"), valid)
+        for response in (
+            {**valid, "head_sha": "b" * 40},
+            {**valid, "name": "other-check"},
+            {**valid, "conclusion": "failure"},
+            {**valid, "status": "in_progress"},
+        ):
+            with self.subTest(response=response), self.assertRaises(RuntimeError):
+                validate_check_run_response(response, "a" * 40, "success")
+
     def test_check_run_rejects_unknown_conclusion(self):
         with self.assertRaises(ValueError):
             build_check_run_payload(
