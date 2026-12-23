@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_id": "wta2a-002",
+  "title": "Develop a complete argument rather than a list of claims",
+  "path": "sources/wta2a-002.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "wta2a-000",
+    "wta2a-001",
+    "wta2a-003",
+    "wta2a-004"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "12fee95a1fa0ac3d0ae4c61a53554ff0f8a0f9cc925648baa39dd1cf52b28eda",
+    "scope": {
+      "content_digest": "12fee95a1fa0ac3d0ae4c61a53554ff0f8a0f9cc925648baa39dd1cf52b28eda",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "writing-task-2-advanced"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}
