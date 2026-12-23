@@ -3873,7 +3873,10 @@
       "defines_comparison": 1,
       "defines_exceptional_quality": 1,
       "defines_astonishment": 1
-    }
+    },
+    "source_ids": [
+      "TR-1594"
+    ]
   },
   {
     "id": "speaking-negated-evaluative-idiom-polarity",
@@ -3884,7 +3887,10 @@
       "recognizes_negation": 1,
       "explains_qualified_evaluation": 1,
       "preserves_polarity": 1
-    }
+    },
+    "source_ids": [
+      "TR-1594"
+    ]
   },
   {
     "id": "speaking-heartwarming-versus-heart-touching",
@@ -3895,7 +3901,10 @@
       "selects_heartwarming": 1,
       "offers_touching_alternative": 1,
       "rejects_blended_form": 1
-    }
+    },
+    "source_ids": [
+      "TR-1593"
+    ]
   },
   {
     "id": "speaking-moving-versus-moved-grammar",
@@ -3929,7 +3938,10 @@
       "defines_bland": 1,
       "distinguishes_features": 1,
       "allows_both_together": 1
-    }
+    },
+    "source_ids": [
+      "TR-1591"
+    ]
   },
   {
     "id": "speaking-food-sensory-adjective-selection",
@@ -3941,7 +3953,10 @@
       "selects_tender": 1,
       "selects_juicy": 1,
       "selects_overpowering": 1
-    }
+    },
+    "source_ids": [
+      "TR-1591"
+    ]
   },
   {
     "id": "speaking-savory-not-identical-to-salty",
@@ -3952,7 +3967,10 @@
       "selects_savory": 1,
       "defines_non_sweet_profile": 1,
       "distinguishes_salty": 1
-    }
+    },
+    "source_ids": [
+      "TR-1591"
+    ]
   },
   {
     "id": "speaking-music-mellow-versus-upbeat",
@@ -4068,7 +4086,10 @@
       "defines_innate": 1,
       "distinguishes_developed_interest": 1,
       "offers_accurate_alternative": 1
-    }
+    },
+    "source_ids": [
+      "TR-1573"
+    ]
   },
   {
     "id": "speaking-childhood-boundless-energy-and-exuberance",
@@ -4079,7 +4100,10 @@
       "defines_exuberance": 1,
       "defines_boundless_energy": 1,
       "qualifies_nonliteral_intensity": 1
-    }
+    },
+    "source_ids": [
+      "TR-1573"
+    ]
   },
   {
     "id": "speaking-childhood-vulnerability-not-required",
@@ -4114,7 +4138,10 @@
       "defines_complement": 1,
       "distinguishes_compliment": 1,
       "corrects_sentence": 1
-    }
+    },
+    "source_ids": [
+      "TR-1575"
+    ]
   },
   {
     "id": "speaking-education-scalability-and-accessibility",
@@ -5877,7 +5904,8 @@
     "id": "speaking-explain-specialist-terms-for-a-general-listener",
     "category": "behavioral",
     "source_ids": [
-      "YT-bIcuBCAV-mA"
+      "YT-bIcuBCAV-mA",
+      "TR-1575"
     ],
     "input": "A candidate answers a Speaking Part 3 question about technology and uses a term from their IT job that a general listener may not recognize. They ask whether they should avoid all technical vocabulary or expect the examiner to ask what it means.",
     "expected": "Explain that a relevant specialist term can be used, but the candidate should add a brief plain-English explanation or example when needed so the meaning is accessible. They should not overload the answer with unexplained jargon or rely on a follow-up clarification to make the point understandable.",
