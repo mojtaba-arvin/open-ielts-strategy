@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "edition_id": "notebooklm",
+  "pack_id": "pronunciation-practice",
+  "version": "0.1.0",
+  "title": "IELTS Pronunciation Practice",
+  "description": "An original text-only learning Pack for phoneme contrasts, word stress, sentence stress, rhythm, connected speech, intonation, and self-monitoring. It provides written explanations and synthetic practice prompts but cannot play, hear, transcribe, or evaluate audio; actual production feedback requires audio evidence in a supported workflow.",
+  "language": "en",
+  "release_notes": "Initial release: seven original text-only sources with synthetic examples. No private learner recordings/transcripts, official IELTS questions, or third-party materials are included. First-party content is licensed under MIT.",
+  "sources": [
+    "metadata/prn-000.json",
+    "metadata/prn-001.json",
+    "metadata/prn-002.json",
+    "metadata/prn-003.json",
+    "metadata/prn-004.json",
+    "metadata/prn-005.json",
+    "metadata/prn-006.json"
+  ],
+  "source_budget": {
+    "max_sources": 10,
+    "max_total_words": 12000,
+    "max_source_bytes": 50000,
+    "max_total_bytes": 350000
+  }
+}

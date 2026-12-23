@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_id": "prn-004",
+  "title": "Understand linking and connected speech",
+  "path": "sources/prn-004.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "prn-001",
+    "prn-003",
+    "prn-005",
+    "prn-006"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "4712786191d1ded8072e2d4b393c8c299272f5e91f167d13343eed8a1c938195",
+    "scope": {
+      "content_digest": "4712786191d1ded8072e2d4b393c8c299272f5e91f167d13343eed8a1c938195",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "pronunciation-practice"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}

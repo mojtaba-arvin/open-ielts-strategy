@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "source_id": "prn-002",
+  "title": "Control syllables, word stress, and final endings",
+  "path": "sources/prn-002.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "prn-001",
+    "prn-003",
+    "prn-006"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "43b2f0df6b01fdf486f2be08e265cf446ddfca31fd63e0f0313e02e45562fb46",
+    "scope": {
+      "content_digest": "43b2f0df6b01fdf486f2be08e265cf446ddfca31fd63e0f0313e02e45562fb46",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "pronunciation-practice"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}

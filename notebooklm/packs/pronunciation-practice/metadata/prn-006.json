@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "source_id": "prn-006",
+  "title": "Build a focused self-monitoring routine",
+  "path": "sources/prn-006.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "prn-000",
+    "prn-001",
+    "prn-002",
+    "prn-003",
+    "prn-004",
+    "prn-005"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "04bd9293b5e44a72b8a500bbdba703609287b22e18639f8b76deb953a28a3768",
+    "scope": {
+      "content_digest": "04bd9293b5e44a72b8a500bbdba703609287b22e18639f8b76deb953a28a3768",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "pronunciation-practice"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "source_id": "prn-001",
+  "title": "Build clear phoneme contrasts",
+  "path": "sources/prn-001.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "prn-000",
+    "prn-002",
+    "prn-006"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "29c0c2fb703ff2deafb3dd17034c0a25d82ebb8b6f9fef6711c236b4b38625cb",
+    "scope": {
+      "content_digest": "29c0c2fb703ff2deafb3dd17034c0a25d82ebb8b6f9fef6711c236b4b38625cb",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "pronunciation-practice"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}
