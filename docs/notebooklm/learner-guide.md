@@ -19,7 +19,7 @@ If the catalog has no published Pack yet, use the repository's existing [Chat-fi
 
 ## 2. Create one Notebook per learning goal
 
-1. Open [NotebookLM](https://notebooklm.google.com/) and sign in.
+1. Open [NotebookLM / Gemini Notebook](https://notebook.google.com/) and sign in.
 2. Select **Create new notebook**.
 3. Give it a focused name, for example `IELTS — Writing Task 2 — Pack vX.Y.Z`.
 4. Start with one skill or one coherent study goal. Keep Writing, Speaking, Reading, and Listening in separate Notebooks so questions stay focused.
@@ -37,7 +37,7 @@ A Notebook is an independent source collection. Do not expect one Notebook to au
 6. Keep the **Start Here** source selected. It explains the Pack's learning order and how its sources fit together.
 7. For a first session, select only the sources for the current subtopic rather than asking a question across every source.
 
-Google changes source-count and file-size limits. Check the current limits shown in your own NotebookLM account; do not assume that every account has the same quota.
+The current Google help page lists Markdown (`.md`) as a supported source type. This Pack contains eight Markdown sources, within the documented 50-source limit for free accounts; uploaded files are subject to a 200 MB per-file limit. These limits and availability can change, so check the [official source-type and usage guidance](https://support.google.com/gemininotebook/answer/16215270) and the limits shown in your own account.
 
 ## 4. Configure Chat for learning
 
