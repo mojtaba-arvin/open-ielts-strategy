@@ -11,6 +11,24 @@ def catalog():
 
 
 class NotebookLMSiteTests(unittest.TestCase):
+    def test_catalog_includes_copyable_set_goal_section(self):
+        site = Path(__file__).resolve().parents[1] / "site" / "notebooklm"
+        html = (site / "index.html").read_text(encoding="utf-8")
+        script = (site / "app.js").read_text(encoding="utf-8")
+        self.assertIn('id="set-goal"', html)
+        self.assertIn('id="copy-set-goal"', html)
+        self.assertIn('id="set-goal-prompt"', html)
+        self.assertIn("Act as my IELTS preparation coach", html)
+        self.assertIn("copy-set-goal", script)
+        self.assertIn("copyText(prompt.textContent)", script)
+
+    def test_set_goal_prompt_respects_pack_modality_boundaries(self):
+        site = Path(__file__).resolve().parents[1] / "site" / "notebooklm"
+        html = (site / "index.html").read_text(encoding="utf-8")
+        for phrase in ("transcript-based feedback only", "text-based strategies only",
+                       "do not claim to assess recordings", "Never guarantee a band score"):
+            self.assertIn(phrase, html)
+
     def test_planned_catalog_is_valid(self):
         self.assertEqual(validate_catalog(catalog()), [])
 
