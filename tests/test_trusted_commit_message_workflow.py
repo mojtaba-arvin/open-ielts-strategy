@@ -66,6 +66,7 @@ class TrustedCommitMessageWorkflowTests(unittest.TestCase):
     def test_malformed_pr_association_metadata_fails_closed(self):
         malformed = [
             {"state": "open", "head": {"sha": "a" * 40}, "base": {"ref": "main"}},
+            {"number": 17, "state": [], "head": {"sha": "a" * 40}, "base": {"ref": "main"}},
             {"number": 17, "state": "open", "head": {}, "base": {"ref": "main"}},
             {"number": 17, "state": "open", "head": {"sha": "not-a-sha"}, "base": {"ref": "main"}},
             {"number": 17, "state": "open", "head": {"sha": "a" * 40}, "base": {}},
