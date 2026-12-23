@@ -1,12 +1,12 @@
 # NotebookLM Learning Edition
 
-**Status: Edition v0.7.0 is published with seven Packs: Writing Task 2 Foundations v0.1.1, Writing Task 1 v0.1.0, Writing Task 2 Advanced v0.1.0, Speaking Transcript Practice v0.1.0, Reading Strategy v0.1.0, Listening Strategy v0.1.0, and Pronunciation Practice v0.1.0. Edition v0.8.0 is published with eight Packs. Edition v0.9.0 is being prepared with the IELTS Vocabulary Development Pack v0.1.0 in Issue #741. Manual NotebookLM compatibility acceptance remains unverified.**
+**Status: Edition v0.9.0 is published with nine Packs, including IELTS Vocabulary Development v0.1.0. All nine Packs are available in immutable GitHub Releases and the public Pages catalog. Manual NotebookLM compatibility acceptance remains unverified pending the real-account test tracked by Issue #743.**
 
 This product is designed to make original, MIT-licensed project-authored IELTS learning material easy to use in Google NotebookLM. The baseline workflow uses public GitHub Pages and immutable GitHub Release downloads; Drive and official NotebookLM API integrations are optional.
 
 ## Published Packs and release history
 
-The Edition currently publishes seven independently versioned Packs:
+The Edition v0.9.0 currently publishes nine independently versioned Packs:
 - **IELTS Writing Task 2 Foundations v0.1.1** — eight original Markdown lessons covering the core essay workflow.
 - **IELTS Writing Task 1 v0.1.0** — seven original Markdown lessons covering Academic visual reports and General Training letters.
 - **IELTS Writing Task 2 Advanced v0.1.0** — seven original Markdown lessons on position consistency, argument development, counterarguments, paragraph progression, language precision, and revision.
@@ -15,7 +15,7 @@ The Edition currently publishes seven independently versioned Packs:
 - **IELTS Listening Strategy v0.1.0** — eight original text-only strategy lessons with synthetic written scripts. It cannot play, hear, transcribe, or verify audio.
 - **IELTS Pronunciation Practice v0.1.0** — seven original text-only lessons on phoneme contrasts, word stress, sentence stress, connected speech, intonation, and self-monitoring. It does not assess audio.
 
-The earlier Writing Task 2 Foundations v0.1.0 and Edition v0.1.0 releases carried an incorrect CC BY 4.0 metadata declaration and are superseded. Use the corrected [Writing Task 2 Foundations v0.1.1](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-foundations-v0.1.1), [Writing Task 1 v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-1-v0.1.0), [Writing Task 2 Advanced v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-advanced-v0.1.0), [Speaking v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-speaking-v0.1.0), [Reading v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-reading-strategy-v0.1.0), [Listening v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-listening-strategy-v0.1.0), [Pronunciation v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-pronunciation-practice-v0.1.0), and [Edition v0.7.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-v0.7.0). Follow the [learner guide](learner-guide.md) to import the Markdown sources. Compatibility remains `not_tested` until a real NotebookLM acceptance run is recorded.
+The IELTS Vocabulary Development Pack v0.1.0 adds context-sensitive vocabulary learning, collocations, register, word families, paraphrase, retrieval, spaced review, and transfer. Download it from the [Vocabulary Development v0.1.0 Release](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-vocabulary-development-v0.1.0). The complete [Edition v0.9.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-v0.9.0) includes all nine Packs. The earlier Writing Task 2 Foundations v0.1.0 and Edition v0.1.0 releases carried an incorrect CC BY 4.0 metadata declaration and are superseded. Use the corrected [Writing Task 2 Foundations v0.1.1](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-foundations-v0.1.1), [Writing Task 1 v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-1-v0.1.0), [Writing Task 2 Advanced v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-advanced-v0.1.0), [Speaking v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-speaking-v0.1.0), [Reading v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-reading-strategy-v0.1.0), [Listening v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-listening-strategy-v0.1.0), [Pronunciation v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-pronunciation-practice-v0.1.0), and [Edition v0.7.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-v0.7.0). Follow the [learner guide](learner-guide.md) to import the Markdown sources. Compatibility remains `not_tested` until a real NotebookLM acceptance run is recorded.
 
 ## Product contract
 
@@ -48,6 +48,7 @@ The earlier Writing Task 2 Foundations v0.1.0 and Edition v0.1.0 releases carrie
 - [Manual NotebookLM acceptance protocol](acceptance-test-protocol.md)
 
 ## Pack portfolio
+- **Published:** [IELTS Vocabulary Development v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-vocabulary-development-v0.1.0). Seven original lessons on meaning in context, collocation, register, word families, paraphrase, retrieval, and transfer.
 - **Published:** [IELTS Writing Task 2 Foundations v0.1.1](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-foundations-v0.1.1).
 - **Published:** [IELTS Writing Task 1 v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-1-v0.1.0).
 - **Published:** [IELTS Writing Task 2 Advanced v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-advanced-v0.1.0).
