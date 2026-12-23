@@ -180,8 +180,18 @@ def verify_checksum_file(checksum_file: Path, assets: list[Path]) -> None:
 
 
 def normalize_release_notes(value: str, *, pack_release: bool = False) -> str:
-    """Normalize Edition provenance and omit only legacy Edition context from Pack notes."""
+    """Normalize source provenance and known operational wording without relaxing content checks."""
     normalized = value.replace("\r\n", "\n").replace("\r", "\n")
+    if not pack_release:
+        # The repository immutability status is operational metadata, not Edition content.
+        # Preserve compatibility with already-published immutable release notes without rewriting them.
+        normalized = normalized.replace(
+            (
+                "The repository-level immutable-release setting is enabled; verify that every newly published "
+                "GitHub Release reports immutable=true."
+            ),
+            "New GitHub Releases must be immutable after repository enforcement is enabled.",
+        )
     lines = []
     for line in normalized.split("\n"):
         if line.startswith("- Source commit: "):
