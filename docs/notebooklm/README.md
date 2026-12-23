@@ -1,6 +1,6 @@
 # NotebookLM Learning Edition
 
-**Status: Edition v0.7.0 is published with seven Packs: Writing Task 2 Foundations v0.1.1, Writing Task 1 v0.1.0, Writing Task 2 Advanced v0.1.0, Speaking Transcript Practice v0.1.0, Reading Strategy v0.1.0, Listening Strategy v0.1.0, and Pronunciation Practice v0.1.0. Edition v0.8.0 is being prepared with the IELTS Study Planning Pack v0.1.0 in Issue #740. Manual NotebookLM compatibility acceptance remains unverified.**
+**Status: Edition v0.7.0 is published with seven Packs: Writing Task 2 Foundations v0.1.1, Writing Task 1 v0.1.0, Writing Task 2 Advanced v0.1.0, Speaking Transcript Practice v0.1.0, Reading Strategy v0.1.0, Listening Strategy v0.1.0, and Pronunciation Practice v0.1.0. Edition v0.8.0 is published with eight Packs. Edition v0.9.0 is being prepared with the IELTS Vocabulary Development Pack v0.1.0 in Issue #741. Manual NotebookLM compatibility acceptance remains unverified.**
 
 This product is designed to make original, MIT-licensed project-authored IELTS learning material easy to use in Google NotebookLM. The baseline workflow uses public GitHub Pages and immutable GitHub Release downloads; Drive and official NotebookLM API integrations are optional.
 
@@ -55,7 +55,8 @@ The earlier Writing Task 2 Foundations v0.1.0 and Edition v0.1.0 releases carrie
 - **Published:** [IELTS Reading Strategy v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-reading-strategy-v0.1.0). Original synthetic passages and questions only.
 - **Published:** [IELTS Listening Strategy v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-listening-strategy-v0.1.0). Text-only; no audio playback or listening assessment.
 - **Published:** [IELTS Pronunciation Practice v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-pronunciation-practice-v0.1.0). Written explanations and synthetic practice prompts only; no audio assessment.
-- **Prepared in Issue #740:** IELTS Study Planning v0.1.0, with seven original sources for learner-provided goals, realistic availability, phased plans, bounded sessions, milestones, review, and recovery. No personal learner plans are included.
+- **Published:** [IELTS Study Planning v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-study-planning-v0.1.0). Seven original sources for learner-provided goals, realistic availability, phased plans, bounded sessions, milestones, review, and recovery. No personal learner plans are included.
+- **Prepared in Issue #741:** IELTS Vocabulary Development v0.1.0, with seven original sources for contextual meaning, collocation, register, word-family form, paraphrase fidelity, retrieval, and transfer.
 - **In progress:** Vocabulary has an independent Skill-and-Pack deliverable in Issue #741. Pack availability must be shown from actual Releases, not inferred from Issue or directory presence.
 
 ## Content license and publication
