@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "source_id": "rdg-000",
+  "title": "IELTS Reading Strategy — start here",
+  "path": "sources/rdg-000.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "rdg-001",
+    "rdg-002",
+    "rdg-003",
+    "rdg-004",
+    "rdg-005",
+    "rdg-006",
+    "rdg-007"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "4e7cf01a6b00cfc7d5fd14d0406aeb7cbef7a1246dd35cffe62a2c49b2fe3a72",
+    "scope": {
+      "content_digest": "4e7cf01a6b00cfc7d5fd14d0406aeb7cbef7a1246dd35cffe62a2c49b2fe3a72",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "reading-strategy"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}

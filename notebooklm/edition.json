@@ -1,12 +1,13 @@
 {
   "schema_version": 1,
   "edition_id": "notebooklm",
-  "version": "0.4.0",
-  "release_notes": "Minor release: add the text-only IELTS Speaking Transcript Practice Pack. The Edition now includes Writing Task 2 Foundations, Writing Task 1, Writing Task 2 Advanced, and Speaking.",
+  "version": "0.5.0",
+  "release_notes": "Minor release: add the IELTS Reading Strategy Pack. The Edition now includes Writing Task 2 Foundations, Writing Task 1, Writing Task 2 Advanced, Speaking Transcript Practice, and Reading Strategy.",
   "packs": [
     "writing-task-2-foundations",
     "writing-task-1",
     "writing-task-2-advanced",
-    "speaking"
+    "speaking",
+    "reading-strategy"
   ]
 }

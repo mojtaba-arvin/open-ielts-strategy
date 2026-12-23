@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "source_id": "rdg-004",
+  "title": "Decide True, False, or Not Given with evidence",
+  "path": "sources/rdg-004.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "rdg-001",
+    "rdg-003",
+    "rdg-007"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "334e40969aae06851a45d36b01a4ce8ef1e3309fb3ba5cf4c8174001e40a6272",
+    "scope": {
+      "content_digest": "334e40969aae06851a45d36b01a4ce8ef1e3309fb3ba5cf4c8174001e40a6272",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "reading-strategy"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}

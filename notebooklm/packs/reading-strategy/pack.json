@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "edition_id": "notebooklm",
+  "pack_id": "reading-strategy",
+  "version": "0.1.0",
+  "title": "IELTS Reading Strategy",
+  "description": "An original learning Pack for evidence-first IELTS Reading practice: task analysis, skimming and scanning, paraphrase, True/False/Not Given, matching, completion, multiple choice, and error review. All passages and questions are synthetic and project-authored; no official test content is included.",
+  "language": "en",
+  "release_notes": "Initial release: eight self-contained sources with original synthetic passages and exercises. First-party content is licensed under MIT.",
+  "sources": [
+    "metadata/rdg-000.json",
+    "metadata/rdg-001.json",
+    "metadata/rdg-002.json",
+    "metadata/rdg-003.json",
+    "metadata/rdg-004.json",
+    "metadata/rdg-005.json",
+    "metadata/rdg-006.json",
+    "metadata/rdg-007.json"
+  ],
+  "source_budget": {
+    "max_sources": 10,
+    "max_total_words": 12000,
+    "max_source_bytes": 50000,
+    "max_total_bytes": 350000
+  }
+}
