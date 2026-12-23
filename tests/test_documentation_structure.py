@@ -24,7 +24,7 @@ class DocumentationStructureTests(unittest.TestCase):
         indexes = {DOCS / "README.md", *DOCS.rglob("README.md")}
         for index in indexes:
             content = index.read_text(encoding="utf-8")
-            for target in re.findall(r"\\[[^\\]]+\\]\\(([^)]+)\\)", content):
+            for target in re.findall(r"\[[^\]]+\]\(([^)]+)\)", content):
                 if target.startswith(("http://", "https://", "mailto:", "tel:", "#")):
                     continue
                 relative = target.split("#", 1)[0].split("?", 1)[0]
