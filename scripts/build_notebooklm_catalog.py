@@ -58,7 +58,7 @@ def validate_entry(entry: dict, pack_id: str, version: str, tag: str, release_ur
 
 
 def build_catalog(releases: list[dict], download_entry, repository: str) -> dict:
-    latest = {}
+    versions_by_pack = {}
     for release in releases:
         if release.get("draft") or release.get("prerelease"):
             continue
@@ -70,35 +70,23 @@ def build_catalog(releases: list[dict], download_entry, repository: str) -> dict
             continue
         pack_id = match.group("pack_id")
         version = match.group("version")
-        current = latest.get(pack_id)
-        if current is None or semver_key(version) > semver_key(current["version"]):
-            latest[pack_id] = {
-                "version": version,
-                "tag": tag,
-                "release_url": release.get("html_url"),
-                "assets": release.get("assets", []),
-            }
-
-    packs = []
-    for pack_id, selected in sorted(latest.items()):
-        tag = selected["tag"]
-        release_url = selected["release_url"]
-        if not isinstance(release_url, str) or not release_url.startswith(f"https://github.com/{repository}/releases/tag/"):
+        release_url = release.get("html_url")
+        if not isinstance(release_url, str) or not release_url.startswith(
+            f"https://github.com/{repository}/releases/tag/"
+        ):
             raise CatalogError(f"{tag}: Release URL is missing or points outside this repository")
         asset_names = {
-            asset.get("name")
-            for asset in selected["assets"]
-            if isinstance(asset, dict)
+            asset.get("name") for asset in release.get("assets", []) if isinstance(asset, dict)
         }
         if "catalog-entry.json" not in asset_names:
             raise CatalogError(f"{tag}: required catalog-entry.json Release asset is missing")
         entry = download_entry(tag)
-        validate_entry(entry, pack_id, selected["version"], tag, release_url, repository)
+        validate_entry(entry, pack_id, version, tag, release_url, repository)
         archive_name = Path(urlparse(entry["asset_url"]).path).name
         checksum_name = Path(urlparse(entry["checksum_url"]).path).name
         if archive_name not in asset_names or checksum_name not in asset_names:
             raise CatalogError(f"{tag}: Pack ZIP or checksum asset is missing from the Release")
-        packs.append({
+        record = {
             "id": entry["id"],
             "title": entry["title"],
             "description": entry["description"],
@@ -106,11 +94,20 @@ def build_catalog(releases: list[dict], download_entry, repository: str) -> dict
             "status": entry["status"],
             "version": entry["version"],
             "source_count": entry["source_count"],
+            "release_tag": tag,
             "release_url": entry["release_url"],
             "asset_url": entry["asset_url"],
             "checksum_url": entry["checksum_url"],
             "compatibility_status": entry["compatibility_status"],
-        })
+        }
+        versions_by_pack.setdefault(pack_id, []).append(record)
+
+    packs = []
+    for pack_id, versions in sorted(versions_by_pack.items()):
+        versions.sort(key=lambda item: semver_key(item["version"]))
+        latest = dict(versions[-1])
+        latest["versions"] = versions
+        packs.append(latest)
 
     return {
         "schema_version": 1,
@@ -118,7 +115,6 @@ def build_catalog(releases: list[dict], download_entry, repository: str) -> dict
         "status": "released" if packs else "planned",
         "packs": packs,
     }
-
 
 def gh_json_lines(repository: str) -> list[dict]:
     result = subprocess.run(

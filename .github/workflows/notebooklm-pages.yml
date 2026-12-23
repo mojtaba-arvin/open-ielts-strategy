@@ -7,13 +7,20 @@ on:
       - "site/notebooklm/**"
       - "scripts/build_notebooklm_site.py"
       - "scripts/build_notebooklm_catalog.py"
-      - "site/notebooklm/catalog.json"
+      - "scripts/build_notebooklm_import_pages.py"
+      - "tests/test_notebooklm_import_pages.py"
+      - "tests/test_notebooklm_catalog.py"
+      - "docs/notebooklm/learner-guide.md"
       - ".github/workflows/notebooklm-pages.yml"
   pull_request:
     paths:
       - "site/notebooklm/**"
       - "scripts/build_notebooklm_site.py"
       - "scripts/build_notebooklm_catalog.py"
+      - "scripts/build_notebooklm_import_pages.py"
+      - "tests/test_notebooklm_import_pages.py"
+      - "tests/test_notebooklm_catalog.py"
+      - "docs/notebooklm/learner-guide.md"
       - ".github/workflows/notebooklm-pages.yml"
   workflow_dispatch:
     inputs:
@@ -32,7 +39,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     permissions:
       contents: read
       pages: read
@@ -45,8 +52,16 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/build_notebooklm_catalog.py --output /tmp/notebooklm-catalog.json
+      - name: generate complete versioned import pages from immutable Release ZIPs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/build_notebooklm_import_pages.py --catalog /tmp/notebooklm-catalog.json --output /tmp/notebooklm-import-pages
       - name: build and validate site
         run: python scripts/build_notebooklm_site.py --catalog /tmp/notebooklm-catalog.json --output _site
+      - name: include versioned import pages in Pages artifact
+        run: |
+          mkdir -p _site/import
+          cp -R /tmp/notebooklm-import-pages/import/. _site/import/
       - name: upload pages artifact
         uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf
         with:
