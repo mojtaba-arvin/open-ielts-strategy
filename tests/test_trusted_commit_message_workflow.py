@@ -8,6 +8,7 @@ from validate_trusted_pr_commit_messages import (  # noqa: E402
     is_current_open_pr,
     matching_open_prs,
     select_pull_request_head,
+    validate_check_run_response,
 )
 
 
@@ -60,6 +61,23 @@ class TrustedCommitMessageWorkflowTests(unittest.TestCase):
         self.assertEqual(payload["conclusion"], "success")
         self.assertIn("details_url", payload)
         self.assertIn("output", payload)
+
+
+    def test_malformed_pr_association_metadata_fails_closed(self):
+        malformed = [
+            {"state": "open", "head": {"sha": "a" * 40}, "base": {"ref": "main"}},
+            {"number": 17, "state": "open", "head": {}, "base": {"ref": "main"}},
+            {"number": 17, "state": "open", "head": {"sha": "not-a-sha"}, "base": {"ref": "main"}},
+            {"number": 17, "state": "open", "head": {"sha": "a" * 40}, "base": {}},
+        ]
+        for pull in malformed:
+            with self.subTest(pull=pull), self.assertRaises(RuntimeError):
+                matching_open_prs([pull], "a" * 40, "main")
+
+    def test_duplicate_pr_associations_fail_closed(self):
+        pull = {"number": 17, "state": "open", "head": {"sha": "a" * 40}, "base": {"ref": "main"}}
+        with self.assertRaisesRegex(RuntimeError, "duplicate PR association"):
+            matching_open_prs([pull, pull], "a" * 40, "main")
 
     def test_check_run_rejects_unknown_conclusion(self):
         with self.assertRaises(ValueError):
