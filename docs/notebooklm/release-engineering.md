@@ -11,7 +11,7 @@ The Edition and every Pack use independent SemVer.
 - Edition tag: notebooklm-vMAJOR.MINOR.PATCH
 - Pack tag: notebooklm-PACK_ID-vMAJOR.MINOR.PATCH
 
-A Pack release is a deterministic, versioned snapshot of that Pack's sources. The Edition release is a deterministic, versioned aggregate snapshot of the Pack versions listed in its Edition manifest. GitHub-level release immutability is a separate repository setting. The 20 historical Releases currently published in this repository report `immutable: false`; they remain versioned but mutable and must not be described as GitHub-immutable. After repository immutable-release enforcement is enabled, every newly published Release must report `immutable: true`. Enabling the setting does not retroactively make historical Releases immutable.
+A Pack release is a deterministic, versioned snapshot of that Pack's sources. The Edition release is a deterministic, versioned aggregate snapshot of the Pack versions listed in its Edition manifest. GitHub-level release immutability is a separate repository setting. As of 2026-12-23, all 20 historical Releases then published in this repository reported `immutable: false`; they remain versioned but mutable and must not be described as GitHub-immutable. After repository immutable-release enforcement is enabled, every newly published Release must report `immutable: true`. Enabling the setting does not retroactively make historical Releases immutable.
 
 A Pack content or metadata change requires a Pack version change. A changed Pack manifest under an existing Pack tag is rejected. A changed Pack composition under an existing Edition tag is rejected; bump the Edition version to publish a new aggregate snapshot.
 
