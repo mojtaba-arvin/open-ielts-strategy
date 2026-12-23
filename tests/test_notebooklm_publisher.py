@@ -117,6 +117,10 @@ class NotebookLMPublisherTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary) / "repo"
             fixture(root, approved=False)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["content_origin"] = "third_party"
+            write_json(metadata, record)
             with self.assertRaisesRegex(PublicationError, "publication status is not approved"):
                 build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
 
@@ -147,6 +151,17 @@ class NotebookLMPublisherTests(unittest.TestCase):
             self.assertEqual(source["educational_review_status"], "not_required_first_party")
             self.assertEqual(source["privacy_review_status"], "automated_checks_only")
             self.assertEqual(source["publication_approval_status"], "covered_by_project_license")
+
+    def test_project_license_cannot_authorize_third_party_content(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["content_origin"] = "third_party"
+            write_json(metadata, record)
+            with self.assertRaisesRegex(PublicationError, "project license cannot authorize third-party"):
+                build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
 
     def test_path_traversal_is_rejected(self):
         with tempfile.TemporaryDirectory() as temporary:
