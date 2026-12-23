@@ -385,7 +385,10 @@
       "uses_thought_groups": 1,
       "avoids_exaggeration": 1,
       "respects_audio_evidence_boundary": 1
-    }
+    },
+    "source_ids": [
+      "TR-1463"
+    ]
   },
   {
     "id": "pronunciation-link-sound-discrimination-and-production",
