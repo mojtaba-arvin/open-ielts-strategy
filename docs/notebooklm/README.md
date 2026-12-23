@@ -17,6 +17,7 @@ This product is designed to make original, rights-approved IELTS learning materi
 - [Optional Google Drive sync architecture](drive-sync-architecture.md)
 
 ## Start here
+- [Learner guide: use the Pack inside NotebookLM](learner-guide.md) — step-by-step import, Chat, citations, practice, quizzes, flashcards, and Studio.
 - [Product and technical architecture](architecture.md)
 - [ADR-002: architecture decision](../architecture/adr-002-notebooklm-learning-edition.md)
 - [Issue #591: product contract](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/591)
