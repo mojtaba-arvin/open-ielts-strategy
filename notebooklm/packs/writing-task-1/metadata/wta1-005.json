@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "source_id": "wta1-005",
+  "title": "Organize Task 1 information and control language",
+  "path": "sources/wta1-005.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "wta1-002",
+    "wta1-003",
+    "wta1-004"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "3abae98332526f0055f527aeda27c20c4ad283f4eb6725a4e5cd4eb4937d40e6",
+    "scope": {
+      "content_digest": "3abae98332526f0055f527aeda27c20c4ad283f4eb6725a4e5cd4eb4937d40e6",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "writing-task-1"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}
