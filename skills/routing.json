@@ -38,35 +38,17 @@
       ]
     },
     {
-      "skill": "ielts-writing-feedback",
+      "skill": "ielts-listening-strategy",
       "priority": 20,
       "exclusive": false,
       "triggers": [
-        "writing feedback",
-        "review my essay",
-        "ielts writing task 1",
-        "ielts writing task 2",
-        "writing band feedback"
+        "listening strategy",
+        "listening practice",
+        "listening question",
+        "ielts listening"
       ],
       "exclusions": [
-        "write an essay for me without feedback"
-      ]
-    },
-    {
-      "skill": "ielts-speaking-transcript-feedback",
-      "priority": 20,
-      "exclusive": false,
-      "triggers": [
-        "speaking transcript",
-        "review my speaking transcript",
-        "ielts speaking transcript feedback",
-        "transcript-based speaking feedback"
-      ],
-      "exclusions": [
-        "extract knowledge from transcript",
-        "live speaking practice",
-        "pronunciation assessment",
-        "audio assessment"
+        "extract knowledge from transcript"
       ]
     },
     {
@@ -86,17 +68,20 @@
       ]
     },
     {
-      "skill": "ielts-listening-strategy",
+      "skill": "ielts-speaking-transcript-feedback",
       "priority": 20,
       "exclusive": false,
       "triggers": [
-        "listening strategy",
-        "listening practice",
-        "listening question",
-        "ielts listening"
+        "speaking transcript",
+        "review my speaking transcript",
+        "ielts speaking transcript feedback",
+        "transcript-based speaking feedback"
       ],
       "exclusions": [
-        "extract knowledge from transcript"
+        "extract knowledge from transcript",
+        "live speaking practice",
+        "pronunciation assessment",
+        "audio assessment"
       ]
     },
     {
@@ -119,6 +104,21 @@
       ]
     },
     {
+      "skill": "ielts-writing-feedback",
+      "priority": 20,
+      "exclusive": false,
+      "triggers": [
+        "writing feedback",
+        "review my essay",
+        "ielts writing task 1",
+        "ielts writing task 2",
+        "writing band feedback"
+      ],
+      "exclusions": [
+        "write an essay for me without feedback"
+      ]
+    },
+    {
       "skill": "ielts-pronunciation-practice",
       "priority": 25,
       "exclusive": false,
@@ -138,6 +138,28 @@
         "writing essay correction",
         "official IELTS audio or test content",
         "accent imitation as a goal"
+      ]
+    },
+    {
+      "skill": "ielts-vocabulary-development",
+      "priority": 25,
+      "exclusive": false,
+      "triggers": [
+        "IELTS vocabulary development",
+        "explain this word in context",
+        "check this collocation",
+        "formal or informal word choice",
+        "word family practice",
+        "paraphrase without changing meaning",
+        "build my active vocabulary",
+        "vocabulary retrieval practice"
+      ],
+      "exclusions": [
+        "review my complete IELTS essay",
+        "speaking transcript feedback",
+        "IELTS reading question strategy",
+        "IELTS listening question strategy",
+        "official IELTS questions or answer keys"
       ]
     }
   ]
