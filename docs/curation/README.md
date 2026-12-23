@@ -25,8 +25,6 @@ They are historical curation/audit records, not learner-facing lessons, not a su
 - [Advice verb complement patterns](advice-verbs-suggest-recommend-advise.md)
 
 
-- [Education technology and precise paraphrasing](writing-education-technology-vocabulary.md)
-
 - [Spelling practice and independent review](writing-spelling-practice.md)
 - [Qualifiers and semantic precision](writing-qualifiers-and-semantic-precision.md)
 
