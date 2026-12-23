@@ -64,6 +64,6 @@ The original project-authored Pack sources in this Edition are licensed under th
 ## Current availability
 - Public downloadable Packs: Writing Task 2 Foundations v0.1.1, Writing Task 1 v0.1.0, Writing Task 2 Advanced v0.1.0, Speaking Transcript Practice v0.1.0, Reading Strategy v0.1.0, Listening Strategy v0.1.0, and Pronunciation Practice v0.1.0 are published. Study Planning v0.1.0 is prepared in the Issue #740 branch and is not yet a published Release.
 - Edition: [NotebookLM Learning Edition v0.7.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-v0.7.0) is published with seven Packs.
-- GitHub Pages catalog: the seven-Pack refresh is in progress; the last completed verified build listed six Packs.
+- GitHub Pages catalog: the latest verified build completed successfully and discovered/listed seven Packs.
 - Drive sync: implemented as an optional Google Drive v3 adapter; live user-authorized OAuth and NotebookLM refresh acceptance remain pending in [Issue #597](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/597).
 - Official Gemini Notebook API adapter: implemented as an optional personal-account integration; OAuth and explicit user authorization are required. No live user credentials are stored or tested in CI.
