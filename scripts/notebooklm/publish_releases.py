@@ -243,8 +243,8 @@ def publish_release(
     expected = {path.name for path in assets}
     missing = expected - uploaded
     if (
-        metadata.get("tagName") != tag
-        or metadata.get("title") != title
+        metadata.get("tag_name") != tag
+        or metadata.get("name") != title
         or metadata.get("body", "").strip() != expected_body
         or missing
     ):
