@@ -13,6 +13,7 @@ from scripts.notebooklm.publish_releases import (
     existing_asset_matches,
     existing_edition_archive_matches,
     existing_release_metadata_matches,
+    normalize_release_notes,
     publish_release,
     remote_tag_exists,
     verify_checksum_file,
@@ -292,6 +293,73 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                     existing_release_metadata_matches(
                         "notebooklm-v0.1.0",
                         "notebooklm learning edition v0.1.0",
+                        notes,
+                        root,
+                    )
+                )
+
+    def test_release_notes_normalize_both_edition_and_pack_provenance_lines(self):
+        old = (
+            "# Pack release\n\n"
+            "- Source commit: " + "a" * 40 + "\n"
+            "- Pack source commit: " + "b" * 40 + "\n\n"
+            "Release notes stay strict.\n"
+        )
+        new = (
+            "# Pack release\n\n"
+            "- Source commit: " + "c" * 40 + "\n"
+            "- Pack source commit: " + "d" * 40 + "\n\n"
+            "Release notes stay strict.\n"
+        )
+        changed_notes = new.replace("Release notes stay strict.", "Changed release notes.")
+        self.assertEqual(normalize_release_notes(old), normalize_release_notes(new))
+        self.assertNotEqual(normalize_release_notes(old), normalize_release_notes(changed_notes))
+
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
+    def test_existing_pack_release_ignores_only_pack_source_commit_line(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            notes.write_text(
+                "# Pack release\n\n- Pack source commit: " + "a" * 40
+                + "\n\nRelease notes stay strict.\n",
+                encoding="utf-8",
+            )
+            response_body = (
+                "# Pack release\n\n- Pack source commit: " + "b" * 40
+                + "\n\nRelease notes stay strict.\n"
+            )
+            response = SimpleNamespace(
+                returncode=0,
+                stdout=json.dumps({
+                    "tag_name": "notebooklm-writing-task-2-foundations-v0.1.1",
+                    "name": "notebooklm: writing-task-2-foundations v0.1.1",
+                    "body": response_body,
+                }),
+                stderr="",
+            )
+            with patch("scripts.notebooklm.publish_releases.run", return_value=response):
+                self.assertTrue(
+                    existing_release_metadata_matches(
+                        "notebooklm-writing-task-2-foundations-v0.1.1",
+                        "notebooklm: writing-task-2-foundations v0.1.1",
+                        notes,
+                        root,
+                    )
+                )
+
+            response.stdout = json.dumps({
+                "tag_name": "notebooklm-writing-task-2-foundations-v0.1.1",
+                "name": "notebooklm: writing-task-2-foundations v0.1.1",
+                "body": response_body.replace(
+                    "Release notes stay strict.", "A different release note."
+                ),
+            })
+            with patch("scripts.notebooklm.publish_releases.run", return_value=response):
+                self.assertFalse(
+                    existing_release_metadata_matches(
+                        "notebooklm-writing-task-2-foundations-v0.1.1",
+                        "notebooklm: writing-task-2-foundations v0.1.1",
                         notes,
                         root,
                     )
