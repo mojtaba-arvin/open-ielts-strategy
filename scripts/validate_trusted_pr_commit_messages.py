@@ -119,6 +119,18 @@ def build_check_run_payload(
     }
 
 
+def validate_check_run_response(result: Any, head_sha: str, expected_conclusion: str) -> dict[str, Any]:
+    if (
+        not isinstance(result, dict)
+        or result.get("name") != "trusted-commit-message"
+        or result.get("head_sha") != head_sha
+        or result.get("status") != "completed"
+        or result.get("conclusion") != expected_conclusion
+    ):
+        raise RuntimeError("GitHub check-run creation returned mismatched or malformed check metadata")
+    return result
+
+
 def publish_check(
     repository: str,
     token: str,
@@ -147,15 +159,7 @@ def publish_check(
     )
     result = api_request(repository, token, "check-runs", method="POST", payload=payload)
     expected_conclusion = "success" if success else "failure"
-    if (
-        not isinstance(result, dict)
-        or result.get("name") != "trusted-commit-message"
-        or result.get("head_sha") != head_sha
-        or result.get("status") != "completed"
-        or result.get("conclusion") != expected_conclusion
-    ):
-        raise RuntimeError("GitHub check-run creation returned mismatched or malformed check metadata")
-    return result
+    return validate_check_run_response(result, head_sha, expected_conclusion)
 
 
 def main() -> int:
