@@ -43,7 +43,7 @@ If official NotebookLM API operations are available to the user's account, an ad
 | Public site | `site/notebooklm/`, built by `scripts/build_notebooklm_site.py` and `scripts/build_notebooklm_import_pages.py` | Public onboarding, Release-derived catalog, and version-pinned Website import pages |
 | Releases | GitHub tags and Releases | Versioned artifacts and checksums; repository-level immutable-release setting is enabled; verify each new Release reports `immutable: true` |
 
-Proposed paths are targets, not claims that these directories or workflows already exist. Implementation must inspect and reuse existing validators/build conventions.
+These are the current canonical implementation locations. The publisher, schemas, workflows, and Pages site are implemented; changes must inspect and reuse the existing validators and build conventions.
 
 ## 4. Canonical source and artifact flow
 
