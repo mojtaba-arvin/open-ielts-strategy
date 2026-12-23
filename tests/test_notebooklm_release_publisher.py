@@ -298,35 +298,70 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                     )
                 )
 
-    def test_release_notes_normalize_both_edition_and_pack_provenance_lines(self):
+    def test_release_notes_normalize_only_edition_source_commit(self):
         old = (
-            "# Pack release\n\n"
+            "# Edition release\n\n"
             "- Source commit: " + "a" * 40 + "\n"
             "- Pack source commit: " + "b" * 40 + "\n\n"
-            "Release notes stay strict.\n"
+            "Edition notes stay strict.\n"
         )
         new = (
-            "# Pack release\n\n"
+            "# Edition release\n\n"
             "- Source commit: " + "c" * 40 + "\n"
-            "- Pack source commit: " + "d" * 40 + "\n\n"
-            "Release notes stay strict.\n"
+            "- Pack source commit: " + "b" * 40 + "\n\n"
+            "Edition notes stay strict.\n"
         )
-        changed_notes = new.replace("Release notes stay strict.", "Changed release notes.")
+        changed_pack_commit = new.replace("Pack source commit: " + "b" * 40, "Pack source commit: " + "d" * 40)
+        changed_notes = new.replace("Edition notes stay strict.", "Changed Edition notes.")
         self.assertEqual(normalize_release_notes(old), normalize_release_notes(new))
+        self.assertNotEqual(normalize_release_notes(old), normalize_release_notes(changed_pack_commit))
         self.assertNotEqual(normalize_release_notes(old), normalize_release_notes(changed_notes))
 
+    def test_pack_release_normalization_removes_only_legacy_edition_context(self):
+        legacy = (
+            "# Pack release\n\n"
+            "- Edition: notebooklm v0.1.1\n"
+            "- Pack: writing-task-2-foundations v0.1.1\n"
+            "- Pack source commit: " + "a" * 40 + "\n\n"
+            "Pack notes stay strict.\n"
+        )
+        current = (
+            "# Pack release\n\n"
+            "- Pack: writing-task-2-foundations v0.1.1\n"
+            "- Pack source commit: " + "a" * 40 + "\n\n"
+            "Pack notes stay strict.\n"
+        )
+        changed_pack_commit = current.replace("Pack source commit: " + "a" * 40, "Pack source commit: " + "b" * 40)
+        changed_notes = current.replace("Pack notes stay strict.", "Changed Pack notes.")
+        self.assertEqual(
+            normalize_release_notes(legacy, pack_release=True),
+            normalize_release_notes(current, pack_release=True),
+        )
+        self.assertNotEqual(
+            normalize_release_notes(legacy, pack_release=True),
+            normalize_release_notes(changed_pack_commit, pack_release=True),
+        )
+        self.assertNotEqual(
+            normalize_release_notes(legacy, pack_release=True),
+            normalize_release_notes(changed_notes, pack_release=True),
+        )
+
     @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
-    def test_existing_pack_release_ignores_only_pack_source_commit_line(self):
+    def test_existing_pack_release_ignores_only_legacy_edition_context_line(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
+            pack_commit = "a" * 40
             notes = root / "notes.md"
             notes.write_text(
-                "# Pack release\n\n- Pack source commit: " + "a" * 40
+                "# Pack release\n\n- Pack: writing-task-2-foundations v0.1.1\n"
+                + "- Pack source commit: " + pack_commit
                 + "\n\nRelease notes stay strict.\n",
                 encoding="utf-8",
             )
             response_body = (
-                "# Pack release\n\n- Pack source commit: " + "b" * 40
+                "# Pack release\n\n- Edition: notebooklm v0.1.1\n"
+                "- Pack: writing-task-2-foundations v0.1.1\n"
+                + "- Pack source commit: " + pack_commit
                 + "\n\nRelease notes stay strict.\n"
             )
             response = SimpleNamespace(
@@ -345,6 +380,7 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                         "notebooklm: writing-task-2-foundations v0.1.1",
                         notes,
                         root,
+                        pack_release=True,
                     )
                 )
 
@@ -362,6 +398,25 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                         "notebooklm: writing-task-2-foundations v0.1.1",
                         notes,
                         root,
+                        pack_release=True,
+                    )
+                )
+
+            response.stdout = json.dumps({
+                "tag_name": "notebooklm-writing-task-2-foundations-v0.1.1",
+                "name": "notebooklm: writing-task-2-foundations v0.1.1",
+                "body": response_body.replace(
+                    pack_commit, "b" * 40
+                ),
+            })
+            with patch("scripts.notebooklm.publish_releases.run", return_value=response):
+                self.assertFalse(
+                    existing_release_metadata_matches(
+                        "notebooklm-writing-task-2-foundations-v0.1.1",
+                        "notebooklm: writing-task-2-foundations v0.1.1",
+                        notes,
+                        root,
+                        pack_release=True,
                     )
                 )
 
