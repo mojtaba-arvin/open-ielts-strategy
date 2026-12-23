@@ -2390,7 +2390,10 @@
       "uses_active_retrieval": 1,
       "checks_after_recall": 1,
       "repeats_error_prone_forms": 1
-    }
+    },
+    "source_ids": [
+      "TR-1582"
+    ]
   },
   {
     "id": "writing-spelling-no-autocorrect-on-test-day",
