@@ -178,6 +178,16 @@ def verify_checksum_file(checksum_file: Path, assets: list[Path]) -> None:
             raise ReleaseError(f"checksum mismatch for {asset.name} in {checksum_file}")
 
 
+def normalize_release_notes(value: str) -> str:
+    """Normalize line endings and the mutable Edition source-commit provenance line."""
+    normalized = value.replace("\r\n", "\n").replace("\r", "\n")
+    lines = []
+    for line in normalized.split("\n"):
+        if line.startswith("- Source commit: "):
+            line = "- Source commit: <source-commit>"
+        lines.append(line.rstrip())
+    return "\n".join(lines).strip()
+
 def existing_release_metadata_matches(
     tag: str,
     title: str,
@@ -200,7 +210,7 @@ def existing_release_metadata_matches(
     return (
         metadata.get("tag_name") == tag
         and metadata.get("name") == title
-        and metadata.get("body", "").strip() == expected_body
+        and normalize_release_notes(metadata.get("body") or "") == normalize_release_notes(expected_body)
     )
 
 
@@ -245,7 +255,7 @@ def publish_release(
     if (
         metadata.get("tag_name") != tag
         or metadata.get("name") != title
-        or metadata.get("body", "").strip() != expected_body
+        or normalize_release_notes(metadata.get("body") or "") != normalize_release_notes(expected_body)
         or missing
     ):
         raise ReleaseError(
