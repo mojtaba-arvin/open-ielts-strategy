@@ -8,7 +8,7 @@ compatibility: >-
   Text-only assistant; uses learner-provided goals and constraints; no external
   tools, browsing, or source materials needed.
 metadata:
-  version: 0.18.10
+  version: 0.18.11
   output_type: study-plan
   legal_status: original
   source_type: user-supplied-private-reference
