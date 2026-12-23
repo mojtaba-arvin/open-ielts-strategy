@@ -243,6 +243,7 @@ class NotebookLMPublisherTests(unittest.TestCase):
             record = json.loads(metadata.read_text(encoding="utf-8"))
             record["content_origin"] = "derived"
             record["rights"]["publication_status"] = "approved"
+            record["publication_approval"]["status"] = "approved"
             record["rights"]["evidence_ref"] = "rights-record:WRT-001"
             record["derived_from"] = ["external-source:abc"]
             operations = ["transform_or_adapt", "redistribute_derived_content"]
@@ -351,6 +352,8 @@ class NotebookLMPublisherTests(unittest.TestCase):
             metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
             record = json.loads(metadata.read_text(encoding="utf-8"))
             record["content_origin"] = "third_party"
+            record["rights"]["publication_status"] = "approved"
+            record["publication_approval"]["status"] = "approved"
             record["rights"]["evidence_ref"] = "rights-record:WRT-001"
             record["privacy_review"]["content_digest"] = "0" * 64
             write_json(metadata, record)
