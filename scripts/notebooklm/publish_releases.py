@@ -341,6 +341,8 @@ def publish_release(
         expected_body = notes.read_text(encoding="utf-8").strip()
     except (json.JSONDecodeError, OSError) as exc:
         raise ReleaseError(f"GitHub returned invalid release metadata for {tag}: {exc}") from exc
+    if not isinstance(metadata, dict):
+        raise ReleaseError(f"GitHub returned invalid release metadata for {tag}: expected an object")
     expected_names = [path.name for path in assets]
     if len(expected_names) != len(set(expected_names)):
         raise ReleaseError("release plan contains duplicate asset names")
