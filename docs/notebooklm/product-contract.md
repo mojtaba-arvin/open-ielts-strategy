@@ -2,7 +2,7 @@
 
 - Product: Open IELTS Strategy — NotebookLM Learning Edition.
 - Contract version: 1.
-- Status: nine public Pack Releases exist. As of 2026-12-23, all 20 historical GitHub Releases reported `immutable: false`; they are versioned but mutable. Future Releases must be GitHub-immutable after repository enforcement is enabled. NotebookLM compatibility remains a separate manual acceptance state.
+- Status: nine public Pack Releases exist. As of 2026-12-23, all 20 historical GitHub Releases reported `immutable: false`; they are versioned but mutable. The repository-level immutable-release setting is enabled (Gateway read-back: `enabled: true`); verify that each newly published Release reports `immutable: true`. All 20 historical Releases remain mutable. NotebookLM compatibility remains a separate manual acceptance state.
 - Owner: Open IELTS Strategy repository maintainers.
 
 ## 1. Product promise
@@ -32,7 +32,7 @@ The baseline product must be usable without Git, Python, a CLI, OAuth, Google Dr
 1. Discover the Edition through GitHub Pages.
 2. Select a Pack based on a clear learning goal.
 3. Review its scope, language, version, source count, license, compatibility notes, and Release history.
-4. Download the version-pinned Pack ZIP or individual source files. Historical Releases remain mutable at the GitHub layer; new Releases must be immutable after repository enforcement is enabled.
+4. Download the version-pinned Pack ZIP or individual source files. Historical Releases remain mutable at the GitHub layer. The repository-level immutable-release setting is enabled; verify the `immutable` field on every new Release.
 5. Create a NotebookLM Notebook for that learning goal.
 6. Import the sources and follow the Start Here guide.
 7. Use the learning map, focused source selection, grounded Chat, retrieval practice, and Studio prompts.

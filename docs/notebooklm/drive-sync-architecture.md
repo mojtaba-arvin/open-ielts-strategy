@@ -118,7 +118,8 @@ uploads are reconciled rather than blindly repeated.
 
 1. Download the version-pinned Pack or Edition from GitHub Releases (no Drive
    permission is required). Historical Releases may still be mutable at the GitHub
-   layer; newly published Releases must be immutable after repository enforcement is enabled.
+   layer. The repository-level immutable-release setting is enabled; verify the
+   `immutable` field after every new Release is published.
 2. Select a Drive folder through a user-consented Picker flow and provide its
    folder ID to the optional adapter.
 3. Run a dry-run preview and inspect every proposed create/update/conflict.

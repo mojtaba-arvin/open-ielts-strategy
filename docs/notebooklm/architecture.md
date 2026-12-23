@@ -18,7 +18,7 @@ The Edition is a curated source product, not a NotebookLM clone, autonomous cour
 3. Copy the Pack's version-pinned Website URL, or use the catalog's **Copy all Pack URLs** action.
 4. Create a NotebookLM notebook, choose **Add sources → Website**, and paste the URL or newline-separated URL list.
 5. Start with the Pack's START HERE guide and use its included prompts and learning workflows; verify important answers against cited passages.
-6. Use the version-pinned Release ZIP only when an offline/local-file import is preferred. Historical Releases remain mutable at the GitHub layer; future Releases must be immutable after repository enforcement is enabled.
+6. Use the version-pinned Release ZIP only when an offline/local-file import is preferred. Historical Releases remain mutable at the GitHub layer. Repository-level immutable-release enforcement is enabled for future publication; verify the `immutable` field after each new Release is published.
 
 ### Selective study
 Choose only sources relevant to a task. Keep NotebookLM source count below the user's account limit and reserve capacity for personal notes. Each Pack exposes a source inventory and recommended minimal source sets.
@@ -41,9 +41,9 @@ If official NotebookLM API operations are available to the user's account, an ad
 | Publisher | scripts/notebooklm/ | Offline deterministic build and validation |
 | CI/CD | .github/workflows/notebooklm-*.yml | Validation, release, Pages |
 | Public site | `site/notebooklm/`, built by `scripts/build_notebooklm_site.py` and `scripts/build_notebooklm_import_pages.py` | Public onboarding, Release-derived catalog, and version-pinned Website import pages |
-| Releases | GitHub tags and Releases | Versioned artifacts and checksums; GitHub immutability is verified for new Releases after repository enforcement is enabled |
+| Releases | GitHub tags and Releases | Versioned artifacts and checksums; repository-level immutable-release setting is enabled; verify each new Release reports `immutable: true` |
 
-Proposed paths are targets, not claims that these directories or workflows already exist. Implementation must inspect and reuse existing validators/build conventions.
+These are the current canonical implementation locations. The publisher, schemas, workflows, and Pages site are implemented; changes must inspect and reuse the existing validators and build conventions.
 
 ## 4. Canonical source and artifact flow
 
@@ -158,7 +158,7 @@ Evidence labels remain distinct: schema-validated, rights-reviewed, education-re
 ### P3 — Optional integrations
 - Drive adapter and official API adapter only after separate security, consent, quota, and lifecycle designs pass.
 
-The Edition has a published versioned Release and nine published Pack Releases. Release publication, GitHub Release immutability, and NotebookLM compatibility are separate states: as of 2026-12-23, the historical Releases reported `immutable: false`; future Releases must be immutable after repository enforcement is enabled, and no Pack is NotebookLM-verified until a real import/citation/Studio acceptance run is recorded in Issue #743.
+The Edition has a published versioned Release and nine published Pack Releases. Release publication, GitHub Release immutability, and NotebookLM compatibility are separate states. Gateway read-only reconciliation [#13828](https://github.com/mojtaba-arvin/github-agent-gateway/issues/13828) verified that the repository-level immutable-release setting is enabled (`enabled: true`, `enforced_by_owner: false`) in run [#51385824576](https://github.com/mojtaba-arvin/github-agent-gateway/actions/runs/51385824576). The 20 Releases published before enforcement was enabled still report `immutable: false`; verify every newly published Release independently. No Pack is NotebookLM-verified until a real import/citation/Studio acceptance run is recorded in Issue #743.
 
 
 ## One-step Website import (2026-12-23)
