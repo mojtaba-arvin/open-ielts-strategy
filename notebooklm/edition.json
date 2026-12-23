@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "edition_id": "notebooklm",
-  "version": "0.1.0",
-  "release_notes": "Initial NotebookLM Learning Edition with the original Writing Task 2 Foundations Pack. Additional skills will be added as independent versioned Packs.",
+  "version": "0.1.1",
+  "release_notes": "Patch release: publish the first Writing Task 2 Foundations Pack with repository-wide MIT licensing and corrected machine-readable publication metadata. No learning source content changed.",
   "packs": [
     "writing-task-2-foundations"
   ]
