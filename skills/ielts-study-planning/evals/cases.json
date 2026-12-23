@@ -261,7 +261,8 @@
     "id": "short-horizon-balance-across-criteria",
     "category": "behavioral",
     "source_ids": [
-      "TR-1524"
+      "TR-1524",
+      "TR-1507"
     ],
     "input": "A learner has a short preparation window. Their writing feedback shows weak idea support and recurring grammar errors, but they plan to spend every session on grammar drills.",
     "expected": "Build a balanced priority from the learner's evidence and time horizon; target the high-impact support weakness while retaining focused grammar practice, without predicting a band increase.",
