@@ -9,7 +9,7 @@ All original project-authored Pack content is licensed under the repository-wide
 ## 1. Download and prepare the Pack
 
 1. Open the public [Learning Edition catalog](https://mojtaba-arvin.github.io/open-ielts-strategy/).
-2. Choose the Pack matching the task you want to practise. The Edition includes **IELTS Writing Task 2 Foundations** and **IELTS Writing Task 1**. The Task 1 Pack covers Academic visual reports and General Training letters; choose the path matching the prompt. Each Pack has its own version and source inventory.
+2. Choose the Pack matching the task you want to practise. The published Edition includes **IELTS Writing Task 2 Foundations** and **IELTS Writing Task 1**. The Advanced Writing Task 2 Pack is being prepared as a separate companion. Foundations teaches the core essay workflow; Advanced develops position consistency, argument depth, counterarguments, paragraph progression, language precision, and revision. Task 1 covers Academic visual reports and General Training letters. Choose the Pack matching your current goal and use the exact version shown in the catalog.
 3. Open its GitHub Release and read the scope, version, changelog, and license.
 4. Download the Pack ZIP asset. If a checksum asset is provided, verify the ZIP against it before importing.
 5. Extract the ZIP on your computer. NotebookLM imports the Markdown source files; do not try to upload the ZIP itself.
@@ -21,7 +21,7 @@ If the catalog has no published Pack yet, use the repository's existing [Chat-fi
 
 1. Open [NotebookLM / Gemini Notebook](https://notebook.google.com/) and sign in.
 2. Select **Create new notebook**.
-3. Give it a focused name, for example `IELTS — Writing Task 1 — Pack vX.Y.Z` or `IELTS — Writing Task 2 — Pack vX.Y.Z`.
+3. Give it a focused name, for example `IELTS — Writing Task 1 — Pack vX.Y.Z`, `IELTS — Writing Task 2 — Foundations vX.Y.Z`, or `IELTS — Writing Task 2 — Advanced vX.Y.Z`.
 4. Start with one skill or one coherent study goal. Keep Task 1 and Task 2 in separate Notebooks, and keep Speaking, Reading, and Listening separate so questions stay focused.
 5. Add a short goal in the opening Chat, such as: “Help me study Writing Task 1 using only the sources in this Notebook. First identify whether my task is an Academic visual report or a General Training letter, then map the relevant learning path.”
 
@@ -77,7 +77,7 @@ Work through one concept at a time:
 
 **Review my Writing Task 2 essay**
 
-> Review the essay I provide using the Writing sources selected in this Notebook. Separate task response, position/development, paragraph coherence, vocabulary precision, and grammatical control. Quote short phrases from my essay as evidence. Explain the reason for each issue and give a focused revision task. Do not claim an official IELTS band score.
+> Review the essay I provide using the selected Writing Task 2 sources. Separate task coverage, position consistency, argument development, paragraph progression, vocabulary precision, and grammatical control. Quote short phrases from my essay as evidence. Explain the reason for each issue and give a focused revision task. If the Advanced Pack is selected, use its reasoning and revision checks without repeating Foundations content. Do not claim an official IELTS band score.
 
 **Review my Writing Task 1 response**
 
