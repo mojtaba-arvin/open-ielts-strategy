@@ -11,7 +11,7 @@ The Edition and every Pack use independent SemVer.
 - Edition tag: notebooklm-vMAJOR.MINOR.PATCH
 - Pack tag: notebooklm-PACK_ID-vMAJOR.MINOR.PATCH
 
-A Pack release is an immutable snapshot of that Pack's sources. The Edition release is an immutable aggregate snapshot of the Pack versions listed in its Edition manifest.
+A Pack release is a deterministic, versioned snapshot of that Pack's sources. The Edition release is a deterministic, versioned aggregate snapshot of the Pack versions listed in its Edition manifest. GitHub-level release immutability is a separate repository setting. The 20 historical Releases currently published in this repository report `immutable: false`; they remain versioned but mutable and must not be described as GitHub-immutable. After repository immutable-release enforcement is enabled, every newly published Release must report `immutable: true`. Enabling the setting does not retroactively make historical Releases immutable.
 
 A Pack content or metadata change requires a Pack version change. A changed Pack manifest under an existing Pack tag is rejected. A changed Pack composition under an existing Edition tag is rejected; bump the Edition version to publish a new aggregate snapshot.
 
@@ -36,13 +36,13 @@ For each Pack:
 - Separate SHA-256 file for the Pack ZIP.
 - catalog-entry.json with validated metadata and predictable Release asset URLs.
 - Per-Pack release-checksums.sha256 covering every Pack Release asset.
-- Release notes and immutable Pack tag.
+- Release notes and versioned Pack tag; every newly published Pack Release must report `immutable: true`.
 
 For the Edition:
 - edition-manifest.json listing Pack IDs, versions, source commits, source counts, manifest hashes, and archive hashes.
 - Deterministic aggregate ZIP containing the Edition manifest and every Pack ZIP.
 - release-checksums.sha256 for the aggregate ZIP and Edition manifest.
-- Immutable Edition tag and Release.
+- Versioned Edition tag and Release; every newly published Edition Release must report `immutable: true`.
 
 The ZIP builder fixes entry ordering, timestamps, permissions, and compression settings. Existing output paths are never overwritten.
 
@@ -64,12 +64,12 @@ The workflow:
 - grants contents:write only to the release job;
 - generates GitHub build provenance attestations for the checksum-listed release artifacts;
 - uses GitHub CLI with the workflow token and no PAT;
-- dispatches the Pages workflow after successful publication so the public catalog is rebuilt from the newest immutable Pack Releases;
+- dispatches the Pages workflow after successful publication so the public catalog is rebuilt from the newest versioned Pack Releases;
 - pins checkout and attestation actions to immutable commit SHAs;
 - does not push commits or modify main;
 - uses the repository-wide MIT license for first-party original content and automated integrity/privacy/security checks; no separate legal, educational, or publication approval is required.
 
-Configure the notebooklm-release Environment with main-branch deployment restrictions and required reviewers where the repository's plan and settings permit. GitHub Releases and their assets are public.
+Before publishing, enable the repository-level immutable-release setting through the authorized Gateway path. Create each Release as a draft, attach and verify its complete asset inventory, then publish it. After publication, read the Release metadata and fail closed unless GitHub reports `immutable: true`. The publisher must never rewrite historical tags or assets. Configure the notebooklm-release Environment with main-branch deployment restrictions and required reviewers where the repository's plan and settings permit. GitHub Releases and their assets are public.
 
 ## 6. Public catalog
 
