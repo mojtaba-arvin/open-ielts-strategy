@@ -495,14 +495,19 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
         self.assertNotEqual(normalize_release_notes(old), normalize_release_notes(changed_pack_commit))
         self.assertNotEqual(normalize_release_notes(old), normalize_release_notes(changed_notes))
 
-    def test_edition_release_normalizes_only_immutable_setting_status_wording(self):
+    def test_edition_release_normalizes_only_known_historical_wording(self):
         legacy = (
             "# Edition release\n\n"
-            "New GitHub Releases must be immutable after repository enforcement is enabled.\n"
+            "This is an immutable snapshot of the listed Pack versions. Individual Packs are also released independently. "
+            "See edition-manifest.json and release-checksums.sha256 for inventory and integrity. "
+            "NotebookLM compatibility is asserted only for Pack versions with a passing manual acceptance report.\n"
         )
         current = (
             "# Edition release\n\n"
-            "The repository-level immutable-release setting is enabled; verify that every newly published GitHub Release reports immutable=true.\n"
+            "This is a versioned snapshot of the listed Pack versions. Individual Packs are also released independently. "
+            "See edition-manifest.json and release-checksums.sha256 for inventory and integrity. "
+            "The repository-level immutable-release setting is enabled; verify that every newly published GitHub Release reports immutable=true. "
+            "NotebookLM compatibility is asserted only for Pack versions with a passing manual acceptance report.\n"
         )
         changed = current.replace("reports immutable=true", "reports immutable=false")
         self.assertEqual(normalize_release_notes(legacy), normalize_release_notes(current))

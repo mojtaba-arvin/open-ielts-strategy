@@ -186,11 +186,13 @@ def normalize_release_notes(value: str, *, pack_release: bool = False) -> str:
         # The repository immutability status is operational metadata, not Edition content.
         # Preserve compatibility with already-published immutable release notes without rewriting them.
         normalized = normalized.replace(
-            (
-                "The repository-level immutable-release setting is enabled; verify that every newly published "
-                "GitHub Release reports immutable=true."
-            ),
-            "New GitHub Releases must be immutable after repository enforcement is enabled.",
+            "This is a versioned snapshot of the listed Pack versions.",
+            "This is an immutable snapshot of the listed Pack versions.",
+        )
+        normalized = normalized.replace(
+            "The repository-level immutable-release setting is enabled; verify that every newly published "
+            "GitHub Release reports immutable=true. ",
+            "",
         )
     lines = []
     for line in normalized.split("\n"):
