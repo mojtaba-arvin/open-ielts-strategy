@@ -33,6 +33,7 @@ class CommitMessageTests(unittest.TestCase):
             "test(recovery): require active DB for destructive pruning",
             "docs(notebooklm): add NotebookLM learner guide",
             "fix(import): reject unsafe ZIP archive paths",
+            "fix(ci): resolve PRs from the exact workflow head",
         ):
             with self.subTest(message=message):
                 validate_message(message)
