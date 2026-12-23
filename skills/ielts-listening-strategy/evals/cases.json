@@ -278,7 +278,8 @@
     "id": "listening-paraphrase-not-exact-match",
     "category": "behavioral",
     "source_ids": [
-      "YT-1Q6NcJFTqtw"
+      "YT-1Q6NcJFTqtw",
+      "TR-1621"
     ],
     "input": "A learner misses an answer because the recording uses a paraphrase instead of repeating the exact phrase from the question.",
     "expected": "Explain that question keywords are navigation cues and the learner must listen for equivalent meaning or paraphrase.",
@@ -777,7 +778,8 @@
     "id": "listening-gap-completion-predict-answer-category",
     "category": "behavioral",
     "source_ids": [
-      "TR-1480"
+      "TR-1480",
+      "TR-1621"
     ],
     "input": "A note-completion question contains a blank after an article and before a verb, and the learner asks how to prepare before the audio.",
     "expected": "Use the sentence frame and task wording to predict a plausible answer category or grammatical form, while remaining open to the specific information and wording in the recording. [Source: TR-1480]",
@@ -1045,7 +1047,8 @@
     "id": "listening-predict-answer-form-not-exact-answer",
     "category": "behavioral",
     "source_ids": [
-      "TR-1389"
+      "TR-1389",
+      "TR-1621"
     ],
     "input": "A synthetic note-completion item reads: 'The workshop will be held in the ___.' The learner asks what to do before the recording.",
     "expected": "Use the sentence frame to predict a likely grammatical form and broad category (a place noun), but do not guess the specific answer; confirm it only from the recording. [Source: TR-1389]",
