@@ -3551,7 +3551,10 @@
       "identifies_mass_noun": 1,
       "corrects_collocation": 1,
       "explains_meaning_not_rarity": 1
-    }
+    },
+    "source_ids": [
+      "TR-1641"
+    ]
   },
   {
     "id": "speaking-money-slang-register-choice",
@@ -3587,7 +3590,10 @@
       "distinguishes_event_from_feature": 1,
       "checks_degree_and_collocation": 1,
       "rejects_rarity_score_claim": 1
-    }
+    },
+    "source_ids": [
+      "TR-1643"
+    ]
   },
   {
     "id": "speaking-dead-idiom-polysemy",
@@ -3623,7 +3629,10 @@
       "defines_customer_focus": 1,
       "defines_reputation_growth": 1,
       "distinguishes_functions": 1
-    }
+    },
+    "source_ids": [
+      "TR-1625"
+    ]
   },
   {
     "id": "speaking-word-of-mouth-positive-and-negative",
@@ -3982,7 +3991,10 @@
       "defines_upbeat": 1,
       "selects_by_sound": 1,
       "avoids_score_claim": 1
-    }
+    },
+    "source_ids": [
+      "TR-1581"
+    ]
   },
   {
     "id": "speaking-music-cathartic-meaning",
@@ -3993,7 +4005,10 @@
       "defines_emotional_release": 1,
       "confirms_contextual_fit": 1,
       "distinguishes_enjoyable": 1
-    }
+    },
+    "source_ids": [
+      "TR-1581"
+    ]
   },
   {
     "id": "speaking-music-eclectic-and-soft-spot",
@@ -4004,7 +4019,10 @@
       "defines_eclectic_variety": 1,
       "rejects_single_genre": 1,
       "offers_soft_spot": 1
-    }
+    },
+    "source_ids": [
+      "TR-1581"
+    ]
   },
   {
     "id": "speaking-music-gravitate-toward-and-evolve",
@@ -4015,7 +4033,10 @@
       "uses_evolved_for_change": 1,
       "uses_gravitate_for_tendency": 1,
       "adds_concrete_example": 1
-    }
+    },
+    "source_ids": [
+      "TR-1581"
+    ]
   },
   {
     "id": "speaking-music-proper-name-pronunciation",
@@ -4027,7 +4048,10 @@
       "rejects_forced_imitation": 1,
       "preserves_proper_name": 1,
       "returns_to_answer": 1
-    }
+    },
+    "source_ids": [
+      "TR-1581"
+    ]
   },
   {
     "id": "speaking-food-original-name-with-explanation",
@@ -4039,7 +4063,10 @@
       "explains_category": 1,
       "adds_distinguishing_features": 1,
       "avoids_invented_origin": 1
-    }
+    },
+    "source_ids": [
+      "TR-1588"
+    ]
   },
   {
     "id": "speaking-foodie-versus-sweet-tooth",
@@ -4051,7 +4078,10 @@
       "defines_sweet_tooth": 1,
       "distinguishes_quantity": 1,
       "uses_conversational_register": 1
-    }
+    },
+    "source_ids": [
+      "TR-1588"
+    ]
   },
   {
     "id": "speaking-home-cooked-versus-ready-made",
