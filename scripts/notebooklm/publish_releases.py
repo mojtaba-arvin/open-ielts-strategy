@@ -179,15 +179,15 @@ def verify_checksum_file(checksum_file: Path, assets: list[Path]) -> None:
             raise ReleaseError(f"checksum mismatch for {asset.name} in {checksum_file}")
 
 
-def normalize_release_notes(value: str) -> str:
-    """Normalize line endings and mutable Pack/Edition release provenance fields."""
+def normalize_release_notes(value: str, *, pack_release: bool = False) -> str:
+    """Normalize Edition provenance and omit only legacy Edition context from Pack notes."""
     normalized = value.replace("\r\n", "\n").replace("\r", "\n")
     lines = []
     for line in normalized.split("\n"):
         if line.startswith("- Source commit: "):
             line = "- Source commit: <source-commit>"
-        elif re.fullmatch(r"- Edition: notebooklm v\d+\.\d+\.\d+", line):
-            line = "- Edition: notebooklm v<edition-version>"
+        elif pack_release and re.fullmatch(r"- Edition: [a-z0-9-]+ v[0-9]+\.[0-9]+\.[0-9]+", line):
+            continue
         lines.append(line.rstrip())
     return "\n".join(lines).strip()
 
@@ -196,6 +196,8 @@ def existing_release_metadata_matches(
     title: str,
     notes: Path,
     cwd: Path,
+    *,
+    pack_release: bool = False,
 ) -> bool:
     result = run(
         ["gh", "api", "repos/" + os.environ["GITHUB_REPOSITORY"] + "/releases/tags/" + tag],
@@ -213,7 +215,8 @@ def existing_release_metadata_matches(
     return (
         metadata.get("tag_name") == tag
         and metadata.get("name") == title
-        and normalize_release_notes(metadata.get("body") or "") == normalize_release_notes(expected_body)
+        and normalize_release_notes(metadata.get("body") or "", pack_release=pack_release)
+        == normalize_release_notes(expected_body, pack_release=pack_release)
     )
 
 
@@ -308,7 +311,9 @@ def _verify_existing_pack(
                 "increment the Pack version"
             )
     notes = asset_path(output, pack["notes"])
-    if not existing_release_metadata_matches(tag, pack["title"], notes, root):
+    if not existing_release_metadata_matches(
+        tag, pack["title"], notes, root, pack_release=True
+    ):
         raise ReleaseError(f"Pack tag {tag} already exists with different release metadata")
 
 
