@@ -28,6 +28,8 @@ The recommended path is one-step Website import from the public [NotebookLM Lear
 
 ## Start here
 
+- [Set goal setup guide](set-goal.md) — copy a ready-to-use IELTS coaching instruction into NotebookLM's Set goal field.
+
 - [Learner guide](learner-guide.md) — import a Pack, configure Chat, use citations, practise, and explore available NotebookLM features.
 - [Product contract](product-contract.md)
 - [Product and technical architecture](architecture.md)
