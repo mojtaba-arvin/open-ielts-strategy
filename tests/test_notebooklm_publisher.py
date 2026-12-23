@@ -51,8 +51,8 @@ def fixture(root: Path, *, approved: bool = True) -> str:
             "publication_status": status,
             "permitted_operations": ["redistribute_source"],
             "rights_holder": "Project author",
-            "license_expression": "CC-BY-4.0",
-            "evidence_ref": "project-license:CC-BY-4.0",
+            "license_expression": "MIT",
+            "evidence_ref": "project-license:MIT",
             "reviewer": "maintainer",
             "reviewed_at": "2026-12-21T12:00:00Z",
             "content_digest": digest,
@@ -159,7 +159,7 @@ class NotebookLMPublisherTests(unittest.TestCase):
             metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
             record = json.loads(metadata.read_text(encoding="utf-8"))
             record["content_origin"] = "third_party"
-            record["rights"]["evidence_ref"] = "project-license:CC-BY-4.0"
+            record["rights"]["evidence_ref"] = "project-license:MIT"
             write_json(metadata, record)
             with self.assertRaisesRegex(PublicationError, "project license cannot authorize third-party"):
                 build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
