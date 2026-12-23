@@ -147,11 +147,16 @@ def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -
     if rights.get("content_digest") != digest:
         raise PublicationError(f"{source_id}: rights content_digest does not match source bytes")
 
-    if first_party_original:
+    if first_party_project:
         if license_expression != "MIT" or evidence_ref != "project-license:MIT":
-            raise PublicationError(f"{source_id}: original project content must use the declared MIT project license")
-        if "redistribute_source" not in operations:
-            raise PublicationError(f"{source_id}: project license must permit source redistribution")
+            raise PublicationError(f"{source_id}: project-owned content must use the repository MIT license")
+        required_project_operations = (
+            {"transform_or_adapt", "redistribute_derived_content"}
+            if origin == "derived"
+            else {"redistribute_source"}
+        )
+        if not required_project_operations.issubset(set(operations)):
+            raise PublicationError(f"{source_id}: MIT project license does not cover the required redistribution operations")
     else:
         if evidence_ref == "project-license:MIT":
             raise PublicationError(f"{source_id}: the first-party project license cannot authorize third-party or user-supplied content")
@@ -197,7 +202,7 @@ def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -
         if expires_dt <= now:
             raise PublicationError(f"{source_id}: rights scope has expired")
 
-    if first_party_original:
+    if first_party_project:
         # Source quality is checked through authored structure, deterministic validation,
         # synthetic regression tests, and CI. A separate legal/educational/privacy/
         # publication sign-off is not a prerequisite for content authored by the project.
