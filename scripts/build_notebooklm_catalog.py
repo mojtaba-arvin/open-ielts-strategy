@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the public Pages Pack catalog from immutable GitHub Release assets."""
+"""Build the public Pages Pack catalog from versioned GitHub Release assets."""
 
 from __future__ import annotations
 
