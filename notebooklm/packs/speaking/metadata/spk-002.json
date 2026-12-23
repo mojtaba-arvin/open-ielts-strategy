@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_id": "spk-002",
+  "title": "Develop a clear and proportionate response",
+  "path": "sources/spk-002.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "spk-000",
+    "spk-001",
+    "spk-003",
+    "spk-006"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "a5121e138158fb04c969cddf79b18b205ba4da18b4a44cb9c6b8432d1e84945f",
+    "scope": {
+      "content_digest": "a5121e138158fb04c969cddf79b18b205ba4da18b4a44cb9c6b8432d1e84945f",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "speaking"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}
