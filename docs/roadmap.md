@@ -74,29 +74,29 @@ The closed PRs #541, #544, #552, and #553 were superseded only after their usefu
 
 | Skill | Locked version | Registered source IDs | Synthetic cases |
 |---|---:|---:|---:|
-| Writing Feedback | 0.41.29 | 85 | 225 |
-| Speaking Transcript Feedback | 1.68.56 | 179 | 411 |
-| Reading Strategy | 1.8.6 | 22 | 91 |
-| Listening Strategy | 0.25.7 | 35 | 108 |
-| Study Planning | 0.18.7 | 33 | 75 |
-| Pronunciation Practice | 0.6.5 | 12 | 36 |
+| Writing Feedback | 0.41.42 | 96 | 236 |
+| Speaking Transcript Feedback | 1.68.87 | 202 | 436 |
+| Reading Strategy | 1.8.7 | 22 | 91 |
+| Listening Strategy | 0.25.12 | 36 | 109 |
+| Study Planning | 0.18.11 | 37 | 77 |
+| Pronunciation Practice | 0.6.7 | 13 | 37 |
 | Knowledge Curator | 0.8.0 | 4 | 33 |
 | Skill Authoring | 0.2.0 | 0 | 16 |
 
-Five blank result templates exactly match their corresponding Writing, Speaking, Reading, Listening, and Pronunciation case IDs in order, with no duplicate case IDs. Study Planning has a 75-case synthetic inventory but is not part of those five result-template parity checks. These are repository-level regression checks only.
+The five blank result templates contain 236 Writing, 436 Speaking, 91 Reading, 109 Listening, and 37 Pronunciation rows respectively, matching the current synthetic case counts. Study Planning has a 77-case synthetic inventory but is not part of those five result-template checks. These are repository-level regression inputs only; they are not model-run evidence.
 
-The public curation index is a partial navigation aid, not a processing manifest. The merged [source-review ledger](curation/source-review-ledger.json) now reconciles the complete 1,279-ID inventory: 1,279 reviewed, 0 unverified, and 198 integrated source identifiers. This is traceability/review coverage, not a rights clearance, proof that every source contributed a publishable finding, or authorization to redistribute source material. The separate Issue #423 processing snapshot dated 2026-12-16 (181 processed, 65 reviewed with no new finding, 1,033 pending, 29 identity-review items, and 14 unresolved episode-collision groups) is historical and is superseded by the 2026-12-18 complete-inventory reconciliation. The newer reconciliation records review coverage, not a new rights determination or a claim that every source yielded new guidance. Issue [#495](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/495) remains a non-blocking public source-registry metadata task; its two generic records are intentionally not treated as the complete curation inventory.
+The public curation index is a partial navigation aid, not a processing manifest. The merged [source-review ledger](curation/source-review-ledger.json) records the complete 1,279-ID inventory: 1,279 reviewed, 0 unverified, and 201 `integrated_source_ids`. These are traceability/review measures, not rights clearance or authorization to redistribute source material. The latest Issue #423 audit records 247 private inventory records with independently authored learning output, 1,032 reviewed with no new actionable finding, 0 pending content reviews, 0 unresolved identity reviews, and all 16 episode-number collision groups resolved. Separately, the current public `skills.lock` contains 410 Skill/source memberships across 375 unique source IDs; the latest audit reports 0 unmapped public IDs, 0 destination-Skill mismatches, and 0 processed source/Skill mappings without a case-level evaluation link. These are different measures and must not be conflated: the ledger's 201 integrated IDs, the private inventory's 247 records with learning output, and the lockfile's 375 unique source IDs describe distinct sets. No private source names, paths, filenames, or text are published. Issue [#495](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/495) remains a non-blocking public source-registry metadata task; its generic records are not the complete curation inventory.
 
 | Priority | Repository evidence | Remaining acceptance gate |
 |---|---|---|
-| P0 — Writing | Writing Feedback v0.41.29 is locked with 85 registered source IDs and 225 synthetic cases; its blank result template contains 225 rows. | Run the paired baseline/with-Skill comparison using the exact v0.41.29 Skill text and a fixed model/settings record. Each of the 225 cases requires fresh isolated baseline and with-Skill runs plus rubric judgments; repository CI does not generate those model outputs. Complete private practice across relevant Writing task subtypes and retain only a non-identifying private summary. No paired model comparison or learner outcome is recorded. |
+| P0 — Writing | Writing Feedback v0.41.42 is locked with 96 registered source IDs and 236 synthetic cases; its blank result template contains 236 rows. | Run the paired baseline/with-Skill comparison using the exact v0.41.42 Skill text and a fixed model/settings record. Each of the 236 cases requires fresh isolated baseline and with-Skill runs plus rubric judgments; repository CI does not generate those model outputs. Complete private practice across relevant Writing task subtypes and retain only a non-identifying private summary. No paired model comparison or learner outcome is recorded. |
 | P1 — Author/review/revision | The [Chat-first Skill workflow](chat-first-skill-workflow.md) and Skill Authoring v0.2.0 define proposal, user review, practice, revision, versioning, and reuse. | Exercise the complete loop with a real user iteration: review a proposed change, practice it, incorporate feedback, save an approved version, and confirm it can be reused in a later conversation. |
-| P2 — Speaking, Reading, Listening, Pronunciation | Speaking v1.68.56 (179 sources; 411 cases), Reading v1.8.6 (22; 91), Listening v0.25.7 (35; 108), and Pronunciation Practice v0.6.5 (12; 36) have checked-in synthetic cases and matching blank result templates. Study Planning v0.18.7 (33 sources; 75 cases) remains an additional planning module. | Run paired comparisons against each Skill's exact current locked version and complete private practice one module at a time. Keep Speaking transcript-only claims separate from audio evidence; keep Listening within its text-only contract; do not claim Pronunciation audio assessment unless audio was actually reviewed. Study Planning also needs a recorded private practice/review iteration before any usability claim. |
+| P2 — Speaking, Reading, Listening, Pronunciation | Speaking v1.68.87 (202 sources; 436 cases), Reading v1.8.7 (22; 91), Listening v0.25.12 (36; 109), and Pronunciation Practice v0.6.7 (13; 37) have checked-in synthetic cases and matching blank result templates. Study Planning v0.18.11 (37 sources; 77 cases) remains an additional planning module. | Run paired comparisons against each Skill's exact current locked version and complete private practice one module at a time. Keep Speaking transcript-only claims separate from audio evidence; keep Listening within its text-only contract; do not claim Pronunciation audio assessment unless audio was actually reviewed. Study Planning also needs a recorded private practice/review iteration before any usability claim. |
 | P3 — Outcomes | The repository distinguishes structural, synthetic, private-practice, and educational-outcome evidence; a human-review protocol defines an annotation rubric. | No outcome study is recorded as complete. Any study requires a separately reviewed design, informed consent, qualified independent raters, adequate sampling, and an analysis limited to what the design supports. |
 
 ### Execution order and dependencies
 
-1. Run the P0 paired comparison against the exact Writing Feedback v0.41.29 revision, then complete private Writing practice. Keep completed experiment files and learner material private.
+1. Run the P0 paired comparison against the exact Writing Feedback v0.41.42 revision, then complete private Writing practice. Keep completed experiment files and learner material private.
 2. Complete the P1 author/review/revision loop with a real user iteration; repository workflow definitions do not substitute for user acceptance.
 3. Run P2 paired comparisons and private practice one Skill at a time, preserving each Skill's input and modality boundaries. Include Study Planning as a distinct module rather than folding it into another Skill.
 4. Consider P3 only after the earlier evidence is available and an appropriately reviewed study can be conducted.
@@ -127,3 +127,14 @@ A Skill iteration is useful only when the user can:
 - Reuse the approved Skill in a later conversation by making it available there.
 
 Passing repository tests alone is not user acceptance or proof of educational benefit.
+
+
+## Verified status refresh — 2026-12-23
+
+- The live default branch was inspected at `caa8f6223f3e6a9bc95aab1dc32155fab7f2ffd2`; main CI run [#51307602759](https://github.com/mojtaba-arvin/open-ielts-strategy/actions/runs/51307602759) completed successfully.
+- The current `skills.lock` and each Skill's case inventory were read from that main snapshot. The table above reflects the current locked versions, registered source counts, and synthetic case counts.
+- The five blank result templates currently contain 236 Writing, 436 Speaking, 91 Reading, 109 Listening, and 37 Pronunciation rows. These are offline regression inputs, not generated model outputs or learner results.
+- The public source-review ledger records 1,279 reviewed IDs, 0 unverified IDs, and 201 IDs in its `integrated_source_ids` field. The latest private-inventory audit in Issue #423 separately records 247 records with independently authored learning output, 1,032 reviewed with no new actionable finding, 0 pending reviews, 0 unresolved identity reviews, and 16/16 episode-collision groups resolved.
+- The current lockfile contains 410 Skill/source memberships across 375 unique source IDs. The latest provenance audit reports 0 unmapped public IDs, 0 destination-Skill mismatches, and 0 processed source/Skill mappings without a case-level evaluation link. Keep these measures distinct from the ledger's 201 integrated IDs and the private inventory's 247 records with learning output.
+- The remaining gates are evidence outside repository automation: fixed-model paired baseline/with-Skill comparisons against exact current Skill revisions; voluntary private learner practice and review; and any appropriately designed educational-outcome study. CI, synthetic cases, and source-review coverage do not substitute for these observations. No model output, learner participation, or score improvement is inferred or fabricated.
+- Issue [#423](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/423) remains open for those remaining evidence gates. Further source review should be triggered by new inventory or a targeted quality issue, not by reprocessing the same 1,279 records.
