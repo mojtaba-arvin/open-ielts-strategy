@@ -27,6 +27,7 @@ class TrustedCommitMessageWorkflowTests(unittest.TestCase):
 
     def test_current_pr_must_be_open_on_exact_head_and_default_base(self):
         pull = {
+            "number": 17,
             "state": "open",
             "head": {"sha": "a" * 40},
             "base": {"ref": "main"},
