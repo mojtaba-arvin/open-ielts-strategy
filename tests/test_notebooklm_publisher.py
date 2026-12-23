@@ -636,5 +636,50 @@ class NotebookLMPublisherTests(unittest.TestCase):
             )
 
 
+    def test_study_planning_pack_is_original_private_plan_free_and_deterministic(self):
+        repository_root = Path(__file__).resolve().parents[1]
+        pack_root = repository_root / "notebooklm" / "packs" / "study-planning"
+        pack = json.loads((pack_root / "pack.json").read_text(encoding="utf-8"))
+        self.assertEqual(pack["pack_id"], "study-planning")
+        self.assertEqual(len(pack["sources"]), 7)
+        self.assertIn("synthetic", pack["description"].lower())
+
+        combined = []
+        for metadata_path in pack["sources"]:
+            metadata = json.loads((pack_root / metadata_path).read_text(encoding="utf-8"))
+            self.assertEqual(metadata["content_origin"], "original")
+            self.assertEqual(metadata["rights"]["license_expression"], "MIT")
+            self.assertEqual(metadata["rights"]["scope"]["pack_ids"], ["study-planning"])
+            self.assertNotIn("derived_from", metadata)
+            self.assertNotIn("source_ids", metadata)
+            source_path = pack_root / metadata["path"]
+            content = source_path.read_text(encoding="utf-8")
+            self.assertEqual(source_path.suffix, ".md")
+            self.assertNotRegex(content, r"\b(?:TR-[0-9]+|YT-[A-Za-z0-9_-]+)\b")
+            self.assertEqual(
+                hashlib.sha256(content.encode("utf-8")).hexdigest(),
+                metadata["rights"]["content_digest"],
+            )
+            combined.append(content)
+
+        combined_text = "\n".join(combined).lower()
+        for concept in ["synthetic", "available time", "milestones", "review loops", "missed sessions", "test-day logistics"]:
+            self.assertIn(concept, combined_text)
+
+        with tempfile.TemporaryDirectory() as temporary:
+            first = build_pack(
+                repository_root, "study-planning", Path(temporary) / "first", "e" * 40
+            )
+            second = build_pack(
+                repository_root, "study-planning", Path(temporary) / "second", "e" * 40
+            )
+            self.assertEqual(first["source_count"], 7)
+            self.assertEqual(first["manifest_sha256"], second["manifest_sha256"])
+            self.assertEqual(
+                Path(first["archive"]).read_bytes(),
+                Path(second["archive"]).read_bytes(),
+            )
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_id": "stp-005",
+  "title": "Use milestones, logs, and review loops",
+  "path": "sources/stp-005.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "stp-001",
+    "stp-003",
+    "stp-004",
+    "stp-006"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "19fa6e994c87022694bbde4695bd9cdcb30c03fef209b7cb8a927b3f7fbeb232",
+    "scope": {
+      "content_digest": "19fa6e994c87022694bbde4695bd9cdcb30c03fef209b7cb8a927b3f7fbeb232",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "study-planning"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}

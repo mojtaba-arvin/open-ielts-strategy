@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "source_id": "stp-004",
+  "title": "Design bounded and useful study sessions",
+  "path": "sources/stp-004.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "stp-003",
+    "stp-005",
+    "stp-006"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "a45e9e08dfb53e373a9e7864ebad1313b26b4ae9901fa62586b90c435d2acc86",
+    "scope": {
+      "content_digest": "a45e9e08dfb53e373a9e7864ebad1313b26b4ae9901fa62586b90c435d2acc86",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "study-planning"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "source_id": "stp-003",
+  "title": "Build a phased and balanced preparation plan",
+  "path": "sources/stp-003.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "stp-001",
+    "stp-002",
+    "stp-004",
+    "stp-005",
+    "stp-006"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "3f5ce186e53feb0d5f778356cd019c300bede985fb09d3aab0750ad5aac5938f",
+    "scope": {
+      "content_digest": "3f5ce186e53feb0d5f778356cd019c300bede985fb09d3aab0750ad5aac5938f",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "study-planning"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}

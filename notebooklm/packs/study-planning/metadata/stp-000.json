@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "source_id": "stp-000",
+  "title": "IELTS Study Planning — start here",
+  "path": "sources/stp-000.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "stp-001",
+    "stp-002",
+    "stp-003",
+    "stp-004",
+    "stp-005",
+    "stp-006"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "861adf51a341539350a31987df7b893551d79b45849632df1fdb8b60ab443adb",
+    "scope": {
+      "content_digest": "861adf51a341539350a31987df7b893551d79b45849632df1fdb8b60ab443adb",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "study-planning"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}

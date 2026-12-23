@@ -9,7 +9,7 @@ All original project-authored Pack content is licensed under the repository-wide
 ## 1. Download and prepare the Pack
 
 1. Open the public [Learning Edition catalog](https://mojtaba-arvin.github.io/open-ielts-strategy/).
-2. Choose the Pack matching the task you want to practise. The published Edition includes **IELTS Writing Task 2 Foundations**, **IELTS Writing Task 1**, **IELTS Writing Task 2 Advanced**, **IELTS Speaking Transcript Practice**, **IELTS Reading Strategy**, and **IELTS Listening Strategy**. Foundations teaches the core essay workflow; Advanced develops position consistency, argument depth, counterarguments, paragraph progression, language precision, and revision. Task 1 covers Academic visual reports and General Training letters. Speaking, Listening, and the upcoming Pronunciation Pack are separate text-only companions with explicit audio-assessment limits. Reading uses original synthetic passages and questions. The **Pronunciation Practice** Pack is being prepared with written explanations and synthetic practice prompts. Choose the Pack matching your current goal and use the exact version shown in the catalog.
+2. Choose the Pack matching the task you want to practise. The published Edition includes **IELTS Writing Task 2 Foundations**, **IELTS Writing Task 1**, **IELTS Writing Task 2 Advanced**, **IELTS Speaking Transcript Practice**, **IELTS Reading Strategy**, **IELTS Listening Strategy**, and **IELTS Pronunciation Practice**. Foundations teaches the core essay workflow; Advanced develops position consistency, argument depth, counterarguments, paragraph progression, language precision, and revision. Task 1 covers Academic visual reports and General Training letters. Speaking, Listening, and Pronunciation are separate text-only companions with explicit audio-assessment limits. Reading uses original synthetic passages and questions. The **Study Planning** Pack is being prepared with seven original sources for adjustable preparation plans. Choose the Pack matching your current goal and use the exact version shown in the catalog.
 3. Open its GitHub Release and read the scope, version, changelog, and license.
 4. Download the Pack ZIP asset. If a checksum asset is provided, verify the ZIP against it before importing.
 5. Extract the ZIP on your computer. NotebookLM imports the Markdown source files; do not try to upload the ZIP itself.
@@ -21,7 +21,7 @@ If the catalog has no published Pack yet, use the repository's existing [Chat-fi
 
 1. Open [NotebookLM / Gemini Notebook](https://notebook.google.com/) and sign in.
 2. Select **Create new notebook**.
-3. Give it a focused name, for example `IELTS — Writing Task 1 — Pack vX.Y.Z`, `IELTS — Writing Task 2 — Foundations vX.Y.Z`, `IELTS — Writing Task 2 — Advanced vX.Y.Z`, or `IELTS — Speaking Transcript Practice vX.Y.Z` or `IELTS — Reading Strategy vX.Y.Z` or `IELTS — Listening Strategy vX.Y.Z` or `IELTS — Pronunciation Practice vX.Y.Z`.
+3. Give it a focused name, for example `IELTS — Writing Task 1 — Pack vX.Y.Z`, `IELTS — Writing Task 2 — Foundations vX.Y.Z`, `IELTS — Writing Task 2 — Advanced vX.Y.Z`, or `IELTS — Speaking Transcript Practice vX.Y.Z` or `IELTS — Reading Strategy vX.Y.Z` or `IELTS — Listening Strategy vX.Y.Z` or `IELTS — Pronunciation Practice vX.Y.Z` or `IELTS — Study Planning vX.Y.Z`.
 4. Start with one skill or one coherent study goal. Keep Task 1 and Task 2 in separate Notebooks, and keep Speaking, Reading, and Listening separate so questions stay focused.
 5. Add a short goal in the opening Chat, such as: “Help me study Writing Task 1 using only the sources in this Notebook. First identify whether my task is an Academic visual report or a General Training letter, then map the relevant learning path.”
 
@@ -98,6 +98,10 @@ Work through one concept at a time:
 **Practise one pronunciation feature**
 
 > Explain the pronunciation feature I name using only the Pack sources. Give an articulatory explanation, one original example, and a short practice routine. Distinguish general patterns from accent-dependent variation. Do not infer my pronunciation from text, claim to hear or assess audio, imitate a person's accent, or promise an IELTS score improvement. Preserve intelligibility and natural communication as the goal.
+
+**Build an adjustable IELTS study plan**
+
+> Build a preparation plan only from the module, goal, timeline, current evidence, available study time, and constraints I provide. Ask for missing information rather than inventing my schedule or personal circumstances. Prioritize from evidence, create bounded sessions and observable milestones, include review and missed-session recovery, and explain each priority. Do not prescribe a universal daily quota, reduce sleep, publish my personal plan, claim official scoring, or guarantee a band improvement.
 
 **Find recurring errors**
 
