@@ -102,6 +102,12 @@ class NotebookLMImportPageTests(unittest.TestCase):
         self.assertIn('<html lang="en&quot; onload=&quot;alert(1)">', page)
         self.assertNotIn('<html lang="en" onload=', page)
 
+    def test_missing_source_id_blocks_page(self):
+        with self.assertRaisesRegex(ImportPageError, "missing a source ID"):
+            render_import_page(
+                PACK, VERSION, archive_bytes(source_id=None), "https://example.test/import/"
+            )
+
     def test_source_id_is_escaped_in_html_attributes(self):
         malicious_id = 'wrt-001" onmouseover="alert(1)'
         page = render_import_page(
