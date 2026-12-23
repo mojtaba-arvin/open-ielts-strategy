@@ -22,7 +22,7 @@ The Pack manifest identifies the Edition but deliberately does not embed the Edi
 Before a release candidate can be built:
 - notebooklm/edition.json must register one or more Packs and include an Edition version and human-reviewed release notes.
 - Every registered Pack must have pack.json with its own SemVer and human-reviewed release notes.
-- Every source must pass content-digest, scope, inventory, and privacy/security checks. First-party original Pack sources use the standing CC BY 4.0 project grant and do not require per-source legal, educational, privacy, or publication sign-off. Third-party, user-supplied, and derived sources retain targeted source-specific evidence and review gates.
+- Every source must pass content-digest, scope, inventory, and privacy/security checks. First-party original Pack sources use the repository-wide MIT license and do not require per-source legal, educational, privacy, or publication sign-off. Third-party, user-supplied, and derived sources retain targeted source-specific evidence and review gates.
 - The source inventory must fit declared NotebookLM source budgets.
 - The current schemas and publisher tests must pass.
 
@@ -67,7 +67,7 @@ The workflow:
 - dispatches the Pages workflow after successful publication so the public catalog is rebuilt from the newest immutable Pack Releases;
 - pins checkout and attestation actions to immutable commit SHAs;
 - does not push commits or modify main;
-- requires explicit source-level publication approval before asset generation.
+- requires explicit separate source-level publication approval before asset generation.
 
 Configure the notebooklm-release Environment with main-branch deployment restrictions and required reviewers where the repository's plan and settings permit. GitHub Releases and their assets are public.
 
