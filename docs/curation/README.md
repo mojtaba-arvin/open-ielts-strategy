@@ -509,3 +509,5 @@ The sequence labels retained inside individual records are historical identifier
 - [Batch 225 — Natural thinking phrases and measured speaking pace](knowledge-curation-batch-225.md)
 
 - [Batch 226 — Link existing source provenance to existing evaluations](knowledge-curation-batch-226.md)
+
+- [Batch 227 — Trace existing source evidence to existing Speaking evaluations](knowledge-curation-batch-227.md)
