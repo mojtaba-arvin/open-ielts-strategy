@@ -55,7 +55,8 @@ Synthetic tests establish repository behavior only. They do not prove learner be
 ## Release and acceptance
 - [Release process](release/README.md) · [Knowledge Pack release procedure](release/knowledge-pack-release.md).
 - [External acceptance evidence](acceptance/issue-109-external-acceptance-evidence.md).
-- [NotebookLM Learning Edition](notebooklm/README.md) — product, architecture, rights, source authoring, publishing, sync, and acceptance.\n- [NotebookLM learner guide](notebooklm/learner-guide.md) — exact steps to import a Pack and use it for IELTS study.
+- [NotebookLM Learning Edition](notebooklm/README.md) — product, architecture, rights, source authoring, publishing, sync, and acceptance.
+- [NotebookLM learner guide](notebooklm/learner-guide.md) — exact steps to import a Pack and use it for IELTS study.\n- [NotebookLM learner guide](notebooklm/learner-guide.md) — exact steps to import a Pack and use it for IELTS study.
 - [Deployment references](deployment/) · [Production readiness](deployment/production-readiness.md) · [Published MCP HTTP](deployment/published-mcp-http.md).
 
 ## Knowledge engineering and retained implementation
