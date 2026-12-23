@@ -61,7 +61,7 @@ to the current agent. A GitHub-connected agent cannot read Actions Secret values
 or assume access to ignored local files. Keep raw source text and unreviewed
 drafts private; never commit them. Only publish records after genuine human
 content review and separate publication/rights approval. For clone-and-use
-instructions, see `docs/agent-knowledge-curation.md`.
+instructions, see `docs/curation/agent-assisted-curation.md`.
 
 
 ## Shared Agent System architecture

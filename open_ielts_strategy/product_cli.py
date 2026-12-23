@@ -22,8 +22,8 @@ def _root_parser() -> argparse.ArgumentParser:
         epilog=(
             "Command help is delegated to the selected handler: run "
             "`ielts library --help`, `ielts practice --help`, etc.\n"
-            "Persistent command/data boundaries: docs/product-cli.md and "
-            "docs/continuation-decisions.md."
+            "Persistent command/data boundaries: docs/legacy/product-cli.md and "
+            "docs/governance/continuation-decisions.md."
         ),
     )
 

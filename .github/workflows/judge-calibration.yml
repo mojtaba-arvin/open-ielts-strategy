@@ -6,8 +6,8 @@ on:
       - "scripts/judge_calibrate.py"
       - "tests/test_judge.py"
       - "data/calibration/**"
-      - "docs/calibration.md"
-      - "docs/llm-judge.md"
+      - "docs/evaluation/calibration.md"
+      - "docs/evaluation/llm-judge.md"
       - ".github/workflows/judge-calibration.yml"
   workflow_dispatch:
     inputs:

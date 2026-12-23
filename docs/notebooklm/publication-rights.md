@@ -6,7 +6,7 @@
 
 ## 1. Purpose
 
-This policy defines the minimum evidence required before any content is copied, adapted, bundled, or distributed as part of a public NotebookLM Pack. It supplements, and does not replace, the repository-wide [legal and content policy](../legal-policy.md).
+This policy defines the minimum evidence required before any content is copied, adapted, bundled, or distributed as part of a public NotebookLM Pack. It supplements, and does not replace, the repository-wide [legal and content policy](../governance/legal-policy.md).
 
 A successful schema check, public URL, citation, attribution, source hash, personal-use statement, or maintainer familiarity is not publication permission.
 
