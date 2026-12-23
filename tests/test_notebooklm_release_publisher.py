@@ -602,6 +602,92 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                 )
 
     @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
+    def test_existing_mutable_release_not_in_legacy_inventory_is_rejected(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            notes.write_text("Expected release notes", encoding="utf-8")
+            response = SimpleNamespace(
+                returncode=0,
+                stdout=json.dumps({
+                    "id": 999999,
+                    "tag_name": "notebooklm-writing-v1.0.0",
+                    "name": "writing v1.0.0",
+                    "body": "Expected release notes",
+                    "published_at": "2026-12-23T00:00:00Z",
+                    "immutable": False,
+                    "assets": [],
+                }),
+                stderr="",
+            )
+            with patch("scripts.notebooklm.publish_releases.run", return_value=response):
+                self.assertFalse(
+                    existing_release_metadata_matches(
+                        "notebooklm-writing-v1.0.0",
+                        "writing v1.0.0",
+                        notes,
+                        root,
+                    )
+                )
+
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
+    def test_legacy_mutable_release_asset_digest_mismatch_is_rejected(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            notes.write_text("Legacy release notes", encoding="utf-8")
+            metadata = {
+                "tag_name": "notebooklm-v0.1.0",
+                "name": "notebooklm learning edition v0.1.0",
+                "body": "Legacy release notes",
+                **legacy_release_api_fields("notebooklm-v0.1.0"),
+            }
+            metadata["assets"][0]["digest"] = "sha256:" + "0" * 64
+            response = SimpleNamespace(
+                returncode=0,
+                stdout=json.dumps(metadata),
+                stderr="",
+            )
+            with patch("scripts.notebooklm.publish_releases.run", return_value=response):
+                self.assertFalse(
+                    existing_release_metadata_matches(
+                        "notebooklm-v0.1.0",
+                        "notebooklm learning edition v0.1.0",
+                        notes,
+                        root,
+                    )
+                )
+
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
+    def test_existing_immutable_release_is_accepted_without_legacy_allowlist(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            notes.write_text("New immutable release notes", encoding="utf-8")
+            response = SimpleNamespace(
+                returncode=0,
+                stdout=json.dumps({
+                    "id": 999998,
+                    "tag_name": "notebooklm-writing-v1.0.0",
+                    "name": "writing v1.0.0",
+                    "body": "New immutable release notes",
+                    "published_at": "2026-12-23T00:00:00Z",
+                    "immutable": True,
+                    "assets": [],
+                }),
+                stderr="",
+            )
+            with patch("scripts.notebooklm.publish_releases.run", return_value=response):
+                self.assertTrue(
+                    existing_release_metadata_matches(
+                        "notebooklm-writing-v1.0.0",
+                        "writing v1.0.0",
+                        notes,
+                        root,
+                    )
+                )
+
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
     def test_existing_release_metadata_mismatch_is_not_treated_as_identical(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
