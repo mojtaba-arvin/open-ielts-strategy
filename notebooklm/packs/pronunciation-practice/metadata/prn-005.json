@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_id": "prn-005",
+  "title": "Use intonation to support meaning",
+  "path": "sources/prn-005.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "prn-002",
+    "prn-003",
+    "prn-004",
+    "prn-006"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "570540b95e946a2204374f6970c8fa622b67412d6796538e444eed8783035ced",
+    "scope": {
+      "content_digest": "570540b95e946a2204374f6970c8fa622b67412d6796538e444eed8783035ced",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "pronunciation-practice"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}
