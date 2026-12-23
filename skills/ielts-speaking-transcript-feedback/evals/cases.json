@@ -6187,5 +6187,37 @@
       "recommends_comfortable_measured_pace_not_artificial_slowness": 1,
       "distinguishes_text_evidence_from_audio_delivery": 1
     }
+  },
+  {
+    "id": "speaking-lo-and-behold-vs-caught-red-handed",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1463"
+    ],
+    "input": "A learner writes, “Low and behold, I caught my colleague red-handed,” and asks whether the two expressions mean the same thing and whether the spelling is correct.",
+    "expected": "Correct the spelling to “lo and behold.” Explain that it introduces an unexpected or ironic result, while “caught red-handed” means discovering someone in the act of doing something wrong. They may appear together only when the context supports both surprise and wrongdoing; they are not synonyms. Note the marked, somewhat dramatic tone and recommend a simpler expression if it does not fit the story.",
+    "rubric": {
+      "corrects_fixed_spelling": 1,
+      "distinguishes_discourse_function_from_idiom": 1,
+      "explains_wrongdoing_meaning": 1,
+      "checks_context_and_tone": 1,
+      "avoids_score_shortcut": 1
+    }
+  },
+  {
+    "id": "speaking-daily-routine-idiom-meaning-fit",
+    "category": "behavioral",
+    "source_ids": [
+      "TR-1576"
+    ],
+    "input": "A learner wants to use “ease into the day,” “get a head start,” “throw a wrench in,” “power through,” “wind down,” and “call it a day” in one short answer about their daily routine. They treat the phrases as interchangeable ways to say “start my day.”",
+    "expected": "Distinguish the expressions: “ease into the day” means begin gradually; “get a head start” means begin earlier to gain an advantage; “throw a wrench in a plan” means disrupt it; “power through” means continue despite difficulty or tiredness; “wind down” means relax or reduce activity; and “call it a day” means stop working or stop an activity for now. Recommend only one or two that match the actual detail, and do not glorify pushing through when rest is appropriate.",
+    "rubric": {
+      "distinguishes_each_meaning": 1,
+      "uses_correct_grammatical_patterns": 1,
+      "selects_only_relevant_expressions": 1,
+      "avoids_idiom_stacking": 1,
+      "does_not_glorify_overwork": 1
+    }
   }
 ]
