@@ -323,6 +323,7 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                     "tag_name": "notebooklm-v0.1.0",
                     "name": "notebooklm learning edition v0.1.0",
                     "body": "# Edition release\n\n- Source commit: " + "b" * 40 + "\n\nRelease notes\n",
+                    "immutable": False,
                 }),
                 stderr="",
             )
@@ -408,6 +409,7 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                     "tag_name": "notebooklm-writing-task-2-foundations-v0.1.1",
                     "name": "notebooklm: writing-task-2-foundations v0.1.1",
                     "body": response_body,
+                    "immutable": False,
                 }),
                 stderr="",
             )
