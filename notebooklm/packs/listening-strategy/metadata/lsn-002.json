@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "source_id": "lsn-002",
+  "title": "Follow signposts, sequence, and corrections",
+  "path": "sources/lsn-002.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "lsn-001",
+    "lsn-003",
+    "lsn-004",
+    "lsn-007"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "7c7b8e28646b9cf85cad20853247684ff7a7e09afb9ae8766cf4a2a215f69a79",
+    "scope": {
+      "content_digest": "7c7b8e28646b9cf85cad20853247684ff7a7e09afb9ae8766cf4a2a215f69a79",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "listening-strategy"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}
