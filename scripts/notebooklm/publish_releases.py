@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish immutable NotebookLM GitHub Releases with version/tag collision checks."""
+"""Publish versioned NotebookLM GitHub Releases and verify GitHub immutability."""
 
 from __future__ import annotations
 
@@ -267,6 +267,10 @@ def publish_release(
         raise ReleaseError(
             f"GitHub did not confirm the complete expected release {tag}; "
             f"missing assets: {sorted(missing)}"
+        )
+    if metadata.get("immutable") is not True:
+        raise ReleaseError(
+            f"GitHub published {tag} as mutable; enable repository immutable releases before publishing"
         )
 
 
