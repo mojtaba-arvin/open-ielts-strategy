@@ -56,20 +56,38 @@ def select_pull_request_head(event: dict[str, Any]) -> str:
     return head_sha
 
 
+def validate_pr_metadata(pull: dict[str, Any]) -> tuple[int, str, str, str]:
+    if not isinstance(pull, dict):
+        raise RuntimeError("PR association entry is not an object")
+    number, state = pull.get("number"), pull.get("state")
+    head, base = pull.get("head"), pull.get("base")
+    if not isinstance(number, int) or isinstance(number, bool) or number <= 0:
+        raise RuntimeError("PR association has a missing or malformed number")
+    if state not in {"open", "closed"}:
+        raise RuntimeError(f"PR #{number} has a missing or malformed state")
+    if not isinstance(head, dict) or not isinstance(head.get("sha"), str) or not re.fullmatch(r"[0-9a-f]{40}", head["sha"]):
+        raise RuntimeError(f"PR #{number} has missing or malformed head metadata")
+    if not isinstance(base, dict) or not isinstance(base.get("ref"), str) or not base["ref"]:
+        raise RuntimeError(f"PR #{number} has missing or malformed base metadata")
+    return number, state, head["sha"], base["ref"]
+
+
 def matching_open_prs(pulls: list[dict[str, Any]], expected_head_sha: str, default_branch: str) -> list[dict[str, Any]]:
-    return [pull for pull in pulls if is_current_open_pr(pull, expected_head_sha, default_branch)]
+    matches = []
+    seen_numbers: set[int] = set()
+    for pull in pulls:
+        number, state, head_sha, base_ref = validate_pr_metadata(pull)
+        if number in seen_numbers:
+            raise RuntimeError(f"duplicate PR association for #{number}")
+        seen_numbers.add(number)
+        if state == "open" and head_sha == expected_head_sha and base_ref == default_branch:
+            matches.append(pull)
+    return matches
 
 
 def is_current_open_pr(pull: dict[str, Any], expected_head_sha: str, default_branch: str) -> bool:
-    head = pull.get("head")
-    base = pull.get("base")
-    return (
-        pull.get("state") == "open"
-        and isinstance(head, dict)
-        and head.get("sha") == expected_head_sha
-        and isinstance(base, dict)
-        and base.get("ref") == default_branch
-    )
+    _, state, head_sha, base_ref = validate_pr_metadata(pull)
+    return state == "open" and head_sha == expected_head_sha and base_ref == default_branch
 
 
 def build_check_run_payload(
@@ -128,8 +146,15 @@ def publish_check(
         text="\n".join(errors),
     )
     result = api_request(repository, token, "check-runs", method="POST", payload=payload)
-    if not isinstance(result, dict):
-        raise RuntimeError("GitHub check-run creation returned a malformed response")
+    expected_conclusion = "success" if success else "failure"
+    if (
+        not isinstance(result, dict)
+        or result.get("name") != "trusted-commit-message"
+        or result.get("head_sha") != head_sha
+        or result.get("status") != "completed"
+        or result.get("conclusion") != expected_conclusion
+    ):
+        raise RuntimeError("GitHub check-run creation returned mismatched or malformed check metadata")
     return result
 
 
