@@ -77,7 +77,8 @@
             "approved",
             "denied",
             "restricted",
-            "expired"
+            "expired",
+            "covered_by_project_license"
           ]
         },
         "permitted_operations": {
@@ -115,7 +116,7 @@
             },
             {
               "type": "string",
-              "const": "project-license:CC-BY-4.0"
+              "const": "project-license:MIT"
             }
           ]
         },
