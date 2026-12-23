@@ -54,6 +54,7 @@ The publisher and release workflow are intentionally idempotent:
 - If an Edition tag exists, its edition manifest must match the candidate composition and release-notes digest; the source commit field is ignored for this equality check because an identical snapshot may be retried from a later workflow run.
 - A tag that exists without its expected Release/asset is treated as an inconsistent state and blocks publication. The workflow does not overwrite or move tags.
 - Previously completed identical releases are skipped on retry. Newly missing releases are published.
+- The 20 historical mutable Releases are pinned in `scripts/notebooklm/legacy-mutable-releases.json` by Release ID, publication timestamp, and each asset's ID, size, and SHA-256 digest. A mutable existing Release is accepted only when it matches that exact baseline; a new mutable Release, recreated tag, or changed historical asset fails closed.
 - A failure after some Releases were created can be safely retried; completed identical Releases are skipped and the remaining releases continue.
 
 ## 5. Provenance and security
