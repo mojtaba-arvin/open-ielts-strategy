@@ -186,7 +186,7 @@ def normalize_release_notes(value: str, *, pack_release: bool = False) -> str:
     for line in normalized.split("\n"):
         if line.startswith("- Source commit: "):
             line = "- Source commit: <source-commit>"
-        elif pack_release and re.fullmatch(r"- Edition: [a-z0-9-]+ v[0-9]+\\.[0-9]+\\.[0-9]+", line):
+        elif pack_release and re.fullmatch(r"- Edition: [a-z0-9-]+ v[0-9]+\.[0-9]+\.[0-9]+", line):
             continue
         lines.append(line.rstrip())
     return "\n".join(lines).strip()
