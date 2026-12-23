@@ -51,12 +51,16 @@ class NotebookLMCatalogTests(unittest.TestCase):
 
         def download(tag):
             downloaded.append(tag)
-            pack_id, version = ("writing", "1.2.0") if "writing" in tag else ("reading", "0.1.0")
-            return entry(pack_id, version)
+            match = __import__("re").fullmatch(r"notebooklm-([a-z0-9-]+)-v([0-9]+\.[0-9]+\.[0-9]+)", tag)
+            return entry(match.group(1), match.group(2))
 
-        catalog = build_catalog(releases, download, REPOSITORY)
+        catalog = build_catalog(
+            releases, download, REPOSITORY,
+            revoked_tags={"notebooklm-writing-v1.0.0"},
+        )
         self.assertEqual([item["id"] for item in catalog["packs"]], ["reading", "writing"])
         self.assertEqual(catalog["packs"][1]["version"], "1.2.0")
+        self.assertEqual([item["version"] for item in catalog["packs"][1]["versions"]], ["1.2.0"])
         self.assertEqual(len(downloaded), 2)
         self.assertEqual(catalog["status"], "released")
 
