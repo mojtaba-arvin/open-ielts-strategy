@@ -42,7 +42,7 @@ The first public candidate is **IELTS Writing Task 2 Foundations v0.1.1**, conta
 Writing, Speaking, Reading, Listening, Vocabulary, and Study Planning will be independently versioned. Pack availability must be shown from actual Releases, not inferred from directory presence.
 
 ## Content license and publication
-All original project-authored Skills and learning content are licensed under MIT and may be included in public NotebookLM Packs without separate legal or educational approval. Third-party, official IELTS, paid-course, and user-supplied material remains excluded unless independently licensed for the intended use.
+All original project-authored Skills and learning content, plus derivatives based exclusively on verified repository files, are licensed under MIT and may be included in public NotebookLM Packs without separate legal or educational approval. Third-party, official IELTS, paid-course, and user-supplied material remains excluded unless independently licensed for the intended use.
 
 ## Current availability
 - Public downloadable Pack: v0.1.0 is superseded; corrected MIT-licensed v0.1.1 awaits the release workflow.
