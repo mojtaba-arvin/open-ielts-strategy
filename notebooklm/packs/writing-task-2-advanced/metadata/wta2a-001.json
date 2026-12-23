@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "source_id": "wta2a-001",
+  "title": "Analyse the question and maintain a defensible position",
+  "path": "sources/wta2a-001.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "wta2a-000",
+    "wta2a-002",
+    "wta2a-006"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "d7a7078c0b2f460ea59f9d107d1fd2cefbdea27d25d0236792e52a3b2682d90e",
+    "scope": {
+      "content_digest": "d7a7078c0b2f460ea59f9d107d1fd2cefbdea27d25d0236792e52a3b2682d90e",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "writing-task-2-advanced"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}
