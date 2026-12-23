@@ -495,5 +495,50 @@ class NotebookLMPublisherTests(unittest.TestCase):
             )
 
 
+    def test_reading_pack_is_original_synthetic_and_deterministic(self):
+        repository_root = Path(__file__).resolve().parents[1]
+        pack_root = repository_root / "notebooklm" / "packs" / "reading-strategy"
+        pack = json.loads((pack_root / "pack.json").read_text(encoding="utf-8"))
+        self.assertEqual(pack["pack_id"], "reading-strategy")
+        self.assertEqual(len(pack["sources"]), 8)
+
+        combined = []
+        for metadata_path in pack["sources"]:
+            metadata = json.loads((pack_root / metadata_path).read_text(encoding="utf-8"))
+            self.assertEqual(metadata["content_origin"], "original")
+            self.assertEqual(metadata["rights"]["license_expression"], "MIT")
+            self.assertEqual(metadata["rights"]["scope"]["pack_ids"], ["reading-strategy"])
+            self.assertNotIn("derived_from", metadata)
+            self.assertNotIn("source_ids", metadata)
+            source_path = pack_root / metadata["path"]
+            content = source_path.read_text(encoding="utf-8")
+            self.assertTrue(source_path.name.endswith(".md"))
+            self.assertNotRegex(content, r"\b(?:TR-[0-9]+|YT-[A-Za-z0-9_-]+)\b")
+            self.assertEqual(
+                hashlib.sha256(content.encode("utf-8")).hexdigest(),
+                metadata["rights"]["content_digest"],
+            )
+            combined.append(content)
+
+        combined_text = "\n".join(combined).lower()
+        self.assertIn("synthetic", combined_text)
+        self.assertIn("not given", combined_text)
+        self.assertIn("evidence-first", combined_text)
+
+        with tempfile.TemporaryDirectory() as temporary:
+            first = build_pack(
+                repository_root, "reading-strategy", Path(temporary) / "first", "b" * 40
+            )
+            second = build_pack(
+                repository_root, "reading-strategy", Path(temporary) / "second", "b" * 40
+            )
+            self.assertEqual(first["source_count"], 8)
+            self.assertEqual(first["manifest_sha256"], second["manifest_sha256"])
+            self.assertEqual(
+                Path(first["archive"]).read_bytes(),
+                Path(second["archive"]).read_bytes(),
+            )
+
+
 if __name__ == "__main__":
     unittest.main()
