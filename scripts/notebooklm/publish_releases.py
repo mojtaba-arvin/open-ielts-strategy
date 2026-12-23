@@ -188,6 +188,8 @@ def normalize_release_notes(value: str) -> str:
             line = "- Source commit: <source-commit>"
         elif line.startswith("- Pack source commit: "):
             line = "- Pack source commit: <source-commit>"
+        elif re.fullmatch(r"- Edition: notebooklm v\d+\.\d+\.\d+", line):
+            line = "- Edition: notebooklm v<edition-version>"
         lines.append(line.rstrip())
     return "\n".join(lines).strip()
 
