@@ -8,7 +8,7 @@ license: LICENSE-CONTENT
 compatibility: >-
   Text-only assistant; no external tools, browsing, or source materials needed.
 metadata:
-  version: 0.41.39
+  version: 0.41.40
   output_type: feedback
   legal_status: cleared
   source_type: original

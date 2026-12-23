@@ -2426,7 +2426,10 @@
       "defines_complement": 1,
       "distinguishes_compliment": 1,
       "corrects_contextual_phrase": 1
-    }
+    },
+    "source_ids": [
+      "TR-1575"
+    ]
   },
   {
     "id": "writing-education-roles-paraphrase-accurately",
@@ -2450,7 +2453,10 @@
       "uses_supported_specificity": 1,
       "avoids_unjustified_narrowing": 1,
       "maintains_coherence": 1
-    }
+    },
+    "source_ids": [
+      "TR-1575"
+    ]
   },
   {
     "id": "writing-education-distinguish-scalability-cost-effectiveness-accessibility",
