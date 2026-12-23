@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "edition_id": "notebooklm",
-  "version": "0.7.0",
-  "release_notes": "Minor release: add the IELTS Pronunciation Practice Pack. The Edition now includes Writing Task 2 Foundations, Writing Task 1, Writing Task 2 Advanced, Speaking Transcript Practice, Reading Strategy, Listening Strategy, and Pronunciation Practice.",
+  "version": "0.8.0",
+  "release_notes": "Minor release: add the IELTS Study Planning Pack. The Edition now includes Writing Task 2 Foundations, Writing Task 1, Writing Task 2 Advanced, Speaking Transcript Practice, Reading Strategy, Listening Strategy, Pronunciation Practice, and Study Planning.",
   "packs": [
     "writing-task-2-foundations",
     "writing-task-1",
@@ -10,6 +10,7 @@
     "speaking",
     "reading-strategy",
     "listening-strategy",
-    "pronunciation-practice"
+    "pronunciation-practice",
+    "study-planning"
   ]
 }
