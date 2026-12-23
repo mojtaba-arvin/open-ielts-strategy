@@ -4,6 +4,10 @@
 
 This product is designed to make original, rights-approved IELTS learning material easy to use in Google NotebookLM. The baseline workflow uses public GitHub Pages and immutable GitHub Release downloads; Drive and official NotebookLM API integrations are optional.
 
+## First Pack candidate
+
+The initial Edition registers **IELTS Writing Task 2 Foundations v0.1.0** with eight original Markdown lessons. The candidate sources live in [the Pack source directory](../../notebooklm/packs/writing-task-2-foundations/sources/) and are published under the first-party CC BY 4.0 grant. The public catalog and immutable Release assets are generated after the Edition change reaches `main`.
+
 ## Product contract
 
 - [Product contract](product-contract.md)
