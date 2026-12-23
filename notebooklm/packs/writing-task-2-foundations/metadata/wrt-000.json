@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "source_id": "wrt-000",
+  "title": "Writing Task 2 foundations — start here",
+  "path": "sources/wrt-000.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "wrt-001",
+    "wrt-002",
+    "wrt-003",
+    "wrt-004",
+    "wrt-005",
+    "wrt-006",
+    "wrt-007"
+  ],
+  "rights": {
+    "publication_status": "approved",
+    "permitted_operations": [
+      "redistribute_source"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "CC-BY-4.0",
+    "evidence_ref": "project-license:CC-BY-4.0",
+    "content_digest": "7b125424c8f1e777aceea79f74468ef01a70920b2fc68031c6fd6d5636be72e6",
+    "scope": {
+      "content_digest": "7b125424c8f1e777aceea79f74468ef01a70920b2fc68031c6fd6d5636be72e6",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "writing-task-2-foundations"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "redistribute_source"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}
