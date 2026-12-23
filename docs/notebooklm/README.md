@@ -1,12 +1,12 @@
 # NotebookLM Learning Edition
 
-**Status: core infrastructure deployed; no public NotebookLM Pack or Edition release has been published yet.**
+**Status: first public v0.1.0 releases exist but are superseded because their source metadata declared the wrong license. The corrected MIT-licensed v0.1.1 Edition and Pack are awaiting publication. Manual NotebookLM compatibility acceptance remains unverified.**
 
 This product is designed to make original, MIT-licensed project-authored IELTS learning material easy to use in Google NotebookLM. The baseline workflow uses public GitHub Pages and immutable GitHub Release downloads; Drive and official NotebookLM API integrations are optional.
 
-## First Pack candidate
+## First Pack and corrected release
 
-The initial Edition registers **IELTS Writing Task 2 Foundations v0.1.1** with eight original Markdown lessons. The candidate sources live in [the Pack source directory](../../notebooklm/packs/writing-task-2-foundations/sources/) and are published under the repository-wide MIT license. The v0.1.1 Pack and Edition release the MIT metadata correction. Any earlier v0.1.0 release is superseded; use the highest stable version shown in the public catalog.
+The first public candidate is **IELTS Writing Task 2 Foundations v0.1.1**, containing eight original Markdown lessons. The sources live in [the Pack source directory](../../notebooklm/packs/writing-task-2-foundations/sources/) and are licensed under the repository-wide MIT license. The earlier [Pack v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-foundations-v0.1.0) and [Edition v0.1.0](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-v0.1.0) were published with an incorrect CC BY 4.0 metadata declaration and are superseded. Do not use v0.1.0; use the corrected [Pack v0.1.1](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-foundations-v0.1.1) and [Edition v0.1.1](https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-v0.1.1) once the release workflow publishes them. Follow the [learner guide](learner-guide.md) to import the Markdown sources. Compatibility remains `not_tested` until a real NotebookLM acceptance run is recorded.
 
 ## Product contract
 
@@ -45,8 +45,8 @@ Writing, Speaking, Reading, Listening, Vocabulary, and Study Planning will be in
 All original project-authored Skills and learning content are licensed under MIT and may be included in public NotebookLM Packs without separate legal or educational approval. Third-party, official IELTS, paid-course, and user-supplied material remains excluded unless independently licensed for the intended use.
 
 ## Current availability
-- Public downloadable Pack: not yet available.
-- GitHub Pages catalog: deployed at https://mojtaba-arvin.github.io/open-ielts-strategy/; the catalog currently has no approved public Packs.
-- GitHub Release: not yet published. NotebookLM Release preflight is healthy, but no approved Pack/Edition is registered, so release is correctly skipped.
+- Public downloadable Pack: v0.1.0 is superseded; corrected MIT-licensed v0.1.1 awaits the release workflow.
+- GitHub Pages catalog: deployed at https://mojtaba-arvin.github.io/open-ielts-strategy/; it will refresh after the v0.1.1 Release succeeds.
+- GitHub Releases: v0.1.0 Edition/Pack releases exist but are superseded by the pending MIT-licensed v0.1.1 versions.
 - Drive sync: implemented as an optional Google Drive v3 adapter; live user-authorized OAuth and NotebookLM refresh acceptance remain pending in [Issue #597](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/597).
 - Official Gemini Notebook API adapter: implemented as an optional personal-account integration; OAuth and explicit user authorization are required. No live user credentials are stored or tested in CI.
