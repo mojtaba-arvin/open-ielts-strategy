@@ -50,7 +50,7 @@ def _require_text(value, field: str) -> str:
 
 def _validate_evidence_ref(value, source_id: str) -> str:
     reference = _require_text(value, "rights.evidence_ref")
-    if reference == "project-license:CC-BY-4.0" or re.fullmatch(r"rights-record:[A-Za-z0-9][A-Za-z0-9._:-]*", reference):
+    if reference == "project-license:MIT" or re.fullmatch(r"rights-record:[A-Za-z0-9][A-Za-z0-9._:-]*", reference):
         return reference
     try:
         parsed = urlsplit(reference)
@@ -110,7 +110,7 @@ def _safe_file(base: Path, relative: str, field: str) -> tuple[Path, str]:
 def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -> dict:
     """Validate first-party project content without inventing external approval gates.
 
-    Original NotebookLM content is released under the project's CC-BY-4.0 grant.
+    Original project-authored NotebookLM content is released under the repository-wide MIT license.
     Third-party, user-supplied, public-domain, and derived content retain explicit
     source-specific evidence and review requirements.
     """
