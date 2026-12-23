@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "source_id": "lsn-007",
+  "title": "Review listening notes without overclaiming",
+  "path": "sources/lsn-007.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "lsn-000",
+    "lsn-002",
+    "lsn-003",
+    "lsn-004",
+    "lsn-005",
+    "lsn-006"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "577c4a04dbb5c107a6d7ec70d5087df160b018c84d08356fe29307b9b513fb06",
+    "scope": {
+      "content_digest": "577c4a04dbb5c107a6d7ec70d5087df160b018c84d08356fe29307b9b513fb06",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "listening-strategy"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}
