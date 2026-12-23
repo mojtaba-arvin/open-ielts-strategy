@@ -3811,7 +3811,10 @@
       "distinguishes_medical_sense": 1,
       "checks_context": 1,
       "checks_tone": 1
-    }
+    },
+    "source_ids": [
+      "TR-1601"
+    ]
   },
   {
     "id": "speaking-switch-off-breather-recharge-distinction",
@@ -5948,7 +5951,8 @@
     "category": "behavioral",
     "source_ids": [
       "YT-bIcuBCAV-mA",
-      "TR-1575"
+      "TR-1575",
+      "TR-1616"
     ],
     "input": "A candidate answers a Speaking Part 3 question about technology and uses a term from their IT job that a general listener may not recognize. They ask whether they should avoid all technical vocabulary or expect the examiner to ask what it means.",
     "expected": "Explain that a relevant specialist term can be used, but the candidate should add a brief plain-English explanation or example when needed so the meaning is accessible. They should not overload the answer with unexplained jargon or rely on a follow-up clarification to make the point understandable.",
