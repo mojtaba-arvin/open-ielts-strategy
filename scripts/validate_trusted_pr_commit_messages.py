@@ -127,7 +127,10 @@ def publish_check(
         external_id=f"trusted-commit-message:{run_id}:{attempt}:{number}",
         text="\n".join(errors),
     )
-    return api_request(repository, token, "check-runs", method="POST", payload=payload)
+    result = api_request(repository, token, "check-runs", method="POST", payload=payload)
+    if not isinstance(result, dict):
+        raise RuntimeError("GitHub check-run creation returned a malformed response")
+    return result
 
 
 def main() -> int:
