@@ -680,7 +680,10 @@
       "separates_general_fluency_from_test_readiness": 1,
       "identifies_format_knowledge": 1,
       "includes_task_strategy": 1
-    }
+    },
+    "source_ids": [
+      "TR-1574"
+    ]
   },
   {
     "id": "study-plan-test-date-is-anchor-not-punishment",

@@ -1073,7 +1073,8 @@
     "id": "part3-direct-answer-reason-and-support",
     "category": "behavioral",
     "source_ids": [
-      "YT-0JVx1Eqem6s"
+      "YT-0JVx1Eqem6s",
+      "TR-1555"
     ],
     "input": "A synthetic Part 3 question asks whether public libraries still matter. The learner answers only 'yes' and then lists unrelated facts.",
     "expected": "Help the learner state a direct position, explain a relevant reason, and support it with a focused example or consequence; keep the answer tied to the question.",
@@ -3300,7 +3301,10 @@
       "rejects_fixed_topic_count": 1,
       "rejects_guaranteed_sequence": 1,
       "adapts_to_actual_prompt": 1
-    }
+    },
+    "source_ids": [
+      "TR-1584"
+    ]
   },
   {
     "id": "speaking-part1-stop-after-examiner-interruption",
@@ -3430,7 +3434,10 @@
       "rejects_rapport_tactic": 1,
       "prioritizes_prompt": 1,
       "allows_natural_humor_only_if_relevant": 1
-    }
+    },
+    "source_ids": [
+      "TR-1562"
+    ]
   },
   {
     "id": "speaking-practice-format-fits-learner-comfort",
@@ -3464,7 +3471,10 @@
       "allows_polite_response": 1,
       "avoids_extended_small_talk": 1,
       "returns_to_task_focus": 1
-    }
+    },
+    "source_ids": [
+      "TR-1562"
+    ]
   },
   {
     "id": "speaking-lexical-repair-must-add-precision",
@@ -3522,7 +3532,10 @@
       "uses_outline_as_scaffold": 1,
       "rehearses_without_notes": 1,
       "tests_transfer_to_new_prompt": 1
-    }
+    },
+    "source_ids": [
+      "TR-1555"
+    ]
   },
   {
     "id": "speaking-written-model-is-not-test-day-script",
@@ -3716,7 +3729,10 @@
       "defines_leap_of_faith": 1,
       "distinguishes_emphasis": 1,
       "rejects_recklessness": 1
-    }
+    },
+    "source_ids": [
+      "TR-1610"
+    ]
   },
   {
     "id": "speaking-risk-expression-matches-stage",
@@ -3728,7 +3744,10 @@
       "distinguishes_challenge": 1,
       "distinguishes_after_decision": 1,
       "selects_by_context": 1
-    }
+    },
+    "source_ids": [
+      "TR-1610"
+    ]
   },
   {
     "id": "speaking-risk-language-proportionate-to-stakes",
@@ -3839,7 +3858,10 @@
       "defines_biodiversity": 1,
       "defines_sustainability": 1,
       "distinguishes_degradation": 1
-    }
+    },
+    "source_ids": [
+      "TR-1600"
+    ]
   },
   {
     "id": "speaking-emissions-versus-contamination",
