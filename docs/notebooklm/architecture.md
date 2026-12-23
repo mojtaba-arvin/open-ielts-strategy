@@ -117,11 +117,11 @@ The first public release should be deliberately small: one fully reviewed and ri
 
 ## 10. Rights, privacy, and trust
 
-Original project-authored Skills and editorial content are covered by the repository-wide MIT license and may be adapted into public Packs. Third-party and user-supplied material remains excluded unless independently licensed.
+Original project-authored Skills and editorial content, plus derivatives whose complete `derived_from` set resolves to repository files, are covered by the repository-wide MIT license and may be adapted into public Packs. Third-party and user-supplied material remains excluded unless independently licensed.
 
 No private learner submissions, transcripts, ChatGPT conversations, personal progress, Google tokens, or confidential permission evidence belong in the public repository or release assets. Third-party source URLs do not authorize copying. Original examples should be synthetic and must not reproduce protected test materials.
 
-The publisher validates the MIT license declaration, exact source digest, Pack scope, inventory, and deterministic outputs. It does not impose separate legal, educational, privacy, or publication sign-offs on first-party original content. Automated secret/private-data checks remain mandatory.
+The publisher validates the MIT license declaration, exact source digest, Pack scope, inventory, and deterministic outputs. It does not impose separate legal, educational, privacy, or publication sign-offs on first-party original or project-derived content. Automated secret/private-data checks remain mandatory.
 
 ## 11. Optional integration adapters
 
