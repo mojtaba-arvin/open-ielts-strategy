@@ -2,7 +2,7 @@
 
 - Product: Open IELTS Strategy — NotebookLM Learning Edition.
 - Contract version: 1.
-- Status: nine public Pack Releases exist. All 20 historical GitHub Releases currently report `immutable: false`; they are versioned but mutable. Future Releases must be GitHub-immutable after repository enforcement is enabled. NotebookLM compatibility remains a separate manual acceptance state.
+- Status: nine public Pack Releases exist. As of 2026-12-23, all 20 historical GitHub Releases reported `immutable: false`; they are versioned but mutable. Future Releases must be GitHub-immutable after repository enforcement is enabled. NotebookLM compatibility remains a separate manual acceptance state.
 - Owner: Open IELTS Strategy repository maintainers.
 
 ## 1. Product promise
