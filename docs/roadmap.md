@@ -165,6 +165,6 @@ This section supersedes earlier dated delivery snapshots where their status diff
 
 ### Current automation verification
 
-- Main CI completed successfully for commit `01a75dddf07ebb9a7743c410202c5c1594dea5dd` in [run #51353419791](https://github.com/mojtaba-arvin/open-ielts-strategy/actions/runs/51353419791).
+- The latest verified default-branch snapshot is `77b462e065c54b5588c42e9897469b70b3b6f343` (merged PR [#788](https://github.com/mojtaba-arvin/open-ielts-strategy/pull/788)). Main CI [run #51383909528](https://github.com/mojtaba-arvin/open-ielts-strategy/actions/runs/51383909528) completed successfully, including the full `validate` job and unit tests; the Release-derived NotebookLM Pages build and deployment both completed successfully in [run #51383909675](https://github.com/mojtaba-arvin/open-ielts-strategy/actions/runs/51383909675).
 - The trusted commit-message workflow is now required alongside the main validation check by the active `Protect main` ruleset, as recorded by merged PR [#782](https://github.com/mojtaba-arvin/open-ielts-strategy/pull/782).
 - Branch cleanup is governed separately by the pinned Gateway GH-005 lifecycle contract. A queued request or preview is not proof of deletion; record only terminal Gateway results and independent ref-absence read-back.
