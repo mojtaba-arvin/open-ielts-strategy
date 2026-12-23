@@ -6,7 +6,7 @@ This product is designed to make original, MIT-licensed project-authored IELTS l
 
 ## First Pack candidate
 
-The initial Edition registers **IELTS Writing Task 2 Foundations v0.1.0** with eight original Markdown lessons. The candidate sources live in [the Pack source directory](../../notebooklm/packs/writing-task-2-foundations/sources/) and are published under the repository-wide MIT license. The public catalog and immutable Release assets are generated after the Edition change reaches `main`.
+The initial Edition registers **IELTS Writing Task 2 Foundations v0.1.1** with eight original Markdown lessons. The candidate sources live in [the Pack source directory](../../notebooklm/packs/writing-task-2-foundations/sources/) and are published under the repository-wide MIT license. The v0.1.1 Pack and Edition release the MIT metadata correction. Any earlier v0.1.0 release is superseded; use the highest stable version shown in the public catalog.
 
 ## Product contract
 
