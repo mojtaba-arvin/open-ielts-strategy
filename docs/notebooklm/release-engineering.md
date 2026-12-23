@@ -67,7 +67,7 @@ The workflow:
 - dispatches the Pages workflow after successful publication so the public catalog is rebuilt from the newest immutable Pack Releases;
 - pins checkout and attestation actions to immutable commit SHAs;
 - does not push commits or modify main;
-- requires explicit separate source-level publication approval before asset generation.
+- uses the repository-wide MIT license for first-party original content and automated integrity/privacy/security checks; no separate legal, educational, or publication approval is required.
 
 Configure the notebooklm-release Environment with main-branch deployment restrictions and required reviewers where the repository's plan and settings permit. GitHub Releases and their assets are public.
 
