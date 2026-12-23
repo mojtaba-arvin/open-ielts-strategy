@@ -241,6 +241,8 @@ def publish_release(
         "--notes-file",
         str(notes),
     ]
+    # With assets attached, gh release create uploads them to a draft and publishes only after upload completes.
+    # The API read below verifies that publication finished and GitHub marked the Release immutable.
     run(command, cwd=cwd)
     verification = run(
         ["gh", "api", "repos/" + os.environ["GITHUB_REPOSITORY"] + "/releases/tags/" + tag],
