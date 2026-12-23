@@ -235,6 +235,34 @@ class NotebookLMPublisherTests(unittest.TestCase):
             with self.assertRaisesRegex(PublicationError, "public distribution"):
                 build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
 
+    def test_project_derived_content_uses_mit_without_manual_approvals(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary) / "repo"
+            fixture(root)
+            skill = root / "skills" / "ielts-writing-feedback" / "SKILL.md"
+            skill.parent.mkdir(parents=True)
+            skill.write_text("# Project-owned Skill\n", encoding="utf-8")
+            metadata = root / "notebooklm/packs/writing/metadata/wrt-001.json"
+            record = json.loads(metadata.read_text(encoding="utf-8"))
+            record["content_origin"] = "derived"
+            record["derived_from"] = ["project:skills/ielts-writing-feedback/SKILL.md"]
+            record["rights"]["publication_status"] = "covered_by_project_license"
+            operations = ["transform_or_adapt", "redistribute_derived_content"]
+            record["rights"]["permitted_operations"] = operations
+            record["rights"]["scope"]["permitted_operations"] = operations
+            record.pop("content_review")
+            record.pop("privacy_review")
+            record.pop("publication_approval")
+            write_json(metadata, record)
+            result = build_pack(root, "writing", Path(temporary) / "out", "a" * 40)
+            manifest = json.loads((Path(result["directory"]) / "manifest.json").read_text(encoding="utf-8"))
+            source = manifest["sources"][0]
+            self.assertEqual(source["content_origin"], "derived")
+            self.assertEqual(source["rights_status"], "covered_by_project_license")
+            self.assertEqual(source["educational_review_status"], "not_required_first_party")
+            self.assertEqual(source["privacy_review_status"], "automated_checks_only")
+            self.assertEqual(source["publication_approval_status"], "covered_by_project_license")
+
     def test_derived_content_requires_explicit_adaptation_rights(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary) / "repo"
