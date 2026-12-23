@@ -6,36 +6,23 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from validate_trusted_pr_commit_messages import (  # noqa: E402
     build_check_run_payload,
     is_current_open_pr,
-    select_pull_requests,
+    matching_open_prs,
+    select_pull_request_head,
 )
 
 
 class TrustedCommitMessageWorkflowTests(unittest.TestCase):
     def test_non_pr_workflow_run_is_ignored(self):
-        head_sha, numbers = select_pull_requests({"workflow_run": {"event": "push"}})
+        head_sha = select_pull_request_head({"workflow_run": {"event": "push"}})
         self.assertEqual(head_sha, "")
-        self.assertEqual(numbers, [])
 
-    def test_pull_request_run_requires_exact_sha_and_associated_pr(self):
-        with self.assertRaisesRegex(RuntimeError, "no associated PR"):
-            select_pull_requests({
-                "workflow_run": {
-                    "event": "pull_request",
-                    "head_sha": "a" * 40,
-                    "pull_requests": [],
-                }
-            })
-
-    def test_pull_request_refs_are_deduplicated(self):
-        head_sha, numbers = select_pull_requests({
-            "workflow_run": {
-                "event": "pull_request",
-                "head_sha": "a" * 40,
-                "pull_requests": [{"number": 17}, {"number": 17}, {"number": 18}],
-            }
-        })
-        self.assertEqual(head_sha, "a" * 40)
-        self.assertEqual(numbers, [17, 18])
+    def test_pull_request_run_requires_exact_sha(self):
+        with self.assertRaisesRegex(RuntimeError, "no valid PR head SHA"):
+            select_pull_request_head({"workflow_run": {"event": "pull_request"}})
+        self.assertEqual(
+            select_pull_request_head({"workflow_run": {"event": "pull_request", "head_sha": "a" * 40}}),
+            "a" * 40,
+        )
 
     def test_current_pr_must_be_open_on_exact_head_and_default_base(self):
         pull = {
@@ -47,6 +34,16 @@ class TrustedCommitMessageWorkflowTests(unittest.TestCase):
         self.assertFalse(is_current_open_pr(pull, "b" * 40, "main"))
         self.assertFalse(is_current_open_pr({**pull, "state": "closed"}, "a" * 40, "main"))
         self.assertFalse(is_current_open_pr({**pull, "base": {"ref": "release"}}, "a" * 40, "main"))
+
+    def test_commit_association_filters_stale_closed_and_non_default_base_prs(self):
+        expected = "a" * 40
+        pulls = [
+            {"number": 17, "state": "open", "head": {"sha": expected}, "base": {"ref": "main"}},
+            {"number": 18, "state": "open", "head": {"sha": "b" * 40}, "base": {"ref": "main"}},
+            {"number": 19, "state": "closed", "head": {"sha": expected}, "base": {"ref": "main"}},
+            {"number": 20, "state": "open", "head": {"sha": expected}, "base": {"ref": "release"}},
+        ]
+        self.assertEqual([p["number"] for p in matching_open_prs(pulls, expected, "main")], [17])
 
     def test_check_run_is_published_on_exact_pr_head(self):
         payload = build_check_run_payload(
