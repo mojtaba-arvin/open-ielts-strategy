@@ -107,11 +107,34 @@ def _safe_file(base: Path, relative: str, field: str) -> tuple[Path, str]:
     return resolved, pure.as_posix()
 
 
-def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -> dict:
-    """Validate first-party project content without inventing external approval gates.
+def _is_project_derived(derived_from: list, root: Path, source_id: str) -> bool:
+    """Return true only when every derived source resolves to a real repository file."""
+    if not all(isinstance(item, str) and item.startswith("project:") for item in derived_from):
+        return False
+    root_resolved = root.resolve(strict=True)
+    for reference in derived_from:
+        relative = PurePosixPath(reference.removeprefix("project:"))
+        if not relative.parts or relative.is_absolute() or ".." in relative.parts:
+            raise PublicationError(f"{source_id}: unsafe project-derived source reference")
+        candidate = root.joinpath(*relative.parts)
+        if candidate.is_symlink():
+            raise PublicationError(f"{source_id}: project-derived source must not be a symlink")
+        try:
+            resolved = candidate.resolve(strict=True)
+            resolved.relative_to(root_resolved)
+        except (OSError, ValueError) as exc:
+            raise PublicationError(f"{source_id}: project-derived source does not exist inside the repository") from exc
+        if not resolved.is_file():
+            raise PublicationError(f"{source_id}: project-derived source must be a regular file")
+    return True
 
-    Original project-authored NotebookLM content is released under the repository-wide MIT license.
-    Third-party, user-supplied, public-domain, and derived content retain explicit
+
+def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str, root: Path) -> dict:
+    """Validate project-owned MIT content without inventing external approval gates.
+
+    Original content and derivatives whose complete source set resolves to
+    repository files are covered by the repository-wide MIT license. Third-party,
+    user-supplied, public-domain, and externally derived content retain
     source-specific evidence and review requirements.
     """
     source_id = source.get("source_id", "source")
@@ -123,7 +146,7 @@ def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -
     if origin == "derived":
         if not isinstance(derived_from, list) or not derived_from or any(not isinstance(item, str) or not item.strip() for item in derived_from):
             raise PublicationError(f"{source_id}: derived_from must list source references")
-        project_derived = all(item.startswith("project:") for item in derived_from)
+        project_derived = _is_project_derived(derived_from, root, source_id)
     else:
         project_derived = False
     first_party_project = origin == "original" or project_derived
@@ -404,7 +427,7 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
                 raise PublicationError(f"{source_id}: explicit private learner data marker detected")
 
         digest = _sha256(raw)
-        rights = _validate_rights(source, digest, edition_id, pack_id)
+        rights = _validate_rights(source, digest, edition_id, pack_id, root)
         words = _word_count(text)
         if words < 1:
             raise PublicationError(f"{source_id}: source must contain at least one word")
