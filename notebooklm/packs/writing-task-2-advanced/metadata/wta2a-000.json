@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "source_id": "wta2a-000",
+  "title": "Advanced IELTS Writing Task 2 — start here",
+  "path": "sources/wta2a-000.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "wta2a-001",
+    "wta2a-002",
+    "wta2a-003",
+    "wta2a-004",
+    "wta2a-005",
+    "wta2a-006"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "cb2a470c8553ede351ab8479c22d72165a36f393d7b3c9d976e7298306a9af56",
+    "scope": {
+      "content_digest": "cb2a470c8553ede351ab8479c22d72165a36f393d7b3c9d976e7298306a9af56",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "writing-task-2-advanced"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}

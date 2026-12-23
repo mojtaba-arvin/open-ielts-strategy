@@ -1,10 +1,11 @@
 {
   "schema_version": 1,
   "edition_id": "notebooklm",
-  "version": "0.2.0",
-  "release_notes": "Minor release: add the IELTS Writing Task 1 Pack covering Academic visual reports and General Training letters. The Writing Task 2 Foundations Pack remains available.",
+  "version": "0.3.0",
+  "release_notes": "Minor release: add the IELTS Writing Task 2 Advanced Pack as a companion to Writing Task 2 Foundations and Writing Task 1. The Edition now includes three independently versioned Packs.",
   "packs": [
     "writing-task-2-foundations",
-    "writing-task-1"
+    "writing-task-1",
+    "writing-task-2-advanced"
   ]
 }

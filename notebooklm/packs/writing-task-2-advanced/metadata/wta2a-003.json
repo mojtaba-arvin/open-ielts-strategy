@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "source_id": "wta2a-003",
+  "title": "Use examples and counterarguments responsibly",
+  "path": "sources/wta2a-003.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "wta2a-002",
+    "wta2a-004",
+    "wta2a-006"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "c991140362e0ad02a5e52dc17918e6363a6287d1312f1a3b0b8f968c1ec892cf",
+    "scope": {
+      "content_digest": "c991140362e0ad02a5e52dc17918e6363a6287d1312f1a3b0b8f968c1ec892cf",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "writing-task-2-advanced"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}
