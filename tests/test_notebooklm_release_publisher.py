@@ -16,6 +16,7 @@ from scripts.notebooklm.publish_releases import (
     publish_release,
     remote_tag_exists,
     verify_checksum_file,
+    normalize_release_notes,
 )
 
 
@@ -296,6 +297,50 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                         root,
                     )
                 )
+
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
+    def test_existing_pack_release_ignores_only_pack_source_commit_line(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            notes.write_text(
+                "# Pack release\n\n- Pack source commit: " + "a" * 40
+                + "\n\nRelease notes\n",
+                encoding="utf-8",
+            )
+            response = SimpleNamespace(
+                returncode=0,
+                stdout=json.dumps({
+                    "tag_name": "notebooklm-writing-v1.0.0",
+                    "name": "notebooklm: writing v1.0.0",
+                    "body": "# Pack release\n\n- Pack source commit: " + "b" * 40
+                    + "\n\nRelease notes\n",
+                }),
+                stderr="",
+            )
+            with patch("scripts.notebooklm.publish_releases.run", return_value=response):
+                self.assertTrue(
+                    existing_release_metadata_matches(
+                        "notebooklm-writing-v1.0.0",
+                        "notebooklm: writing v1.0.0",
+                        notes,
+                        root,
+                    )
+                )
+
+    def test_release_note_normalization_keeps_non_provenance_lines_strict(self):
+        current = (
+            "# Pack release\n\n- Pack source commit: " + "a" * 40
+            + "\n\nRelease notes\n- Changed source IDs: none\n"
+        )
+        previous = (
+            "# Pack release\n\n- Pack source commit: " + "b" * 40
+            + "\n\nRelease notes\n- Changed source IDs: wrt-001\n"
+        )
+        self.assertNotEqual(
+            normalize_release_notes(current),
+            normalize_release_notes(previous),
+        )
 
     @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
     def test_existing_release_metadata_mismatch_is_not_treated_as_identical(self):
