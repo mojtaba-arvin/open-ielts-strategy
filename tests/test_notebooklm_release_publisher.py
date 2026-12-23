@@ -389,6 +389,31 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                     )
                 )
 
+            original_body = json.loads(response.stdout)["body"]
+            for changed_body in (
+                original_body.replace(
+                    "Pack source commit: " + "a" * 40,
+                    "Pack source commit: " + "b" * 40,
+                ),
+                original_body.replace(
+                    "Release notes stay strict.", "Changed release notes."
+                ),
+            ):
+                response.stdout = json.dumps({
+                    "tag_name": "notebooklm-writing-task-2-foundations-v0.1.1",
+                    "name": "notebooklm: writing-task-2-foundations v0.1.1",
+                    "body": changed_body,
+                })
+                with patch("scripts.notebooklm.publish_releases.run", return_value=response):
+                    self.assertFalse(
+                        existing_release_metadata_matches(
+                            "notebooklm-writing-task-2-foundations-v0.1.1",
+                            "notebooklm: writing-task-2-foundations v0.1.1",
+                            notes,
+                            root,
+                        )
+                    )
+
     @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
     def test_existing_release_metadata_mismatch_is_not_treated_as_identical(self):
         with tempfile.TemporaryDirectory() as temporary:
