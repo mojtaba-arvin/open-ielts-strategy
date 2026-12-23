@@ -9,7 +9,7 @@ All original project-authored Pack content is licensed under the repository-wide
 ## 1. Download and prepare the Pack
 
 1. Open the public [Learning Edition catalog](https://mojtaba-arvin.github.io/open-ielts-strategy/).
-2. Choose the Pack matching the skill you want to improve, such as Writing. The initial Edition includes **IELTS Writing Task 2 Foundations**: eight original lessons covering task analysis, thesis, idea development, coherence, vocabulary, grammar, and practice.
+2. Choose the Pack matching the task you want to practise. The Edition includes **IELTS Writing Task 2 Foundations** and **IELTS Writing Task 1**. The Task 1 Pack covers Academic visual reports and General Training letters; choose the path matching the prompt. Each Pack has its own version and source inventory.
 3. Open its GitHub Release and read the scope, version, changelog, and license.
 4. Download the Pack ZIP asset. If a checksum asset is provided, verify the ZIP against it before importing.
 5. Extract the ZIP on your computer. NotebookLM imports the Markdown source files; do not try to upload the ZIP itself.
@@ -21,9 +21,9 @@ If the catalog has no published Pack yet, use the repository's existing [Chat-fi
 
 1. Open [NotebookLM / Gemini Notebook](https://notebook.google.com/) and sign in.
 2. Select **Create new notebook**.
-3. Give it a focused name, for example `IELTS — Writing Task 2 — Pack vX.Y.Z`.
-4. Start with one skill or one coherent study goal. Keep Writing, Speaking, Reading, and Listening in separate Notebooks so questions stay focused.
-5. Add a short goal in the opening Chat, such as: “Help me study Writing Task 2 using only the sources in this Notebook. Start by mapping the learning path and identifying prerequisites.”
+3. Give it a focused name, for example `IELTS — Writing Task 1 — Pack vX.Y.Z` or `IELTS — Writing Task 2 — Pack vX.Y.Z`.
+4. Start with one skill or one coherent study goal. Keep Task 1 and Task 2 in separate Notebooks, and keep Speaking, Reading, and Listening separate so questions stay focused.
+5. Add a short goal in the opening Chat, such as: “Help me study Writing Task 1 using only the sources in this Notebook. First identify whether my task is an Academic visual report or a General Training letter, then map the relevant learning path.”
 
 A Notebook is an independent source collection. Do not expect one Notebook to automatically search sources stored in another Notebook.
 
@@ -37,7 +37,7 @@ A Notebook is an independent source collection. Do not expect one Notebook to au
 6. Keep the **Start Here** source selected. It explains the Pack's learning order and how its sources fit together.
 7. For a first session, select only the sources for the current subtopic rather than asking a question across every source.
 
-The current Google help page lists Markdown (`.md`) as a supported source type. This Pack contains eight Markdown sources, within the documented 50-source limit for free accounts; uploaded files are subject to a 200 MB per-file limit. These limits and availability can change, so check the [official source-type and usage guidance](https://support.google.com/gemininotebook/answer/16215270) and the limits shown in your own account.
+The current Google help page lists Markdown (`.md`) as a supported source type. The Writing Task 2 Foundations Pack contains eight Markdown sources and the Writing Task 1 Pack contains seven; both are within the documented 50-source limit for free accounts; uploaded files are subject to a 200 MB per-file limit. These limits and availability can change, so check the [official source-type and usage guidance](https://support.google.com/gemininotebook/answer/16215270) and the limits shown in your own account.
 
 ## 4. Configure Chat for learning
 
@@ -78,6 +78,10 @@ Work through one concept at a time:
 **Review my Writing Task 2 essay**
 
 > Review the essay I provide using the Writing sources selected in this Notebook. Separate task response, position/development, paragraph coherence, vocabulary precision, and grammatical control. Quote short phrases from my essay as evidence. Explain the reason for each issue and give a focused revision task. Do not claim an official IELTS band score.
+
+**Review my Writing Task 1 response**
+
+> First classify my prompt as Academic or General Training. For an Academic visual, check whether my overview and selected details match the supplied visual, preserve units and time periods, and avoid unsupported causes. For a letter, check purpose, reader, every required point, and register. Separate factual errors from stylistic alternatives, explain each important issue, and do not claim an official IELTS band score.
 
 **Find recurring errors**
 
