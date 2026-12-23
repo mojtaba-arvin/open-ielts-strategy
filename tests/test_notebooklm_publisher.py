@@ -523,6 +523,8 @@ class NotebookLMPublisherTests(unittest.TestCase):
         combined_text = "\n".join(combined).lower()
         self.assertIn("synthetic", combined_text)
         self.assertIn("not given", combined_text)
+        self.assertIn("yes / no / not given", combined_text)
+        self.assertIn("matching sentence endings", combined_text)
         self.assertIn("evidence-first", combined_text)
 
         with tempfile.TemporaryDirectory() as temporary:
