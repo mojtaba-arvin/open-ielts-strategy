@@ -1,4 +1,3 @@
-import json
 import hashlib
 import json
 import tempfile
@@ -13,6 +12,7 @@ from scripts.notebooklm.publish_releases import (
     asset_path,
     existing_asset_matches,
     existing_edition_archive_matches,
+    existing_release_metadata_matches,
     publish_release,
     remote_tag_exists,
     verify_checksum_file,
