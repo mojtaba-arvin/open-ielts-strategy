@@ -1,9 +1,10 @@
 {
   "schema_version": 1,
   "edition_id": "notebooklm",
-  "version": "0.1.1",
-  "release_notes": "Patch release: publish the first Writing Task 2 Foundations Pack with repository-wide MIT licensing and corrected machine-readable publication metadata. No learning source content changed.",
+  "version": "0.2.0",
+  "release_notes": "Minor release: add the IELTS Writing Task 1 Pack covering Academic visual reports and General Training letters. The Writing Task 2 Foundations Pack remains available.",
   "packs": [
-    "writing-task-2-foundations"
+    "writing-task-2-foundations",
+    "writing-task-1"
   ]
 }
