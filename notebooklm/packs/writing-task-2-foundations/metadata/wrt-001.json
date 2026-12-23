@@ -12,7 +12,10 @@
   "rights": {
     "publication_status": "approved",
     "permitted_operations": [
-      "redistribute_source"
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
     ],
     "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
     "license_expression": "CC-BY-4.0",
@@ -35,7 +38,10 @@
         "public"
       ],
       "permitted_operations": [
-        "redistribute_source"
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
       ],
       "valid_from": "2026-12-23T00:00:00Z",
       "expires_at": null
