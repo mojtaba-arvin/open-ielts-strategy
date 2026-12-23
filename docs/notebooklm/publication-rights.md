@@ -46,6 +46,42 @@ grant.
 Third-party, user-supplied, and source-derived material remains under the
 source-specific rules below. A citation is provenance, not permission.
 
+## 2. First-party NotebookLM content — standing project grant
+
+**This section supersedes any conflicting blanket approval requirement below for
+content whose metadata has `content_origin: original`.**
+
+Original learning sources authored specifically for `notebooklm/packs/**` are
+covered by the project's standing **CC BY 4.0** publication grant in
+[`LICENSE-CONTENT`](../../LICENSE-CONTENT). The publisher recognizes the exact
+declaration `license_expression: CC-BY-4.0` and
+`evidence_ref: project-license:CC-BY-4.0`.
+
+For this first-party original content:
+- no external rights-holder confirmation, separate legal review, manual rights
+  reviewer, educational sign-off, privacy sign-off, or per-source publication
+  approval is required as a routine release prerequisite;
+- the source records its first-party origin, CC BY 4.0 grant, exact digest,
+  Pack/Edition scope, and public Markdown/ZIP distribution;
+- normal engineering quality controls still apply: original/synthetic examples,
+  factual checks, schema and inventory validation, secret/private-data scans,
+  and passing CI;
+- a merged change to the protected default branch is the publication decision
+  for content covered by this standing grant;
+- if concrete evidence indicates third-party copying, user-supplied content,
+  personal data, credentials, or uncertain ownership, isolate that specific
+  source and review or replace it. Do not block unrelated first-party sources.
+
+AI-assisted authorship is not by itself a rights defect and must never trigger a
+generic legal hold. AI assistance also does not establish originality: content
+must be independently authored and screened for recognizable third-party
+expression. No claim is made that every AI output is copyrightable in every
+jurisdiction; the project grant applies to the extent the project has rights to
+grant.
+
+Third-party, user-supplied, and source-derived material remains under the
+source-specific rules below. A citation is provenance, not permission.
+
 ## 2. Current repository baseline
 
 The root MIT license applies to software only. LICENSE-CONTENT reserves original Skills, editorial text, evaluation rubrics, and project-authored learning content unless a file has a different explicit license. Therefore:
