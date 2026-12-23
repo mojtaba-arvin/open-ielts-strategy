@@ -91,6 +91,17 @@ class NotebookLMImportPageTests(unittest.TestCase):
         with self.assertRaisesRegex(ImportPageError, "unmanifested"):
             render_import_page(PACK, VERSION, archive_bytes(extra_entries=[("sources/extra.md", "# Extra")]), "https://example.test/import/")
 
+    def test_metadata_is_escaped_in_html_attributes(self):
+        pack = {
+            **PACK,
+            "description": 'quoted " metadata',
+            "language": 'en" onload="alert(1)',
+        }
+        page = render_import_page(pack, VERSION, archive_bytes(), "https://example.test/import/")
+        self.assertIn('content="quoted &quot; metadata"', page)
+        self.assertIn('<html lang="en&quot; onload=&quot;alert(1)">', page)
+        self.assertNotIn('<html lang="en" onload=', page)
+
     def test_invalid_archive_blocks_page(self):
         with self.assertRaisesRegex(ImportPageError, "invalid Pack ZIP"):
             render_import_page(PACK, VERSION, b"not a zip", "https://example.test/import/")
