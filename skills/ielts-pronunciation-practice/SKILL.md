@@ -9,7 +9,7 @@ compatibility: >-
   Text-first coaching with learner-side audio practice; no external tools,
   audio storage, or automatic pronunciation scoring required.
 metadata:
-  version: 0.6.6
+  version: 0.6.7
   output_type: pronunciation-practice
   legal_status: original
   source_type: user-supplied-private-reference
