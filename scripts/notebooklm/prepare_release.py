@@ -148,7 +148,6 @@ def prepare_release(root: Path, output: Path, source_commit: str, repository: st
         notes = output / f"release-notes-{pack_id}.md"
         notes.write_text(
             f"# {pack_title}\n\n"
-            f"- Edition: {edition_id} v{edition_version}\n"
             f"- Pack: {pack_id} v{result['version']}\n"
             f"- Pack source commit: {pack_commit}\n"
             f"- Sources: {result['source_count']}\n"
