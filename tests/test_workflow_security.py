@@ -83,7 +83,7 @@ class WorkflowSecurityTests(unittest.TestCase):
     def test_runtime_concurrency_policy_matches_cost_documentation(self):
         runtime = (WORKFLOWS / "runtime-evaluation.yml").read_text()
         judge = (WORKFLOWS / "judge-calibration.yml").read_text()
-        docs = (ROOT / "docs" / "ci-cost-controls.md").read_text()
+        docs = (ROOT / "docs" / "governance" / "ci-cost-controls.md").read_text()
         self.assertIn("cancel-in-progress: true", runtime)
         self.assertIn("cancel-in-progress: false", judge)
         self.assertIn("Runtime evaluation workflow uses `cancel-in-progress: true`", docs)
@@ -98,7 +98,7 @@ class WorkflowSecurityTests(unittest.TestCase):
     def test_legacy_single_input_transcript_workflows_are_retired(self):
         self.assertFalse((WORKFLOWS / "private-transcript-audit.yml").exists())
         self.assertFalse((WORKFLOWS / "private-transcript-ollama-extraction.yml").exists())
-        docs = (ROOT / "docs" / "private-transcript-extraction.md").read_text()
+        docs = (ROOT / "docs" / "knowledge" / "private-transcript-extraction.md").read_text()
         self.assertIn("one transcript per invocation", docs)
         self.assertIn("Resumable batch utility", docs)
         self.assertIn("local private source directory", docs)
