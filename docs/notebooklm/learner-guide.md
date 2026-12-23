@@ -2,6 +2,8 @@
 
 This guide starts after you have downloaded a Pack from the [NotebookLM Learning Edition catalog](https://mojtaba-arvin.github.io/open-ielts-strategy/). It explains how to turn the Pack into a practical IELTS study workspace.
 
+All original project-authored Pack content is licensed under the repository-wide MIT license. You may reuse and adapt it under the terms in the repository's `LICENSE`; third-party materials are not covered by that grant.
+
 > The product may appear as **NotebookLM** or **Gemini Notebook** as Google's naming and interface evolve. Button labels and feature availability can differ by account, region, plan, and device. The steps below describe the desktop web experience; use desktop for the full Studio workflow.
 
 ## 1. Download and prepare the Pack
