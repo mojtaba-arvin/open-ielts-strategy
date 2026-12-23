@@ -104,6 +104,10 @@ class NotebookLMReleasePreparationTests(unittest.TestCase):
             second = prepare_release(root, Path(temporary) / "dist-b", commit)
             self.assertEqual(first["edition"]["tag"], "notebooklm-v0.1.0")
             self.assertEqual(first["packs"][0]["tag"], "notebooklm-writing-v0.1.0")
+            pack_notes_path = Path(temporary) / "dist-a" / first["packs"][0]["notes"]
+            pack_notes = pack_notes_path.read_text(encoding="utf-8")
+            self.assertNotIn("- Edition: ", pack_notes)
+            self.assertIn(f"- Pack source commit: {commit}", pack_notes)
             first_edition = Path(temporary) / "dist-a" / first["edition"]["archive"]
             second_edition = Path(temporary) / "dist-b" / second["edition"]["archive"]
             self.assertEqual(first_edition.read_bytes(), second_edition.read_bytes())
