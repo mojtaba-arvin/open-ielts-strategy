@@ -154,7 +154,7 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "1.68.82",
+      "version": "1.68.83",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
@@ -371,7 +371,7 @@
     },
     {
       "name": "ielts-study-planning",
-      "version": "0.18.9",
+      "version": "0.18.10",
       "path": "skills/ielts-study-planning/SKILL.md",
       "evals": "skills/ielts-study-planning/evals/cases.json",
       "content_origin": "original",
