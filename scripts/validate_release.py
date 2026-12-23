@@ -160,7 +160,7 @@ def validate_release_preflight(root: Path, release_tag: str | None = None) -> li
 def main():
     import json
     from pathlib import Path
-    path = Path(__file__).resolve().parents[1] / "docs/release-claims.json"
+    path = Path(__file__).resolve().parents[1] / "docs/release/release-claims.json"
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as exc:

@@ -48,6 +48,6 @@ Capture a private evidence reference, reviewer, review date, rights holder, allo
 
 ## Optional local document processing
 
-TXT and Markdown are read as UTF-8. DOCX extraction is performed from bounded XML package contents; macro-bearing archives are rejected. PDF text extraction requires the optional `documents` extra, rejects encrypted files, and enforces a page limit. Scanned PDF OCR, remote URL fetching, and cloud upload are not supported. See [Local UI and Documents](local-ui-and-documents.md).
+TXT and Markdown are read as UTF-8. DOCX extraction is performed from bounded XML package contents; macro-bearing archives are rejected. PDF text extraction requires the optional `documents` extra, rejects encrypted files, and enforces a page limit. Scanned PDF OCR, remote URL fetching, and cloud upload are not supported. See [Local UI and Documents](../legacy/local-ui-and-documents.md).
 
-SQLite backup/restore helpers produce unencrypted copies. Backups must be stored privately and protected with full-disk encryption. See [Knowledge Evaluation](knowledge-evaluation.md) for the human-review protocol and benchmark limitations.
+SQLite backup/restore helpers produce unencrypted copies. Backups must be stored privately and protected with full-disk encryption. See [Knowledge Evaluation](../evaluation/knowledge-evaluation.md) for the human-review protocol and benchmark limitations.

@@ -1,49 +1,56 @@
 # Repository folder disposition
 
-> Navigation: see the [documentation map](README.md) for the canonical, audience-oriented index. This document remains the source of truth for active versus retained repository areas.
+> Navigation: [Documentation map](README.md). This document is the source of truth for active versus retained repository areas and documentation placement.
 
-This document defines which parts of the repository support the current Chat-first Skill Workshop and which are retained legacy engineering. “Legacy” means not part of the default learner journey; it does not mean safe to delete without further work.
+“Legacy” means not part of the default learner journey. It does not mean safe to delete without a dependency, workflow, and user-impact audit.
+
+## Documentation layout
+| Path | Audience / status | Decision |
+|---|---|---|
+| `docs/README.md` | All audiences | Single canonical documentation index. |
+| `docs/quickstart.md`, `docs/chat-first-skill-workflow.md`, `docs/sample-writing-session.md`, `docs/roadmap.md` | Learners and contributors | Deliberate top-level entry points; keep in `docs/` root. |
+| `docs/folder-disposition.md` | Maintainers | Keep in `docs/` root as the documentation and repository retention policy. |
+| `docs/curation/` | Maintainers | Topic-organized historical curation, batch records, and opaque provenance ledger. |
+| `docs/evaluation/` | Maintainers / reviewers | Structural, behavioral, human-review, and retained platform evaluation protocols. |
+| `docs/governance/` | Contributors / maintainers | Repository governance, security, legal/content policy, CI, and lifecycle decisions. |
+| `docs/agent-system/`, `docs/architecture/` | Agent and platform maintainers | Skill system, runtime, orchestration, architecture, and design contracts. |
+| `docs/knowledge/` | Knowledge-system maintainers | Ingestion, retrieval, provenance, backup, and private transcript boundaries. |
+| `docs/learner/` | Learners / authors | Optional practice context and strategy playbooks; not normative Skill instructions. |
+| `docs/notebooklm/` | NotebookLM maintainers and users | Product contract, source authoring, rights, publication, sync, and acceptance. |
+| `docs/release/`, `docs/acceptance/` | Release maintainers | Release process, immutable artifact procedures, and external acceptance evidence. |
+| `docs/deployment/` | Deployment maintainers | Retained deployment and runtime operations references. |
+| `docs/legacy/` | Maintainers | Retained local CLI/UI/MCP and practice implementation references; not part of the supported first-use path. |
+
+Only the six deliberate entry-point files above belong directly in `docs/`. New topic documents must be placed in the owning domain directory, not added to the root.
 
 ## Active product surface
-
 | Path | Status | Decision |
 |---|---|---|
-| `skills/` | Active | Keep. These are the reusable product artifacts. Keep each Skill's scope and limitations accurate. |
+| `skills/` | Active | Keep. These are the reusable product artifacts and normative behavior. |
 | `templates/` | Active | Keep. Used to author Skills and define synthetic behavioral cases. |
-| `docs/quickstart.md`, `docs/chat-first-skill-workflow.md`, `docs/roadmap.md` | Active | Keep. These define the current learner journey and product direction. |
-| `docs/README.md` | Active | Keep as the single documentation navigation entry point. |
-| `docs/curation/` | Maintainer history | Keep as a topic-organized index of historical curation records. Not learner instructions and not a substitute for Skills. |
-| `docs/folder-disposition.md` | Active | Keep current. Source of truth for repository cleanup decisions. |
 | `ABOUT.md`, `README.md` | Active | Keep. Public project positioning and navigation. |
-| `LICENSE`, `LICENSE-CONTENT`, `NOTICE` | Active governance | Keep. Software and editorial-content terms must remain distinct. |
+| `LICENSE`, `LICENSE-CONTENT`, `NOTICE` | Active governance | Keep. Software and editorial-content terms remain distinct. |
 | `.github/`, `AGENTS.md`, `CONTRIBUTING.md`, commit policy files | Active governance | Keep. Protect contribution, CI, and repository integrity. |
 
 ## Retained legacy implementation
-
 | Path | Status | Decision |
 |---|---|---|
-| `open_ielts_strategy/` | Legacy runtime | Retain unchanged for now. It contains the earlier local knowledge, extraction, retrieval, publishing, evaluation, and MCP implementation. Not required by the Chat-first workflow. |
-| `schemas/` | Legacy contracts | Retain while legacy code, tests, and data formats reference them. Re-audit before removal. |
-| `registry/` | Legacy governance/data | Retain. The source registry is frozen; do not modify it as part of this pivot. |
+| `open_ielts_strategy/` | Legacy runtime | Retain unchanged for now. It contains the earlier local knowledge, extraction, retrieval, publishing, evaluation, and MCP implementation. |
+| `schemas/` | Legacy contracts | Retain while code, tests, and data formats reference them. Re-audit before removal. |
+| `registry/` | Legacy governance/data | Retain. The source registry is frozen; do not modify it as part of this documentation reorganization. |
 | `data/` | Legacy evaluation data | Retain while referenced by calibration/evaluation tooling. Synthetic data is not educational validation. |
-| `scripts/` | Legacy tooling plus repository governance | Retain. Some scripts enforce current Git/CI policies; do not remove the folder wholesale. |
-| `tests/` | Mixed active/legacy tests | Retain. Existing tests protect repository contracts. Split or retire legacy tests only with a dependency audit and explicit decision. |
-| `docs/agent-system/`, `docs/architecture/`, `docs/knowledge/` | Retained technical reference | Keep organized by technical domain; not learner onboarding. |
-| `docs/acceptance/`, `docs/evaluation/`, `docs/governance/`, `docs/release/` | Retained evidence and policy | Keep where they govern present tooling or repository policy. Reconcile stale statements when those systems change. |
-| Root-level optional engineering guides | Retained reference | Keep paths stable for now; use `docs/README.md` to route them. Move only with a complete inbound-link and dependency audit. |
-| `docs/deployment/`, `deploy/`, `Dockerfile.published-mcp`, `compose.published-mcp.yml` | Legacy deployment | Retain. No external service or production deployment is part of the current product. |
-| `skills/private-transcript-learning/`, `skills/ielts-knowledge-curator/` | Legacy/maintainer Skills | Retain pending usage and reference audit. Do not make them prerequisites for learners. |
+| `scripts/` | Mixed legacy tooling and active repository governance | Retain. Some scripts enforce current Git/CI policies; do not remove the folder wholesale. |
+| `tests/` | Mixed active/legacy tests | Retain. Split or retire tests only with a dependency audit and explicit decision. |
+| `docs/legacy/` | Retained documentation | Keep grouped and clearly labelled; do not treat it as supported learner onboarding. |
 
-## Cleanup candidates — not deleted in this pivot
-
-1. **Legacy local platform runtime:** after proving no active user-facing or governance dependency, consider moving it to a clearly named archive or a separate repository. Do not delete it now.
-2. **Legacy deployment assets:** remove only after confirming no workflow, documentation, release process, or user relies on them.
-3. **Private transcript-learning and knowledge-curator Skills:** audit references and intended audience; archive if they are no longer maintained.
-4. **Historical technical documentation:** consolidate only after checking links from code, tests, workflows, issues, and contributor instructions.
-5. **Overlapping scripts and tests:** do not infer redundancy from names. Use import/reference and workflow dependency evidence before removal.
+## Cleanup candidates — not deleted by documentation reorganization
+1. Legacy local platform runtime: consider archive/separation only after proving no active user-facing or governance dependency.
+2. Legacy deployment assets: remove only after checking workflows, docs, releases, and user reliance.
+3. Private transcript-learning and knowledge-curator Skills: audit references and intended audience before any archive decision.
+4. Historical technical documents: consolidate only after checking code, tests, workflows, issues, and contributor instructions.
+5. Overlapping scripts and tests: never infer redundancy from names.
 
 ## Non-negotiable retention constraints
-
 - Do not change `registry/sources.json` in this pivot.
 - Do not add official IELTS material, answer keys, transcripts/audio, paid course content, or unlicensed third-party text.
 - Do not commit private learner material, local SQLite data, chat logs, or personal progress.
@@ -51,5 +58,4 @@ This document defines which parts of the repository support the current Chat-fir
 - Do not claim educational effectiveness from synthetic fixtures or successful CI.
 
 ## Removal gate
-
-A future deletion or archive PR must list exact paths, show repository-wide references and workflow dependencies, explain migration/redirects where relevant, run the affected tests, and preserve useful history. Directory deletion is not authorized by this disposition document itself.
+A future deletion or archive PR must list exact paths, show repository-wide references and workflow dependencies, explain migrations/redirects where relevant, run affected tests, and preserve useful history. This document authorizes organization, not deletion of retained content.

@@ -59,3 +59,10 @@ needed again and is unavailable, ask the user to resend it.
 - **Publication-approved:** separate rights and publication authorization exists.
 
 Never use one status to imply another.
+
+
+## Retained engineering references
+
+- [Skill composition](composition.md)
+- [Orchestration](orchestration.md)
+- [Versioning](versioning.md)

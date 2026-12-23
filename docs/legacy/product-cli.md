@@ -1,6 +1,6 @@
 # Legacy: local product CLI
 
-> **Status: legacy / optional engineering.** This is not the primary product workflow and is not required to create, personalize, practice, or revise a Skill. The current supported entry point is the [Chat-first quick start](quickstart.md).
+> **Status: legacy / optional engineering.** This is not the primary product workflow and is not required to create, personalize, practice, or revise a Skill. The current supported entry point is the [Chat-first quick start](../quickstart.md).
 
 The `ielts` command and related local Knowledge Pack tooling are retained for compatibility, research, and historical continuity. They require a local Python environment and, for model-backed operations, an explicitly configured provider. Do not direct a new learner to install this stack as the first step.
 
@@ -65,4 +65,4 @@ The optional MCP STDIO/Streamable HTTP server and Docker/Compose/Kubernetes/Ngin
 - Keep private transcripts, SQLite data, backups, and reviewer notes outside Git.
 - Synthetic tests do not establish learning gains, official band accuracy, or examiner equivalence.
 
-See [folder disposition](folder-disposition.md) for the retained/legacy status of the underlying code and documentation.
+See [folder disposition](../folder-disposition.md) for the retained/legacy status of the underlying code and documentation.

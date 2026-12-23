@@ -15,7 +15,7 @@ Never combine these levels into one accuracy or quality score.
 
 ## A. Synthetic regression comparison
 
-The stable case inventory is `skills/ielts-pronunciation-practice/evals/cases.json` (35 cases; 11 registered source IDs). The matching blank result file is [pronunciation results](../templates/pronunciation-skill-evaluation-results.template.json).
+The stable case inventory is `skills/ielts-pronunciation-practice/evals/cases.json` (35 cases; 11 registered source IDs). The matching blank result file is [pronunciation results](../../templates/pronunciation-skill-evaluation-results.template.json).
 
 1. Resolve the exact Pronunciation Practice version and source IDs from `skills.lock`; supply the matching `skills/ielts-pronunciation-practice/SKILL.md` from the commit under test.
 2. Select a fixed model/version and record its identifier, date, and settings in a private experiment note. If the interface does not expose a stable version, record that limitation.

@@ -24,7 +24,7 @@ The product has three layers:
 
 ## Boundaries of the private authoring foundation
 
-- The private authoring library does not automatically publish content. Published Knowledge Pack construction and consumption are separate workflows documented in [Published Knowledge Pack v1](knowledge/published-knowledge-pack-v1.md).
+- The private authoring library does not automatically publish content. Published Knowledge Pack construction and consumption are separate workflows documented in [Published Knowledge Pack v1](published-knowledge-pack-v1.md).
 - Optional Ollama and explicitly selected HTTPS OpenAI-compatible extraction/embedding providers exist; they require explicit configuration and must not be treated as a default or silent cloud fallback. Remote embedding credentials are environment-backed and requests are bounded.
 - No automatic fact checking, educational validation, or authoritative IELTS strategy classification. Optional semantic extraction produces drafts only.
 - No automatic assertion that two cards contradict each other. Similarity is not contradiction.
@@ -235,16 +235,16 @@ Recommended execution: start A and B in parallel against shared schemas; C can i
 
 ## Current completion boundary
 
-The private authoring library has implemented local ingestion, optional structured extraction, hybrid retrieval, source-grounded playbook foundations, a loopback-only UI, bounded local document parsing, and private extraction-evaluation infrastructure. These capabilities are still a single-user local authoring system, not a hosted multi-user service. The separately published Knowledge Pack, enhanced retrieval, Practice/Study/Mentor learning runtime, and published-only MCP integration are implemented on `main`; see [Published Knowledge Pack v1](knowledge/published-knowledge-pack-v1.md) and [roadmap](roadmap.md). Educational effectiveness, qualified independent ratings, legal rights clearance for specific content, ASR/OCR, cloud sync, federated identity, and production operations are not implied by those implementations.
+The private authoring library has implemented local ingestion, optional structured extraction, hybrid retrieval, source-grounded playbook foundations, a loopback-only UI, bounded local document parsing, and private extraction-evaluation infrastructure. These capabilities are still a single-user local authoring system, not a hosted multi-user service. The separately published Knowledge Pack, enhanced retrieval, Practice/Study/Mentor learning runtime, and published-only MCP integration are implemented on `main`; see [Published Knowledge Pack v1](published-knowledge-pack-v1.md) and [roadmap](../roadmap.md). Educational effectiveness, qualified independent ratings, legal rights clearance for specific content, ASR/OCR, cloud sync, federated identity, and production operations are not implied by those implementations.
 
 
 ## Optional advanced local workflows
 
 - Structured extraction: see [Semantic Extraction](semantic-extraction.md). It is opt-in, loopback-only, exact-span validated, and always needs human review.
 - Hybrid search: see [Hybrid Retrieval](hybrid-retrieval.md). It falls back to lexical retrieval and uses only pre-installed local model weights when configured.
-- Comparison and playbook drafts: see [Strategy Playbooks](strategy-playbooks.md). Every step preserves source offsets and selection order; no conflicting advice is silently reconciled.
-- Paste-first UI and local documents: see [Local UI and Documents](local-ui-and-documents.md). The UI is loopback-only; parser limits apply.
-- Extraction evaluation: see [Knowledge Evaluation](knowledge-evaluation.md). Synthetic tests measure code behavior, not educational validity.
+- Comparison and playbook drafts: see [Strategy Playbooks](../learner/strategy-playbooks.md). Every step preserves source offsets and selection order; no conflicting advice is silently reconciled.
+- Paste-first UI and local documents: see [Local UI and Documents](../legacy/local-ui-and-documents.md). The UI is loopback-only; parser limits apply.
+- Extraction evaluation: see [Knowledge Evaluation](../evaluation/knowledge-evaluation.md). Synthetic tests measure code behavior, not educational validity.
 
 
 ## Model-generated private Strategy Drafts

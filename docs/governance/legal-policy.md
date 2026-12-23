@@ -43,7 +43,7 @@ A future open license for skill content must be selected explicitly.
 
 ## NotebookLM Edition publication policy
 
-The NotebookLM Edition has a stricter, source-level approval contract. Follow [NotebookLM Edition Publication Rights and Approval Contract](notebooklm/publication-rights.md). No source may enter a public Pack without explicit authorization for the exact adaptation and redistribution operations, a matching content digest, and separate content/rights/publication approvals.
+The NotebookLM Edition has a stricter, source-level approval contract. Follow [NotebookLM Edition Publication Rights and Approval Contract](../notebooklm/publication-rights.md). No source may enter a public Pack without explicit authorization for the exact adaptation and redistribution operations, a matching content digest, and separate content/rights/publication approvals.
 
 ## Release gate
 Block release if included third-party material is `pending`, `under_review`, `restricted`, `blocked`, or `expired`; permission evidence is missing; the intended operation exceeds the approved scope; or legal uncertainty remains. Automation validates metadata, not legal conclusions.

@@ -45,4 +45,4 @@ The optional `open_ielts_strategy.skill_lift.compare_skill_lift` helper pairs ba
 
 ## Audio foundation
 
-`open_ielts_strategy.audio.inspect_audio` validates WAV/MP3 containers and configured size/duration limits using only the Python standard library. This does not change the text-only Listening/Speaking skill contracts and does not perform transcription. See [Audio Processing](audio-processing.md).
+`open_ielts_strategy.audio.inspect_audio` validates WAV/MP3 containers and configured size/duration limits using only the Python standard library. This does not change the text-only Listening/Speaking skill contracts and does not perform transcription. See [Audio Processing](../knowledge/audio-processing.md).
