@@ -146,6 +146,8 @@ def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -
         if "redistribute_source" not in operations:
             raise PublicationError(f"{source_id}: project license must permit source redistribution")
     else:
+        if evidence_ref == "project-license:CC-BY-4.0":
+            raise PublicationError(f"{source_id}: the first-party project license cannot authorize third-party or user-supplied content")
         _require_text(rights.get("reviewer"), "rights.reviewer")
         _parse_timestamp(rights.get("reviewed_at"), "rights.reviewed_at")
 
