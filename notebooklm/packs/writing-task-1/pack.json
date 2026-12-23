@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "edition_id": "notebooklm",
+  "pack_id": "writing-task-1",
+  "version": "0.1.0",
+  "title": "IELTS Writing Task 1",
+  "description": "An original learning Pack for Academic visual reports and General Training letters: task analysis, accurate reporting, process and map descriptions, audience-aware letters, precise language, and deliberate practice. All tasks and examples are synthetic and project-authored.",
+  "language": "en",
+  "release_notes": "Initial release: six focused learning sources plus a start guide for Academic visual reports and General Training letters. All examples are original and synthetic; first-party content is licensed under MIT.",
+  "sources": [
+    "metadata/wta1-000.json",
+    "metadata/wta1-001.json",
+    "metadata/wta1-002.json",
+    "metadata/wta1-003.json",
+    "metadata/wta1-004.json",
+    "metadata/wta1-005.json",
+    "metadata/wta1-006.json"
+  ],
+  "source_budget": {
+    "max_sources": 10,
+    "max_total_words": 10000,
+    "max_source_bytes": 50000,
+    "max_total_bytes": 300000
+  }
+}
