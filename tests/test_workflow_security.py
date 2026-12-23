@@ -15,17 +15,18 @@ class WorkflowSecurityTests(unittest.TestCase):
                     self.assertEqual(len(reference), 2, f"{path}:{line_number} action is not pinned")
                     self.assertRegex(reference[1], r"^[0-9a-f]{40}$", f"{path}:{line_number} action must use a full commit SHA")
 
-    def test_trusted_pull_request_target_workflow_is_read_only(self):
-        content = (WORKFLOWS / "commit-message.yml").read_text()
-        self.assertIn("  pull_request_target:", content)
-        self.assertIn("permissions:\n  contents: read", content)
+    def test_trusted_commit_message_workflow_uses_workflow_run_and_minimal_permissions(self):
+        content = (WORKFLOWS / "trusted-commit-message.yml").read_text()
+        self.assertIn("  workflow_run:", content)
+        self.assertIn('workflows: ["CI"]', content)
+        self.assertIn("types: [completed]", content)
+        self.assertIn("permissions:\n  contents: read\n  pull-requests: read\n  checks: write", content)
+        self.assertNotIn("pull_request_target", content)
         self.assertNotIn("contents: write", content)
-        self.assertIn("GH_TOKEN: ${{ github.token }}", content)
-        self.assertIn("BASE_SHA: ${{ github.event.pull_request.base.sha }}", content)
-        self.assertIn('git -C "$RUNNER_TEMP/policy" fetch --depth 1 origin "$BASE_SHA"', content)
-        self.assertIn('python "$RUNNER_TEMP/policy/scripts/check_pr_commit_messages.py"', content)
-        self.assertNotIn("actions/checkout", content)
-        self.assertNotIn("secrets.", content)
+        self.assertNotIn("pull-requests: write", content)
+        self.assertNotIn("issues: write", content)
+        self.assertIn("persist-credentials: false", content)
+        self.assertIn("python scripts/validate_trusted_pr_commit_messages.py", content)
 
     def test_ci_commit_message_gate_is_a_required_validate_dependency(self):
         content = (WORKFLOWS / "ci.yml").read_text()
