@@ -10,17 +10,26 @@ from pathlib import Path
 from scripts.build_notebooklm_import_pages import ImportPageError, render_import_page
 
 
-def archive_bytes(source_text="# Start Here\n\nLearn the key strategy.\n", digest_override=None, archive_name="sources/wrt-001.md", extra_entries=None, symlink=False, source_id="wrt-001"):
+def archive_bytes(source_text="# Start Here\n\nLearn the key strategy.\n", digest_override=None, archive_name="sources/wrt-001.md", extra_entries=None, symlink=False, source_id="wrt-001", second_source_id=None):
     raw = source_text.encode("utf-8")
+    sources = [{
+        "source_id": source_id,
+        "title": "Start Here",
+        "path": "sources/wrt-001.md",
+        "sha256": digest_override or hashlib.sha256(raw).hexdigest(),
+    }]
+    second_raw = b"# Second Source\\n\\nSecond source content.\\n"
+    if second_source_id is not None:
+        sources.append({
+            "source_id": second_source_id,
+            "title": "Second Source",
+            "path": "sources/wrt-002.md",
+            "sha256": hashlib.sha256(second_raw).hexdigest(),
+        })
     manifest = {
         "format": "notebooklm-learning-pack",
         "pack": {"id": "writing-task-2", "version": "0.1.0", "title": "Writing Task 2"},
-        "sources": [{
-            "source_id": source_id,
-            "title": "Start Here",
-            "path": "sources/wrt-001.md",
-            "sha256": digest_override or hashlib.sha256(raw).hexdigest(),
-        }],
+        "sources": sources,
     }
     output = BytesIO()
     with zipfile.ZipFile(output, "w", zipfile.ZIP_DEFLATED) as archive:
@@ -101,6 +110,15 @@ class NotebookLMImportPageTests(unittest.TestCase):
         self.assertIn('content="quoted &quot; metadata"', page)
         self.assertIn('<html lang="en&quot; onload=&quot;alert(1)">', page)
         self.assertNotIn('<html lang="en" onload=', page)
+
+    def test_duplicate_source_ids_block_page(self):
+        with self.assertRaisesRegex(ImportPageError, "duplicate source ID"):
+            render_import_page(
+                {**PACK, "source_count": 2},
+                VERSION,
+                archive_bytes(second_source_id="wrt-001"),
+                "https://example.test/import/",
+            )
 
     def test_missing_source_id_blocks_page(self):
         with self.assertRaisesRegex(ImportPageError, "missing a source ID"):
