@@ -103,7 +103,7 @@
     },
     {
       "name": "ielts-reading-strategy",
-      "version": "1.8.6",
+      "version": "1.8.7",
       "path": "skills/ielts-reading-strategy/SKILL.md",
       "evals": "skills/ielts-reading-strategy/evals/cases.json",
       "content_origin": "original",
@@ -154,7 +154,7 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "1.68.81",
+      "version": "1.68.82",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
@@ -421,7 +421,7 @@
     },
     {
       "name": "ielts-writing-feedback",
-      "version": "0.41.40",
+      "version": "0.41.41",
       "path": "skills/ielts-writing-feedback/SKILL.md",
       "evals": "skills/ielts-writing-feedback/evals/cases.json",
       "content_origin": "original",
