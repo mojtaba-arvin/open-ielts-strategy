@@ -65,7 +65,7 @@ def release_fixture(root, *, include_notes=True):
             "permitted_operations": ["redistribute_source"],
             "rights_holder": "Project author",
             "license_expression": "CC-BY-4.0",
-            "evidence_ref": "rights-record:WRT-001",
+            "evidence_ref": "project-license:CC-BY-4.0",
             "reviewer": "maintainer",
             "reviewed_at": "2026-01-01T00:00:00Z",
             "content_digest": digest,
