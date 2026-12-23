@@ -14,7 +14,7 @@ All original project-authored Pack content is licensed under the repository-wide
 4. Choose **Add sources → Website**, paste the copied URL or newline-separated URL list, and add the sources.
 5. Keep each Pack as its own source. Each versioned page contains the complete approved Markdown source text for that Pack; NotebookLM does not need to follow links to other pages.
 
-The import URLs are immutable version snapshots. A later Pack release creates a new version URL; it does not silently change a source already imported into an existing Notebook. To use the newer version, add its new URL and remove the older source if appropriate.
+The import URLs are version-pinned snapshots, not a guarantee of GitHub Release immutability. A later Pack release creates a new version URL; it does not silently change a source already imported into an existing Notebook. To use the newer version, add its new URL and remove the older source if appropriate. As of 2026-12-23, all 20 historical GitHub Releases report `immutable: false`; Issue #595 tracks enforcement for future Releases.
 
 Google may display a source-import confirmation or a limit warning depending on your account. The site build verifies that the page embeds every source from the exact release archive, but live NotebookLM import, citation behavior, and Studio compatibility are tracked separately in [the manual acceptance issue](https://github.com/mojtaba-arvin/open-ielts-strategy/issues/743).
 
