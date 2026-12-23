@@ -175,7 +175,10 @@
       "explains_naturalness": 1,
       "no_rarity_bias": 1,
       "offers_original_alternative": 1
-    }
+    },
+    "source_ids": [
+      "TR-1523"
+    ]
   },
   {
     "id": "lexical-resource-context-over-rarity",
@@ -567,7 +570,8 @@
     "id": "speaking-answer-topic-drift",
     "category": "behavioral",
     "source_ids": [
-      "YT--3pQNWotMCg"
+      "YT--3pQNWotMCg",
+      "TR-1634"
     ],
     "input": "A response to a narrow personal question spends most of its time describing an unrelated location.",
     "expected": "Identify the mismatch against the supplied question and recommend a direct answer with relevant supporting detail.",
@@ -863,7 +867,8 @@
     "id": "topic-vocabulary-learned-in-context",
     "category": "behavioral",
     "source_ids": [
-      "YT--Gq-AZqVAms"
+      "YT--Gq-AZqVAms",
+      "TR-1505"
     ],
     "input": "A learner memorizes a long list of specialist terms for one topic and plans to insert all of them into any speaking response on that topic.",
     "expected": "Recommend learning a manageable topic lexicon with meanings, grammatical roles, collocations, and distinctions; use only terms that accurately fit the actual question and intended message.",
@@ -1371,7 +1376,8 @@
     "id": "answer-opening-variety-post-practice-audit",
     "category": "behavioral",
     "source_ids": [
-      "TR-1636"
+      "TR-1636",
+      "TR-1638"
     ],
     "input": "A learner supplies three short synthetic Part 1 answers that all begin with the same opinion phrase and asks how to improve variety.",
     "expected": "Identify the repeated cross-answer pattern, suggest choosing an opening by communicative function (direct position, focused aspect, supported evaluation, or personal experience), and avoid giving a memorized phrase list or claiming that rarity raises a score. [Source: TR-1636]",
@@ -2062,7 +2068,8 @@
     "id": "speaking-active-retrieval-from-new-vocabulary",
     "category": "behavioral",
     "source_ids": [
-      "TR-1314"
+      "TR-1314",
+      "TR-1505"
     ],
     "input": "A learner recognizes several new words while reading but cannot retrieve them when answering an unfamiliar speaking prompt.",
     "expected": "Move a small selected set into original spoken responses to varied prompts; prompt retrieval without reading a model answer, then review whether each word was accurate and natural in context. [Source: TR-1314]",
@@ -3274,7 +3281,10 @@
       "resets_to_new_prompt": 1,
       "answers_new_topic": 1,
       "avoids_previous_topic_drift": 1
-    }
+    },
+    "source_ids": [
+      "TR-1584"
+    ]
   },
   {
     "id": "speaking-part1-no-forced-topic-bridge",
@@ -3709,7 +3719,10 @@
       "defines_leap_of_faith": 1,
       "distinguishes_emphasis": 1,
       "rejects_recklessness": 1
-    }
+    },
+    "source_ids": [
+      "TR-1610"
+    ]
   },
   {
     "id": "speaking-risk-expression-matches-stage",
@@ -3721,7 +3734,10 @@
       "distinguishes_challenge": 1,
       "distinguishes_after_decision": 1,
       "selects_by_context": 1
-    }
+    },
+    "source_ids": [
+      "TR-1610"
+    ]
   },
   {
     "id": "speaking-risk-language-proportionate-to-stakes",
