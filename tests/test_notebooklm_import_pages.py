@@ -1,0 +1,100 @@
+import hashlib
+import json
+import stat
+import tempfile
+import unittest
+import zipfile
+from io import BytesIO
+from pathlib import Path
+
+from scripts.build_notebooklm_import_pages import ImportPageError, render_import_page
+
+
+def archive_bytes(source_text="# Start Here\n\nLearn the key strategy.\n", digest_override=None, archive_name="sources/wrt-001.md", extra_entries=None, symlink=False):
+    raw = source_text.encode("utf-8")
+    manifest = {
+        "format": "notebooklm-learning-pack",
+        "pack": {"id": "writing-task-2", "version": "0.1.0", "title": "Writing Task 2"},
+        "sources": [{
+            "source_id": "wrt-001",
+            "title": "Start Here",
+            "path": "sources/wrt-001.md",
+            "sha256": digest_override or hashlib.sha256(raw).hexdigest(),
+        }],
+    }
+    output = BytesIO()
+    with zipfile.ZipFile(output, "w", zipfile.ZIP_DEFLATED) as archive:
+        archive.writestr("manifest.json", json.dumps(manifest))
+        archive.writestr(archive_name, raw)
+        archive.writestr("checksums.sha256", "fixture checksum file\n")
+        for name, content in (extra_entries or []):
+            archive.writestr(name, content)
+        if symlink:
+            link = zipfile.ZipInfo("sources/link.md")
+            link.create_system = 3
+            link.external_attr = (stat.S_IFLNK | 0o777) << 16
+            archive.writestr(link, "wrt-001.md")
+    return output.getvalue()
+
+
+PACK = {
+    "id": "writing-task-2",
+    "title": "Writing Task 2",
+    "description": "Original learning source.",
+    "language": "en",
+    "source_count": 1,
+}
+VERSION = {
+    "version": "0.1.0",
+    "release_url": "https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/notebooklm-writing-task-2-v0.1.0",
+}
+
+
+class NotebookLMImportPageTests(unittest.TestCase):
+    def test_page_embeds_complete_source_text_and_provenance(self):
+        page = render_import_page(PACK, VERSION, archive_bytes(), "https://example.test/import/writing-task-2/0.1.0/")
+        self.assertIn("<h1>Writing Task 2</h1>", page)
+        self.assertIn("<h2>1. Start Here</h2>", page)
+        self.assertIn("Learn the key strategy.", page)
+        self.assertIn("Source ID: wrt-001", page)
+        self.assertIn("https://github.com/mojtaba-arvin/open-ielts-strategy/releases/tag/", page)
+
+    def test_source_html_is_escaped_not_executable(self):
+        page = render_import_page(PACK, VERSION, archive_bytes("# Safe\n\n<script>alert(1)</script>"), "https://example.test/import/")
+        self.assertIn("&lt;script&gt;alert(1)&lt;/script&gt;", page)
+        self.assertNotIn("<script>alert(1)</script>", page)
+
+    def test_digest_mismatch_blocks_page(self):
+        damaged = archive_bytes("# Start Here\n\nTampered source content.\n", digest_override="0" * 64)
+        with self.assertRaisesRegex(ImportPageError, "source digest mismatch"):
+            render_import_page(PACK, VERSION, damaged, "https://example.test/import/")
+
+    def test_source_count_mismatch_blocks_page(self):
+        with self.assertRaisesRegex(ImportPageError, "source count"):
+            render_import_page({**PACK, "source_count": 2}, VERSION, archive_bytes(), "https://example.test/import/")
+
+    def test_pack_identity_mismatch_blocks_page(self):
+        with self.assertRaisesRegex(ImportPageError, "identity"):
+            render_import_page(PACK, {**VERSION, "version": "0.2.0"}, archive_bytes(), "https://example.test/import/")
+
+    def test_noncanonical_archive_paths_are_rejected(self):
+        for name in ("sources//wrt-001.md", "sources/./wrt-001.md", "./manifest.json", "sources/wrt-001.md/"):
+            with self.subTest(name=name):
+                with self.assertRaisesRegex(ImportPageError, "unsafe|non-canonical|regular files"):
+                    render_import_page(PACK, VERSION, archive_bytes(archive_name=name), "https://example.test/import/")
+
+    def test_non_regular_archive_entries_are_rejected(self):
+        with self.assertRaisesRegex(ImportPageError, "symbolic links"):
+            render_import_page(PACK, VERSION, archive_bytes(symlink=True), "https://example.test/import/")
+
+    def test_unmanifested_files_are_rejected(self):
+        with self.assertRaisesRegex(ImportPageError, "unmanifested"):
+            render_import_page(PACK, VERSION, archive_bytes(extra_entries=[("sources/extra.md", "# Extra")]), "https://example.test/import/")
+
+    def test_invalid_archive_blocks_page(self):
+        with self.assertRaisesRegex(ImportPageError, "invalid Pack ZIP"):
+            render_import_page(PACK, VERSION, b"not a zip", "https://example.test/import/")
+
+
+if __name__ == "__main__":
+    unittest.main()
