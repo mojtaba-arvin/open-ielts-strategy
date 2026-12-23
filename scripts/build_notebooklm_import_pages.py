@@ -88,10 +88,17 @@ def render_import_page(pack: dict, version: dict, archive_bytes: bytes, canonica
             if len(records) != pack.get("source_count"):
                 raise ImportPageError("source count does not match the release catalog")
             expected_paths = set()
+            source_ids = set()
             sources = []
             for record in records:
                 if not isinstance(record, dict):
                     raise ImportPageError("Pack manifest source records must be objects")
+                source_id = record.get("source_id")
+                if not isinstance(source_id, str) or not source_id.strip():
+                    raise ImportPageError("manifest source record is missing a source ID")
+                if source_id in source_ids:
+                    raise ImportPageError(f"duplicate source ID in manifest: {source_id}")
+                source_ids.add(source_id)
                 path = _safe_zip_name(record.get("path"))
                 if not path.startswith("sources/") or not path.endswith(".md"):
                     raise ImportPageError(f"manifest source path is not Markdown under sources/: {path}")
@@ -129,7 +136,7 @@ def render_import_page(pack: dict, version: dict, archive_bytes: bytes, canonica
     canonical = html.escape(canonical_url, quote=True)
     sections = []
     for index, (record, content) in enumerate(sources, start=1):
-        source_id = html.escape(str(record.get("source_id", f"source-{index}")), quote=True)
+        source_id = html.escape(record["source_id"], quote=True)
         source_title = html.escape(str(record.get("title", source_id)))
         source_text = html.escape(content)
         sections.append(
