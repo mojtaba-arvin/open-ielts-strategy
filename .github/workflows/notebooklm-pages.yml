@@ -54,7 +54,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/build_notebooklm_catalog.py --output /tmp/notebooklm-catalog.json
-      - name: generate complete versioned import pages from immutable Release ZIPs
+      - name: generate complete versioned import pages from published Release ZIPs
         env:
           GH_TOKEN: ${{ github.token }}
         run: python scripts/build_notebooklm_import_pages.py --catalog /tmp/notebooklm-catalog.json --output /tmp/notebooklm-import-pages
