@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a deterministic NotebookLM Pack from explicitly approved Markdown sources."""
+"""Build a deterministic NotebookLM Pack from MIT-licensed project-authored Markdown sources."""
 
 from __future__ import annotations
 
@@ -50,7 +50,7 @@ def _require_text(value, field: str) -> str:
 
 def _validate_evidence_ref(value, source_id: str) -> str:
     reference = _require_text(value, "rights.evidence_ref")
-    if reference == "project-license:CC-BY-4.0" or re.fullmatch(r"rights-record:[A-Za-z0-9][A-Za-z0-9._:-]*", reference):
+    if reference == "project-license:MIT" or re.fullmatch(r"rights-record:[A-Za-z0-9][A-Za-z0-9._:-]*", reference):
         return reference
     try:
         parsed = urlsplit(reference)
@@ -107,11 +107,34 @@ def _safe_file(base: Path, relative: str, field: str) -> tuple[Path, str]:
     return resolved, pure.as_posix()
 
 
-def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -> dict:
-    """Validate first-party project content without inventing external approval gates.
+def _is_project_derived(derived_from: list, root: Path, source_id: str) -> bool:
+    """Return true only when every derived source resolves to a real repository file."""
+    if not all(isinstance(item, str) and item.startswith("project:") for item in derived_from):
+        return False
+    root_resolved = root.resolve(strict=True)
+    for reference in derived_from:
+        relative = PurePosixPath(reference.removeprefix("project:"))
+        if not relative.parts or relative.is_absolute() or ".." in relative.parts:
+            raise PublicationError(f"{source_id}: unsafe project-derived source reference")
+        candidate = root.joinpath(*relative.parts)
+        if candidate.is_symlink():
+            raise PublicationError(f"{source_id}: project-derived source must not be a symlink")
+        try:
+            resolved = candidate.resolve(strict=True)
+            resolved.relative_to(root_resolved)
+        except (OSError, ValueError) as exc:
+            raise PublicationError(f"{source_id}: project-derived source does not exist inside the repository") from exc
+        if not resolved.is_file():
+            raise PublicationError(f"{source_id}: project-derived source must be a regular file")
+    return True
 
-    Original NotebookLM content is released under the project's CC-BY-4.0 grant.
-    Third-party, user-supplied, public-domain, and derived content retain explicit
+
+def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str, root: Path) -> dict:
+    """Validate project-owned MIT content without inventing external approval gates.
+
+    Original content and derivatives whose complete source set resolves to
+    repository files are covered by the repository-wide MIT license. Third-party,
+    user-supplied, public-domain, and externally derived content retain
     source-specific evidence and review requirements.
     """
     source_id = source.get("source_id", "source")
@@ -119,17 +142,25 @@ def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -
     rights = source.get("rights")
     if not isinstance(rights, dict):
         raise PublicationError(f"{source_id}: rights record is required")
-    if rights.get("publication_status") != "approved":
-        raise PublicationError(f"{source_id}: publication status is not approved")
+    derived_from = source.get("derived_from")
+    if origin == "derived":
+        if not isinstance(derived_from, list) or not derived_from or any(not isinstance(item, str) or not item.strip() for item in derived_from):
+            raise PublicationError(f"{source_id}: derived_from must list source references")
+        project_derived = _is_project_derived(derived_from, root, source_id)
+    else:
+        project_derived = False
+    first_party_project = origin == "original" or project_derived
+    expected_status = "covered_by_project_license" if first_party_project else "approved"
+    if rights.get("publication_status") != expected_status:
+        raise PublicationError(
+            f"{source_id}: publication_status must be {expected_status} for this content origin"
+        )
     operations = rights.get("permitted_operations")
     if not isinstance(operations, list) or any(not isinstance(item, str) for item in operations):
         raise PublicationError(f"{source_id}: permitted_operations must be a list of strings")
     if origin == "derived":
         if "transform_or_adapt" not in operations or "redistribute_derived_content" not in operations:
             raise PublicationError(f"{source_id}: derived content requires adaptation and derived-redistribution permission")
-        derived_from = source.get("derived_from")
-        if not isinstance(derived_from, list) or not derived_from or any(not isinstance(item, str) or not item.strip() for item in derived_from):
-            raise PublicationError(f"{source_id}: derived_from must list source references")
     elif "redistribute_source" not in operations:
         raise PublicationError(f"{source_id}: redistribute_source permission is required")
 
@@ -139,14 +170,18 @@ def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -
     if rights.get("content_digest") != digest:
         raise PublicationError(f"{source_id}: rights content_digest does not match source bytes")
 
-    first_party_original = origin == "original"
-    if first_party_original:
-        if license_expression != "CC-BY-4.0" or evidence_ref != "project-license:CC-BY-4.0":
-            raise PublicationError(f"{source_id}: original project content must use the declared CC-BY-4.0 project license")
-        if "redistribute_source" not in operations:
-            raise PublicationError(f"{source_id}: project license must permit source redistribution")
+    if first_party_project:
+        if license_expression != "MIT" or evidence_ref != "project-license:MIT":
+            raise PublicationError(f"{source_id}: project-owned content must use the repository MIT license")
+        required_project_operations = (
+            {"transform_or_adapt", "redistribute_derived_content"}
+            if origin == "derived"
+            else {"redistribute_source"}
+        )
+        if not required_project_operations.issubset(set(operations)):
+            raise PublicationError(f"{source_id}: MIT project license does not cover the required redistribution operations")
     else:
-        if evidence_ref == "project-license:CC-BY-4.0":
+        if evidence_ref == "project-license:MIT":
             raise PublicationError(f"{source_id}: the first-party project license cannot authorize third-party or user-supplied content")
         _require_text(rights.get("reviewer"), "rights.reviewer")
         _parse_timestamp(rights.get("reviewed_at"), "rights.reviewed_at")
@@ -190,7 +225,7 @@ def _validate_rights(source: dict, digest: str, edition_id: str, pack_id: str) -
         if expires_dt <= now:
             raise PublicationError(f"{source_id}: rights scope has expired")
 
-    if first_party_original:
+    if first_party_project:
         # Source quality is checked through authored structure, deterministic validation,
         # synthetic regression tests, and CI. A separate legal/educational/privacy/
         # publication sign-off is not a prerequisite for content authored by the project.
@@ -392,7 +427,7 @@ def build_pack(root: Path, pack_id: str, output_root: Path, source_commit: str) 
                 raise PublicationError(f"{source_id}: explicit private learner data marker detected")
 
         digest = _sha256(raw)
-        rights = _validate_rights(source, digest, edition_id, pack_id)
+        rights = _validate_rights(source, digest, edition_id, pack_id, root)
         words = _word_count(text)
         if words < 1:
             raise PublicationError(f"{source_id}: source must contain at least one word")

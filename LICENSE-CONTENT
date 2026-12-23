@@ -1,46 +1,27 @@
 PROJECT CONTENT NOTICE
 
-This notice distinguishes project-authored NotebookLM learning content from other
-editorial and Skill materials.
+All original project-authored content in this repository is licensed under the
+MIT License in LICENSE. This includes, without limitation:
 
-1. NotebookLM Learning Edition first-party content
+- IELTS Skills and learning strategies;
+- editorial, instructional, and educational text;
+- evaluation rubrics, original fixtures, and synthetic examples;
+- NotebookLM Learning Edition Packs, metadata, manifests, and learning guides;
+- project-authored documentation and other original written materials.
 
-Original learning sources authored specifically for the NotebookLM Learning Edition
-under notebooklm/packs/ are made available under the Creative Commons Attribution
-4.0 International license (CC BY 4.0), provided their metadata declares:
-  license_expression: CC-BY-4.0
-  evidence_ref: project-license:CC-BY-4.0
+There is no separate content license for first-party project-authored material or derivatives based exclusively on project-owned materials.
+The same MIT license applies consistently across software and original content.
+No additional legal approval, educational sign-off, per-source publication
+approval, or manual license selection is required to publish project-authored
+content that passes the repository's normal quality and security checks.
 
-License text: https://creativecommons.org/licenses/by/4.0/
+This notice does not grant rights in third-party material, user-supplied content
+that the project is not authorized to license, official IELTS questions or
+answers, third-party course material, recordings, transcripts, trademarks, or
+other material whose rights the project does not hold. Such material must not be
+included in a public Pack unless it is independently licensed for the intended
+use; otherwise replace it with original or synthetic project-authored material.
 
-This is a standing project publication grant for qualifying original Pack content.
-It does not require a separate external rights-holder confirmation, legal sign-off,
-or per-source publication approval. The source's exact digest, Pack scope, and
-license declaration must still be recorded so releases remain reproducible.
-
-2. Other Skills and editorial content
-
-Unless a file contains a different explicit license notice, existing Skill
-instructions, editorial text, evaluation rubrics, and project-authored content
-outside the NotebookLM Learning Edition Pack tree remain reserved. No permission
-to reproduce, redistribute, adapt, commercially exploit, or create derivative
-works from those materials is granted merely by accessing this public repository.
-
-3. Third-party and user-supplied material
-
-Third-party works remain subject to their owners' rights and terms. User-supplied
-material is not automatically licensed to the project. Do not include it in a
-public Pack without documented permission covering the exact intended use.
-
-The MIT license in LICENSE applies only to project software code. CC BY 4.0
-does not grant rights in third-party content, trademarks, official IELTS materials,
-or any content whose rights are not held or controlled by the project.
-
-AI assistance does not itself create a third-party rights requirement. It also
-does not prove originality or non-infringement. Project-authored sources must be
-written independently, avoid reproducing recognizable protected expression, and
-pass the repository's originality, factual-quality, and automated privacy/security
-checks. If a concrete third-party overlap or ownership uncertainty is detected,
-exclude or replace only the affected material pending a targeted review.
-
-This notice is a project licensing statement, not legal advice.
+AI assistance does not create an approval gate. The project remains responsible
+for producing original work, avoiding recognizable third-party expression, and
+running factual-quality, source-integrity, and automated privacy/security checks.

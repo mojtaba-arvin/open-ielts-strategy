@@ -55,4 +55,4 @@ The previous Knowledge Pack, local-library, retrieval, CLI, MCP, and deployment 
 
 ## Licensing
 
-The MIT license covers software. Skill/editorial content may have separate terms; read [LICENSE-CONTENT](LICENSE-CONTENT) and [NOTICE](NOTICE).
+The MIT license covers all original project-authored software and content, including Skills, documentation, and educational materials. Third-party materials remain subject to their owners' licenses; see [LICENSE-CONTENT](LICENSE-CONTENT) and [NOTICE](NOTICE).

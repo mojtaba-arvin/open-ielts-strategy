@@ -185,7 +185,10 @@
             "type": "string"
           },
           "rights_status": {
-            "const": "approved"
+            "enum": [
+              "approved",
+              "covered_by_project_license"
+            ]
           },
           "rights_scope": {
             "type": "object",
