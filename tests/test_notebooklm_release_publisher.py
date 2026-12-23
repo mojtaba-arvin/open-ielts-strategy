@@ -497,12 +497,12 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
 
     def test_edition_release_normalizes_only_immutable_setting_status_wording(self):
         legacy = (
-            "# Edition release\\n\\n"
-            "New GitHub Releases must be immutable after repository enforcement is enabled.\\n"
+            "# Edition release\n\n"
+            "New GitHub Releases must be immutable after repository enforcement is enabled.\n"
         )
         current = (
-            "# Edition release\\n\\n"
-            "The repository-level immutable-release setting is enabled; verify that every newly published GitHub Release reports immutable=true.\\n"
+            "# Edition release\n\n"
+            "The repository-level immutable-release setting is enabled; verify that every newly published GitHub Release reports immutable=true.\n"
         )
         changed = current.replace("reports immutable=true", "reports immutable=false")
         self.assertEqual(normalize_release_notes(legacy), normalize_release_notes(current))
