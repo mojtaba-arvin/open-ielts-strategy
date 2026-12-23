@@ -35,16 +35,15 @@ Fair use under 17 U.S.C. §107 is a case-by-case four-factor analysis: purpose/c
 A qualifying database may attract separate protection (including German UrhG §§87a et seq.); repeated/systematic extraction can raise issues even where individual facts are not protected by copyright. For learner submissions or personal data, apply data minimisation, purpose limitation, storage limitation, security, and an appropriate lawful basis. Do not publish personal submissions as evaluation data without separate review and a valid basis.
 
 ## License separation
-- `LICENSE`: MIT applies to project software code only.
-- `LICENSE-CONTENT`: original NotebookLM Learning Edition Pack sources under `notebooklm/packs/**` are covered by the project's standing CC BY 4.0 grant when their metadata declares `CC-BY-4.0` and `project-license:CC-BY-4.0`. No additional per-source legal approval is required for this first-party content.
-- Existing Skills and editorial content outside that Pack tree remain reserved unless explicitly licensed.
-- Third-party materials retain their owners' rights; this project grants no rights in them. User-supplied material is not automatically licensed to the project.
+- `LICENSE`: MIT applies to all original project-authored software and content, including Skills, documentation, educational materials, rubrics, synthetic fixtures, and NotebookLM Packs.
+- `LICENSE-CONTENT`: explanatory notice only; it confirms the repository-wide MIT content scope and clarifies exclusions. It does not create a separate content license or approval workflow.
+- Third-party materials and user-supplied material not licensed to the project remain subject to their respective owners' rights and must not be redistributed without applicable permission.
 
-AI-assisted authorship alone is not a reason to block publication or demand an external license. Apply targeted review only when concrete third-party overlap, user-supplied material, personal data, or ownership uncertainty is present. The first-party publication grant and its scope are documented in `LICENSE-CONTENT`.
+AI-assisted authorship is not an approval gate. Original project-authored material is published under MIT without separate legal, educational, or per-source publication sign-off. Continue normal factual-quality, source-integrity, privacy, and security checks; isolate only a concrete third-party or private-data problem.
 
 ## NotebookLM Edition publication policy
 
-The NotebookLM Edition has a stricter, source-level approval contract. Follow [NotebookLM Edition Publication Rights and Approval Contract](../notebooklm/publication-rights.md). No source may enter a public Pack without explicit authorization for the exact adaptation and redistribution operations, a matching content digest, and separate content/rights/publication approvals.
+The NotebookLM Edition follows the repository-wide MIT license for original project-authored content. Its publisher validates exact source digests, Pack/Edition scope, inventory, and privacy/security. It does not require separate legal, educational, or publication approval for first-party original sources. Third-party or user-supplied material remains excluded unless independently licensed for the intended use.
 
 ## Release gate
 Block release if included third-party material is `pending`, `under_review`, `restricted`, `blocked`, or `expired`; permission evidence is missing; the intended operation exceeds the approved scope; or legal uncertainty remains. Automation validates metadata, not legal conclusions.
