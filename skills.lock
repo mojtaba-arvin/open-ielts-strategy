@@ -23,7 +23,7 @@
     },
     {
       "name": "ielts-listening-strategy",
-      "version": "0.25.10",
+      "version": "0.25.11",
       "path": "skills/ielts-listening-strategy/SKILL.md",
       "evals": "skills/ielts-listening-strategy/evals/cases.json",
       "content_origin": "original",
@@ -74,7 +74,7 @@
     },
     {
       "name": "ielts-pronunciation-practice",
-      "version": "0.6.6",
+      "version": "0.6.7",
       "path": "skills/ielts-pronunciation-practice/SKILL.md",
       "evals": "skills/ielts-pronunciation-practice/evals/cases.json",
       "content_origin": "original",
@@ -154,7 +154,7 @@
     },
     {
       "name": "ielts-speaking-transcript-feedback",
-      "version": "1.68.85",
+      "version": "1.68.86",
       "path": "skills/ielts-speaking-transcript-feedback/SKILL.md",
       "evals": "skills/ielts-speaking-transcript-feedback/evals/cases.json",
       "content_origin": "original",
