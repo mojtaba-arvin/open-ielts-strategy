@@ -191,6 +191,90 @@ def normalize_release_notes(value: str, *, pack_release: bool = False) -> str:
         lines.append(line.rstrip())
     return "\n".join(lines).strip()
 
+def load_legacy_mutable_release_inventory() -> dict[str, dict]:
+    """Load exact identity and asset digests for Releases published before enforcement."""
+    path = Path(__file__).with_name("legacy-mutable-releases.json")
+    try:
+        inventory = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise ReleaseError(f"unable to load legacy mutable Release inventory: {exc}") from exc
+    if (
+        not isinstance(inventory, dict)
+        or inventory.get("schema_version") != 1
+        or inventory.get("repository") != os.environ.get("GITHUB_REPOSITORY")
+        or not isinstance(inventory.get("releases"), list)
+    ):
+        raise ReleaseError("legacy mutable Release inventory has an invalid schema")
+    records = {}
+    for record in inventory["releases"]:
+        if (
+            not isinstance(record, dict)
+            or not isinstance(record.get("tag_name"), str)
+            or type(record.get("release_id")) is not int
+            or not isinstance(record.get("published_at"), str)
+            or record.get("immutable") is not False
+            or not isinstance(record.get("assets"), list)
+        ):
+            raise ReleaseError("legacy mutable Release inventory contains an invalid record")
+        tag = record["tag_name"]
+        if tag in records:
+            raise ReleaseError(f"duplicate legacy mutable Release tag: {tag}")
+        assets = []
+        for asset in record["assets"]:
+            if (
+                not isinstance(asset, dict)
+                or type(asset.get("id")) is not int
+                or not isinstance(asset.get("name"), str)
+                or type(asset.get("size")) is not int
+                or not isinstance(asset.get("digest"), str)
+                or re.fullmatch(r"sha256:[0-9a-f]{64}", asset["digest"]) is None
+            ):
+                raise ReleaseError(f"invalid legacy asset record for {tag}")
+            assets.append({
+                "id": asset["id"],
+                "name": asset["name"],
+                "size": asset["size"],
+                "digest": asset["digest"],
+            })
+        if not assets or len({asset["name"] for asset in assets}) != len(assets):
+            raise ReleaseError(f"invalid legacy asset inventory for {tag}")
+        records[tag] = {
+            "release_id": record["release_id"],
+            "published_at": record["published_at"],
+            "assets": sorted(assets, key=lambda asset: asset["name"]),
+        }
+    return records
+
+
+def release_metadata_integrity_matches(metadata: dict, tag: str) -> bool:
+    """Accept new Releases only when immutable; pin legacy mutable Releases exactly."""
+    if not isinstance(metadata, dict):
+        return False
+    legacy = load_legacy_mutable_release_inventory()
+    record = legacy.get(tag)
+    if record is None:
+        return metadata.get("immutable") is True
+    if (
+        metadata.get("id") != record["release_id"]
+        or metadata.get("published_at") != record["published_at"]
+    ):
+        return False
+    actual_assets = metadata.get("assets")
+    if not isinstance(actual_assets, list):
+        return False
+    normalized_assets = []
+    for asset in actual_assets:
+        if not isinstance(asset, dict):
+            return False
+        normalized_assets.append({
+            "id": asset.get("id"),
+            "name": asset.get("name"),
+            "size": asset.get("size"),
+            "digest": asset.get("digest"),
+        })
+    return sorted(normalized_assets, key=lambda asset: str(asset["name"])) == record["assets"]
+
+
 def existing_release_metadata_matches(
     tag: str,
     title: str,
@@ -212,6 +296,10 @@ def existing_release_metadata_matches(
         expected_body = notes.read_text(encoding="utf-8").strip()
     except (json.JSONDecodeError, OSError) as exc:
         raise ReleaseError(f"invalid release metadata for {tag}: {exc}") from exc
+    if not isinstance(metadata, dict):
+        raise ReleaseError(f"invalid release metadata for {tag}: expected an object")
+    if not release_metadata_integrity_matches(metadata, tag):
+        return False
     return (
         metadata.get("tag_name") == tag
         and metadata.get("name") == title
