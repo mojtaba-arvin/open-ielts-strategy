@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -184,7 +185,7 @@ def existing_release_metadata_matches(
     cwd: Path,
 ) -> bool:
     result = run(
-        ["gh", "release", "view", tag, "--json", "tagName,title,body"],
+        ["gh", "api", "repos/" + os.environ["GITHUB_REPOSITORY"] + "/releases/tags/" + tag],
         cwd=cwd,
         check=False,
     )
@@ -197,8 +198,8 @@ def existing_release_metadata_matches(
     except (json.JSONDecodeError, OSError) as exc:
         raise ReleaseError(f"invalid release metadata for {tag}: {exc}") from exc
     return (
-        metadata.get("tagName") == tag
-        and metadata.get("title") == title
+        metadata.get("tag_name") == tag
+        and metadata.get("name") == title
         and metadata.get("body", "").strip() == expected_body
     )
 
@@ -226,7 +227,7 @@ def publish_release(
     ]
     run(command, cwd=cwd)
     verification = run(
-        ["gh", "release", "view", tag, "--json", "tagName,title,body,assets"],
+        ["gh", "api", "repos/" + os.environ["GITHUB_REPOSITORY"] + "/releases/tags/" + tag],
         cwd=cwd,
     )
     try:
