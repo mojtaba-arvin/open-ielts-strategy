@@ -39,11 +39,11 @@ A qualifying database may attract separate protection (including German UrhG Â§Â
 - `LICENSE-CONTENT`: explanatory notice only; it confirms the repository-wide MIT content scope and clarifies exclusions. It does not create a separate content license or approval workflow.
 - Third-party materials and user-supplied material not licensed to the project remain subject to their respective owners' rights and must not be redistributed without applicable permission.
 
-AI-assisted authorship is not an approval gate. Original project-authored material is published under MIT without separate legal, educational, or per-source publication sign-off. Continue normal factual-quality, source-integrity, privacy, and security checks; isolate only a concrete third-party or private-data problem.
+AI-assisted authorship is not an approval gate. Original project-authored material and derivatives based exclusively on verified repository files are published under MIT without separate legal, educational, or per-source publication sign-off. Continue normal factual-quality, source-integrity, privacy, and security checks; isolate only a concrete third-party or private-data problem.
 
 ## NotebookLM Edition publication policy
 
-The NotebookLM Edition follows the repository-wide MIT license for original project-authored content. Its publisher validates exact source digests, Pack/Edition scope, inventory, and privacy/security. It does not require separate legal, educational, or publication approval for first-party original sources. Third-party or user-supplied material remains excluded unless independently licensed for the intended use.
+The NotebookLM Edition follows the repository-wide MIT license for original project-authored content. Its publisher validates exact source digests, Pack/Edition scope, inventory, and privacy/security. It does not require separate legal, educational, or publication approval for first-party original or project-derived sources. Third-party or user-supplied material remains excluded unless independently licensed for the intended use.
 
 ## Release gate
 Block release if included third-party material is `pending`, `under_review`, `restricted`, `blocked`, or `expired`; permission evidence is missing; the intended operation exceeds the approved scope; or legal uncertainty remains. Automation validates metadata, not legal conclusions.
