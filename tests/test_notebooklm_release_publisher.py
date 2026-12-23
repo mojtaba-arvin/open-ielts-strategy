@@ -298,7 +298,7 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                     )
                 )
 
-    def test_release_notes_normalize_both_edition_and_pack_provenance_lines(self):
+    def test_release_notes_normalize_edition_source_commit_only(self):
         old = (
             "# Pack release\n\n"
             "- Source commit: " + "a" * 40 + "\n"
@@ -308,11 +308,16 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
         new = (
             "# Pack release\n\n"
             "- Source commit: " + "c" * 40 + "\n"
-            "- Pack source commit: " + "d" * 40 + "\n\n"
+            "- Pack source commit: " + "b" * 40 + "\n\n"
             "Release notes stay strict.\n"
+        )
+        changed_pack_commit = new.replace(
+            "Pack source commit: " + "b" * 40,
+            "Pack source commit: " + "d" * 40,
         )
         changed_notes = new.replace("Release notes stay strict.", "Changed release notes.")
         self.assertEqual(normalize_release_notes(old), normalize_release_notes(new))
+        self.assertNotEqual(normalize_release_notes(old), normalize_release_notes(changed_pack_commit))
         self.assertNotEqual(normalize_release_notes(old), normalize_release_notes(changed_notes))
 
     def test_pack_release_notes_ignore_edition_version_but_keep_pack_identity_strict(self):
