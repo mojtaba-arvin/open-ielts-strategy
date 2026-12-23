@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "source_id": "vocab-002",
+  "title": "Collocation and grammatical patterns",
+  "path": "sources/vocab-002.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "vocab-000",
+    "vocab-004",
+    "vocab-005"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "0bfdb8ec4dcb33cdf580c2e6951fb013e4470f58d31032d6a107020ef3e80c2a",
+    "scope": {
+      "content_digest": "0bfdb8ec4dcb33cdf580c2e6951fb013e4470f58d31032d6a107020ef3e80c2a",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "vocabulary-development"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}

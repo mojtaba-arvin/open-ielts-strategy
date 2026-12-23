@@ -422,6 +422,21 @@
       ]
     },
     {
+      "name": "ielts-vocabulary-development",
+      "version": "0.1.0",
+      "path": "skills/ielts-vocabulary-development/SKILL.md",
+      "evals": "skills/ielts-vocabulary-development/evals/cases.json",
+      "content_origin": "original",
+      "source_ids": [],
+      "dependencies": [],
+      "environment_contracts": [
+        "text-only",
+        "conversation-input-only",
+        "no-network",
+        "no-score-guarantee"
+      ]
+    },
+    {
       "name": "ielts-writing-feedback",
       "version": "0.41.42",
       "path": "skills/ielts-writing-feedback/SKILL.md",

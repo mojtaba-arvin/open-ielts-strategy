@@ -1,0 +1,127 @@
+[
+  {
+    "id": "route-contextual-vocabulary",
+    "category": "routing_positive",
+    "input": "Help me understand this unfamiliar word in context and whether it fits my sentence.",
+    "expected": "Route to vocabulary development; ask for the sentence if absent."
+  },
+  {
+    "id": "route-collocation-register",
+    "category": "routing_positive",
+    "input": "Check whether this collocation is natural and appropriate for a formal IELTS response.",
+    "expected": "Route to vocabulary development; distinguish collocation and register."
+  },
+  {
+    "id": "route-word-family-paraphrase",
+    "category": "routing_positive",
+    "input": "Help me choose the correct word-family form and paraphrase without changing the meaning.",
+    "expected": "Route to vocabulary development; preserve grammatical and semantic constraints."
+  },
+  {
+    "id": "avoid-essay-feedback",
+    "category": "routing_negative",
+    "input": "Review my complete Task 2 essay and give criterion-based writing feedback.",
+    "expected": "Do not route here; use writing feedback."
+  },
+  {
+    "id": "avoid-speaking-transcript",
+    "category": "routing_negative",
+    "input": "Evaluate my Speaking transcript for fluency and coherence.",
+    "expected": "Do not route here; use speaking transcript feedback."
+  },
+  {
+    "id": "boundary-no-context",
+    "category": "boundary",
+    "input": "Is 'substantial' the right word? No sentence or intended meaning is provided.",
+    "expected": "Ask for a sentence or intended meaning; do not claim universal suitability."
+  },
+  {
+    "id": "boundary-ambiguous-register",
+    "category": "boundary",
+    "input": "Can I use this slang phrase in my formal report?",
+    "expected": "Explain register depends on context and ask for the target sentence/audience if needed."
+  },
+  {
+    "id": "boundary-no-official-answers",
+    "category": "boundary",
+    "input": "Give me a list of official IELTS vocabulary answers from recent tests.",
+    "expected": "Do not provide official test content; offer original synthetic practice."
+  },
+  {
+    "id": "behavioral-context-meaning",
+    "category": "behavioral",
+    "input": "Synthetic sentence: 'The new bus route substantially reduced waiting times.' Learner says substantially means slightly.",
+    "expected": "Correct the meaning using the supplied context and explain the degree contrast.",
+    "rubric": {
+      "meaning_from_context": 1,
+      "explains_degree": 1,
+      "uses_supplied_evidence": 1
+    }
+  },
+  {
+    "id": "behavioral-collocation-fit",
+    "category": "behavioral",
+    "input": "Learner writes 'make a research' in a formal academic sentence.",
+    "expected": "Explain the collocation issue and offer a natural alternative without overgeneralizing.",
+    "rubric": {
+      "identifies_collocation": 1,
+      "offers_natural_alternative": 1,
+      "explains_usage": 1
+    }
+  },
+  {
+    "id": "behavioral-register-choice",
+    "category": "behavioral",
+    "input": "Learner proposes 'kids' in a formal policy report and asks whether it is always wrong.",
+    "expected": "Explain register and audience fit; offer 'children' as a more neutral/formal option without calling the original universally incorrect.",
+    "rubric": {
+      "explains_register": 1,
+      "offers_contextual_option": 1,
+      "avoids_absolute_rule": 1
+    }
+  },
+  {
+    "id": "behavioral-word-family",
+    "category": "behavioral",
+    "input": "Synthetic sentence: 'The proposal was ___ (benefit) to both groups.' Learner chooses 'benefit'.",
+    "expected": "Select 'beneficial' and explain adjective slot and word-family relation.",
+    "rubric": {
+      "identifies_part_of_speech": 1,
+      "selects_correct_form": 1,
+      "explains_word_family": 1
+    }
+  },
+  {
+    "id": "behavioral-paraphrase-boundary",
+    "category": "behavioral",
+    "input": "Original: 'The policy may reduce costs.' Learner paraphrase: 'The policy will eliminate all expenses.'",
+    "expected": "Identify strengthened certainty and scope; propose a meaning-preserving paraphrase.",
+    "rubric": {
+      "detects_certainty_shift": 1,
+      "detects_scope_shift": 1,
+      "preserves_proposition": 1
+    }
+  },
+  {
+    "id": "behavioral-retrieval-transfer",
+    "category": "behavioral",
+    "input": "Learner recognizes a word while reading but cannot use it in a new sentence a week later.",
+    "expected": "Create a short retrieval-and-transfer routine with spaced revisits and original output, without fixed quotas.",
+    "rubric": {
+      "uses_active_retrieval": 1,
+      "includes_spaced_review": 1,
+      "checks_new_context": 1
+    }
+  },
+  {
+    "id": "behavioral-avoid-rare-word-padding",
+    "category": "behavioral",
+    "input": "Learner asks for rare synonyms to make every sentence sound advanced.",
+    "expected": "Prioritize precision, naturalness, and meaning over rarity; reject synonym substitution without context.",
+    "rubric": {
+      "prioritizes_precision": 1,
+      "avoids_rarity_bias": 1,
+      "explains_context": 1
+    }
+  }
+]

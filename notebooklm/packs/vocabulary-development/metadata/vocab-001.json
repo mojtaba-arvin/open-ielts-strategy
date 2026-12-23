@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "source_id": "vocab-001",
+  "title": "Understand meaning in context",
+  "path": "sources/vocab-001.md",
+  "language": "en",
+  "content_origin": "original",
+  "related_sources": [
+    "vocab-000",
+    "vocab-003",
+    "vocab-005"
+  ],
+  "rights": {
+    "publication_status": "covered_by_project_license",
+    "permitted_operations": [
+      "transform_or_adapt",
+      "redistribute_source",
+      "redistribute_derived_content",
+      "commercial_redistribution"
+    ],
+    "rights_holder": "Open IELTS Strategy project contributors, to the extent they hold rights in this original content",
+    "license_expression": "MIT",
+    "evidence_ref": "project-license:MIT",
+    "content_digest": "2750b60579cab03e10f712948819096264d72d613901224191585d3512dec75f",
+    "scope": {
+      "content_digest": "2750b60579cab03e10f712948819096264d72d613901224191585d3512dec75f",
+      "edition_id": "notebooklm",
+      "pack_ids": [
+        "vocabulary-development"
+      ],
+      "formats": [
+        "markdown",
+        "zip"
+      ],
+      "territories": [
+        "worldwide"
+      ],
+      "audiences": [
+        "public"
+      ],
+      "permitted_operations": [
+        "transform_or_adapt",
+        "redistribute_source",
+        "redistribute_derived_content",
+        "commercial_redistribution"
+      ],
+      "valid_from": "2026-12-23T00:00:00Z",
+      "expires_at": null
+    }
+  }
+}

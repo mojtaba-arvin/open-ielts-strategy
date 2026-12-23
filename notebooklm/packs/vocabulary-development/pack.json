@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "edition_id": "notebooklm",
+  "pack_id": "vocabulary-development",
+  "version": "0.1.0",
+  "title": "IELTS Vocabulary Development",
+  "description": "An original learning Pack for context-sensitive vocabulary development: meaning in context, collocation and grammatical patterns, register and nuance, word-family form, meaning-preserving paraphrase, retrieval, spaced review, and transfer into original learner output. All examples are synthetic; no official IELTS content or third-party word lists are included.",
+  "language": "en",
+  "release_notes": "Initial release: seven original Markdown lessons with synthetic examples, practice, and answer explanations. First-party content is licensed under MIT.",
+  "sources": [
+    "metadata/vocab-000.json",
+    "metadata/vocab-001.json",
+    "metadata/vocab-002.json",
+    "metadata/vocab-003.json",
+    "metadata/vocab-004.json",
+    "metadata/vocab-005.json",
+    "metadata/vocab-006.json"
+  ],
+  "source_budget": {
+    "max_sources": 10,
+    "max_total_words": 12000,
+    "max_source_bytes": 50000,
+    "max_total_bytes": 350000
+  }
+}
