@@ -63,7 +63,7 @@ def validate_pr_metadata(pull: dict[str, Any]) -> tuple[int, str, str, str]:
     head, base = pull.get("head"), pull.get("base")
     if not isinstance(number, int) or isinstance(number, bool) or number <= 0:
         raise RuntimeError("PR association has a missing or malformed number")
-    if state not in {"open", "closed"}:
+    if not isinstance(state, str) or state not in {"open", "closed"}:
         raise RuntimeError(f"PR #{number} has a missing or malformed state")
     if not isinstance(head, dict) or not isinstance(head.get("sha"), str) or not re.fullmatch(r"[0-9a-f]{40}", head["sha"]):
         raise RuntimeError(f"PR #{number} has missing or malformed head metadata")
