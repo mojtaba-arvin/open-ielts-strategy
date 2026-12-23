@@ -114,8 +114,9 @@ def render_import_page(pack: dict, version: dict, archive_bytes: bytes, canonica
         raise ImportPageError(f"invalid Pack ZIP: {exc}") from exc
 
     title = html.escape(str(pack.get("title", manifest_pack.get("title", pack_id))))
-    description = html.escape(str(pack.get("description", "")))
-    lang = html.escape(str(pack.get("language", "en")))
+    # Both values are inserted into quoted HTML attributes below.
+    description = html.escape(str(pack.get("description", "")), quote=True)
+    lang = html.escape(str(pack.get("language", "en")), quote=True)
     canonical = html.escape(canonical_url, quote=True)
     sections = []
     for index, (record, content) in enumerate(sources, start=1):
