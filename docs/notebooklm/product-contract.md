@@ -2,7 +2,7 @@
 
 - Product: Open IELTS Strategy — NotebookLM Learning Edition.
 - Contract version: 1.
-- Status: implementation in progress; no public Pack is available until an approved Release exists.
+- Status: nine public Pack Releases exist. As of 2026-12-23, all 20 historical GitHub Releases reported `immutable: false`; they are versioned but mutable. Future Releases must be GitHub-immutable after repository enforcement is enabled. NotebookLM compatibility remains a separate manual acceptance state.
 - Owner: Open IELTS Strategy repository maintainers.
 
 ## 1. Product promise
@@ -32,7 +32,7 @@ The baseline product must be usable without Git, Python, a CLI, OAuth, Google Dr
 1. Discover the Edition through GitHub Pages.
 2. Select a Pack based on a clear learning goal.
 3. Review its scope, language, version, source count, license, compatibility notes, and Release history.
-4. Download the immutable Pack ZIP or individual source files.
+4. Download the version-pinned Pack ZIP or individual source files. Historical Releases remain mutable at the GitHub layer; new Releases must be immutable after repository enforcement is enabled.
 5. Create a NotebookLM Notebook for that learning goal.
 6. Import the sources and follow the Start Here guide.
 7. Use the learning map, focused source selection, grounded Chat, retrieval practice, and Studio prompts.
@@ -43,7 +43,7 @@ The baseline product must be usable without Git, Python, a CLI, OAuth, Google Dr
 
 ### Edition
 
-The Edition defines the shared product contract, source schemas, publication policy, and aggregate Pack composition. It has its own SemVer and immutable GitHub Release.
+The Edition defines the shared product contract, source schemas, publication policy, and aggregate Pack composition. It has its own SemVer and versioned GitHub Release. New Releases must be GitHub-immutable after repository enforcement is enabled; existing historical Releases are not retroactively immutable.
 
 ### Pack
 
@@ -104,7 +104,7 @@ Public GitHub assets must not contain learner submissions, private transcripts, 
 - Edition and Pack SemVer are independent.
 - Pack tags use notebooklm-PACK_ID-vMAJOR.MINOR.PATCH.
 - Edition tags use notebooklm-vMAJOR.MINOR.PATCH.
-- Published tags and Release assets are immutable.
+- Published tags and Release assets are versioned. Current historical Releases are mutable (`immutable: false`); after repository enforcement is enabled, new Releases must report `immutable: true`. Existing Releases are never rewritten.
 - A content change under an existing Pack tag requires a Pack version bump.
 - A composition change under an existing Edition tag requires an Edition version bump.
 - A manual acceptance report is tied to an exact Pack version.
@@ -133,6 +133,6 @@ A Pack can be labeled released only when:
 - deterministic ZIP, manifest, and checksums build successfully;
 - the Pack tag does not already exist with different content;
 - release notes are reviewed;
-- the immutable GitHub Release and provenance are published.
+- the versioned GitHub Release and provenance are published, and GitHub reports `immutable: true` for the newly published Release.
 
 A Pack can be labeled NotebookLM-verified only when a real manual acceptance report for that exact version passes all required test cases. Release and verification are different states.

@@ -12,7 +12,7 @@
 - Language: [locale]
 - Source count: [count]
 - License: [exact approved license]
-- Release: [immutable GitHub Release URL]
+- Release: [version-pinned GitHub Release URL; new releases must be GitHub-immutable]
 
 ## Before importing
 

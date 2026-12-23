@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Publish immutable NotebookLM GitHub Releases with version/tag collision checks."""
+"""Publish versioned NotebookLM GitHub Releases and verify GitHub immutability."""
 
 from __future__ import annotations
 
@@ -191,6 +191,90 @@ def normalize_release_notes(value: str, *, pack_release: bool = False) -> str:
         lines.append(line.rstrip())
     return "\n".join(lines).strip()
 
+def load_legacy_mutable_release_inventory() -> dict[str, dict]:
+    """Load exact identity and asset digests for Releases published before enforcement."""
+    path = Path(__file__).with_name("legacy-mutable-releases.json")
+    try:
+        inventory = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise ReleaseError(f"unable to load legacy mutable Release inventory: {exc}") from exc
+    if (
+        not isinstance(inventory, dict)
+        or inventory.get("schema_version") != 1
+        or inventory.get("repository") != os.environ.get("GITHUB_REPOSITORY")
+        or not isinstance(inventory.get("releases"), list)
+    ):
+        raise ReleaseError("legacy mutable Release inventory has an invalid schema")
+    records = {}
+    for record in inventory["releases"]:
+        if (
+            not isinstance(record, dict)
+            or not isinstance(record.get("tag_name"), str)
+            or type(record.get("release_id")) is not int
+            or not isinstance(record.get("published_at"), str)
+            or record.get("immutable") is not False
+            or not isinstance(record.get("assets"), list)
+        ):
+            raise ReleaseError("legacy mutable Release inventory contains an invalid record")
+        tag = record["tag_name"]
+        if tag in records:
+            raise ReleaseError(f"duplicate legacy mutable Release tag: {tag}")
+        assets = []
+        for asset in record["assets"]:
+            if (
+                not isinstance(asset, dict)
+                or type(asset.get("id")) is not int
+                or not isinstance(asset.get("name"), str)
+                or type(asset.get("size")) is not int
+                or not isinstance(asset.get("digest"), str)
+                or re.fullmatch(r"sha256:[0-9a-f]{64}", asset["digest"]) is None
+            ):
+                raise ReleaseError(f"invalid legacy asset record for {tag}")
+            assets.append({
+                "id": asset["id"],
+                "name": asset["name"],
+                "size": asset["size"],
+                "digest": asset["digest"],
+            })
+        if not assets or len({asset["name"] for asset in assets}) != len(assets):
+            raise ReleaseError(f"invalid legacy asset inventory for {tag}")
+        records[tag] = {
+            "release_id": record["release_id"],
+            "published_at": record["published_at"],
+            "assets": sorted(assets, key=lambda asset: asset["name"]),
+        }
+    return records
+
+
+def release_metadata_integrity_matches(metadata: dict, tag: str) -> bool:
+    """Accept new Releases only when immutable; pin legacy mutable Releases exactly."""
+    if not isinstance(metadata, dict) or not isinstance(metadata.get("immutable"), bool):
+        return False
+    legacy = load_legacy_mutable_release_inventory()
+    record = legacy.get(tag)
+    if record is None:
+        return metadata.get("immutable") is True
+    if (
+        metadata.get("id") != record["release_id"]
+        or metadata.get("published_at") != record["published_at"]
+    ):
+        return False
+    actual_assets = metadata.get("assets")
+    if not isinstance(actual_assets, list):
+        return False
+    normalized_assets = []
+    for asset in actual_assets:
+        if not isinstance(asset, dict):
+            return False
+        normalized_assets.append({
+            "id": asset.get("id"),
+            "name": asset.get("name"),
+            "size": asset.get("size"),
+            "digest": asset.get("digest"),
+        })
+    return sorted(normalized_assets, key=lambda asset: str(asset["name"])) == record["assets"]
+
+
 def existing_release_metadata_matches(
     tag: str,
     title: str,
@@ -212,6 +296,10 @@ def existing_release_metadata_matches(
         expected_body = notes.read_text(encoding="utf-8").strip()
     except (json.JSONDecodeError, OSError) as exc:
         raise ReleaseError(f"invalid release metadata for {tag}: {exc}") from exc
+    if not isinstance(metadata, dict):
+        raise ReleaseError(f"invalid release metadata for {tag}: expected an object")
+    if not release_metadata_integrity_matches(metadata, tag):
+        return False
     return (
         metadata.get("tag_name") == tag
         and metadata.get("name") == title
@@ -241,6 +329,8 @@ def publish_release(
         "--notes-file",
         str(notes),
     ]
+    # With assets attached, gh release create uploads them to a draft and publishes only after upload completes.
+    # The API read below verifies that publication finished and GitHub marked the Release immutable.
     run(command, cwd=cwd)
     verification = run(
         ["gh", "api", "repos/" + os.environ["GITHUB_REPOSITORY"] + "/releases/tags/" + tag],
@@ -251,22 +341,41 @@ def publish_release(
         expected_body = notes.read_text(encoding="utf-8").strip()
     except (json.JSONDecodeError, OSError) as exc:
         raise ReleaseError(f"GitHub returned invalid release metadata for {tag}: {exc}") from exc
-    uploaded = {
-        asset.get("name")
-        for asset in metadata.get("assets", [])
-        if isinstance(asset, dict)
-    }
-    expected = {path.name for path in assets}
+    if not isinstance(metadata, dict):
+        raise ReleaseError(f"GitHub returned invalid release metadata for {tag}: expected an object")
+    expected_names = [path.name for path in assets]
+    if len(expected_names) != len(set(expected_names)):
+        raise ReleaseError("release plan contains duplicate asset names")
+    expected = set(expected_names)
+    asset_records = metadata.get("assets")
+    if not isinstance(asset_records, list):
+        raise ReleaseError(f"GitHub returned malformed asset inventory for {tag}")
+    uploaded_names = []
+    for asset in asset_records:
+        if not isinstance(asset, dict) or not isinstance(asset.get("name"), str) or not asset["name"]:
+            raise ReleaseError(f"GitHub returned malformed asset metadata for {tag}")
+        uploaded_names.append(asset["name"])
+    if len(uploaded_names) != len(set(uploaded_names)):
+        raise ReleaseError(f"GitHub returned duplicate release asset names for {tag}")
+    uploaded = set(uploaded_names)
     missing = expected - uploaded
+    unexpected = uploaded - expected
     if (
         metadata.get("tag_name") != tag
         or metadata.get("name") != title
         or normalize_release_notes(metadata.get("body") or "") != normalize_release_notes(expected_body)
         or missing
+        or unexpected
     ):
         raise ReleaseError(
             f"GitHub did not confirm the complete expected release {tag}; "
-            f"missing assets: {sorted(missing)}"
+            f"missing assets: {sorted(missing)}; unexpected assets: {sorted(unexpected)}"
+        )
+    if metadata.get("draft") is not False:
+        raise ReleaseError(f"GitHub did not publish {tag}; the Release remains a draft")
+    if metadata.get("immutable") is not True:
+        raise ReleaseError(
+            f"GitHub published {tag} as mutable; enable repository immutable releases before publishing"
         )
 
 

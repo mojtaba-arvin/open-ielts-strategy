@@ -20,6 +20,23 @@ from scripts.notebooklm.publish_releases import (
 )
 
 
+def legacy_release_api_fields(tag):
+    inventory_path = (
+        Path(__file__).resolve().parents[1]
+        / "scripts"
+        / "notebooklm"
+        / "legacy-mutable-releases.json"
+    )
+    inventory = json.loads(inventory_path.read_text(encoding="utf-8"))
+    record = next(item for item in inventory["releases"] if item["tag_name"] == tag)
+    return {
+        "id": record["release_id"],
+        "published_at": record["published_at"],
+        "immutable": record["immutable"],
+        "assets": record["assets"],
+    }
+
+
 class NotebookLMReleasePublisherTests(unittest.TestCase):
     def test_remote_tag_absence_is_distinct_from_git_error(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -236,6 +253,88 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                     )
 
     @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
+    def test_new_release_verification_rejects_unexpected_uploaded_assets(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            archive = root / "pack.zip"
+            checksum = root / "pack.sha256"
+            notes.write_text("Release notes", encoding="utf-8")
+            archive.write_bytes(b"pack")
+            checksum.write_text("digest", encoding="utf-8")
+
+            def fake_run(command, cwd=None, check=True):
+                if command[1:3] == ["release", "create"]:
+                    return SimpleNamespace(returncode=0, stdout="", stderr="")
+                return SimpleNamespace(
+                    returncode=0,
+                    stdout=json.dumps({
+                        "tag_name": "notebooklm-writing-v1.0.0",
+                        "name": "writing v1.0.0",
+                        "body": "Release notes",
+                        "immutable": True,
+                        "assets": [
+                            {"name": "pack.zip"},
+                            {"name": "pack.sha256"},
+                            {"name": "unexpected.txt"},
+                        ],
+                    }),
+                    stderr="",
+                )
+
+            with patch("scripts.notebooklm.publish_releases.run", side_effect=fake_run):
+                with self.assertRaisesRegex(ReleaseError, "unexpected assets"):
+                    publish_release(
+                        "notebooklm-writing-v1.0.0",
+                        "writing v1.0.0",
+                        "main",
+                        notes,
+                        [archive, checksum],
+                        root,
+                    )
+
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
+    def test_new_release_verification_rejects_duplicate_uploaded_asset_names(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            archive = root / "pack.zip"
+            checksum = root / "pack.sha256"
+            notes.write_text("Release notes", encoding="utf-8")
+            archive.write_bytes(b"pack")
+            checksum.write_text("digest", encoding="utf-8")
+
+            def fake_run(command, cwd=None, check=True):
+                if command[1:3] == ["release", "create"]:
+                    return SimpleNamespace(returncode=0, stdout="", stderr="")
+                return SimpleNamespace(
+                    returncode=0,
+                    stdout=json.dumps({
+                        "tag_name": "notebooklm-writing-v1.0.0",
+                        "name": "writing v1.0.0",
+                        "body": "Release notes",
+                        "immutable": True,
+                        "assets": [
+                            {"name": "pack.zip"},
+                            {"name": "pack.zip"},
+                            {"name": "pack.sha256"},
+                        ],
+                    }),
+                    stderr="",
+                )
+
+            with patch("scripts.notebooklm.publish_releases.run", side_effect=fake_run):
+                with self.assertRaisesRegex(ReleaseError, "duplicate release asset names"):
+                    publish_release(
+                        "notebooklm-writing-v1.0.0",
+                        "writing v1.0.0",
+                        "main",
+                        notes,
+                        [archive, checksum],
+                        root,
+                    )
+
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
     def test_new_release_verification_accepts_exact_rest_metadata(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -255,6 +354,8 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                         "tag_name": "notebooklm-writing-v1.0.0",
                         "name": "writing v1.0.0",
                         "body": "Release notes",
+                        "draft": False,
+                        "immutable": True,
                         "assets": [{"name": "pack.zip"}, {"name": "pack.sha256"}],
                     }),
                     stderr="",
@@ -271,6 +372,82 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                 )
 
     @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
+    def test_new_release_verification_rejects_unpublished_draft(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            archive = root / "pack.zip"
+            checksum = root / "pack.sha256"
+            notes.write_text("Release notes", encoding="utf-8")
+            archive.write_bytes(b"pack")
+            checksum.write_text("digest", encoding="utf-8")
+
+            def fake_run(command, cwd=None, check=True):
+                if command[1:3] == ["release", "create"]:
+                    return SimpleNamespace(returncode=0, stdout="", stderr="")
+                return SimpleNamespace(
+                    returncode=0,
+                    stdout=json.dumps({
+                        "tag_name": "notebooklm-writing-v1.0.0",
+                        "name": "writing v1.0.0",
+                        "body": "Release notes",
+                        "draft": True,
+                        "immutable": False,
+                        "assets": [{"name": "pack.zip"}, {"name": "pack.sha256"}],
+                    }),
+                    stderr="",
+                )
+
+            with patch("scripts.notebooklm.publish_releases.run", side_effect=fake_run):
+                with self.assertRaisesRegex(ReleaseError, "remains a draft"):
+                    publish_release(
+                        "notebooklm-writing-v1.0.0",
+                        "writing v1.0.0",
+                        "main",
+                        notes,
+                        [archive, checksum],
+                        root,
+                    )
+
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
+    def test_new_release_verification_rejects_mutable_release(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            archive = root / "pack.zip"
+            checksum = root / "pack.sha256"
+            notes.write_text("Release notes", encoding="utf-8")
+            archive.write_bytes(b"pack")
+            checksum.write_text("digest", encoding="utf-8")
+
+            def fake_run(command, cwd=None, check=True):
+                if command[1:3] == ["release", "create"]:
+                    return SimpleNamespace(returncode=0, stdout="", stderr="")
+                return SimpleNamespace(
+                    returncode=0,
+                    stdout=json.dumps({
+                        "tag_name": "notebooklm-writing-v1.0.0",
+                        "name": "writing v1.0.0",
+                        "body": "Release notes",
+                        "draft": False,
+                        "immutable": False,
+                        "assets": [{"name": "pack.zip"}, {"name": "pack.sha256"}],
+                    }),
+                    stderr="",
+                )
+
+            with patch("scripts.notebooklm.publish_releases.run", side_effect=fake_run):
+                with self.assertRaisesRegex(ReleaseError, "published .* as mutable"):
+                    publish_release(
+                        "notebooklm-writing-v1.0.0",
+                        "writing v1.0.0",
+                        "main",
+                        notes,
+                        [archive, checksum],
+                        root,
+                    )
+
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
     def test_existing_edition_release_ignores_only_source_commit_line(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -285,6 +462,7 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                     "tag_name": "notebooklm-v0.1.0",
                     "name": "notebooklm learning edition v0.1.0",
                     "body": "# Edition release\n\n- Source commit: " + "b" * 40 + "\n\nRelease notes\n",
+                    **legacy_release_api_fields("notebooklm-v0.1.0"),
                 }),
                 stderr="",
             )
@@ -370,6 +548,7 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                     "tag_name": "notebooklm-writing-task-2-foundations-v0.1.1",
                     "name": "notebooklm: writing-task-2-foundations v0.1.1",
                     "body": response_body,
+                    **legacy_release_api_fields("notebooklm-writing-task-2-foundations-v0.1.1"),
                 }),
                 stderr="",
             )
@@ -390,6 +569,7 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                 "body": response_body.replace(
                     "Release notes stay strict.", "A different release note."
                 ),
+                **legacy_release_api_fields("notebooklm-writing-task-2-foundations-v0.1.1"),
             })
             with patch("scripts.notebooklm.publish_releases.run", return_value=response):
                 self.assertFalse(
@@ -408,6 +588,7 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                 "body": response_body.replace(
                     pack_commit, "b" * 40
                 ),
+                **legacy_release_api_fields("notebooklm-writing-task-2-foundations-v0.1.1"),
             })
             with patch("scripts.notebooklm.publish_releases.run", return_value=response):
                 self.assertFalse(
@@ -417,6 +598,92 @@ class NotebookLMReleasePublisherTests(unittest.TestCase):
                         notes,
                         root,
                         pack_release=True,
+                    )
+                )
+
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
+    def test_existing_mutable_release_not_in_legacy_inventory_is_rejected(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            notes.write_text("Expected release notes", encoding="utf-8")
+            response = SimpleNamespace(
+                returncode=0,
+                stdout=json.dumps({
+                    "id": 999999,
+                    "tag_name": "notebooklm-writing-v1.0.0",
+                    "name": "writing v1.0.0",
+                    "body": "Expected release notes",
+                    "published_at": "2026-12-23T00:00:00Z",
+                    "immutable": False,
+                    "assets": [],
+                }),
+                stderr="",
+            )
+            with patch("scripts.notebooklm.publish_releases.run", return_value=response):
+                self.assertFalse(
+                    existing_release_metadata_matches(
+                        "notebooklm-writing-v1.0.0",
+                        "writing v1.0.0",
+                        notes,
+                        root,
+                    )
+                )
+
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
+    def test_legacy_mutable_release_asset_digest_mismatch_is_rejected(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            notes.write_text("Legacy release notes", encoding="utf-8")
+            metadata = {
+                "tag_name": "notebooklm-v0.1.0",
+                "name": "notebooklm learning edition v0.1.0",
+                "body": "Legacy release notes",
+                **legacy_release_api_fields("notebooklm-v0.1.0"),
+            }
+            metadata["assets"][0]["digest"] = "sha256:" + "0" * 64
+            response = SimpleNamespace(
+                returncode=0,
+                stdout=json.dumps(metadata),
+                stderr="",
+            )
+            with patch("scripts.notebooklm.publish_releases.run", return_value=response):
+                self.assertFalse(
+                    existing_release_metadata_matches(
+                        "notebooklm-v0.1.0",
+                        "notebooklm learning edition v0.1.0",
+                        notes,
+                        root,
+                    )
+                )
+
+    @patch.dict("os.environ", {"GITHUB_REPOSITORY": "mojtaba-arvin/open-ielts-strategy"})
+    def test_existing_immutable_release_is_accepted_without_legacy_allowlist(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            notes = root / "notes.md"
+            notes.write_text("New immutable release notes", encoding="utf-8")
+            response = SimpleNamespace(
+                returncode=0,
+                stdout=json.dumps({
+                    "id": 999998,
+                    "tag_name": "notebooklm-writing-v1.0.0",
+                    "name": "writing v1.0.0",
+                    "body": "New immutable release notes",
+                    "published_at": "2026-12-23T00:00:00Z",
+                    "immutable": True,
+                    "assets": [],
+                }),
+                stderr="",
+            )
+            with patch("scripts.notebooklm.publish_releases.run", return_value=response):
+                self.assertTrue(
+                    existing_release_metadata_matches(
+                        "notebooklm-writing-v1.0.0",
+                        "writing v1.0.0",
+                        notes,
+                        root,
                     )
                 )
 
