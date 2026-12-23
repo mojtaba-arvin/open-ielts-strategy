@@ -24,7 +24,7 @@ git config --global user.email "m.arvin@live.com"
 
 The `Commit identity` workflow uses no GitHub token, no secrets, and no write permissions; it checks out the public PR head and reads public commit metadata without authentication. The trusted commit-message validator runs only from a `workflow_run` triggered by completed `CI`: it checks out the trusted default branch, reads PR metadata and commit messages through `pull-requests:read`, never checks out or executes PR code, and publishes a `trusted-commit-message` check run on the exact PR head SHA through `checks:write`. The `CI` pull-request event list includes `edited`, so title changes trigger fresh validation. No `pull_request_target` workflow is used.
 
-The active `main` ruleset must require both `validate` and `trusted-commit-message`; verify the live ruleset before claiming enforcement. A workflow alone does not block merges until its check is required.
+As of 2026-12-23, the active `Protect main` ruleset (ID `27785173`) requires both `validate` and `trusted-commit-message`, each from GitHub Actions integration `15368`. The Gateway GH-014 update was read back independently and confirmed `enforcement: active`. Preserve both required contexts when changing the ruleset; a workflow alone does not block merges until its check is required.
 
 Git metadata and GitHub account association are evidence of attribution, not proof of who physically typed code or a cryptographic attestation that a bot workflow generated a commit. The explicit label is an additional maintainer-controlled gate, not proof by itself. Review automation provenance when applying it. The validator cannot detect every disguised agent identity. Disclose AI assistance transparently.
 
