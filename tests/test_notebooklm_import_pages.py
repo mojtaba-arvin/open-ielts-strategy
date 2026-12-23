@@ -18,7 +18,7 @@ def archive_bytes(source_text="# Start Here\n\nLearn the key strategy.\n", diges
         "path": "sources/wrt-001.md",
         "sha256": digest_override or hashlib.sha256(raw).hexdigest(),
     }]
-    second_raw = b"# Second Source\\n\\nSecond source content.\\n"
+    second_raw = b"# Second Source\n\nSecond source content.\n"
     if second_source_id is not None:
         sources.append({
             "source_id": second_source_id,
@@ -35,7 +35,10 @@ def archive_bytes(source_text="# Start Here\n\nLearn the key strategy.\n", diges
     with zipfile.ZipFile(output, "w", zipfile.ZIP_DEFLATED) as archive:
         archive.writestr("manifest.json", json.dumps(manifest))
         archive.writestr(archive_name, raw)
-        archive.writestr("checksums.sha256", "fixture checksum file\n")
+        if second_source_id is not None:
+            archive.writestr("sources/wrt-002.md", second_raw)
+        archive.writestr("checksums.sha256", "fixture checksum file
+")
         for name, content in (extra_entries or []):
             archive.writestr(name, content)
         if symlink:
