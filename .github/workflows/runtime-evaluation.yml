@@ -77,7 +77,7 @@ jobs:
           OPENAI_MODEL: gpt-4o-mini
           JUDGE_MODEL: fixture
         run: python scripts/runtime_eval.py --skill-id "${{ matrix.skill_id }}" --arm "${{ matrix.arm }}" --mode "${{ needs.runtime_validation.outputs.mode }}" --budget "${{ needs.runtime_validation.outputs.arm_budget }}" --output "${{ matrix.skill_id }}-${{ matrix.arm }}.json"
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: runtime-${{ matrix.skill_id }}-${{ matrix.arm }}
           path: ${{ matrix.skill_id }}-${{ matrix.arm }}.json
@@ -107,7 +107,7 @@ jobs:
             fi
             python scripts/aggregate_runtime.py --baseline "$skill_id-baseline.json" --skill "$skill_id-skill.json" --output "runtime-scorecard-$skill_id.json"
           done
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: runtime-aggregated-scorecards
           path: runtime-scorecard-*.json
