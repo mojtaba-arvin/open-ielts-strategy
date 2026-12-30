@@ -59,6 +59,15 @@ class WorkflowSecurityTests(unittest.TestCase):
         content = (WORKFLOWS / "ci.yml").read_text()
         self.assertIn("github.event.pull_request.user.login != 'dependabot[bot]'", content)
         self.assertIn("python scripts/validate_branch_name.py", content)
+
+    def test_dependabot_branch_exception_does_not_weaken_commit_identity_policy(self):
+        workflow = (WORKFLOWS / "ci.yml").read_text()
+        policy = (ROOT / "docs" / "governance" / "branch-naming.md").read_text()
+        identity = (WORKFLOWS / "commit-identity.yml").read_text()
+        self.assertIn("github.event.pull_request.user.login != 'dependabot[bot]'", workflow)
+        self.assertIn("validator itself and its regex remain unchanged", policy)
+        self.assertIn("web-flow", policy)
+        self.assertIn("check_commit_identity.py", identity)
     def test_core_and_runtime_fixture_workflows_do_not_receive_paid_secrets(self):
         ci = (WORKFLOWS / "ci.yml").read_text()
         runtime = (WORKFLOWS / "runtime-evaluation.yml").read_text()
