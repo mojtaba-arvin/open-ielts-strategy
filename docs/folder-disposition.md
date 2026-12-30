@@ -10,6 +10,7 @@
 | `docs/README.md` | All audiences | Single canonical documentation index. |
 | `docs/quickstart.md`, `docs/chat-first-skill-workflow.md`, `docs/sample-writing-session.md`, `docs/roadmap.md` | Learners and contributors | Deliberate top-level entry points; keep in `docs/` root. |
 | `docs/folder-disposition.md` | Maintainers | Keep in `docs/` root as the documentation and repository retention policy. |
+| `docs/branch-naming-policy.md` | Contributors / maintainers | Bootstrap-managed portable branch-policy reference; retain at its manifest-owned path. The target's own `AGENTS.md`, governance documents, and executable validator remain authoritative. |
 | `docs/curation/` | Maintainers | Topic-organized historical curation, batch records, and opaque provenance ledger. |
 | `docs/evaluation/` | Maintainers / reviewers | Structural, behavioral, human-review, and retained platform evaluation protocols. |
 | `docs/governance/` | Contributors / maintainers | Repository governance, security, legal/content policy, CI, and lifecycle decisions. |
@@ -21,7 +22,7 @@
 | `docs/deployment/` | Deployment maintainers | Retained deployment and runtime operations references. |
 | `docs/legacy/` | Maintainers | Retained local CLI/UI/MCP and practice implementation references; not part of the supported first-use path. |
 
-Only the six deliberate entry-point files above belong directly in `docs/`. New topic documents must be placed in the owning domain directory, not added to the root.
+Only the six deliberate entry-point files and the explicitly Bootstrap-managed `branch-naming-policy.md` above belong directly in `docs/`. New repository-owned topic documents must be placed in the owning domain directory, not added to the root.
 
 ## Active product surface
 | Path | Status | Decision |
