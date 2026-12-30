@@ -30,9 +30,9 @@ The validator uses a full-string match. It is the executable source of truth; te
 
 ## CI enforcement boundary
 
-The `validate` job in `.github/workflows/ci.yml` validates `github.head_ref` for every `pull_request` event. This is a PR-time gate after a branch already exists. It does not prevent arbitrary Git ref creation. GitHub Actions PR validation must not be described as pre-creation enforcement.
+The `validate` job in `.github/workflows/ci.yml` validates `github.head_ref` for every human-authored `pull_request` event. The only branch-name CI exemption is the exact authenticated PR author `dependabot[bot]`; the validator itself and its regex remain unchanged and continue to reject bot-style refs. This is a PR-time gate after a branch already exists. It does not prevent arbitrary Git ref creation. GitHub Actions PR validation must not be described as pre-creation enforcement.
 
-The validator accepts only the human contract, including rejecting bot-style names. If this repository later uses a GitHub-generated bot ref, any exemption must be a narrowly scoped CI-only condition for the authenticated bot identity; it must not change this validator or its regex.
+This narrow Dependabot exception does not bypass the separate commit-identity or trusted commit-message checks. Bot commits still require the repository's explicit automation policy and verified author/committer identity; a GitHub `web-flow` committer does not satisfy the current same-bot author/committer rule. No other bot or automation identity is exempted.
 
 ## Legacy transition inventory (2026-11-29)
 
