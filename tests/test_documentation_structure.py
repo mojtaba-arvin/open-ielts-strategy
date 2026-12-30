@@ -16,6 +16,7 @@ class DocumentationStructureTests(unittest.TestCase):
             "sample-writing-session.md",
             "roadmap.md",
             "folder-disposition.md",
+            "branch-naming-policy.md",
         }
         actual = {path.name for path in DOCS.iterdir() if path.is_file()}
         self.assertEqual(actual, allowed)
