@@ -52,7 +52,7 @@ jobs:
         run: docker build -f Dockerfile.published-mcp -t open-ielts-strategy/published-mcp:${{ github.sha }} .
       - name: Run deterministic regression suite
         run: python -m unittest discover -s tests -v
-      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
           name: open-ielts-release-candidate
           path: |
