@@ -179,3 +179,17 @@ This section supersedes earlier dated delivery snapshots where their status diff
 - The Release-derived Pages build and deployment [run #51419977054](https://github.com/mojtaba-arvin/open-ielts-strategy/actions/runs/51419977054) succeeded on the same main commit.
 - Gateway read-only reconciliation [#13828](https://github.com/mojtaba-arvin/github-agent-gateway/issues/13828), run [#51385824576](https://github.com/mojtaba-arvin/github-agent-gateway/actions/runs/51385824576), confirmed the repository-level immutable-release setting is enabled (`enabled: true`, `enforced_by_owner: false`). Independently verify `immutable: true` on every future Release; do not rewrite historical Releases.
 - The remaining non-automatable gates are live NotebookLM account acceptance (#743), user-authorized Drive OAuth and NotebookLM refresh acceptance (#597), and fixed-model paired comparisons plus voluntary private learner practice (#423). These remain open and must not be inferred from repository CI.
+
+
+## Engineering maintenance reconciliation — 2026-12-30
+
+The repository's software baseline was reconciled against live GitHub state on 2026-12-30. This section supersedes earlier branch/PR counts in this document; product curriculum and pack counts above remain unchanged.
+
+- **Bootstrap/Gateway baseline:** PR #809 merged the managed baseline and retained the manifest-owned `docs/branch-naming-policy.md` at its exact managed content/hash. The target Gateway pin is now v0.4.0 at `1adf15e1a814099b07c9430b4a83ce0162de8e26`.
+- **Artifact uploads:** PR #807 merged the immutable `actions/upload-artifact` v7.0.2 commit `cf430e030ddbb5b0abf93d22962f4752f3646cd9` across the five workflows that use artifact upload. Exact-head CI, runtime-evaluation matrix, and judge-calibration checks passed; the merged-main CI also passed.
+- **Dependabot branch names:** PR #811 merged a CI-only exception for the exact PR author `dependabot[bot]`. The branch-name validator and regex remain unchanged for human PRs. Commit-identity and trusted commit-message checks remain separate and strict; the exception does not admit a `web-flow` committer.
+- **MCP SDK 2.x:** PR #810 and Issue #806 were closed without merge after exact-head CI installed MCP SDK 2.4.1 and failed the required FastMCP import/Streamable HTTP contract. The optional dependency remains constrained to `mcp>=1.9,<2`; a v2 migration requires a separate compatibility implementation and full transport tests.
+- **Current main verification:** the merged main commit `39932071958fcd5b84305f61874bc5c2d1e6cdc0` passed the complete CI workflow after PR #811. There are no open pull requests.
+- **Branch lifecycle:** the repository has `delete_branch_on_merge: true`, so GitHub automatically removed branches belonging to merged PRs. Remaining closed/orphaned refs are being retired through the pinned Gateway GH-005 lifecycle contract with exact-SHA preflight and independent absence verification. The fresh GH-022 qualification for Gateway v0.4.0 is queued; no branch deletion is claimed until a terminal Gateway result and read-back prove it.
+
+The remaining open product evidence gates are not software implementation blockers: #423 (fixed-model comparisons and voluntary private learner practice), #597 (user-authorized Drive OAuth/publishing acceptance), and #743 (live NotebookLM compatibility acceptance). #485 remains machine-maintained pending-work state and must not be edited manually.
