@@ -59,7 +59,7 @@ jobs:
           python-version: "3.11"
           cache: pip
       - name: Validate human pull request branch name
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' && github.event.pull_request.user.login != 'dependabot[bot]'
         env:
           PR_HEAD_REF: ${{ github.head_ref }}
         run: python scripts/validate_branch_name.py "$PR_HEAD_REF"
