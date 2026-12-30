@@ -54,6 +54,11 @@ class WorkflowSecurityTests(unittest.TestCase):
         self.assertIn("  pull_request:", content)
         self.assertIn("  validate:", content)
         self.assertIn("    timeout-minutes: 15", content)
+
+    def test_ci_branch_name_gate_applies_to_human_prs_only(self):
+        content = (WORKFLOWS / "ci.yml").read_text()
+        self.assertIn("github.event.pull_request.user.login != 'dependabot[bot]'", content)
+        self.assertIn("python scripts/validate_branch_name.py", content)
     def test_core_and_runtime_fixture_workflows_do_not_receive_paid_secrets(self):
         ci = (WORKFLOWS / "ci.yml").read_text()
         runtime = (WORKFLOWS / "runtime-evaluation.yml").read_text()
