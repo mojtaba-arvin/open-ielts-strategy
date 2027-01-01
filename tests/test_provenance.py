@@ -97,7 +97,7 @@ class ProvenanceTests(unittest.TestCase):
 
     def test_expiry_accepts_explicit_timezone(self):
         self.assertEqual(
-            validate_source_record(sample_source(expiry="2027-01-01T00:00:00+04:00")),
+            validate_source_record(sample_source(expiry="2099-01-01T00:00:00+04:00")),
             [],
         )
 
